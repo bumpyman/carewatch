@@ -262,6 +262,9 @@
         .cwp-fort { font-weight: 800; color: #12302e; }
         .cwp-surligne { font-weight: 800; color: #7c2d12; background: linear-gradient(transparent 55%, #fde7c7 55%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
         .cwp-detail { font-size: 0.875rem; color: #4b5563; margin: 0; }
+        .cwp-lire-plus summary { cursor: pointer; font-weight: 700; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; min-height: 44px; display: flex; align-items: center; }
+        .cwp-lire-plus[open] summary { margin-bottom: 0.5rem; }
+        .cwp-lire-plus-corps { display: flex; flex-direction: column; gap: 0.5rem; }
         .cwp-citation { font-size: 1.125rem; font-style: italic; color: #12302e; border-left: 4px solid #b45309; padding-left: 0.75rem; margin: 0.25rem 0; }
         .cwp-source { margin-top: auto; padding-top: 0.5rem; display: inline-flex; gap: 0.375rem; align-items: flex-start; font-size: 0.875rem; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; }
         .cwp-source:hover { color: #115e59; }
@@ -2453,7 +2456,10 @@ function PitchProbleme() {
             <h3 className="cwp-carte-titre">Des expériences de soins inégales</h3>
             <p className="cwp-gros-chiffre cwp-sarcelle"><CompteurAnime valeur={46.7} decimales={1} suffixe=" %" /></p>
             <p className="cwp-texte">des personnes qui <strong className="cwp-fort">cumulent trois désavantages socio-économiques</strong> <strong className="cwp-surligne">ont renoncé à des soins pour des raisons de coûts</strong>.</p>
-            <p className="cwp-detail">Ces trois désavantages sont un revenu du ménage inférieur à la moyenne, une réduction de primes d’assurance maladie ou des prestations complémentaires, et le souci fréquent de manquer de nourriture, de logement ou de revenu.</p>
+            <details className="cwp-lire-plus">
+              <summary>Lire plus</summary>
+              <p className="cwp-detail">Ces trois désavantages sont un revenu du ménage inférieur à la moyenne, une réduction de primes d’assurance maladie ou des prestations complémentaires, et le souci fréquent de manquer de nourriture, de logement ou de revenu.</p>
+            </details>
             <CwpSource s="obsan2023" page="p. 3" />
           </li>
           <li className="cwp-carte">
@@ -2473,10 +2479,15 @@ function PitchProbleme() {
             </div>
             <p className="cwp-texte">La drépanocytose touche <strong className="cwp-fort">trois fois plus de personnes</strong> mais reçoit <strong className="cwp-fort">3,5 fois moins de fonds publics par personne</strong>. Cette maladie très négligée, sous-financée et sous-étudiée touche surtout des groupes défavorisés. <strong className="cwp-surligne">Cet écart est une injustice.</strong></p>
             <CwpSource s="farooq2020" />
-            <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose rapportent des <strong className="cwp-fort">discriminations liées à leur maladie</strong> et d’autres <strong className="cwp-fort">liées à leur couleur de peau</strong>. Ces discriminations s’additionnent à la précarité et <strong className="cwp-surligne">accentuent leurs souffrances</strong>.</p>
-            <CwpSource s="haywood2014" />
-            <p className="cwp-texte">Elles éloignent aussi des soins. Aux États-Unis, <strong className="cwp-fort">environ deux adultes sur trois</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent après une stigmatisation vécue. <strong className="cwp-surligne">Retarder sa venue expose à des complications graves.</strong></p>
-            <CwpSource s="abdallah2020" />
+            <details className="cwp-lire-plus">
+              <summary>Lire plus</summary>
+              <div className="cwp-lire-plus-corps">
+                <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose rapportent des <strong className="cwp-fort">discriminations liées à leur maladie</strong> et d’autres <strong className="cwp-fort">liées à leur couleur de peau</strong>. Ces discriminations s’additionnent à la précarité et <strong className="cwp-surligne">accentuent leurs souffrances</strong>.</p>
+                <CwpSource s="haywood2014" />
+                <p className="cwp-texte">Elles éloignent aussi des soins. Aux États-Unis, <strong className="cwp-fort">environ deux adultes sur trois</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent après une stigmatisation vécue. <strong className="cwp-surligne">Retarder sa venue expose à des complications graves.</strong></p>
+                <CwpSource s="abdallah2020" />
+              </div>
+            </details>
           </li>
         </ol>
       </div>
