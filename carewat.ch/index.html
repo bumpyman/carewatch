@@ -2382,6 +2382,7 @@ const CWP_SOURCES = {
   obsan2023: { court: 'Merçay, Fasel et Taczanowski, Obsan, 2023', url: 'https://www.obsan.admin.ch/sites/default/files/2023-08/Obsan_08_2023_RAPPORT.pdf' },
   burla2025: { court: 'Burla, Obsan, 2025', url: 'https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf' },
   farooq2020: { court: 'Farooq et al., JAMA Network Open, 2020', url: 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2763606' },
+  haywood2014: { court: 'Haywood et al., Journal of Pain and Symptom Management, 2014', url: 'https://pubmed.ncbi.nlm.nih.gov/24742787/' },
 };
 const cwpFormat = (n, dec = 0) => {
   const [e, d] = Number(n).toFixed(dec).split('.');
@@ -2467,6 +2468,8 @@ function PitchProbleme() {
             </div>
             <p className="cwp-texte">La drépanocytose touche trois fois plus de personnes et reçoit 3,5 fois moins de fonds publics par personne. Cette maladie très négligée, sous-financée et sous-étudiée touche surtout des groupes défavorisés. Cet écart est une injustice.</p>
             <CwpSource s="farooq2020" />
+            <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose rapportent des discriminations liées à leur maladie et d’autres liées à leur couleur de peau. Ces discriminations s’additionnent à la précarité et pèsent sur leur douleur.</p>
+            <CwpSource s="haywood2014" />
           </li>
         </ol>
       </div>
@@ -4407,7 +4410,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
             {[
               { name: 'APSR-GE', desc: 'Réseau de professionnel·le·s de santé racisé·e·s', url: 'https://www.instagram.com/apsr.9446/', label: 'Instagram' },
               { name: 'Suisse Drépano', desc: 'Soutien aux patient·e·s et proches', url: 'https://www.suissedrepano.ch', label: 'Site web' },
-              { name: 'Resilia (KimboCare)', desc: 'Navigation dans le système de santé suisse', url: 'https://resilia.kimbocare.com', label: 'Site web' },
+              { name: 'Resilia (KimboCare)', desc: 'Santé préventive des collaborateurs, financée par l’employeur', url: 'https://resilia.kimbocare.com', label: 'Site web' },
             ].map(org => (
               <a key={org.name} href={org.url} target="_blank" rel="noopener noreferrer" className="block p-3 rounded-xl bg-white/70 border border-indigo-100 hover:bg-white transition-colors">
                 <div className="flex items-center gap-2 mb-1">
@@ -5517,7 +5520,7 @@ function NewReport() {
                 {[
                   { name: 'APSR-GE', desc: 'Pair-aidance entre professionnel·le·s de santé racisé·e·s', url: 'https://www.instagram.com/apsr.9446/', urlLabel: 'Instagram' },
                   { name: 'Suisse Drépano', desc: 'Soutien aux patient·e·s drépanocytaires et à leurs proches', url: 'https://www.suissedrepano.ch', urlLabel: 'Site web' },
-                  { name: 'Resilia (KimboCare)', desc: 'Navigation dans le système de santé suisse', url: 'https://resilia.kimbocare.com', urlLabel: 'Site web' },
+                  { name: 'Resilia (KimboCare)', desc: 'Santé préventive des collaborateurs, financée par l’employeur', url: 'https://resilia.kimbocare.com', urlLabel: 'Site web' },
                 ].map(assoc => (
                   <a key={assoc.name} href={assoc.url} target="_blank" rel="noopener noreferrer" className="block p-3 rounded-lg bg-white border border-gray-200 hover:border-amber-300 transition-colors">
                     <div className="flex items-center gap-2 mb-1">
@@ -7543,7 +7546,7 @@ function PositiveReport() {
                 {[
                   { name: 'APSR-GE', desc: 'Réseau de professionnel·le·s de santé racisé·e·s', url: 'https://www.instagram.com/apsr.9446/', label: 'Instagram' },
                   { name: 'Suisse Drépano', desc: 'Soutien aux patient·e·s et proches', url: 'https://www.suissedrepano.ch', label: 'Site web' },
-                  { name: 'Resilia (KimboCare)', desc: 'Navigation dans le système de santé suisse', url: 'https://resilia.kimbocare.com', label: 'Site web' },
+                  { name: 'Resilia (KimboCare)', desc: 'Santé préventive des collaborateurs, financée par l’employeur', url: 'https://resilia.kimbocare.com', label: 'Site web' },
                 ].map(org => (
                   <a key={org.name} href={org.url} target="_blank" rel="noopener noreferrer" className="block p-3 rounded-xl bg-white/70 border border-emerald-100 hover:bg-white transition-colors">
                     <div className="flex items-center gap-2 mb-1">
@@ -10608,7 +10611,7 @@ function HelpView() {
     { name: 'Pluriels', fullName: 'Pluriels, Centre de consultations', phone: '+41 22 908 42 42', desc: 'Consultations psychiatriques et psychothérapeutiques transculturelles', url: '', city: 'Genève' },
     { name: 'Caritas Genève', fullName: 'Caritas Genève', phone: '+41 22 708 04 44', desc: 'Aide sociale, accompagnement santé pour personnes précarisées', url: 'https://caritas-geneve.ch', city: 'Genève' },
     { name: 'CSP Genève', fullName: 'Centre Social Protestant', phone: '+41 22 807 27 07', desc: 'Consultations juridiques, aide sociale', url: 'https://csp.ch', city: 'Genève' },
-    { name: 'Resilia (KimboCare)', fullName: 'Resilia, Navigation santé', phone: '', desc: 'Plateforme de navigation dans le système de santé', url: 'https://resilia.kimbocare.com', city: 'Genève' },
+    { name: 'Resilia (KimboCare)', fullName: 'Resilia, santé préventive en entreprise', phone: '', desc: 'Accès à des soins préventifs pour les collaborateurs, financé par l’employeur', url: 'https://resilia.kimbocare.com', city: 'Genève' },
     { name: 'Convivens Lab', fullName: 'Convivens Lab (HES-SO)', phone: '', desc: 'Coordination technique & scientifique CareWatch™', url: 'https://convivens.ch', city: 'Genève' },
   ];
   const depuisBase = (type) => (ref && Array.isArray(ref.organisations) && ref.organisations.some(o => o.type === type)) ? ref.organisations.filter(o => o.type === type) : null;
@@ -12278,7 +12281,7 @@ function AboutPage() {
               { name: 'Unisanté', org: 'Centre universitaire de médecine générale et santé publique, Lausanne', desc: 'Partenaire institutionnel', color: 'indigo' },
               { name: 'HUG', org: 'Hôpitaux universitaires de Genève', desc: 'Partenaire institutionnel', color: 'amber' },
               { name: 'Association Suisse de la Drépanocytose', org: 'Suisse Drépano', desc: 'Expertise patient·e et advocacy pour les maladies rares', color: 'amber' },
-              { name: 'KimboCare / Resilia', desc: 'Navigation santé, aide les patient·e·s à s\'orienter dans le système suisse', color: 'teal' },
+              { name: 'KimboCare / Resilia', desc: 'Santé préventive en entreprise, financée par l’employeur pour ses collaborateurs', color: 'teal' },
             ].map(m => (
               <div key={m.name} className="flex items-start gap-3 p-3 rounded-lg bg-gray-50">
                 <div className={`w-8 h-8 rounded-lg bg-${m.color}-100 flex items-center justify-center flex-shrink-0 mt-0.5`}>
@@ -13084,7 +13087,7 @@ function PartnersPage() {
     { cat: 'Membres fondateurs', items: [
       'Convivens Lab (HES-SO Genève), Coordination technique & scientifique',
       'Association Suisse de la Drépanocytose (Suisse Drépano), Expertise patient & advocacy',
-      'KimboCare/Resilia, Navigation santé'
+      'KimboCare/Resilia, Santé préventive en entreprise'
     ]},
     { cat: 'Organisations ressources', items: [
       'FAANG, Médiation interculturelle',
@@ -14319,7 +14322,7 @@ function PublicPageContenu() {
                 { name: 'Unisanté', role: 'Partenaire institutionnel', org: 'Centre universitaire de médecine générale et santé publique, Lausanne' },
                 { name: 'HUG', role: 'Partenaire institutionnel', org: 'Hôpitaux universitaires de Genève' },
                 { name: 'Suisse Drépano', role: 'Expertise patient & advocacy', org: 'Association' },
-                { name: 'KimboCare / Resilia', role: 'Navigation santé', org: 'Plateforme' },
+                { name: 'KimboCare / Resilia', role: 'Santé préventive en entreprise', org: 'Plateforme' },
               ].map(p => (
                 <div key={p.name} className="p-4 bg-gray-50 rounded-xl">
                   <p className="font-semibold text-gray-900 text-lg">{p.name}</p>
@@ -14831,7 +14834,7 @@ function PublicPageContenu() {
     const partners = [
       { cat: 'Soutiens du projet', items: ['HEG-Genève (HES-SO)', 'Unisanté', 'Hôpitaux universitaires de Genève (HUG)', 'Berner Fachhochschule (BFH)', 'Fondation PROFA (dont le Centre LAVI Vaud)', 'FAANG, Fédération des associations afrodescendantes et noires de Genève', 'Avenir Syndical', 'KimboCare', 'Swiss Health Network for Equity'] },
       { cat: 'Institutions', items: ['HEG-Genève (HES-SO), Convivens Lab, coordination technique et scientifique', 'Unisanté, Centre universitaire de médecine générale et santé publique, Lausanne', 'HUG, Hôpitaux universitaires de Genève, division des sciences de l\'information médicale (SIMED)'] },
-      { cat: 'Membres fondateurs', items: ['Convivens Lab (HES-SO Genève), Coordination technique & scientifique', 'Association Suisse de la Drépanocytose, Expertise patient & advocacy', 'KimboCare / Resilia, Navigation santé'] },
+      { cat: 'Membres fondateurs', items: ['Convivens Lab (HES-SO Genève), Coordination technique & scientifique', 'Association Suisse de la Drépanocytose, Expertise patient & advocacy', 'KimboCare / Resilia, Santé préventive en entreprise'] },
       { cat: 'Organisations ressources', items: ['FAANG, Médiation interculturelle', 'Centre LAVI, Accompagnement juridique aux victimes', 'Appartenances, Consultations transculturelles', 'Pluriels, Psychiatrie transculturelle', 'Afro-Cité, Forum de dialogue et mobilisation citoyenne'] },
       { cat: 'Partenaires institutionnels', items: ['BAG/OFSP, Soutien institutionnel', 'OBSAN, Partenariat données', 'Swiss Health Network for Equity, Expertise méthodologique', 'Cantons romands (médecins cantonaux)'] },
     ];
