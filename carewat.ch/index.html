@@ -262,6 +262,9 @@
         .cwp-fort { font-weight: 800; color: #12302e; }
         .cwp-surligne { font-weight: 800; color: #7c2d12; background: linear-gradient(transparent 55%, #fde7c7 55%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
         .cwp-detail { font-size: 0.875rem; color: #4b5563; margin: 0; }
+        .cwp-pied { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; align-items: start; }
+        .cwp-pied > div:last-child { grid-column: 1 / -1; }
+        @media (min-width: 768px) { .cwp-pied { grid-template-columns: repeat(3, auto); gap: 1.5rem 3rem; } .cwp-pied > div:last-child { grid-column: auto; } }
         .cwp-lire-plus summary { cursor: pointer; font-weight: 700; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; min-height: 44px; display: flex; align-items: center; }
         .cwp-lire-plus[open] summary { margin-bottom: 0.5rem; }
         .cwp-lire-plus-corps { display: flex; flex-direction: column; gap: 0.5rem; }
@@ -2505,7 +2508,7 @@ function PitchParcours() {
   const etapes = [
     { moment: 'Avant', vecu: 'Une mauvaise expérience passée la fait hésiter à consulter.', apport: 'Elle fait valoir ses droits et trouve une aide près de chez elle.' },
     { moment: 'Pendant', vecu: 'Aux urgences, sa douleur est mise en doute et l’attente se prolonge.', apport: 'Elle décrit les faits en quelques minutes, de façon anonyme. Une soignante ou un proche-aidant peut aussi saluer une bonne pratique.' },
-    { moment: 'Après', vecu: 'Elle veut être entendue et éviter que cela se reproduise.', apport: 'L’équipe vérifie le témoignage, l’hôpital répond sous 14 jours et le service concerné suit sa note d’équité à six et douze mois et met en place les mesures correctives proposées par l’équipe CareWatch.' },
+    { moment: 'Après', vecu: 'Elle veut être entendue et éviter que cela se reproduise.', apport: 'L’équipe CareWatch vérifie le témoignage, l’hôpital répond sous 14 jours et le service concerné met en place des mesures correctives proposées. L’établissement suit l’évolution de sa note d’équité.' },
   ];
   return (
     <section className="cwp-section" aria-labelledby="cwp-parcours-titre">
@@ -2981,24 +2984,33 @@ function Landing() {
               </div>
               <p className="text-sm">Plateforme participative pour l'équité des soins<br />Suisse romande</p>
             </div>
-            <div className="flex flex-wrap gap-x-12 gap-y-6">
+            <div className="cwp-pied">
               <div>
-                <p className="text-sm font-semibold text-teal-700 mb-2">En savoir plus</p>
+                <p className="text-sm font-semibold text-teal-700 mb-2">Obtenir de l’aide</p>
                 <div className="space-y-1.5 text-sm">
-                  {['aide','situations','questions','about','etat','maturite','faq','glossaire','feedback','methodology','partners','opendata'].map(v => (
-                    <button key={v} onClick={() => setView(v)} className="block hover:text-teal-700">
-                      {{aide:'Trouver de l’aide',situations:'Votre situation',about:'À propos',questions:'Poser une question',etat:'État du projet',maturite:'Maturité en équité',faq:'FAQ',glossaire:'Glossaire',feedback:'Bug ou avis',methodology:'Méthodologie',partners:'Partenaires',opendata:'Open Data & API'}[v]}
-                </button>
-              ))}
-              <a
-                href="https://www.carewat.ch/policy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1 hover:text-teal-700"
-              >
-                Recommandations politiques <ExternalLink className="w-3 h-3 inline" />
-              </a>
-            </div>
+                  {[['aide','Trouver de l’aide'],['situations','Votre situation'],['questions','Poser une question']].map(([v, t]) => (
+                    <button key={v} onClick={() => setView(v)} className="block text-left hover:text-teal-700">{t}</button>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-teal-700 mb-2">Le projet</p>
+                <div className="space-y-1.5 text-sm">
+                  {[['about','À propos'],['etat','État du projet'],['methodology','Méthodologie'],['faq','FAQ']].map(([v, t]) => (
+                    <button key={v} onClick={() => setView(v)} className="block text-left hover:text-teal-700">{t}</button>
+                  ))}
+                  <details className="cwp-pied-plus">
+                    <summary className="cursor-pointer underline hover:text-teal-700">Voir plus</summary>
+                    <div className="space-y-1.5 mt-1.5">
+                      {[['maturite','Maturité en équité'],['glossaire','Glossaire'],['partners','Partenaires'],['opendata','Open Data & API'],['feedback','Bug ou avis']].map(([v, t]) => (
+                        <button key={v} onClick={() => setView(v)} className="block text-left hover:text-teal-700">{t}</button>
+                      ))}
+                      <a href="https://www.carewat.ch/policy" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:text-teal-700">
+                        Recommandations politiques <ExternalLink className="w-3 h-3 inline" />
+                      </a>
+                    </div>
+                  </details>
+                </div>
               </div>
               <div>
                 <p className="text-sm font-semibold text-amber-700 mb-2">Aide d'urgence</p>
