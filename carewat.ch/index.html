@@ -2402,6 +2402,8 @@ const CWP_SOURCES = {
   neoscreening: { court: 'Dépistage néonatal suisse, Hôpital pédiatrique de Zurich, liste des maladies', url: 'https://www.neoscreening.ch/fr/maladies/' },
   dnnfrance2024: { court: 'La Revue du Praticien, 2024, dépistage néonatal généralisé en France', url: 'https://www.larevuedupraticien.fr/article/depistage-neonatal-de-la-drepanocytose-generalise-des-le-1er-novembre-2024' },
   baldwin2022: { court: 'Baldwin et al., PharmacoEconomics Open, 2022', url: 'https://pubmed.ncbi.nlm.nih.gov/35471578/' },
+  holdford2021: { court: 'Holdford et al., Value in Health, 2021', url: 'https://pubmed.ncbi.nlm.nih.gov/34372974/' },
+  besser2024: { court: 'Besser et al., Journal of Patient-Reported Outcomes, 2024', url: 'https://pubmed.ncbi.nlm.nih.gov/39325265/' },
   haywood2014: { court: 'Haywood et al., Journal of Pain and Symptom Management, 2014', url: 'https://pubmed.ncbi.nlm.nih.gov/24742787/' },
 };
 const cwpFormat = (n, dec = 0) => {
@@ -2511,7 +2513,11 @@ function PitchProbleme() {
                     <p className="cwp-texte">Le coût annuel des soins est élevé. En France, il atteint en moyenne <strong className="cwp-fort">25’680 euros par personne</strong>, contre 3’227 euros pour des personnes comparables sans la maladie. Aux États-Unis, les hospitalisations seules coûtent <strong className="cwp-fort">entre 11’978 et 59’851 dollars par personne et par an</strong>, selon une synthèse de 40 études.</p>
                     <CwpSource s="beillat2023" />
                     <CwpSource s="baldwin2022" />
-                    <p className="cwp-texte">Ces montants restent incomplets. Aucune des 40 études réunies dans cette synthèse ne mesure les coûts pour les proches aidants ni les pertes de productivité.</p>
+                    <p className="cwp-texte">La maladie coûte aussi hors de l’hôpital. Dans une étude américaine, <strong className="cwp-fort">seules 30 % des personnes ont un emploi</strong>, et les crises leur font perdre en moyenne <strong className="cwp-fort">15’103 dollars par an</strong> en absences et en baisse de rendement. Au Royaume-Uni et en France, <strong className="cwp-fort">deux proches aidants sur trois</strong> rapportent des difficultés financières. En France, chacun perd l’équivalent de 3’485 à 9’319 euros de travail par an.</p>
+                    <CwpSource s="holdford2021" />
+                    <CwpSource s="besser2024" />
+                    <p className="cwp-texte">Ces coûts indirects sont rarement mesurés. Aucune des 40 études réunies dans la synthèse américaine ne les compte. <strong className="cwp-surligne">Les chiffres disponibles sous-estiment donc le coût réel de la maladie.</strong></p>
+                    <CwpSource s="baldwin2022" />
                     <p className="cwp-texte">Un exemple réel en Suisse. Pour une personne vivant avec une drépanocytose, les soins décomptés ont atteint <strong className="cwp-surligne">76’527.50 CHF en 2025, sans aucune hospitalisation</strong>. Son reste à charge, primes comprises, s’élève à 7’028.15 CHF.</p>
                   </div>
                 </details>
