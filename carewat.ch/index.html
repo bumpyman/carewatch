@@ -2401,6 +2401,7 @@ const CWP_SOURCES = {
   beillat2023: { court: 'Beillat et al., Frontiers in Public Health, 2023', url: 'https://pubmed.ncbi.nlm.nih.gov/37808997/' },
   neoscreening: { court: 'Dépistage néonatal suisse, Hôpital pédiatrique de Zurich, liste des maladies', url: 'https://www.neoscreening.ch/fr/maladies/' },
   dnnfrance2024: { court: 'La Revue du Praticien, 2024, dépistage néonatal généralisé en France', url: 'https://www.larevuedupraticien.fr/article/depistage-neonatal-de-la-drepanocytose-generalise-des-le-1er-novembre-2024' },
+  baldwin2022: { court: 'Baldwin et al., PharmacoEconomics Open, 2022', url: 'https://pubmed.ncbi.nlm.nih.gov/35471578/' },
   haywood2014: { court: 'Haywood et al., Journal of Pain and Symptom Management, 2014', url: 'https://pubmed.ncbi.nlm.nih.gov/24742787/' },
 };
 const cwpFormat = (n, dec = 0) => {
@@ -2507,6 +2508,9 @@ function PitchProbleme() {
                     <CwpSource s="joung2024" />
                     <p className="cwp-texte">En conclusion, ces hospitalisations pèsent lourd. En France, elles représentent <strong className="cwp-surligne">près de 90 % du coût</strong> pour cette maladie.</p>
                     <CwpSource s="beillat2023" />
+                    <p className="cwp-texte">Le coût annuel des soins est élevé. En France, il atteint en moyenne <strong className="cwp-fort">25’680 euros par personne</strong>, contre 3’227 euros pour des personnes comparables sans la maladie. Aux États-Unis, les hospitalisations seules coûtent <strong className="cwp-fort">entre 11’978 et 59’851 dollars par personne et par an</strong>, selon une synthèse de 40 études.</p>
+                    <CwpSource s="beillat2023" />
+                    <CwpSource s="baldwin2022" />
                   </div>
                 </details>
               </div>
