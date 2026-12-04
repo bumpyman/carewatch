@@ -59,9 +59,11 @@ Attention. La citation « Il manque des données qui documentent l'équité dans
 - À ce jour, la CFQ indique ne pas disposer des fonds nécessaires pour de nouvelles aides, à cause du programme d'allégement budgétaire 2027. Le délai du 28 février 2027 est annulé, sous réserve d'une décision du Parlement fin décembre 2026. https://www.bag.admin.ch/fr/cfq-aides-financieres
 - Conséquence pour la présentation. Ne pas demander d'argent à la CFQ. Proposer un échange sur l'alignement avec ses objectifs, l'avis sur les indicateurs et une demande d'aide dès la réouverture.
 
-## KimboCare
-- Jeune entreprise suisse (siège à Lausanne selon startup.ch) qui permet de financer des soins pour des proches, avec un suivi de l'usage des fonds. Le site CareWatch mentionne « KimboCare / Resilia, navigation santé ». Le lien exact entre KimboCare et Resilia n'a pas pu être vérifié : à confirmer par le responsable.
-- Aucun accord, aucune lettre, aucun montant. Le présenter comme un partenaire de mise en œuvre envisagé, à qui l'on propose des gains, des indicateurs à mesurer ensemble et des engagements précis.
+## KimboCare et Resilia (site lu le 4 décembre 2026, https://resilia.kimbocare.com/)
+- Resilia est un service de KimboCare SA (EPFL Innovation Park, Prilly) destiné aux employeurs suisses. L'employeur finance pour ses collaborateurs l'accès à des soins préventifs hors LAMal (bilan de santé, bilan dentaire, bilan de la vue, prévention du stress) et suit l'usage et l'absentéisme dans un tableau de bord, avec un rapport d'impact.
+- Ce n'est pas un service de navigation dans le système de santé : la mention « Navigation santé » du site CareWatch est à corriger.
+- Les chiffres affichés par Resilia (1200+ prestataires, 48k+ collaborateurs, 91 % de satisfaction) n'ont pas de source indiquée : ne pas les reprendre.
+- Aucun accord, aucune lettre, aucun montant. Partenaire de mise en œuvre envisagé seulement.
 
 ## Réalisations à ce jour (vérifiables)
 - Six versions publiques de test, de 0.4.0-alpha (3 septembre 2026) à 0.4.5-alpha (7 novembre 2026), https://github.com/bumpyman/carewatch/releases
