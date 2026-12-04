@@ -244,6 +244,106 @@
         @media (prefers-reduced-motion: reduce) {
           *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
         }
+        /* ===== Présentation du projet (cwp-) ===== */
+        .cwp-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+        .cwp-section { background: #ffffff; border-top: 1px solid #e5e7eb; padding: 3rem 0; }
+        .cwp-fond-gris { background: #f5f7f6; }
+        .cwp-conteneur { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
+        .cwp-surtitre { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; margin: 0 0 0.5rem; }
+        .cwp-titre { font-size: 1.625rem; line-height: 1.25; font-weight: 800; color: #12302e; margin: 0 0 1.5rem; max-width: 44rem; }
+        .cwp-intro { font-size: 1.125rem; color: #1f2937; margin: -0.75rem 0 1.5rem; max-width: 44rem; }
+        .cwp-grille-3 { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: 1fr; }
+        .cwp-carte { position: relative; background: #ffffff; border: 1px solid #d9e4e1; border-radius: 1rem; padding: 1.25rem 1.25rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+        .cwp-num { position: absolute; top: 1rem; right: 1rem; width: 2rem; height: 2rem; border-radius: 9999px; background: #12302e; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+        .cwp-carte-titre { font-size: 1.1875rem; font-weight: 700; color: #12302e; margin: 0; padding-right: 2.5rem; }
+        .cwp-gros-chiffre { font-size: 2.75rem; line-height: 1.05; font-weight: 800; margin: 0.25rem 0 0; font-variant-numeric: tabular-nums; }
+        .cwp-sarcelle { color: #0f766e; }
+        .cwp-texte { font-size: 1rem; color: #1f2937; margin: 0; }
+        .cwp-citation { font-size: 1.125rem; font-style: italic; color: #12302e; border-left: 4px solid #b45309; padding-left: 0.75rem; margin: 0.25rem 0; }
+        .cwp-source { margin-top: auto; padding-top: 0.5rem; display: inline-flex; gap: 0.375rem; align-items: flex-start; font-size: 0.875rem; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; }
+        .cwp-source:hover { color: #115e59; }
+        .cwp-barres { margin: 0.25rem 0; }
+        .cwp-barres-legende { font-size: 0.8125rem; color: #374151; margin: 0 0 0.375rem; }
+        .cwp-barre-ligne { display: grid; grid-template-columns: 7.5rem 1fr 4rem; align-items: center; gap: 0.5rem; margin-bottom: 0.375rem; font-size: 0.875rem; }
+        .cwp-barre-nom { color: #1f2937; }
+        .cwp-barre-val { text-align: right; font-weight: 700; color: #12302e; font-variant-numeric: tabular-nums; }
+        .cwp-barre-piste { height: 0.875rem; background: #e6efec; border-radius: 9999px; overflow: hidden; }
+        .cwp-barre { display: block; height: 100%; border-radius: 9999px; transform-origin: left center; transform: scaleX(0); transition: transform 1.1s cubic-bezier(.2,.7,.2,1); }
+        .cwp-barre-a { background: #64748b; }
+        .cwp-barre-b { background: #b45309; transition-delay: 0.25s; }
+        .cwp-vu .cwp-barre { transform: scaleX(1); }
+        .cwp-frise { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: 1fr; position: relative; }
+        .cwp-frise-etape { position: relative; background: #ffffff; border: 1px solid #d9e4e1; border-radius: 1rem; padding: 1.25rem 1.25rem 1.25rem 3.75rem; opacity: 0; transform: translateY(12px); }
+        .cwp-vu .cwp-frise-etape, .cwp-vu .cwp-route-jalon { animation: cwpApparait 0.6s ease-out forwards; }
+        @keyframes cwpApparait { to { opacity: 1; transform: none; } }
+        .cwp-frise-point { position: absolute; left: 1rem; top: 1.25rem; width: 2rem; height: 2rem; border-radius: 9999px; background: #0f766e; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+        .cwp-frise-moment { font-size: 1.1875rem; font-weight: 800; color: #12302e; margin: 0 0 0.25rem; }
+        .cwp-frise-vecu { color: #374151; margin: 0 0 0.75rem; }
+        .cwp-frise-apport { background: #e6f4f1; border-radius: 0.75rem; padding: 0.75rem; color: #12302e; }
+        .cwp-frise-apport p { margin: 0; }
+        .cwp-frise-label { display: flex; align-items: center; gap: 0.375rem; font-size: 0.8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #0f766e; margin-bottom: 0.25rem !important; }
+        .cwp-onglets { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+        .cwp-onglet { border: 1px solid #b7cdc8; background: #ffffff; color: #12302e; border-radius: 9999px; padding: 0.5rem 0.875rem; font-size: 0.9375rem; font-weight: 600; cursor: pointer; min-height: 44px; }
+        .cwp-onglet:hover { border-color: #0f766e; }
+        .cwp-onglet-actif { background: #0f766e; border-color: #0f766e; color: #ffffff; }
+        .cwp-moins-plus { display: grid; grid-template-columns: 1fr; gap: 0.75rem; align-items: stretch; animation: cwpApparait 0.35s ease-out; }
+        .cwp-colonne { border-radius: 1rem; padding: 1.25rem; }
+        .cwp-colonne ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+        .cwp-colonne li { display: flex; gap: 0.5rem; font-size: 1.0625rem; }
+        .cwp-colonne li span { font-weight: 800; width: 1rem; flex-shrink: 0; }
+        .cwp-colonne-titre { font-size: 0.875rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 0.75rem; }
+        .cwp-moins { background: #fdf3e7; color: #7c2d12; }
+        .cwp-plus { background: #e6f4f1; color: #12302e; }
+        .cwp-fleche { width: 1.75rem; height: 1.75rem; color: #0f766e; justify-self: center; transform: rotate(90deg); }
+        .cwp-note { font-size: 0.875rem; color: #4b5563; margin: 0.75rem 0 0; font-style: italic; }
+        .cwp-chiffres { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-bottom: 1.5rem; }
+        .cwp-chiffre-cle { background: #f5f7f6; border-radius: 1rem; padding: 1rem; text-align: center; }
+        .cwp-chiffre-label { font-size: 0.9375rem; color: #1f2937; margin: 0.25rem 0 0; }
+        .cwp-coches { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; grid-template-columns: 1fr; gap: 0.5rem; }
+        .cwp-coche { display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 0.75rem; border: 1px solid #e5e7eb; border-radius: 0.75rem; }
+        .cwp-coche-icone { width: 1.5rem; height: 1.5rem; border-radius: 0.375rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.75rem; font-weight: 800; }
+        .cwp-coche-ok .cwp-coche-icone { background: #0f766e; color: #fff; }
+        .cwp-coche-test .cwp-coche-icone { background: #fdf3e7; color: #b45309; border: 1px solid #b45309; }
+        .cwp-coche-prevu .cwp-coche-icone { border: 2px dashed #9ca3af; }
+        .cwp-coche-texte { flex: 1; color: #12302e; }
+        .cwp-coche-etat { font-size: 0.8125rem; color: #4b5563; white-space: nowrap; }
+        .cwp-terrain { border: 2px dashed #b7cdc8; border-radius: 1rem; padding: 1rem 1.25rem; }
+        .cwp-terrain-grille { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; margin-top: 0.75rem; }
+        .cwp-a-completer { display: flex; flex-direction: column; font-size: 0.9375rem; color: #374151; }
+        .cwp-a-completer-n { font-size: 1.5rem; font-weight: 800; color: #9ca3af; }
+        .cwp-route { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr; gap: 1rem; position: relative; }
+        .cwp-route-jalon { background: #ffffff; border-radius: 1rem; border-top: 4px solid #0f766e; padding: 1rem 1.25rem; opacity: 0; transform: translateY(12px); }
+        .cwp-route-an { display: inline-block; font-weight: 800; font-size: 1.5rem; color: #0f766e; margin-bottom: 0.25rem; }
+        .cwp-demande { margin-top: 2rem; background: #12302e; color: #f5f7f6; border-radius: 1.25rem; padding: 1.5rem; }
+        .cwp-demande-titre { font-size: 1.375rem; font-weight: 800; margin: 0 0 0.25rem; color: #ffffff; }
+        .cwp-demande-montant { font-size: 2rem; line-height: 1.2; font-weight: 800; color: #fbbf24; margin: 0 0 1rem; }
+        .cwp-demande-grille { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+        .cwp-demande-sous { font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: #99e0d3; margin: 0 0 0.5rem; }
+        .cwp-liste { margin: 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.25rem; list-style: disc; }
+        .cwp-liste-num { list-style: decimal; }
+        .cwp-bouton { display: inline-block; margin-top: 1.25rem; background: #ffffff; color: #12302e; font-weight: 700; padding: 0.75rem 1.25rem; border-radius: 0.75rem; text-decoration: none; }
+        .cwp-bouton:hover { background: #e6f4f1; }
+        .cwp-lien-projet { display: inline-flex; align-items: center; gap: 0.375rem; margin-top: 1.25rem; color: #0f766e; font-weight: 700; text-decoration: underline; background: none; border: 0; cursor: pointer; font-size: 1rem; }
+        @media (min-width: 768px) {
+          .cwp-section { padding: 4rem 0; }
+          .cwp-titre { font-size: 2rem; }
+          .cwp-grille-3, .cwp-frise, .cwp-route { grid-template-columns: repeat(3, 1fr); }
+          .cwp-moins-plus { grid-template-columns: 1fr auto 1fr; align-items: center; }
+          .cwp-fleche { transform: none; }
+          .cwp-chiffres { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
+          .cwp-coches { grid-template-columns: repeat(2, 1fr); }
+          .cwp-terrain-grille { grid-template-columns: repeat(5, 1fr); }
+          .cwp-demande { padding: 2rem; }
+          .cwp-demande-grille { grid-template-columns: 1fr 1fr; }
+          .cwp-frise::before { content: ''; position: absolute; left: 8%; right: 8%; top: 2.25rem; height: 2px; background: #b7cdc8; z-index: 0; }
+          .cwp-frise-etape { padding: 3.5rem 1.25rem 1.25rem; }
+          .cwp-frise-point { left: 1.25rem; top: 1.25rem; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .cwp-frise-etape, .cwp-route-jalon { opacity: 1; transform: none; animation: none !important; }
+          .cwp-barre { transform: scaleX(1); transition: none; }
+          .cwp-moins-plus { animation: none; }
+        }
     </style>
 </head>
 <body>
@@ -2273,6 +2373,279 @@ function LogoSoutien({ soutien }) {
     : <span>{contenu}</span>;
 }
 
+// ============================================
+// PRÉSENTATION DU PROJET (accueil et À propos)
+// Chaque chiffre porte sa source. Les effets sont des objectifs, jamais des résultats.
+// ============================================
+const CWP_SOURCES = {
+  obsan2023: { court: 'Merçay, Fasel et Taczanowski, Obsan, 2023', url: 'https://www.obsan.admin.ch/sites/default/files/2023-08/Obsan_08_2023_RAPPORT.pdf' },
+  burla2025: { court: 'Burla, Obsan, 2025', url: 'https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf' },
+  farooq2020: { court: 'Farooq et al., JAMA Network Open, 2020', url: 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2763606' },
+};
+const cwpFormat = (n, dec = 0) => {
+  const [e, d] = Number(n).toFixed(dec).split('.');
+  return e.replace(/\B(?=(\d{3})+(?!\d))/g, '’') + (d ? ',' + d : '');
+};
+function useVisibleUneFois(seuil = 0.25) {
+  const ref = useRef(null);
+  const [vu, setVu] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const reduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduit || !('IntersectionObserver' in window)) { setVu(true); return; }
+    const obs = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { setVu(true); obs.disconnect(); } }, { threshold: seuil });
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+  return [ref, vu];
+}
+function CompteurAnime({ valeur, decimales = 0, suffixe = '', duree = 1400 }) {
+  const [ref, vu] = useVisibleUneFois(0.4);
+  const [v, setV] = useState(0);
+  useEffect(() => {
+    if (!vu || typeof valeur !== 'number') return;
+    let raf, debut;
+    const pas = t => {
+      if (!debut) debut = t;
+      const p = Math.min(1, (t - debut) / duree);
+      setV(valeur * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) raf = requestAnimationFrame(pas);
+    };
+    raf = requestAnimationFrame(pas);
+    return () => cancelAnimationFrame(raf);
+  }, [vu, valeur]);
+  if (typeof valeur !== 'number') return <span>{valeur}</span>;
+  const final = cwpFormat(valeur, decimales) + suffixe;
+  return (
+    <span ref={ref}>
+      <span aria-hidden="true">{cwpFormat(vu ? v : 0, decimales) + suffixe}</span>
+      <span className="cwp-sr">{final}</span>
+    </span>
+  );
+}
+function CwpSource({ s, page }) {
+  const src = CWP_SOURCES[s];
+  return (
+    <a href={src.url} target="_blank" rel="noopener noreferrer" className="cwp-source">
+      <FileText className="w-4 h-4 flex-shrink-0" />
+      <span>{src.court}{page ? ', ' + page : ''}</span>
+    </a>
+  );
+}
+
+function PitchProbleme() {
+  const [refBarres, barresVues] = useVisibleUneFois(0.4);
+  return (
+    <section className="cwp-section cwp-fond-gris" aria-labelledby="cwp-probleme-titre">
+      <div className="cwp-conteneur">
+        <p className="cwp-surtitre">Le problème</p>
+        <h2 id="cwp-probleme-titre" className="cwp-titre">Les iniquités de soins existent en Suisse et restent peu mesurées</h2>
+        <ol className="cwp-grille-3">
+          <li className="cwp-carte">
+            <span className="cwp-num" aria-hidden="true">1</span>
+            <h3 className="cwp-carte-titre">Des expériences de soins inégales</h3>
+            <p className="cwp-gros-chiffre cwp-sarcelle"><CompteurAnime valeur={46.7} decimales={1} suffixe=" %" /></p>
+            <p className="cwp-texte">des personnes qui cumulent trois désavantages socio-économiques ont renoncé à des soins pour des raisons de coûts.</p>
+            <CwpSource s="obsan2023" page="p. 3" />
+          </li>
+          <li className="cwp-carte">
+            <span className="cwp-num" aria-hidden="true">2</span>
+            <h3 className="cwp-carte-titre">Des données qui manquent</h3>
+            <blockquote className="cwp-citation">« Les données disponibles par caractéristiques sociales sont très limitées. »</blockquote>
+            <p className="cwp-texte">Ce constat de l’Observatoire suisse de la santé porte sur l’accès aux soins et le recours au système de santé.</p>
+            <CwpSource s="burla2025" page="p. 72" />
+          </li>
+          <li className="cwp-carte">
+            <span className="cwp-num" aria-hidden="true">3</span>
+            <h3 className="cwp-carte-titre">Des maladies négligées</h3>
+            <div ref={refBarres} className={'cwp-barres' + (barresVues ? ' cwp-vu' : '')} role="img" aria-label="Fonds fédéraux de recherche par personne aux États-Unis. Mucoviscidose 2’807 dollars. Drépanocytose 812 dollars.">
+              <p className="cwp-barres-legende">Fonds fédéraux de recherche par personne, États-Unis</p>
+              <div className="cwp-barre-ligne"><span className="cwp-barre-nom">Mucoviscidose</span><span className="cwp-barre-piste"><span className="cwp-barre cwp-barre-a" style={{ width: '100%' }} /></span><span className="cwp-barre-val">2’807 $</span></div>
+              <div className="cwp-barre-ligne"><span className="cwp-barre-nom">Drépanocytose</span><span className="cwp-barre-piste"><span className="cwp-barre cwp-barre-b" style={{ width: (812 / 2807 * 100).toFixed(1) + '%' }} /></span><span className="cwp-barre-val">812 $</span></div>
+            </div>
+            <p className="cwp-texte">La drépanocytose touche trois fois plus de personnes et reçoit 3,5 fois moins de fonds publics par personne. Cette maladie très négligée, sous-financée et sous-étudiée touche surtout des groupes défavorisés. Cet écart est une injustice.</p>
+            <CwpSource s="farooq2020" />
+          </li>
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+function PitchParcours() {
+  const [ref, vu] = useVisibleUneFois(0.2);
+  const etapes = [
+    { moment: 'Avant', vecu: 'Une mauvaise expérience passée la fait hésiter à consulter.', apport: 'Elle trouve ses droits et une aide près de chez elle.' },
+    { moment: 'Pendant', vecu: 'Aux urgences, sa douleur est mise en doute et l’attente se prolonge.', apport: 'Elle décrit les faits en quelques minutes, de façon anonyme. Une soignante peut aussi saluer une bonne pratique.' },
+    { moment: 'Après', vecu: 'Elle veut être entendue et éviter que cela se reproduise.', apport: 'L’équipe vérifie le témoignage, l’hôpital répond sous 14 jours et le service suit sa note d’équité à six et douze mois.' },
+  ];
+  return (
+    <section className="cwp-section" aria-labelledby="cwp-parcours-titre">
+      <div className="cwp-conteneur">
+        <p className="cwp-surtitre">Parcours type, personne fictive</p>
+        <h2 id="cwp-parcours-titre" className="cwp-titre">CareWatch accompagne chaque étape du parcours de soins</h2>
+        <p className="cwp-intro">Une personne vivant avec une drépanocytose se rend aux urgences pour une crise douloureuse.</p>
+        <ol ref={ref} className={'cwp-frise' + (vu ? ' cwp-vu' : '')}>
+          {etapes.map((e, i) => (
+            <li key={e.moment} className="cwp-frise-etape" style={{ animationDelay: (i * 0.25) + 's' }}>
+              <span className="cwp-frise-point" aria-hidden="true">{i + 1}</span>
+              <h3 className="cwp-frise-moment">{e.moment}</h3>
+              <p className="cwp-frise-vecu">{e.vecu}</p>
+              <div className="cwp-frise-apport">
+                <p className="cwp-frise-label"><ShieldCheck className="w-4 h-4" /> Avec CareWatch</p>
+                <p>{e.apport}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+const CWP_ACTEURS = [
+  { id: 'patients', nom: 'Patient·e·s et proches', moins: ['Silence après une mauvaise expérience', 'Démarches seul·e et sans repères'], plus: ['Une écoute et une réponse de l’établissement', 'Des droits connus et une aide proche', 'Des soins plus justes'] },
+  { id: 'soignants', nom: 'Soignant·e·s', moins: ['Tensions non dites', 'Critiques sans contexte'], plus: ['Bonnes pratiques reconnues', 'Un canal indépendant de l’employeur', 'Des données par service pour agir'] },
+  { id: 'hopitaux', nom: 'Hôpitaux', moins: ['Angles morts sur l’équité', 'Problèmes révélés tardivement'], plus: ['Des indicateurs par service', 'Un droit de réponse de 14 jours', 'Des preuves pour le plan qualité de la LAMal'] },
+  { id: 'financeurs', nom: 'Services et financeurs', moins: ['Projets sans mesure d’effet'], plus: ['Des indicateurs communs, avant et après', 'Des données ouvertes et réutilisables'] },
+  { id: 'cantons', nom: 'Cantons et assureurs', moins: ['Décisions sans données sur l’équité'], plus: ['Un rapport annuel par canton', 'Un suivi des démarches qualité'] },
+  { id: 'societe', nom: 'Société', moins: ['Renoncement aux soins', 'Défiance envers le système de santé'], plus: ['Confiance et transparence', 'Égalité de traitement'] },
+];
+function PitchValeur() {
+  const [actif, setActif] = useState('patients');
+  const a = CWP_ACTEURS.find(x => x.id === actif);
+  return (
+    <section className="cwp-section cwp-fond-gris" aria-labelledby="cwp-valeur-titre">
+      <div className="cwp-conteneur">
+        <p className="cwp-surtitre">Valeur par acteur</p>
+        <h2 id="cwp-valeur-titre" className="cwp-titre">Une mesure commune crée de la valeur pour chaque acteur</h2>
+        <div className="cwp-onglets" role="radiogroup" aria-label="Choisir un acteur">
+          {CWP_ACTEURS.map(x => (
+            <button key={x.id} role="radio" aria-checked={x.id === actif} tabIndex={x.id === actif ? 0 : -1} onClick={() => setActif(x.id)} className={'cwp-onglet' + (x.id === actif ? ' cwp-onglet-actif' : '')}>{x.nom}</button>
+          ))}
+        </div>
+        <div key={a.id} className="cwp-moins-plus" aria-live="polite">
+          <div className="cwp-colonne cwp-moins">
+            <h3 className="cwp-colonne-titre">Moins de</h3>
+            <ul>{a.moins.map(t => <li key={t}><span aria-hidden="true">−</span>{t}</li>)}</ul>
+          </div>
+          <ArrowRight className="cwp-fleche" />
+          <div className="cwp-colonne cwp-plus">
+            <h3 className="cwp-colonne-titre">Plus de</h3>
+            <ul>{a.plus.map(t => <li key={t}><span aria-hidden="true">+</span>{t}</li>)}</ul>
+          </div>
+        </div>
+        <p className="cwp-note">Effets attendus, évalués pendant le projet.</p>
+      </div>
+    </section>
+  );
+}
+
+function PitchRealisations() {
+  const { DB, realStats, showDemo } = useApp();
+  const cantons = new Set(DB.institutions.map(i => i.canton)).size;
+  const faits = [
+    ['ok', 'Signalement anonyme et retour positif'],
+    ['ok', 'Relecture par l’équipe et note d’équité'],
+    ['ok', 'Fiches résumées et données ouvertes'],
+    ['ok', 'Site en cinq langues'],
+    ['ok', 'Code source ouvert, archivé sur Zenodo'],
+    ['test', 'Droit de réponse des établissements'],
+    ['test', 'Tableau de bord par établissement'],
+    ['test', 'Grille de maturité en équité des soins'],
+    ['prevu', 'Rapport annuel aux autorités cantonales'],
+  ];
+  const etiquette = { ok: 'Fonctionne', test: 'En test', prevu: 'Prévu' };
+  const chiffres = [
+    { v: DB.institutions.length, l: 'établissements référencés' },
+    { v: cantons, l: 'cantons romands' },
+    { v: 6, l: 'versions de test publiées' },
+    { v: 5, l: 'langues' },
+  ];
+  if (!showDemo && realStats && typeof realStats.recus === 'number') chiffres.push({ v: realStats.recus, l: 'témoignages reçus' });
+  const terrain = ['entretiens', 'ateliers de co-conception', 'personnes invitées en version de test', 'travaux de Bachelor', 'publications et posters'];
+  return (
+    <section className="cwp-section" aria-labelledby="cwp-real-titre">
+      <div className="cwp-conteneur">
+        <p className="cwp-surtitre">Réalisations à ce jour</p>
+        <h2 id="cwp-real-titre" className="cwp-titre">Un outil ouvert, déjà en test</h2>
+        <div className="cwp-chiffres">
+          {chiffres.map(c => (
+            <div key={c.l} className="cwp-chiffre-cle">
+              <p className="cwp-gros-chiffre cwp-sarcelle"><CompteurAnime valeur={c.v} /></p>
+              <p className="cwp-chiffre-label">{c.l}</p>
+            </div>
+          ))}
+        </div>
+        <ul className="cwp-coches">
+          {faits.map(([s, t]) => (
+            <li key={t} className={'cwp-coche cwp-coche-' + s}>
+              <span className="cwp-coche-icone" aria-hidden="true">{s === 'ok' ? <Check className="w-4 h-4" /> : s === 'test' ? '½' : ''}</span>
+              <span className="cwp-coche-texte">{t}</span>
+              <span className="cwp-coche-etat">{etiquette[s]}</span>
+            </li>
+          ))}
+        </ul>
+        <div className="cwp-terrain">
+          <h3 className="cwp-carte-titre">Preuves du terrain</h3>
+          <div className="cwp-terrain-grille">
+            {terrain.map(t => <div key={t} className="cwp-a-completer"><span className="cwp-a-completer-n">[n]</span><span>{t}</span></div>)}
+          </div>
+          <p className="cwp-note">[À compléter par l’équipe avec les comptes confirmés.]</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function PitchFeuilleRoute() {
+  const [ref, vu] = useVisibleUneFois(0.2);
+  const jalons = [
+    { an: '2026', t: 'Version de test', d: 'Ouverture aux personnes invitées, modération et note d’équité en service.' },
+    { an: '2027', t: 'Validation et pilotes', d: 'Validation scientifique des questionnaires, premiers établissements pilotes avec droit de réponse.' },
+    { an: '2028', t: 'Rapport et extension', d: 'Premier rapport aux autorités cantonales, extension aux soins à domicile et aux institutions sociales.' },
+  ];
+  const usages = ['Validation scientifique des questionnaires', 'Relecture et vérification des témoignages', 'Développement, accessibilité et traductions', 'Accompagnement des établissements pilotes', 'Participation des patient·e·s et des associations'];
+  return (
+    <section className="cwp-section cwp-fond-gris" aria-labelledby="cwp-route-titre">
+      <div className="cwp-conteneur">
+        <p className="cwp-surtitre">Feuille de route</p>
+        <h2 id="cwp-route-titre" className="cwp-titre">Trois étapes vers une mesure reconnue de l’équité des soins</h2>
+        <ol ref={ref} className={'cwp-route' + (vu ? ' cwp-vu' : '')}>
+          {jalons.map((j, i) => (
+            <li key={j.an} className="cwp-route-jalon" style={{ animationDelay: (i * 0.25) + 's' }}>
+              <span className="cwp-route-an">{j.an}</span>
+              <h3 className="cwp-carte-titre">{j.t}</h3>
+              <p className="cwp-texte">{j.d}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="cwp-note">Calendrier proposé, à confirmer avec les partenaires.</p>
+        <div className="cwp-demande">
+          <h3 className="cwp-demande-titre">Notre demande</h3>
+          <p className="cwp-demande-montant">[Montant à fixer].- CHF</p>
+          <div className="cwp-demande-grille">
+            <div>
+              <h4 className="cwp-demande-sous">Usage des fonds</h4>
+              <ul className="cwp-liste">{usages.map(u => <li key={u}>{u}</li>)}</ul>
+            </div>
+            <div>
+              <h4 className="cwp-demande-sous">Étapes</h4>
+              <ol className="cwp-liste cwp-liste-num">
+                <li>Un premier échange pour présenter le projet</li>
+                <li>Le choix des établissements pilotes</li>
+                <li>Une convention, puis le lancement</li>
+              </ol>
+            </div>
+          </div>
+          <a href="mailto:contact@carewat.ch" className="cwp-bouton">Écrire à l’équipe</a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Landing() {
   const { realStats, showDemo, setShowDemo, setView, setUserType, setShowLogin, setLoginType, stats, DB, searchQuery, setSearchQuery, selectedCanton, setSelectedCanton, selectedInstitution, setSelectedInstitution , ref } = useApp();
   const veille = useVeille();
@@ -2404,6 +2777,11 @@ function Landing() {
           </div>
         </div>
       </section>
+      <PitchProbleme />
+      <PitchParcours />
+      <div className="bg-white"><div className="cwp-conteneur" style={{ paddingBottom: '2.5rem' }}>
+        <button className="cwp-lien-projet" onClick={() => setView('about')}>Le projet en détail <ArrowRight className="w-4 h-4" /></button>
+      </div></div>
       {/* ===== ÉQUITÉ, INÉGALITÉ, INÉQUITÉ ===== */}
       <section className="bg-gray-50 border-t border-gray-200">
         <div className="max-w-3xl mx-auto px-6 py-10">
@@ -2521,17 +2899,17 @@ function Landing() {
           ) : (
             <>
               <div className="text-center p-6 rounded-2xl bg-teal-50 border border-teal-100">
-                <p className="text-4xl font-extrabold text-teal-700 mb-1">{realStats ? realStats.recus : '-'}</p>
+                <p className="text-4xl font-extrabold text-teal-700 mb-1">{realStats ? <CompteurAnime valeur={realStats.recus} /> : '-'}</p>
                 <p className="text-base font-semibold text-gray-800">Témoignages reçus</p>
                 <p className="text-sm text-gray-500 mt-1">{realStats ? `${realStats.signalements} signalement${realStats.signalements > 1 ? 's' : ''} · ${realStats.positifs} retour${realStats.positifs > 1 ? 's' : ''} positif${realStats.positifs > 1 ? 's' : ''}` : 'Compteur en attente de la base'}</p>
               </div>
               <div className="text-center p-6 rounded-2xl bg-indigo-50 border border-indigo-100">
-                <p className="text-4xl font-extrabold text-indigo-700 mb-1">{realStats ? realStats.verifies : '-'}</p>
+                <p className="text-4xl font-extrabold text-indigo-700 mb-1">{realStats ? <CompteurAnime valeur={realStats.verifies} /> : '-'}</p>
                 <p className="text-base font-semibold text-gray-800">Témoignages vérifiés</p>
                 <p className="text-sm text-gray-500 mt-1">Lus et validés par l'équipe de modération</p>
               </div>
               <div className="text-center p-6 rounded-2xl bg-amber-50 border border-amber-100">
-                <p className="text-4xl font-extrabold text-amber-700 mb-1">{realStats ? realStats.etablissements : '-'}</p>
+                <p className="text-4xl font-extrabold text-amber-700 mb-1">{realStats ? <CompteurAnime valeur={realStats.etablissements} /> : '-'}</p>
                 <p className="text-base font-semibold text-gray-800">Établissements concernés</p>
                 <p className="text-sm text-gray-500 mt-1">Sur {DB.institutions.length} référencés en Suisse romande</p>
               </div>
@@ -11952,7 +12330,7 @@ function AboutPage() {
         {/* Le constat */}
         <Card className="p-6">
           <h3 className="text-lg font-semibold mb-3">Le constat</h3>
-          <p className="text-gray-600 mb-3">Comme le souligne l'OBSAN (Observatoire suisse de la santé) : « Il manque des données qui documentent l'équité dans la qualité des soins en Suisse. »</p>
+          <p className="text-gray-600 mb-3">Selon l’Observatoire suisse de la santé, dans l’accès aux soins, « les données disponibles par caractéristiques sociales sont très limitées » (<a href={CWP_SOURCES.burla2025.url} target="_blank" rel="noopener noreferrer" className="underline">Burla, Obsan, 2025, p. 72</a>).</p>
           <p className="text-gray-600 mb-3">Chaque année, des milliers de personnes vivent des inégalités d’accès ou de qualité des soins, largement non documentées. CareWatch™ crée cette mémoire collective.</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
             {[
@@ -13920,6 +14298,13 @@ function PublicPageContenu() {
             <p className="text-lg text-teal-600 font-medium mb-4">Plateforme participative pour l'équité des soins</p>
             <p className="text-gray-600 max-w-2xl mx-auto">Une plateforme citoyenne et indépendante pour documenter, mesurer et améliorer l'équité dans les établissements de santé en Suisse romande.</p>
           </div>
+        </div>
+        <PitchProbleme />
+        <PitchParcours />
+        <PitchValeur />
+        <PitchRealisations />
+        <PitchFeuilleRoute />
+        <div className="max-w-4xl mx-auto p-4 md:p-8">
 
           {/* Qui sommes-nous */}
           <Card className="p-6 md:p-8 mb-6">
@@ -13944,26 +14329,6 @@ function PublicPageContenu() {
 
           <Card className="p-6 md:p-8 mb-6 bg-gray-50">
             <p className="text-gray-700 font-medium italic text-center text-xl leading-relaxed">« Documenter. Valoriser. Améliorer. Contribuons à des soins plus justes. »</p>
-          </Card>
-
-          {/* Mission */}
-          <Card className="p-6 md:p-8 mb-6 bg-teal-50 border-teal-200">
-            <h2 className="text-xl font-bold text-teal-900 mb-3">Notre mission</h2>
-            <p className="text-3xl font-extrabold text-teal-800 mb-4 leading-tight">Rendre visible l'invisible.</p>
-            <p className="text-xl text-gray-800 leading-relaxed mb-4">Chaque personne peut partager son expérience de soins pour les améliorer concrètement. Contribuons à des soins plus justes.</p>
-            <div className="p-4 rounded-xl bg-white/80 border border-teal-200">
-              <p className="text-lg text-teal-800 font-medium leading-relaxed">CareWatch™ transforme ces expériences en indicateurs publics, en particulier pour les personnes migrantes, sans papiers ou en situation de précarité.</p>
-            </div>
-          </Card>
-
-          {/* Le constat */}
-          <Card className="p-6 md:p-8 mb-6 bg-amber-50 border-amber-200">
-            <h2 className="text-xl font-bold text-amber-900 mb-4">Le constat</h2>
-            <blockquote className="border-l-4 border-amber-400 pl-4 mb-4 italic text-amber-800">
-              "Il manque des données qui documentent l'équité dans la qualité des soins en Suisse."
-            </blockquote>
-            <p className="text-sm text-amber-700 mb-4">Source : Observatoire Suisse de la Santé (OBSAN), 2023</p>
-            <p className="text-amber-800">Les études montrent des disparités dans l’expérience de soins selon l’origine, la couleur de peau ou le statut socio-économique. Rien ne permet encore de les documenter de façon systématique et participative.</p>
           </Card>
 
           {/* Notre approche */}
@@ -14050,40 +14415,6 @@ function PublicPageContenu() {
               <div className="p-3 bg-white/70 rounded-lg">
                 <p className="font-medium text-sm text-gray-900">Interprétariat & médiation</p>
                 <p className="text-sm text-gray-600">Appartenances, Interpret, médiation interculturelle...</p>
-              </div>
-            </div>
-          </Card>
-
-          {/* Évolution de la plateforme */}
-          <Card className="p-6 md:p-8 mb-6 bg-indigo-50 border-indigo-200">
-            <h2 className="text-xl font-bold text-indigo-900 mb-4 flex items-center gap-2"><TrendingUp className="w-5 h-5" /> Évolution de la plateforme</h2>
-            <div className="space-y-4">
-              <div className="flex gap-3">
-                <div className="w-8 h-8 rounded-lg bg-teal-100 flex items-center justify-center flex-shrink-0 mt-0.5">
-                  <span className="text-sm font-bold text-teal-700">1</span>
-                </div>
-                <div>
-                  <h3 className="font-medium text-gray-900">Phase 1, Établissements hospitaliers <span className="text-xs font-semibold text-teal-700 bg-teal-100 px-2 py-0.5 rounded ml-2">En cours</span></h3>
-                  <p className="text-sm text-gray-700">Hôpitaux et cliniques de Suisse romande, avec précision au niveau du service, département, consultation ou unité.</p>
-                </div>
-              </div>
-              <div className="flex gap-3">
-                <div className="w-8 h-8 rounded-lg bg-amber-100 flex items-center justify-center flex-shrink-0 mt-0.5">
-                  <span className="text-sm font-bold text-amber-700">2</span>
-                </div>
-                <div>
-                  <h3 className="font-medium text-gray-900">Phase 2, AI, assurances, institutions sociales et soins à domicile</h3>
-                  <p className="text-sm text-gray-700">Offices AI, bureaux d'expertise des assurances, institutions sociales et de protection de l'enfance (SPMi, DGEJ, APEA/KESB), et services de soins à domicile (IMAD, CMS).</p>
-                </div>
-              </div>
-              <div className="flex gap-3">
-                <div className="w-8 h-8 rounded-lg bg-purple-100 flex items-center justify-center flex-shrink-0 mt-0.5">
-                  <span className="text-sm font-bold text-purple-700">3</span>
-                </div>
-                <div>
-                  <h3 className="font-medium text-gray-900">Phase 3, Cabinets et professionnel·le·s de santé</h3>
-                  <p className="text-sm text-gray-700">Physiothérapie, ergothérapie, ostéopathie, chiropraxie et autres professions de santé : l’ensemble du parcours de soins, hôpital compris.</p>
-                </div>
               </div>
             </div>
           </Card>
