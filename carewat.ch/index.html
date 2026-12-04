@@ -315,7 +315,7 @@
         .cwp-route-jalon { background: #ffffff; border-radius: 1rem; border-top: 4px solid #0f766e; padding: 1rem 1.25rem; opacity: 0; transform: translateY(12px); }
         .cwp-route-an { display: inline-block; font-weight: 800; font-size: 1.5rem; color: #0f766e; margin-bottom: 0.25rem; }
         .cwp-demande { margin-top: 2rem; background: #12302e; color: #f5f7f6; border-radius: 1.25rem; padding: 1.5rem; }
-        .cwp-demande-titre { font-size: 1.375rem; font-weight: 800; margin: 0 0 0.25rem; color: #ffffff; }
+        .cwp-demande-titre { font-size: 1.375rem; font-weight: 800; margin: 0 0 1.25rem; color: #ffffff; }
         .cwp-demande-montant { font-size: 2rem; line-height: 1.2; font-weight: 800; color: #fbbf24; margin: 0 0 1rem; }
         .cwp-demande-grille { display: grid; grid-template-columns: 1fr; gap: 1rem; }
         .cwp-demande-sous { font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: #99e0d3; margin: 0 0 0.5rem; }
@@ -335,6 +335,7 @@
           .cwp-terrain-grille { grid-template-columns: repeat(5, 1fr); }
           .cwp-demande { padding: 2rem; }
           .cwp-demande-grille { grid-template-columns: 1fr 1fr; }
+          .cwp-demande-grille-3 { grid-template-columns: repeat(3, 1fr); }
           .cwp-frise::before { content: ''; position: absolute; left: 8%; right: 8%; top: 2.25rem; height: 2px; background: #b7cdc8; z-index: 0; }
           .cwp-frise-etape { padding: 3.5rem 1.25rem 1.25rem; }
           .cwp-frise-point { left: 1.25rem; top: 1.25rem; }
@@ -2606,7 +2607,6 @@ function PitchFeuilleRoute() {
     { an: '2027', t: 'Validation et pilotes', d: 'Validation scientifique des questionnaires, premiers établissements pilotes avec droit de réponse.' },
     { an: '2028', t: 'Rapport et extension', d: 'Premier rapport aux autorités cantonales, extension aux soins à domicile et aux institutions sociales.' },
   ];
-  const usages = ['Validation scientifique des questionnaires', 'Relecture et vérification des témoignages', 'Développement, accessibilité et traductions', 'Accompagnement des établissements pilotes', 'Participation des patient·e·s et des associations'];
   return (
     <section className="cwp-section cwp-fond-gris" aria-labelledby="cwp-route-titre">
       <div className="cwp-conteneur">
@@ -2623,23 +2623,27 @@ function PitchFeuilleRoute() {
         </ol>
         <p className="cwp-note">Calendrier proposé, à confirmer avec les partenaires.</p>
         <div className="cwp-demande">
-          <h3 className="cwp-demande-titre">Notre demande</h3>
-          <p className="cwp-demande-montant">[Montant à fixer].- CHF</p>
-          <div className="cwp-demande-grille">
+          <p className="cwp-demande-sous">Où en est le projet</p>
+          <h3 className="cwp-demande-titre">CareWatch est en test et prépare ses premiers pilotes</h3>
+          <div className="cwp-demande-grille cwp-demande-grille-3">
             <div>
-              <h4 className="cwp-demande-sous">Usage des fonds</h4>
-              <ul className="cwp-liste">{usages.map(u => <li key={u}>{u}</li>)}</ul>
+              <h4 className="cwp-demande-sous">Aujourd’hui</h4>
+              <p>La version {CW_VERSION} est ouverte aux personnes invitées. Les témoignages reçus sont réels, relus par l’équipe et comptés dans la note d’équité.</p>
             </div>
             <div>
-              <h4 className="cwp-demande-sous">Étapes</h4>
-              <ol className="cwp-liste cwp-liste-num">
-                <li>Un premier échange pour présenter le projet</li>
-                <li>Le choix des établissements pilotes</li>
-                <li>Une convention, puis le lancement</li>
-              </ol>
+              <h4 className="cwp-demande-sous">Prochaine étape</h4>
+              <p>Valider les questionnaires avec des chercheuses et chercheurs, puis accompagner les premiers établissements pilotes.</p>
+            </div>
+            <div>
+              <h4 className="cwp-demande-sous">Pour avancer</h4>
+              <ul className="cwp-liste">
+                <li>Des établissements prêts à tester</li>
+                <li>Des associations de patient·e·s</li>
+                <li>Des soutiens pour la validation scientifique</li>
+              </ul>
             </div>
           </div>
-          <a href="mailto:contact@carewat.ch" className="cwp-bouton">Écrire à l’équipe</a>
+          <a href="mailto:contact@carewat.ch" className="cwp-bouton">Rejoindre la démarche</a>
         </div>
       </div>
     </section>
