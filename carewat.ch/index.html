@@ -266,7 +266,10 @@
         .cwp-pied > div:last-child { grid-column: 1 / -1; }
         @media (min-width: 768px) { .cwp-pied { grid-template-columns: repeat(3, auto); gap: 1.5rem 3rem; } .cwp-pied > div:last-child { grid-column: auto; } }
         .cwp-lire-plus summary { cursor: pointer; font-weight: 700; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; min-height: 44px; display: flex; align-items: center; }
-        .cwp-lire-plus[open] summary { margin-bottom: 0.5rem; }
+        .cwp-lire-plus[open] > summary { margin-bottom: 0.5rem; }
+        .cwp-si-ouvert { display: none; }
+        details[open] > summary > .cwp-si-ferme { display: none; }
+        details[open] > summary > .cwp-si-ouvert { display: inline; }
         .cwp-lire-plus-corps { display: flex; flex-direction: column; gap: 0.5rem; }
         .cwp-citation { font-size: 1.125rem; font-style: italic; color: #12302e; border-left: 4px solid #b45309; padding-left: 0.75rem; margin: 0.25rem 0; }
         .cwp-source { margin-top: auto; padding-top: 0.5rem; display: inline-flex; gap: 0.375rem; align-items: flex-start; font-size: 0.875rem; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; }
@@ -2461,7 +2464,7 @@ function PitchProbleme() {
             <p className="cwp-gros-chiffre cwp-sarcelle"><CompteurAnime valeur={46.7} decimales={1} suffixe=" %" /></p>
             <p className="cwp-texte">des personnes qui <strong className="cwp-fort">cumulent 3 désavantages socio-économiques</strong> <strong className="cwp-surligne">ont renoncé à des soins pour des raisons de coûts</strong>.</p>
             <details className="cwp-lire-plus">
-              <summary>Lire plus</summary>
+              <summary><span className="cwp-si-ferme">Lire plus</span><span className="cwp-si-ouvert">Replier</span></summary>
               <div className="cwp-detail"><p style={{ margin: 0 }}>Ces trois désavantages sont :</p><ol className="cwp-liste cwp-liste-num" style={{ marginTop: '0.25rem' }}><li>un revenu du ménage inférieur à la moyenne,</li><li>une réduction de primes d’assurance maladie ou des prestations complémentaires,</li><li>et le souci fréquent de manquer de nourriture, de logement ou de revenu.</li></ol></div>
             </details>
             <CwpSource s="obsan2023" page="p. 3" />
@@ -2484,12 +2487,12 @@ function PitchProbleme() {
             <p className="cwp-texte">La drépanocytose est une maladie particulièrement négligée, sous-financée et sous-étudiée. Bien que <strong className="cwp-fort">3 fois plus de personnes</strong> en soient affectées, elle reçoit <strong className="cwp-fort">3,5 fois moins de fonds publics par personne</strong>. <strong className="cwp-surligne">Cet écart est une injustice.</strong></p>
             <CwpSource s="farooq2020" />
             <details className="cwp-lire-plus">
-              <summary>Lire plus</summary>
+              <summary><span className="cwp-si-ferme">Lire plus</span><span className="cwp-si-ouvert">Replier</span></summary>
               <div className="cwp-lire-plus-corps">
                 <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose sont particulièrement défavorisées. Elles rapportent des <strong className="cwp-fort">discriminations liées à leur maladie</strong>, plus encore que celles <strong className="cwp-fort">liées à leur couleur de peau</strong>. Ces discriminations s’additionnent à la précarité et <strong className="cwp-surligne">accentuent leurs souffrances</strong>.</p>
                 <CwpSource s="haywood2014" />
                 <details className="cwp-lire-plus">
-                  <summary>Lire plus</summary>
+                  <summary><span className="cwp-si-ferme">Lire plus</span><span className="cwp-si-ouvert">Replier</span></summary>
                   <div className="cwp-lire-plus-corps">
                     <p className="cwp-texte">Elles éloignent aussi des soins. Aux États-Unis, <strong className="cwp-fort">environ deux adultes sur trois</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent après une stigmatisation vécue. <strong className="cwp-surligne">Retarder sa venue expose à des complications graves.</strong></p>
                     <CwpSource s="abdallah2020" />
@@ -3005,7 +3008,7 @@ function Landing() {
                     <button key={v} onClick={() => setView(v)} className="block text-left hover:text-teal-700">{t}</button>
                   ))}
                   <details className="cwp-pied-plus">
-                    <summary className="cursor-pointer underline hover:text-teal-700">Voir plus</summary>
+                    <summary className="cursor-pointer underline hover:text-teal-700"><span className="cwp-si-ferme">Voir plus</span><span className="cwp-si-ouvert">Voir moins</span></summary>
                     <div className="space-y-1.5 mt-1.5">
                       {[['maturite','Maturité en équité'],['glossaire','Glossaire'],['partners','Partenaires'],['opendata','Open Data & API'],['feedback','Bug ou avis']].map(([v, t]) => (
                         <button key={v} onClick={() => setView(v)} className="block text-left hover:text-teal-700">{t}</button>
