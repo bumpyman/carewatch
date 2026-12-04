@@ -252,7 +252,7 @@
         .cwp-surtitre { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; margin: 0 0 0.5rem; }
         .cwp-titre { font-size: 1.625rem; line-height: 1.25; font-weight: 800; color: #12302e; margin: 0 0 1.5rem; max-width: 44rem; }
         .cwp-intro { font-size: 1.125rem; color: #1f2937; margin: -0.75rem 0 1.5rem; max-width: 44rem; }
-        .cwp-grille-3 { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: 1fr; }
+        .cwp-grille-3 { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: 1fr; align-items: start; }
         .cwp-carte { position: relative; background: #ffffff; border: 1px solid #d9e4e1; border-radius: 1rem; padding: 1.25rem 1.25rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
         .cwp-num { position: absolute; top: 1rem; right: 1rem; width: 2rem; height: 2rem; border-radius: 9999px; background: #12302e; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
         .cwp-carte-titre { font-size: 1.1875rem; font-weight: 700; color: #12302e; margin: 0; padding-right: 2.5rem; }
@@ -2484,8 +2484,13 @@ function PitchProbleme() {
               <div className="cwp-lire-plus-corps">
                 <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose rapportent des <strong className="cwp-fort">discriminations liées à leur maladie</strong> et d’autres <strong className="cwp-fort">liées à leur couleur de peau</strong>. Ces discriminations s’additionnent à la précarité et <strong className="cwp-surligne">accentuent leurs souffrances</strong>.</p>
                 <CwpSource s="haywood2014" />
-                <p className="cwp-texte">Elles éloignent aussi des soins. Aux États-Unis, <strong className="cwp-fort">environ deux adultes sur trois</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent après une stigmatisation vécue. <strong className="cwp-surligne">Retarder sa venue expose à des complications graves.</strong></p>
-                <CwpSource s="abdallah2020" />
+                <details className="cwp-lire-plus">
+                  <summary>Lire plus</summary>
+                  <div className="cwp-lire-plus-corps">
+                    <p className="cwp-texte">Elles éloignent aussi des soins. Aux États-Unis, <strong className="cwp-fort">environ deux adultes sur trois</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent après une stigmatisation vécue. <strong className="cwp-surligne">Retarder sa venue expose à des complications graves.</strong></p>
+                    <CwpSource s="abdallah2020" />
+                  </div>
+                </details>
               </div>
             </details>
           </li>
