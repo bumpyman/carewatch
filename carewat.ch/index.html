@@ -2523,7 +2523,7 @@ function PitchParcours() {
   const etapes = [
     { moment: 'Avant', vecu: 'Une mauvaise expérience passée la fait hésiter à consulter.', apport: 'Elle fait valoir ses droits et trouve une aide près de chez elle.' },
     { moment: 'Pendant', vecu: 'Aux urgences, sa douleur est mise en doute et l’attente se prolonge.', apport: 'Elle décrit les faits en quelques minutes, de façon anonyme. Une soignante ou un proche-aidant peut aussi saluer une bonne pratique.' },
-    { moment: 'Après', vecu: 'Elle veut être entendue et éviter que cela se reproduise.', apport: 'L’équipe CareWatch vérifie le témoignage, l’hôpital répond sous 14 jours et le service concerné met en place des mesures correctives proposées. L’établissement suit l’évolution de sa note d’équité.' },
+    { moment: 'Après', vecu: 'Elle veut être entendue et éviter que cela se reproduise.', apport: 'L’équipe CareWatch vérifie le témoignage, l’hôpital répond sous 14 jours et le service concerné met en place des mesures correctives. L’établissement suit l’évolution de sa note d’équité.' },
   ];
   return (
     <section className="cwp-section" aria-labelledby="cwp-parcours-titre">
@@ -2551,9 +2551,9 @@ function PitchParcours() {
 const CWP_ACTEURS = [
   { id: 'patients', nom: 'Patient·e·s et proches', moins: ['Silence après une mauvaise expérience', 'Démarches seul·e et sans repères'], plus: ['Une écoute et une réponse de l’établissement', 'Des droits connus et une aide proche', 'Des soins plus justes'] },
   { id: 'soignants', nom: 'Soignant·e·s', moins: ['Tensions non dites', 'Critiques sans contexte'], plus: ['Bonnes pratiques reconnues', 'Un canal indépendant de l’employeur', 'Des données par service pour agir'] },
-  { id: 'hopitaux', nom: 'Hôpitaux', moins: ['Angles morts sur l’équité', 'Problèmes révélés tardivement'], plus: ['Des indicateurs par service', 'Un droit de réponse de 14 jours', 'Des preuves pour le plan qualité de la LAMal'] },
-  { id: 'financeurs', nom: 'Services et financeurs', moins: ['Projets sans mesure d’effet'], plus: ['Des indicateurs communs, avant et après', 'Des données ouvertes et réutilisables'] },
-  { id: 'cantons', nom: 'Cantons et assureurs', moins: ['Décisions sans données sur l’équité'], plus: ['Un rapport annuel par canton', 'Un suivi des démarches qualité'] },
+  { id: 'hopitaux', nom: 'Hôpitaux', moins: ['Angles morts sur l’équité', 'Problèmes révélés tardivement', 'Plaintes et frais d’avocats évitables', 'Départs de soignant·e·s (rotation du personnel)'], plus: ['Des indicateurs par service', 'Un droit de réponse de 14 jours', 'Des preuves pour le plan qualité de la LAMal'] },
+  { id: 'financeurs', nom: 'Services et financeurs', moins: ['Projets sans mesure d’effet concret'], plus: ['Des indicateurs communs, avant et après', 'Des données ouvertes et réutilisables'] },
+  { id: 'cantons', nom: 'Cantons et assureurs', moins: ['Décisions prises sans données sur l’équité'], plus: ['Un rapport annuel par canton', 'Un suivi des démarches qualité'] },
   { id: 'societe', nom: 'Société', moins: ['Renoncement aux soins', 'Défiance envers le système de santé'], plus: ['Confiance et transparence', 'Égalité de traitement'] },
 ];
 function PitchValeur() {
