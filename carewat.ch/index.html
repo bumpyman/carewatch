@@ -2432,9 +2432,8 @@ function CompteurAnime({ valeur, decimales = 0, suffixe = '', duree = 1400 }) {
   if (typeof valeur !== 'number') return <span>{valeur}</span>;
   const final = cwpFormat(valeur, decimales) + suffixe;
   return (
-    <span ref={ref}>
+    <span ref={ref} role="img" aria-label={final}>
       <span aria-hidden="true">{cwpFormat(vu ? v : 0, decimales) + suffixe}</span>
-      <span className="cwp-sr">{final}</span>
     </span>
   );
 }
@@ -2460,10 +2459,10 @@ function PitchProbleme() {
             <span className="cwp-num" aria-hidden="true">1</span>
             <h3 className="cwp-carte-titre">Des expériences de soins inégales</h3>
             <p className="cwp-gros-chiffre cwp-sarcelle"><CompteurAnime valeur={46.7} decimales={1} suffixe=" %" /></p>
-            <p className="cwp-texte">des personnes qui <strong className="cwp-fort">cumulent trois désavantages socio-économiques</strong> <strong className="cwp-surligne">ont renoncé à des soins pour des raisons de coûts</strong>.</p>
+            <p className="cwp-texte">des personnes qui <strong className="cwp-fort">cumulent 3 désavantages socio-économiques</strong> <strong className="cwp-surligne">ont renoncé à des soins pour des raisons de coûts</strong>.</p>
             <details className="cwp-lire-plus">
               <summary>Lire plus</summary>
-              <p className="cwp-detail">Ces trois désavantages sont un revenu du ménage inférieur à la moyenne, une réduction de primes d’assurance maladie ou des prestations complémentaires, et le souci fréquent de manquer de nourriture, de logement ou de revenu.</p>
+              <div className="cwp-detail"><p style={{ margin: 0 }}>Ces trois désavantages sont :</p><ol className="cwp-liste cwp-liste-num" style={{ marginTop: '0.25rem' }}><li>un revenu du ménage inférieur à la moyenne,</li><li>une réduction de primes d’assurance maladie ou des prestations complémentaires,</li><li>et le souci fréquent de manquer de nourriture, de logement ou de revenu.</li></ol></div>
             </details>
             <CwpSource s="obsan2023" page="p. 3" />
           </li>
