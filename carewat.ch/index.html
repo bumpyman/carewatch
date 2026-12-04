@@ -259,6 +259,9 @@
         .cwp-gros-chiffre { font-size: 2.75rem; line-height: 1.05; font-weight: 800; margin: 0.25rem 0 0; font-variant-numeric: tabular-nums; }
         .cwp-sarcelle { color: #0f766e; }
         .cwp-texte { font-size: 1rem; color: #1f2937; margin: 0; }
+        .cwp-fort { font-weight: 800; color: #12302e; }
+        .cwp-surligne { font-weight: 800; color: #7c2d12; background: linear-gradient(transparent 55%, #fde7c7 55%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+        .cwp-detail { font-size: 0.875rem; color: #4b5563; margin: 0; }
         .cwp-citation { font-size: 1.125rem; font-style: italic; color: #12302e; border-left: 4px solid #b45309; padding-left: 0.75rem; margin: 0.25rem 0; }
         .cwp-source { margin-top: auto; padding-top: 0.5rem; display: inline-flex; gap: 0.375rem; align-items: flex-start; font-size: 0.875rem; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; }
         .cwp-source:hover { color: #115e59; }
@@ -2382,6 +2385,7 @@ const CWP_SOURCES = {
   obsan2023: { court: 'Merçay, Fasel et Taczanowski, Obsan, 2023', url: 'https://www.obsan.admin.ch/sites/default/files/2023-08/Obsan_08_2023_RAPPORT.pdf' },
   burla2025: { court: 'Burla, Obsan, 2025', url: 'https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf' },
   farooq2020: { court: 'Farooq et al., JAMA Network Open, 2020', url: 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2763606' },
+  abdallah2020: { court: 'Abdallah et al., Annals of Emergency Medicine, 2020', url: 'https://pubmed.ncbi.nlm.nih.gov/32928463/' },
   haywood2014: { court: 'Haywood et al., Journal of Pain and Symptom Management, 2014', url: 'https://pubmed.ncbi.nlm.nih.gov/24742787/' },
 };
 const cwpFormat = (n, dec = 0) => {
@@ -2448,7 +2452,8 @@ function PitchProbleme() {
             <span className="cwp-num" aria-hidden="true">1</span>
             <h3 className="cwp-carte-titre">Des expériences de soins inégales</h3>
             <p className="cwp-gros-chiffre cwp-sarcelle"><CompteurAnime valeur={46.7} decimales={1} suffixe=" %" /></p>
-            <p className="cwp-texte">des personnes qui cumulent trois désavantages socio-économiques (revenu du ménage inférieur à la moyenne, réduction de primes d’assurance maladie ou prestations complémentaires, souci fréquent de manquer de nourriture, de logement ou de revenu) ont renoncé à des soins pour des raisons de coûts.</p>
+            <p className="cwp-texte">des personnes qui <strong className="cwp-fort">cumulent trois désavantages socio-économiques</strong> <strong className="cwp-surligne">ont renoncé à des soins pour des raisons de coûts</strong>.</p>
+            <p className="cwp-detail">Ces trois désavantages sont un revenu du ménage inférieur à la moyenne, une réduction de primes d’assurance maladie ou des prestations complémentaires, et le souci fréquent de manquer de nourriture, de logement ou de revenu.</p>
             <CwpSource s="obsan2023" page="p. 3" />
           </li>
           <li className="cwp-carte">
@@ -2466,10 +2471,12 @@ function PitchProbleme() {
               <div className="cwp-barre-ligne"><span className="cwp-barre-nom">Mucoviscidose</span><span className="cwp-barre-piste"><span className="cwp-barre cwp-barre-a" style={{ width: '100%' }} /></span><span className="cwp-barre-val">2’807 $</span></div>
               <div className="cwp-barre-ligne"><span className="cwp-barre-nom">Drépanocytose</span><span className="cwp-barre-piste"><span className="cwp-barre cwp-barre-b" style={{ width: (812 / 2807 * 100).toFixed(1) + '%' }} /></span><span className="cwp-barre-val">812 $</span></div>
             </div>
-            <p className="cwp-texte">La drépanocytose touche trois fois plus de personnes et reçoit 3,5 fois moins de fonds publics par personne. Cette maladie très négligée, sous-financée et sous-étudiée touche surtout des groupes défavorisés. Cet écart est une injustice.</p>
+            <p className="cwp-texte">La drépanocytose touche <strong className="cwp-fort">trois fois plus de personnes</strong> et reçoit <strong className="cwp-fort">3,5 fois moins de fonds publics par personne</strong>. Cette maladie très négligée, sous-financée et sous-étudiée touche surtout des groupes défavorisés. <strong className="cwp-surligne">Cet écart est une injustice.</strong></p>
             <CwpSource s="farooq2020" />
-            <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose rapportent des discriminations liées à leur maladie et d’autres liées à leur couleur de peau. Ces discriminations s’additionnent à la précarité et accentuent leurs souffrances.</p>
+            <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose rapportent des <strong className="cwp-fort">discriminations liées à leur maladie</strong> et d’autres <strong className="cwp-fort">liées à leur couleur de peau</strong>. Ces discriminations s’additionnent à la précarité et <strong className="cwp-surligne">accentuent leurs souffrances</strong>.</p>
             <CwpSource s="haywood2014" />
+            <p className="cwp-texte">Elles éloignent aussi des soins. Aux États-Unis, <strong className="cwp-fort">environ deux adultes sur trois</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent après une stigmatisation vécue. <strong className="cwp-surligne">Arriver tard expose à des complications graves.</strong></p>
+            <CwpSource s="abdallah2020" />
           </li>
         </ol>
       </div>
