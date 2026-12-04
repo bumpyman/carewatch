@@ -2562,7 +2562,7 @@ function PitchValeur() {
   return (
     <section className="cwp-section cwp-fond-gris" aria-labelledby="cwp-valeur-titre">
       <div className="cwp-conteneur">
-        <p className="cwp-surtitre">Valeur par acteur</p>
+        <p className="cwp-surtitre">Effets attendus du projet</p>
         <h2 id="cwp-valeur-titre" className="cwp-titre">Une mesure commune crée de la valeur pour chaque acteur</h2>
         <div className="cwp-onglets" role="radiogroup" aria-label="Choisir un acteur">
           {CWP_ACTEURS.map(x => (
@@ -2580,7 +2580,6 @@ function PitchValeur() {
             <ul>{a.plus.map(t => <li key={t}><span aria-hidden="true">+</span>{t}</li>)}</ul>
           </div>
         </div>
-        <p className="cwp-note">Effets attendus, évalués pendant le projet.</p>
       </div>
     </section>
   );
@@ -2608,7 +2607,6 @@ function PitchRealisations() {
     { v: 5, l: 'langues' },
   ];
   if (!showDemo && realStats && typeof realStats.recus === 'number') chiffres.push({ v: realStats.recus, l: 'témoignages reçus' });
-  const terrain = ['entretiens', 'ateliers de co-conception', 'personnes invitées en version de test', 'travaux de Bachelor', 'publications et posters'];
   return (
     <section className="cwp-section" aria-labelledby="cwp-real-titre">
       <div className="cwp-conteneur">
@@ -2631,13 +2629,6 @@ function PitchRealisations() {
             </li>
           ))}
         </ul>
-        <div className="cwp-terrain">
-          <h3 className="cwp-carte-titre">Preuves du terrain</h3>
-          <div className="cwp-terrain-grille">
-            {terrain.map(t => <div key={t} className="cwp-a-completer"><span className="cwp-a-completer-n">[n]</span><span>{t}</span></div>)}
-          </div>
-          <p className="cwp-note">[À compléter par l’équipe avec les comptes confirmés.]</p>
-        </div>
       </div>
     </section>
   );
@@ -2664,7 +2655,6 @@ function PitchFeuilleRoute() {
             </li>
           ))}
         </ol>
-        <p className="cwp-note">Calendrier proposé, à confirmer avec les partenaires.</p>
         <div className="cwp-demande">
           <p className="cwp-demande-sous">Où en est le projet</p>
           <h3 className="cwp-demande-titre">CareWatch est en test et prépare ses premiers pilotes</h3>
@@ -2678,7 +2668,7 @@ function PitchFeuilleRoute() {
               <p>Valider les questionnaires avec des chercheuses et chercheurs, puis accompagner les premiers établissements pilotes.</p>
             </div>
             <div>
-              <h4 className="cwp-demande-sous">Pour avancer</h4>
+              <h4 className="cwp-demande-sous">Nous avançons avec</h4>
               <ul className="cwp-liste">
                 <li>Des établissements prêts à tester</li>
                 <li>Des associations de patient·e·s</li>
