@@ -2441,7 +2441,7 @@ function PitchProbleme() {
     <section className="cwp-section cwp-fond-gris" aria-labelledby="cwp-probleme-titre">
       <div className="cwp-conteneur">
         <p className="cwp-surtitre">Le problème</p>
-        <h2 id="cwp-probleme-titre" className="cwp-titre">Les iniquités de soins existent en Suisse et restent peu mesurées</h2>
+        <h2 id="cwp-probleme-titre" className="cwp-titre">Les iniquités de soins existent en Suisse, mais elles restent peu mesurées</h2>
         <ol className="cwp-grille-3">
           <li className="cwp-carte">
             <span className="cwp-num" aria-hidden="true">1</span>
@@ -2452,7 +2452,7 @@ function PitchProbleme() {
           </li>
           <li className="cwp-carte">
             <span className="cwp-num" aria-hidden="true">2</span>
-            <h3 className="cwp-carte-titre">Des données qui manquent</h3>
+            <h3 className="cwp-carte-titre">Des données manquantes</h3>
             <blockquote className="cwp-citation">« Les données disponibles par caractéristiques sociales sont très limitées. »</blockquote>
             <p className="cwp-texte">Ce constat de l’Observatoire suisse de la santé porte sur l’accès aux soins et le recours au système de santé.</p>
             <CwpSource s="burla2025" page="p. 72" />
@@ -2461,7 +2461,7 @@ function PitchProbleme() {
             <span className="cwp-num" aria-hidden="true">3</span>
             <h3 className="cwp-carte-titre">Des maladies négligées</h3>
             <div ref={refBarres} className={'cwp-barres' + (barresVues ? ' cwp-vu' : '')} role="img" aria-label="Fonds fédéraux de recherche par personne aux États-Unis. Mucoviscidose 2’807 dollars. Drépanocytose 812 dollars.">
-              <p className="cwp-barres-legende">Fonds fédéraux de recherche par personne, États-Unis</p>
+              <p className="cwp-barres-legende">Fonds fédéraux de recherche par personne, USA</p>
               <div className="cwp-barre-ligne"><span className="cwp-barre-nom">Mucoviscidose</span><span className="cwp-barre-piste"><span className="cwp-barre cwp-barre-a" style={{ width: '100%' }} /></span><span className="cwp-barre-val">2’807 $</span></div>
               <div className="cwp-barre-ligne"><span className="cwp-barre-nom">Drépanocytose</span><span className="cwp-barre-piste"><span className="cwp-barre cwp-barre-b" style={{ width: (812 / 2807 * 100).toFixed(1) + '%' }} /></span><span className="cwp-barre-val">812 $</span></div>
             </div>
@@ -2484,7 +2484,6 @@ function PitchParcours() {
   return (
     <section className="cwp-section" aria-labelledby="cwp-parcours-titre">
       <div className="cwp-conteneur">
-        <p className="cwp-surtitre">Parcours type, personne fictive</p>
         <h2 id="cwp-parcours-titre" className="cwp-titre">CareWatch accompagne chaque étape du parcours de soins</h2>
         <p className="cwp-intro">Une personne vivant avec une drépanocytose se rend aux urgences pour une crise douloureuse.</p>
         <ol ref={ref} className={'cwp-frise' + (vu ? ' cwp-vu' : '')}>
@@ -2570,7 +2569,7 @@ function PitchRealisations() {
     <section className="cwp-section" aria-labelledby="cwp-real-titre">
       <div className="cwp-conteneur">
         <p className="cwp-surtitre">Réalisations à ce jour</p>
-        <h2 id="cwp-real-titre" className="cwp-titre">Un outil ouvert, déjà en test</h2>
+        <h2 id="cwp-real-titre" className="cwp-titre">Un outil open source, déjà en test</h2>
         <div className="cwp-chiffres">
           {chiffres.map(c => (
             <div key={c.l} className="cwp-chiffre-cle">
@@ -2611,7 +2610,7 @@ function PitchFeuilleRoute() {
     <section className="cwp-section cwp-fond-gris" aria-labelledby="cwp-route-titre">
       <div className="cwp-conteneur">
         <p className="cwp-surtitre">Feuille de route</p>
-        <h2 id="cwp-route-titre" className="cwp-titre">Trois étapes vers une mesure reconnue de l’équité des soins</h2>
+        <h2 id="cwp-route-titre" className="cwp-titre">Vers une mesure reconnue de l’équité des soins</h2>
         <ol ref={ref} className={'cwp-route' + (vu ? ' cwp-vu' : '')}>
           {jalons.map((j, i) => (
             <li key={j.an} className="cwp-route-jalon" style={{ animationDelay: (i * 0.25) + 's' }}>
