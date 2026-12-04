@@ -127,9 +127,9 @@ CareWatch place les patientes et les patients au centre, dans une approche de re
 
 ## Comment citer
 
-Ce dépôt est archivé sur Zenodo avec un identifiant permanent (DOI). Le DOI concept ci-dessous pointe toujours vers la dernière version publiée ; la version citée est la première release, v0.4.1-alpha, publiée le 3 septembre 2026.
+Ce dépôt est archivé sur Zenodo avec un identifiant permanent (DOI). Le DOI concept (10.5281/zenodo.22284894, badge ci-dessous) pointe toujours vers la dernière version publiée. La dernière version archivée est la v0.4.5-alpha, publiée le 7 novembre 2026, avec son propre DOI de version.
 
-> Issom, D.-Z. (2026). *CareWatch : observatoire participatif de l'équité des soins en Suisse romande* (v0.4.1-alpha). Zenodo. https://doi.org/10.5281/zenodo.22284894
+> Issom, D.-Z. (2026). *CareWatch : observatoire participatif de l'équité des soins en Suisse romande* (v0.4.5-alpha). Zenodo. https://doi.org/10.5281/zenodo.24032978
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22284894.svg)](https://doi.org/10.5281/zenodo.22284894)
 
