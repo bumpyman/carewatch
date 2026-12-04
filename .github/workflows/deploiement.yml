@@ -1,0 +1,90 @@
+# Mise en ligne de carewat.ch chez Infomaniak.
+#
+# Envoie le contenu du dossier carewat.ch par FTP sécurisé (FTPS).
+# Rien n'est supprimé sur le serveur. Les données et réglages du serveur ne sont ni envoyés ni touchés :
+#   policy/community.sqlite (base de la communauté), policy/cache/ et api/cache/ (caches),
+#   .env et tout fichier de configuration, notes internes (*.md), page de maintenance Infomaniak.
+# Les identifiants viennent des secrets du dépôt :
+#   FTP_USER, FTP_PASSWORD, FTP_DIR (dossier du site sur le serveur).
+# L'hôte FTP est la variable de dépôt FTP_HOST ; à défaut, l'adresse Infomaniak déduite de l'identifiant
+# (xxxx.ftp.infomaniak.com), pour que le certificat du serveur soit vérifié.
+#
+# Déclenchement : à chaque changement du site fusionné dans main, ou à la main
+# (onglet Actions, « Mise en ligne », « Run workflow »).
+
+name: Mise en ligne
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'carewat.ch/**'
+  workflow_dispatch:
+
+concurrency:
+  group: mise-en-ligne
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deployer:
+    name: Envoyer le site
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Envoyer les fichiers
+        env:
+          FTP_HOST: ${{ vars.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+        run: |
+          set -euo pipefail
+          test -n "$FTP_USER" && test -n "$FTP_PASSWORD" && test -n "$FTP_DIR"
+          if [ -z "${FTP_HOST:-}" ]; then
+            candidat="${FTP_USER%%_*}.ftp.infomaniak.com"
+            if getent hosts "$candidat" > /dev/null; then FTP_HOST="$candidat"; else FTP_HOST="ftp.infomaniak.com"; fi
+          fi
+          echo "::add-mask::$FTP_HOST"
+          cd carewat.ch
+          echo "Fichiers dans le dossier : $(find . -type f | wc -l)"
+          lftp -c "
+            set cmd:fail-exit yes;
+            set net:max-retries 3;
+            set net:timeout 30;
+            set ftp:ssl-force yes;
+            set ftp:ssl-protect-data yes;
+            set ssl:verify-certificate yes;
+            open -u \"$FTP_USER\",\"$FTP_PASSWORD\" \"$FTP_HOST\";
+            mirror --reverse --no-perms --parallel=4 \
+              --exclude policy/cache/ \
+              --exclude api/cache/ \
+              --exclude-glob community.sqlite \
+              --exclude-glob '*.sqlite-*' \
+              --exclude-glob .env \
+              --exclude-glob 'config*.php' \
+              --exclude-glob '*smtp*.php' \
+              --exclude-glob '*.md' \
+              --exclude-glob .infomaniak-maintenance.html \
+              --exclude-glob '*.stackdump' \
+              . \"$FTP_DIR\";
+            bye
+          "
+
+      - name: Vérifier le site en ligne
+        run: |
+          set -e
+          sleep 5
+          for chemin in "" "policy/" "seuils/" "sage/" "vendor/tailwind.css"; do
+            code=$(curl -s -o /dev/null -m 30 -w "%{http_code}" "https://carewat.ch/$chemin")
+            echo "https://carewat.ch/$chemin : $code"
+            test "$code" = "200"
+          done
