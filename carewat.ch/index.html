@@ -2392,6 +2392,7 @@ const CWP_SOURCES = {
   burla2025: { court: 'Burla, Obsan, 2025', url: 'https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf' },
   farooq2020: { court: 'Farooq et al., JAMA Network Open, 2020', url: 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2763606' },
   abdallah2020: { court: 'Abdallah et al., Annals of Emergency Medicine, 2020', url: 'https://pubmed.ncbi.nlm.nih.gov/32928463/' },
+  joung2024: { court: 'Joung et al., Journal of Clinical Medicine, 2024', url: 'https://pubmed.ncbi.nlm.nih.gov/38610622/' },
   haywood2014: { court: 'Haywood et al., Journal of Pain and Symptom Management, 2014', url: 'https://pubmed.ncbi.nlm.nih.gov/24742787/' },
 };
 const cwpFormat = (n, dec = 0) => {
@@ -2492,6 +2493,8 @@ function PitchProbleme() {
                   <div className="cwp-lire-plus-corps">
                     <p className="cwp-texte">Elles éloignent aussi des soins. Aux États-Unis, <strong className="cwp-fort">environ deux adultes sur trois</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent après une stigmatisation vécue. <strong className="cwp-surligne">Retarder sa venue expose à des complications graves.</strong></p>
                     <CwpSource s="abdallah2020" />
+                    <p className="cwp-texte">Un traitement rapide évite bien des hospitalisations. Dans un hôpital américain, <strong className="cwp-fort">une personne sur deux</strong> arrivée aux urgences pour une crise douloureuse a été hospitalisée. Quand antidouleurs et hydratation étaient donnés dans la première heure, c’était le cas d’<strong className="cwp-surligne">à peine une personne sur cinq</strong>.</p>
+                    <CwpSource s="joung2024" />
                   </div>
                 </details>
               </div>
