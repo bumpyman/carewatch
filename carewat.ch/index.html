@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261204a';</script>
+    <script>window.CW_I18N_VERSION = '20261206a';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -788,6 +788,20 @@ const cwStore = {
   get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set: (k, v) => { if (cwStore.refuse()) return; try { localStorage.setItem(k, v); } catch (e) {} },
 };
+
+// Aide immédiate : affichée en haut de chaque parcours de témoignage.
+function AideImmediate() {
+  const lien = { color: '#0f3d3a', fontWeight: 700, textDecoration: 'underline' };
+  return (
+    <p role="note" aria-label="Aide immédiate" className="text-sm mb-4 px-3 py-2 rounded-lg" style={{ background: '#f0fdfa', border: '1px solid #99f6e4', color: '#111827', lineHeight: 1.6 }}>
+      <strong>Besoin d’aide tout de suite?</strong>{' '}
+      <a href="tel:144" style={lien}>Urgences 144</a>{' · '}
+      <a href="tel:117" style={lien}>Police 117</a>{' · '}
+      <a href="tel:143" style={lien}>La Main Tendue 143</a>{' · '}
+      <a href="https://www.aide-aux-victimes.ch/fr/" target="_blank" rel="noopener noreferrer" style={lien}>Centres d’aide aux victimes (LAVI)</a>
+    </p>
+  );
+}
 
 function StorageNotice() {
   const ctx = useContext(AppContext);
@@ -2236,7 +2250,7 @@ function AlphaGate({ onUnlock }) {
               <p className="text-xs text-gray-500">Adresse utilisée uniquement pour envoyer le code.</p>
             </div>
           )}
-          <p className="text-xs text-gray-400 mt-2 text-center">Gratuit · Anonyme · Hébergé en Suisse</p>
+          <p className="text-xs text-gray-400 mt-2 text-center">Gratuit · Anonyme · Hébergé à Zurich</p>
         </div>
 
       </div>
@@ -2317,7 +2331,7 @@ function CareWatch() {
   const [loginType, setLoginType] = useState('patient');
   // Liste « Mes témoignages » conservée sur l'appareil (sauf « Ne rien mémoriser »), sans pièces jointes
   const [reports, setReports] = useState(() => { try { return JSON.parse(cwStore.get('cw_reports') || '[]'); } catch (e) { return []; } });
-  useEffect(() => { try { cwStore.set('cw_reports', JSON.stringify(reports.map(({ _liveTranscript, ...r }) => r))); } catch (e) {} }, [reports]);
+  useEffect(() => { try { cwStore.set('cw_reports', JSON.stringify(reports.map(({ _liveTranscript, postalCode, email, ...r }) => r))); } catch (e) {} }, [reports]);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCanton, setSelectedCanton] = useState('');
   const [selectedInstitution, setSelectedInstitution] = useState(null);
@@ -3118,7 +3132,7 @@ function Landing() {
             </div>
           </div>
           <div className="border-t border-gray-300 pt-5 text-sm text-gray-500 text-center">
-            © 2026 CareWatch™ · Version de test {CW_VERSION} · Hébergé en Suisse · Données CC BY-NC-SA 4.0
+            © 2026 CareWatch™ · Version de test {CW_VERSION} · Hébergé à Zurich · Données CC BY-NC-SA 4.0
             {' · '}
             <button onClick={() => setView('privacy-public')} className="underline hover:text-teal-700">Confidentialité et mentions légales</button>
           </div>
@@ -3795,7 +3809,7 @@ function AppShell() {
                 </div>
               </div>
               <div className="border-t border-gray-300 mt-5 pt-4 text-xs text-gray-600 text-center">
-                © 2026 CareWatch™ · Hébergé en Suisse · Données CC BY-NC-SA 4.0
+                © 2026 CareWatch™ · Hébergé à Zurich · Données CC BY-NC-SA 4.0
               </div>
             </div>
           </footer>
@@ -5166,6 +5180,7 @@ function NewReport() {
         </div>
         <p className="text-base text-gray-600 text-center font-medium">{steps[step]}</p>
       </div>
+      <AideImmediate />
 
       <Card className="p-6">
         {/* Step 0: Charte */}
@@ -5214,24 +5229,16 @@ function NewReport() {
                   <span className="font-medium">J'accepte la charte de bonne conduite</span> et certifie l'exactitude des informations que je vais fournir.
                 </label>
               </div>
-              <div className="mt-3 p-3 rounded-xl bg-teal-50 border border-teal-100 flex items-start gap-2">
-                <Lock className="w-4 h-4 text-teal-600 flex-shrink-0 mt-0.5" />
-                <p className="text-sm text-teal-800"><span className="font-semibold">À la fin, vous recevrez un numéro et un code personnel.</span> Il n’y a pas de compte, pour protéger votre anonymat. Seuls ce numéro et ce code permettent de retrouver, modifier ou retirer votre signalement.</p>
-              </div>
             </div>
 
-            <div className="mt-6 p-5 bg-blue-50 rounded-xl border border-blue-200">
-              <div className="flex items-start gap-3">
-                <Lock className="w-6 h-6 text-blue-600 flex-shrink-0 mt-0.5" />
-                <div>
-                  <p className="text-base text-blue-900 font-bold mb-2">Votre identité est protégée, mesures anti-représailles</p>
-                  <div className="space-y-2">
-                    <p className="text-sm text-blue-800">Vous restez anonyme. Votre code postal est vérifié dans votre navigateur puis <strong>immédiatement effacé</strong>.</p>
-                    <p className="text-sm text-blue-800">L'établissement concerné ne reçoit <strong>jamais</strong> le signalement individuel. Il ne voit que des chiffres d’ensemble anonymes. <strong>Les détails trop spécifiques (dates, unités) sont automatiquement généralisés avant publication.</strong></p>
-                    <p className="text-sm text-blue-800">Un code de suivi vous sera remis.</p>
-                  </div>
-                </div>
-              </div>
+            <div className="mt-6 p-5 rounded-xl" style={{ background: '#f0fdfa', border: '1px solid #99f6e4' }}>
+              <h3 className="text-base font-bold mb-3" style={{ color: '#134e4a' }}>Votre signalement en bref</h3>
+              <ul className="space-y-2 text-sm" style={{ color: '#111827', lineHeight: 1.65 }}>
+                <li>Nous enregistrons votre <strong>récit</strong>, le canton, l’établissement et vos choix. Votre nom n’est pas demandé.</li>
+                <li>Nous n’enregistrons <strong>ni votre code postal, ni votre adresse IP</strong>. Votre adresse e-mail n’est transmise que si vous la laissez pour être recontacté·e.</li>
+                <li>Seule <strong>l’équipe de modération</strong> le lit, tenue au secret. L’établissement ne le reçoit jamais.</li>
+                <li>Ensuite, vous recevez un <strong>numéro et un code</strong> pour le retrouver, le modifier ou le retirer. Il n’y a pas de compte. Une copie reste sur cet appareil et vous pouvez la retirer. Rien n’est transmis à une autorité sans votre décision.</li>
+              </ul>
             </div>
           </div>
         )}
@@ -5832,7 +5839,7 @@ function NewReport() {
               <div className="space-y-4">
                 {[
                   { step: 1, title: 'Lecture et vérification', desc: 'Un membre de l\'équipe CareWatch™ lit votre témoignage dans les 48 heures. Il vérifie que le signalement est complet et cohérent. Votre ressenti est toujours respecté.', time: 'Sous 48h', status: 'active' },
-                  { step: 2, title: 'Anonymisation', desc: 'Votre code postal est déjà effacé (vérifié localement uniquement). Toute information permettant de vous identifier est retirée. Si votre témoignage décrit une situation trop spécifique (petit service, date précise), les détails sont automatiquement généralisés pour qu\'il ne puisse pas être relié à une seule personne.', time: 'Automatique', status: 'pending' },
+                  { step: 2, title: 'Anonymisation', desc: 'Votre code postal est déjà effacé (vérifié localement uniquement). Toute information permettant de vous identifier est retirée. Si votre témoignage décrit une situation trop spécifique (petit service, date précise), les détails sont généralisés par la modération pour qu\'il ne puisse pas être relié à une seule personne.', time: 'Modération', status: 'pending' },
                   { step: 3, title: 'Droit de réponse', desc: 'L\'établissement concerné est informé du signalement (sans vos données personnelles) et dispose de 14 jours pour apporter son point de vue. Cela garantit l\'équité de la démarche.', time: '14 jours', status: 'pending' },
                   { step: 4, title: 'Agrégation et impact', desc: 'Une fois le délai de réponse écoulé, votre témoignage rejoint ceux des autres usager·ère·s pour former des indicateurs d\'équité publics. L\'accumulation des voix crée le changement.', time: 'En continu', status: 'pending' },
                 ].map((item, i) => (
@@ -6674,6 +6681,7 @@ function BarometreExperience({ mode }) {
           <p className="text-sm text-gray-700">Les réponses réelles seront publiées dans <button onClick={() => setView('rapports')} className="text-teal-700 underline">Rapports</button> et sur les fiches d’établissement. Cochez « Afficher les données de démonstration » sur l’accueil pour voir un exemple.</p>
         </Card>
       )}
+      {onglet === 'repondre' && <AideImmediate />}
       {onglet === 'repondre' && etape === 0 && (
         <Card className="p-4 mb-4">
           <p className="text-sm font-medium text-gray-700 mb-2">Vous répondez en tant que</p>
@@ -7421,6 +7429,7 @@ function PositiveReport() {
           </div>
         </div>
 
+        <AideImmediate />
         {/* Progress */}
         <div className="flex gap-2 mb-6">
           {steps.map((s, i) => (
@@ -13163,7 +13172,7 @@ function FAQPage() {
   const { setView } = useApp();
   const faqs = [
     { q: 'Que faites-vous avec les données recueillies ?', a: 'Chaque témoignage, positif ou négatif, alimente quatre usages : recueillir et structurer les expériences du terrain, produire des indicateurs d\'équité publics librement accessibles, outiller le plaidoyer des associations partenaires, et offrir aux établissements un miroir pour s\'améliorer. Seules des données regroupées sont publiées, jamais des témoignages individuels. L\'établissement ne voit jamais votre signalement : les détails trop spécifiques sont automatiquement généralisés avant publication.' },
-    { q: 'Peut-on aussi partager un retour positif ?', a: 'Oui, absolument ! Les retours positifs permettent de valoriser les équipes qui font bien les choses, et contribuent à leur score d\'équité. Utilisez le bouton « Partager un retour positif » depuis votre espace. Comme pour les signalements négatifs, l\'anonymat est total et aucune donnée personnelle n\'est collectée.' },
+    { q: 'Peut-on aussi partager un retour positif ?', a: 'Oui, absolument ! Les retours positifs permettent de valoriser les équipes qui font bien les choses, et contribuent à leur score d\'équité. Utilisez le bouton « Partager un retour positif » depuis votre espace. Comme pour les signalements négatifs, vous restez anonyme. Votre identité n\'est pas demandée et vous ne la partagez que si vous le choisissez, par exemple en laissant votre adresse e-mail.' },
     { q: 'Mes données sont-elles anonymes ?', a: 'Oui. CareWatch™ ne vous demande pas votre identité : l\'accès se fait par un code d\'invitation anonyme. Votre adresse IP n\'est pas conservée avec votre témoignage ; une empreinte non réversible limite les abus pendant 24 heures. Votre code postal est vérifié dans votre navigateur puis effacé. L\'établissement ne reçoit que des chiffres d’ensemble. Si votre témoignage décrit une situation trop précise (petit service, date précise), les détails sont généralisés avant publication (voir question suivante).' },
     { q: 'Comment empêchez-vous qu\'on me reconnaisse à travers mon témoignage ?', a: 'Même sans votre nom, une combinaison de détails précis (date, petit service, motif rare) pourrait théoriquement permettre de deviner qui a témoigné. Pour éviter cela, avant toute publication, l\'équipe de modération généralise les détails trop précis (une vérification automatique de k-anonymat, au moins 5 personnes par combinaison, est en préparation) : certains détails sont généralisés, par exemple, « 3 février » devient « février 2026 », ou « Unité 4B de médecine interne » devient « Médecine interne ». Votre témoignage complet est conservé pour l\'analyse statistique, mais les données rendues publiques sont toujours généralisées. Cela réduit considérablement le risque qu\'on puisse vous identifier, même si aucun système au monde ne peut garantir un anonymat absolu à 100%.' },
     { q: 'Comment sont stockées les données ?', a: 'Le site est hébergé chez Infomaniak à Genève (certifié ISO 27001). Les signalements sont enregistrés dans une base de données Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos par l\'hébergeur. La base contient : votre récit et son impact, le canton, l\'établissement et le service, le type d\'incident, les motifs perçus, le score de ressenti, le résultat de cohérence géographique, vos choix de suivi, ainsi que le numéro du signalement et l\'empreinte (hachage) de votre code personnel. Votre adresse e-mail et votre adresse IP n\'y sont pas conservées ; une empreinte non réversible de l\'IP sert uniquement à limiter les abus, 24 heures au plus. La notification à l\'équipe part depuis l\'hébergement suisse du site. Les données regroupées sont publiées en open data (licence CC BY-NC-SA 4.0). Le détail figure dans la politique de confidentialité, conforme à la nLPD.' },
