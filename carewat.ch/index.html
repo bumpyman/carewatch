@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261206b';</script>
+    <script>window.CW_I18N_VERSION = '20261206c';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -1458,7 +1458,7 @@ const DB = {
       interpretation: ['appartenances', 'mediation', 'internal'],
       notes: 'Maternité universitaire. Grossesses à haut risque. Médiation interculturelle intégrée.',
       diseaseNotes: {
-        scd: 'Grossesse drépanocytaire à haut risque, protocole transfusionnel en lien avec hématologie. Suivi rapproché multidisciplinaire.',
+        scd: 'Grossesse à haut risque chez une personne vivant avec une drépanocytose, protocole transfusionnel en lien avec hématologie. Suivi rapproché multidisciplinaire.',
         endometriosis: 'Prise en charge chirurgicale et suivi fertilité en lien avec le Centre de l\'endométriose.',
       },
     },
@@ -2250,7 +2250,7 @@ function AlphaGate({ onUnlock }) {
               <p className="text-xs text-gray-500">Adresse utilisée uniquement pour envoyer le code.</p>
             </div>
           )}
-          <p className="text-xs text-gray-400 mt-2 text-center">Gratuit · Anonyme · Hébergé à Zurich</p>
+          <p className="text-xs text-gray-400 mt-2 text-center">Gratuit · Anonyme · Hébergé en Suisse</p>
         </div>
 
       </div>
@@ -2445,7 +2445,7 @@ function CareWatch() {
         {view === 'landing' ? <Landing /> :
          view === 'moderation' ? <ModerationPage /> : 
          view.endsWith('-public') ? <PublicPage /> :
-         (view === 'about' || view === 'pour-institutions' || view === 'methodology' || view === 'faq' || view === 'partners' || view === 'opendata' || view === 'opendata-spec' || view === 'privacy') ? <PublicPage /> :
+         (view === 'about' || view === 'pour-institutions' || view === 'vos-donnees' || view === 'methodology' || view === 'faq' || view === 'partners' || view === 'opendata' || view === 'opendata-spec' || view === 'privacy') ? <PublicPage /> :
          <AppShell />}
         <LoginModal />
         <StorageNotice />
@@ -2558,7 +2558,6 @@ function PitchProbleme() {
         <h2 id="cwp-probleme-titre" className="cwp-titre cwp-titre-ligne">Les iniquités de soins sont encore peu mesurées en Suisse</h2>
         <ol className="cwp-grille-3">
           <li className="cwp-carte">
-            <span className="cwp-num" aria-hidden="true">1</span>
             <h3 className="cwp-carte-titre">Des expériences de soins inégales</h3>
             <p className="cwp-gros-chiffre cwp-sarcelle"><CompteurAnime valeur={46.7} decimales={1} suffixe=" %" /></p>
             <p className="cwp-texte">des personnes qui <strong className="cwp-fort">cumulent 3 désavantages socio-économiques</strong> <strong className="cwp-surligne">ont renoncé à des soins pour des raisons de coûts</strong>.</p>
@@ -2569,14 +2568,12 @@ function PitchProbleme() {
             <CwpSource s="obsan2023" page="p. 3" />
           </li>
           <li className="cwp-carte">
-            <span className="cwp-num" aria-hidden="true">2</span>
             <h3 className="cwp-carte-titre">Des données manquantes</h3>
             <blockquote className="cwp-citation">« Les données disponibles par caractéristiques sociales sont très limitées. »</blockquote>
             <p className="cwp-texte">Ce constat de l’Observatoire suisse de la santé porte sur l’accès aux soins et le recours au système de santé.</p>
             <CwpSource s="burla2025" page="p. 72" />
           </li>
           <li className="cwp-carte">
-            <span className="cwp-num" aria-hidden="true">3</span>
             <h3 className="cwp-carte-titre">Des maladies négligées</h3>
             <div ref={refBarres} className={'cwp-barres' + (barresVues ? ' cwp-vu' : '')} role="img" aria-label="Fonds fédéraux de recherche par personne aux États-Unis. Mucoviscidose 2’807 dollars. Drépanocytose 812 dollars.">
               <p className="cwp-barres-legende">Fonds fédéraux par personne, USA</p>
@@ -2917,7 +2914,7 @@ function Landing() {
             </button>
           </div>
           <div className="max-w-xl mx-auto mt-6 text-left"><AideImmediate /></div>
-          <p className="text-base"><button onClick={() => setView('pour-institutions')} className="underline font-semibold" style={{ color: '#0f3d3a' }}>Pour les institutions</button></p>
+          <p className="text-base"><button onClick={() => setView('pour-institutions')} className="underline font-semibold" style={{ color: '#0f3d3a' }}>Pour les institutions</button>{' · '}<button onClick={() => setView('vos-donnees')} className="underline font-semibold" style={{ color: '#0f3d3a' }}>Vos données</button></p>
         </div>
       </section>
       <PitchProbleme />
@@ -3107,7 +3104,7 @@ function Landing() {
               <div>
                 <p className="text-sm font-semibold text-teal-700 mb-2">Le projet</p>
                 <div className="space-y-1.5 text-sm">
-                  {[['about','À propos'],['pour-institutions','Pour les institutions'],['etat','État du projet'],['methodology','Méthodologie'],['faq','FAQ']].map(([v, t]) => (
+                  {[['about','À propos'],['pour-institutions','Pour les institutions'],['vos-donnees','Vos données'],['etat','État du projet'],['methodology','Méthodologie'],['faq','FAQ']].map(([v, t]) => (
                     <button key={v} onClick={() => setView(v)} className="block text-left hover:text-teal-700">{t}</button>
                   ))}
                   <details className="cwp-pied-plus">
@@ -3134,7 +3131,7 @@ function Landing() {
             </div>
           </div>
           <div className="border-t border-gray-300 pt-5 text-sm text-gray-500 text-center">
-            © 2026 CareWatch™ · Version de test {CW_VERSION} · Hébergé à Zurich · Données CC BY-NC-SA 4.0
+            © 2026 CareWatch™ · Version de test {CW_VERSION} · Hébergé en Suisse · Données CC BY-NC-SA 4.0
             {' · '}
             <button onClick={() => setView('privacy-public')} className="underline hover:text-teal-700">Confidentialité et mentions légales</button>
           </div>
@@ -3811,7 +3808,7 @@ function AppShell() {
                 </div>
               </div>
               <div className="border-t border-gray-300 mt-5 pt-4 text-xs text-gray-600 text-center">
-                © 2026 CareWatch™ · Hébergé à Zurich · Données CC BY-NC-SA 4.0
+                © 2026 CareWatch™ · Hébergé en Suisse · Données CC BY-NC-SA 4.0
               </div>
             </div>
           </footer>
@@ -5395,13 +5392,13 @@ function NewReport() {
             <h2 className="text-lg font-semibold mb-1">Où cela s'est-il passé ?</h2>
             
             <div className={`p-4 rounded-xl border-2 ${data.canton ? 'border-emerald-200 bg-emerald-50' : 'border-teal-300 bg-teal-50'}`}>
-              <p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-2">1 · Canton{data.canton ? ' ✓' : ''}</p>
+              <p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-2">Canton{data.canton ? ' ✓' : ''}</p>
             <Select label="Canton" value={data.canton || ''} onChange={v => setData({...data, canton: v, institution: '', service: ''})} options={DB.cantons.map(c => ({ value: c, label: DB.cantonNames[c] }))} required />
             </div>
             
             {data.canton && (
               <div className={`p-4 rounded-xl border-2 ${data.institution ? 'border-emerald-200 bg-emerald-50' : 'border-teal-300 bg-teal-50'}`}>
-              <p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-2">2 · Établissement{data.institution ? ' ✓' : ''}</p>
+              <p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-2">Établissement{data.institution ? ' ✓' : ''}</p>
               <SearchableSelect label="Établissement" value={data.institution || ''} onChange={v => {
                 const inst = DB.institutions.find(i => i.id === v);
                 setData({...data, institution: v, service: '', institutionName: inst?.fullName, institutionCity: inst?.city});
@@ -5412,7 +5409,7 @@ function NewReport() {
             )}
             {data.canton && data.institution && (
               <div className={`p-4 rounded-xl border-2 ${data.service ? 'border-emerald-200 bg-emerald-50' : 'border-amber-400 bg-amber-50'}`}>
-                <p className={`text-xs font-semibold uppercase tracking-wide mb-2 ${data.service ? 'text-gray-600' : 'text-amber-800'}`}>3 · Service ou département{data.service ? ' ✓' : ', à indiquer pour continuer'}</p>
+                <p className={`text-xs font-semibold uppercase tracking-wide mb-2 ${data.service ? 'text-gray-600' : 'text-amber-800'}`}>Service ou département{data.service ? ' ✓' : ', à indiquer pour continuer'}</p>
                 <SearchableSelect label="Service / Département" value={data.service || ''} onChange={v => setData({...data, service: v})}
                   groups={currentServiceGroups} 
                   placeholder="Rechercher un service..." required />
@@ -5658,7 +5655,7 @@ function NewReport() {
               <div className="space-y-2">
                 {[
                   { name: 'APSR-GE', desc: 'Pair-aidance entre professionnel·le·s de santé racisé·e·s', url: 'https://www.instagram.com/apsr.9446/', urlLabel: 'Instagram' },
-                  { name: 'Suisse Drépano', desc: 'Soutien aux patient·e·s drépanocytaires et à leurs proches', url: 'https://www.suissedrepano.ch', urlLabel: 'Site web' },
+                  { name: 'Suisse Drépano', desc: 'Soutien aux personnes vivant avec une drépanocytose et à leurs proches', url: 'https://www.suissedrepano.ch', urlLabel: 'Site web' },
                   { name: 'Resilia (KimboCare)', desc: 'Santé préventive des collaborateurs, financée par l’employeur', url: 'https://resilia.kimbocare.com', urlLabel: 'Site web' },
                 ].map(assoc => (
                   <a key={assoc.name} href={assoc.url} target="_blank" rel="noopener noreferrer" className="block p-3 rounded-lg bg-white border border-gray-200 hover:border-amber-300 transition-colors">
@@ -5840,7 +5837,7 @@ function NewReport() {
               <p className="text-sm text-gray-600 mb-4">Voici la suite :</p>
               <div className="space-y-4">
                 {[
-                  { step: 1, title: 'Lecture et vérification', desc: 'Un membre de l\'équipe CareWatch™ lit votre témoignage dans les 48 heures. Il vérifie que le signalement est complet et cohérent. Votre ressenti est toujours respecté.', time: 'Sous 48h', status: 'active' },
+                  { step: 1, title: 'Lecture et vérification', desc: 'Un membre de l\'équipe CareWatch™ peut lire votre témoignage dans les 72 heures. Il vérifie que le signalement est complet et cohérent. Votre ressenti est toujours respecté.', time: 'Sous 72h', status: 'active' },
                   { step: 2, title: 'Anonymisation', desc: 'Votre code postal est déjà effacé (vérifié localement uniquement). Toute information permettant de vous identifier est retirée. Si votre témoignage décrit une situation trop spécifique (petit service, date précise), les détails sont généralisés par la modération pour qu\'il ne puisse pas être relié à une seule personne.', time: 'Modération', status: 'pending' },
                   { step: 3, title: 'Droit de réponse', desc: 'L\'établissement concerné est informé du signalement (sans vos données personnelles) et dispose de 14 jours pour apporter son point de vue. Cela garantit l\'équité de la démarche.', time: '14 jours', status: 'pending' },
                   { step: 4, title: 'Agrégation et impact', desc: 'Une fois le délai de réponse écoulé, votre témoignage rejoint ceux des autres usager·ère·s pour former des indicateurs d\'équité publics. L\'accumulation des voix crée le changement.', time: 'En continu', status: 'pending' },
@@ -7649,7 +7646,7 @@ function PositiveReport() {
               </h3>
               <div className="space-y-4">
                 {[
-                  { n: 1, title: 'Vérification', desc: 'Examen par notre équipe de modération', time: '< 48h', active: true },
+                  { n: 1, title: 'Vérification', desc: 'Examen par notre équipe de modération', time: '< 72h', active: true },
                   { n: 2, title: 'Validation', desc: 'Confirmation de la cohérence du témoignage', time: 'Après vérification', active: false },
                   { n: 3, title: 'Notification', desc: 'L\'établissement est informé et peut commenter', time: '7 jours', active: false },
                   { n: 4, title: 'Publication', desc: 'Intégré aux indicateurs d\'équité publics', time: 'Après validation', active: false },
@@ -10055,7 +10052,7 @@ function LegalGuide() {
     { delai: '5 ans', desc: 'Prescription plainte pénale pour discrimination raciale (art. 261bis CP)', type: 'penal', urgency: 'low', detail: 'Délai de prescription de l\'action pénale (poursuite d\'office).' },
     { delai: '7 ans', desc: 'Prescription pour abus d\'autorité (art. 312 CP)', type: 'penal', urgency: 'low', detail: 'Délai de prescription de l\'action pénale.' },
     { delai: '10 ans', desc: 'Prescription absolue dommages-intérêts (art. 60 al. 1 CO)', type: 'civil', urgency: 'low', detail: 'Indépendamment de la connaissance du dommage.' },
-    { delai: '48h', desc: 'Délai de modération CareWatch™', type: 'carewatch', urgency: 'info', detail: 'Votre signalement CareWatch™ est examiné sous 48h ouvrées.' },
+    { delai: '72h', desc: 'Délai de modération CareWatch™', type: 'carewatch', urgency: 'info', detail: 'Votre signalement CareWatch™ peut être lu dans les 72 heures.' },
     { delai: '14 jours', desc: 'Délai de contestation établissement (CareWatch™)', type: 'carewatch', urgency: 'info', detail: 'L\'établissement dispose de 14 jours pour contester un signalement vérifié.' },
   ];
 
@@ -10746,7 +10743,7 @@ function HelpView() {
     { name: 'FAANG', fullName: 'Fédération des Associations d\'Afrodescendant·e·s et de Noir·e·s de Genève', phone: '+41 22 301 16 50', desc: 'Médiation interculturelle, advocacy', url: 'https://faang.ch', city: 'Genève' },
     { name: 'Afro-Cité', fullName: 'Forum Afro-Cité (FAANG)', phone: '', desc: 'Espace de dialogue et de mobilisation citoyenne sur les enjeux des communautés afrodescendantes à Genève', url: 'https://faang.ch/afro-cite', city: 'Genève' },
     { name: 'APSR-GE', fullName: 'APSR, Genève', phone: '', desc: 'Réseau de professionnels de santé racisés, pair-aidance, formations', url: 'https://instagram.com/apsr_ge', city: 'Genève' },
-    { name: 'Suisse Drépano', fullName: 'Association Suisse de la Drépanocytose', phone: '+41 79 128 63 68', desc: 'Soutien aux patient·e·s drépanocytaires et leurs familles', url: 'https://suisse-drepano.ch', city: 'Suisse' },
+    { name: 'Suisse Drépano', fullName: 'Association Suisse de la Drépanocytose', phone: '+41 79 128 63 68', desc: 'Soutien aux personnes vivant avec une drépanocytose et leurs familles', url: 'https://suisse-drepano.ch', city: 'Suisse' },
     { name: 'Centre LAVI Genève', fullName: 'Centre de consultation pour victimes d\'infractions', phone: '+41 22 320 01 02', desc: 'Aide juridique et psychologique aux victimes de discrimination', url: 'https://centrelavi-ge.ch', city: 'Genève' },
     { name: 'Appartenances', fullName: 'Appartenances Genève', phone: '+41 22 341 42 00', desc: 'Consultations psychothérapeutiques pour migrants, médiation', url: 'https://appartenances-geneve.ch', city: 'Genève' },
     { name: 'Pluriels', fullName: 'Pluriels, Centre de consultations', phone: '+41 22 908 42 42', desc: 'Consultations psychiatriques et psychothérapeutiques transculturelles', url: '', city: 'Genève' },
@@ -12148,7 +12145,7 @@ function AdminConfig() {
                 <p className="font-medium text-sm">Délai de modération</p>
                 <p className="text-sm text-gray-600">Temps maximum pour examiner un signalement</p>
               </div>
-              <span className="px-3 py-1 bg-gray-100 rounded-lg text-sm flex-shrink-0">48 heures</span>
+              <span className="px-3 py-1 bg-gray-100 rounded-lg text-sm flex-shrink-0">72 heures</span>
             </div>
             <div className="flex items-center justify-between gap-3">
               <div className="min-w-0">
@@ -13106,7 +13103,7 @@ function MethodologyPage() {
           <h3 className="font-semibold mb-3">4. Protection anti-abus</h3>
           <ul className="list-disc pl-6 text-gray-600 space-y-1 text-sm">
             <li>Vérification du code postal</li>
-            <li>Modération sous 48h</li>
+            <li>Lecture possible sous 72h</li>
             <li>Droit de contestation (14 jours)</li>
             <li>Note d’équité calculée seulement dès 5 témoignages vérifiés</li>
           </ul>
@@ -13181,7 +13178,7 @@ function FAQPage() {
     { q: 'Quels mécanismes de sécurité sont en place ?', a: 'Chiffrement : toutes les communications sont chiffrées en transit (HTTPS) et la base de données est chiffrée au repos par l\'hébergeur. Anonymat : votre identité n\'est pas demandée, l\'anonymat fait partie de la conception. Code personnel haché : votre code n\'est jamais stocké en clair, seule son empreinte l\'est, et il est indispensable pour lire, modifier ou retirer un signalement. Accès cloisonné : la base n\'est pas accessible directement depuis le navigateur, seules des fonctions contrôlées le sont, et seule l\'équipe de modération, tenue au secret par contrat, lit les récits. Journal : chaque opération (envoi, modification, retrait) est journalisée avec le numéro du signalement, sans information sur la personne. Vérification locale : le code postal est traité uniquement dans votre navigateur et n\'est jamais envoyé. Protection contre les abus : limites de fréquence côté base. Le détail figure dans la politique de confidentialité.' },
           { q: 'Je suis professionnel·le, risque de représailles ?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication. Le CO art. 328 et 336 protègent les lanceurs d\'alerte : un licenciement faisant suite à un signalement de bonne foi est juridiquement abusif.' },
     { q: 'Comment fonctionne la vérification ?', a: 'Le code postal est vérifié localement dans votre navigateur pour s\'assurer de la cohérence géographique avec l\'établissement signalé. Il n\'est jamais transmis ni stocké, seul le résultat (cohérent ou incohérent) est envoyé. Un signalement géographiquement incohérent sera flaggé pour vérification manuelle.' },
-    { q: 'Combien de temps prend la modération ?', a: 'Chaque signalement est examiné sous 48h par notre équipe indépendante. L\'établissement dispose ensuite de 14 jours pour apporter son point de vue avant toute publication des données regroupées.' },
+    { q: 'Combien de temps prend la modération ?', a: 'Chaque signalement peut être lu dans les 72 heures par notre équipe indépendante. L\'établissement dispose ensuite de 14 jours pour apporter son point de vue avant toute publication des données regroupées.' },
     { q: 'L\'établissement peut-il contester ?', a: 'Oui, chaque établissement dispose de 14 jours pour contester un signalement avec des éléments factuels. L\'objectif est constructif : accompagner l\'amélioration, pas punir. La contestation se fait sur la base de données strictement anonymisées, l\'établissement ne sait jamais qui a témoigné et ne peut pas vous identifier.' },
     { q: 'Comment un établissement est-il évalué ?', a: 'Par un indice d\'équité de 0 à 100, calculé automatiquement à partir des seuls témoignages vérifiés par la modération, et seulement dès 5 témoignages vérifiés : 70 % pour le ressenti moyen de discrimination (questionnaire DMS, inversé) et 30 % pour la part de retours positifs. Il n\'y a pas de « score de fiabilité » ni de pondération cachée : la formule est publique, sur la page Méthodologie.' },
     { q: 'Qui peut accéder aux données ?', a: 'Les données regroupées sont en open data (licence CC BY-NC-SA 4.0) : chercheurs, journalistes, associations, citoyens. Les signalements individuels restent strictement anonymes et ne sont jamais publiés tels quels.' },
@@ -14361,7 +14358,7 @@ const LEGAL_SECTIONS = [
   { title: 'Éditeur', body: ['CareWatch™, [forme juridique et adresse postale], contact@carewat.ch. Responsable de la publication : [nom].'] },
   { title: 'Hébergement', body: ['Site : Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève. Base de données : Supabase (voir la section 7 de la politique de confidentialité).'] },
   { title: 'Nature du service', body: ['CareWatch™ recueille des témoignages d’expérience de soins et publie des chiffres d’ensemble. Il ne constitue ni un service d’urgence, ni un conseil médical ou juridique, ni une autorité de plainte. En cas d’urgence, composez le 144 (urgences médicales) ou le 117 (police). Pour une écoute, le 143 (La Main Tendue) ; pour toute violence subie, le 142 (ligne nationale d’aide aux victimes, gratuite et confidentielle, 24h/24).'] },
-  { title: 'Modération et droit de réponse', body: ['Chaque témoignage est lu par l’équipe dans les 48 heures. Les éléments permettant d’identifier une personne tierce sont retirés ou généralisés avant toute agrégation. L’établissement concerné dispose de 14 jours pour apporter son point de vue sur des éléments dépersonnalisés. Un signalement délibérément faux peut engager la responsabilité de son auteur·e (art. 173 ss CP).'] },
+  { title: 'Modération et droit de réponse', body: ['Chaque témoignage peut être lu par l’équipe dans les 72 heures. Les éléments permettant d’identifier une personne tierce sont retirés ou généralisés avant toute agrégation. L’établissement concerné dispose de 14 jours pour apporter son point de vue sur des éléments dépersonnalisés. Un signalement délibérément faux peut engager la responsabilité de son auteur·e (art. 173 ss CP).'] },
   { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY-NC-SA 4.0 : réutilisation autorisée avec attribution, sans usage commercial, et partage aux mêmes conditions.'] },
   { title: 'Responsabilité', body: ['Les témoignages reflètent le vécu de leurs auteur·e·s. CareWatch™ n’en garantit pas l’exactitude factuelle et n’en tire aucune accusation individuelle. Les évaluations d’établissement affichées pendant la phase alpha sont des données de démonstration.'] },
   { title: 'Droit applicable et for', body: ['Droit suisse. For : [siège de l’entité].'] },
@@ -14401,10 +14398,10 @@ function PrivacyPage() {
   );
 }
 
-const CW_TITRES_PUBLICS = { 'pour-institutions': 'Pour les institutions', about: 'À propos', methodology: 'Méthodologie', faq: 'Questions fréquentes', partners: 'Partenaires', opendata: 'Données ouvertes', 'opendata-spec': 'Documentation technique', privacy: 'Confidentialité et mentions légales' };
+const CW_TITRES_PUBLICS = { 'vos-donnees': 'Vos données', 'pour-institutions': 'Pour les institutions', about: 'À propos', methodology: 'Méthodologie', faq: 'Questions fréquentes', partners: 'Partenaires', opendata: 'Données ouvertes', 'opendata-spec': 'Documentation technique', privacy: 'Confidentialité et mentions légales' };
 function PourInstitutionsPage() {
   const { setView } = useApp();
-  const mail = 'mailto:contact@carewat.ch?subject=' + encodeURIComponent('Demande de rendez-vous avec Convivens Lab');
+  const mail = 'mailto:contact@carewat.ch?subject=' + encodeURIComponent('Proposition de collaboration CareWatch');
   const formes = [
     { t: 'Établissements', d: 'Tester CareWatch dans un service pilote, avec droit de réponse. L’établissement ne reçoit jamais un témoignage individuel, seulement des indicateurs d’ensemble.' },
     { t: 'Associations', d: 'Relayer l’outil auprès des personnes concernées, les accompagner et co-construire les questions et les ressources.' },
@@ -14467,10 +14464,48 @@ function PourInstitutionsPage() {
             ))}
           </ul>
           <div className="cwp-demande">
-            <h3 className="cwp-demande-titre">Parlons de votre situation</h3>
-            <p>Un premier échange permet de voir ce qui convient à votre structure.</p>
-            <a href={mail} className="cwp-bouton">Prendre rendez-vous avec Convivens Lab <ArrowRight className="w-4 h-4" /></a>
+            <h3 className="cwp-demande-titre">Vous souhaitez vous associer au projet</h3>
+            <p>Décrivez en quelques lignes votre structure et votre souhait de test ou de soutien. L’équipe de coordination, portée par Convivens Lab, lit chaque message.</p>
+            <a href={mail} className="cwp-bouton">Écrire à l’équipe de coordination <ArrowRight className="w-4 h-4" /></a>
           </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function VosDonneesPage() {
+  const { setView } = useApp();
+  const blocs = [
+    { t: 'Enregistré avec votre signalement', l: ['Votre récit et l’impact que vous décrivez.', 'Le canton, l’établissement, le service et le type de situation.', 'Vos réponses aux questions sur votre vécu et vos choix d’autorisation.'] },
+    { t: 'Jamais enregistré', l: ['Votre nom, qui n’est jamais demandé.', 'Votre code postal, utilisé seulement dans votre navigateur.', 'Votre adresse IP, qui n’est pas conservée avec votre signalement.'] },
+    { t: 'Votre adresse e-mail', l: ['Elle n’est demandée que si vous souhaitez être recontacté·e.', 'Dans ce cas, elle est transmise à l’équipe par courriel, pour vous répondre.', 'Sans cette demande, vous restez anonyme.'] },
+    { t: 'Qui lit votre signalement', l: ['Seule l’équipe de modération de CareWatch le lit, tenue au secret par contrat.', 'L’établissement concerné ne reçoit jamais votre signalement.', 'Il voit seulement des indicateurs d’ensemble, calculés à partir de cinq témoignages vérifiés au minimum.'] },
+    { t: 'Où sont vos données', l: ['Vos données sont hébergées en Suisse.', 'Nous ne les vendons ni ne les louons.'] },
+    { t: 'Sur votre appareil', l: ['Une copie de votre signalement reste dans votre navigateur, dans « Mes témoignages ».', 'Vous pouvez la retirer à tout moment, ou choisir « Ne rien mémoriser » à votre arrivée.', 'Votre code postal et votre adresse e-mail n’y sont pas gardés.'] },
+    { t: 'Vos droits', l: ['Avec votre numéro et votre code personnel, vous pouvez consulter, modifier ou retirer votre signalement.', 'Vous pouvez aussi changer vos autorisations à tout moment.', 'Il n’y a pas de compte à créer.'] },
+    { t: 'Vos décisions', l: ['Votre signalement ne part chez la police, un employeur ou une autorité que si vous le décidez.', 'Une fiche résumée n’est publiée que si vous l’autorisez.'] },
+  ];
+  return (
+    <div>
+      <section className="cwp-section">
+        <div className="cwp-conteneur">
+          <p className="cwp-surtitre">Confidentialité</p>
+          <h1 className="cwp-titre">Vos données</h1>
+          <p className="cwp-texte">Vous gardez la main sur votre signalement. Voici, en peu de mots, le fonctionnement réel. Le texte juridique complet se trouve dans la <button className="underline font-semibold" style={{ color: '#0f3d3a' }} onClick={() => setView('privacy-public')}>politique de confidentialité</button>.</p>
+        </div>
+      </section>
+      <section className="cwp-section cwp-fond-gris" aria-label="Le détail">
+        <div className="cwp-conteneur">
+          <div className="cwp-grille-3">
+            {blocs.map(b => (
+              <div key={b.t} className="cwp-carte">
+                <h2 className="cwp-carte-titre">{b.t}</h2>
+                <ul className="cwp-liste">{b.l.map(x => <li key={x}>{x}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+          <p className="cwp-texte" style={{ marginTop: '1.5rem' }}>Une question ou une demande sur vos données? Écrivez à <a href="mailto:contact@carewat.ch" className="underline font-semibold" style={{ color: '#0f3d3a' }}>contact@carewat.ch</a>.</p>
         </div>
       </section>
     </div>
@@ -14691,6 +14726,14 @@ function PublicPageContenu() {
       </div>
     );
   }
+  if (view === 'vos-donnees' || view === 'vos-donnees-public') {
+    return (
+      <div className="min-h-screen bg-white">
+        <div className="max-w-3xl mx-auto p-4 md:p-8"><BackButton /></div>
+        <VosDonneesPage />
+      </div>
+    );
+  }
   if (view === 'pour-institutions' || view === 'pour-institutions-public') {
     return (
       <div className="min-h-screen bg-white">
@@ -14725,7 +14768,7 @@ function PublicPageContenu() {
             <div className="flex flex-col md:flex-row gap-3">
               {[
                 { step: '1', label: 'Signalement', desc: 'Anonyme, guidé', time: '5-10 min' },
-                { step: '2', label: 'Modération', desc: 'Vérification', time: '< 48h' },
+                { step: '2', label: 'Modération', desc: 'Vérification', time: '< 72h' },
                 { step: '3', label: 'Contestation', desc: 'Droit de réponse', time: '14 jours' },
                 { step: '4', label: 'Publication', desc: 'Données regroupées', time: 'Continu' },
               ].map((s, i) => (
@@ -14896,7 +14939,7 @@ function PublicPageContenu() {
             <div className="grid sm:grid-cols-2 gap-3">
               {[
                 { title: 'Vérification géographique', desc: 'Le code postal est vérifié localement dans le navigateur puis immédiatement effacé. Seul le résultat de cohérence est conservé, jamais le code postal lui-même.' },
-                { title: 'Modération humaine', desc: 'Chaque signalement est examiné par notre équipe sous 48h.' },
+                { title: 'Modération humaine', desc: 'Chaque signalement peut être lu par notre équipe dans les 72 heures.' },
                 { title: 'Droit de contestation', desc: 'Les établissements disposent de 14 jours pour contester avec des éléments factuels.' },
                 { title: 'Seuil de 5 témoignages vérifiés', desc: 'Aucune note n’est publiée en dessous de ce seuil.' },
               ].map(p => (
@@ -14959,7 +15002,7 @@ function PublicPageContenu() {
         icon: CheckCircle,
         color: 'emerald',
         items: [
-          { q: 'Comment fonctionne la modération ?', a: 'Chaque signalement est examiné par notre équipe indépendante dans un délai de 48h ouvrées. Nous vérifions la cohérence géographique, la clarté du témoignage, et le respect de la charte. Aucun signalement n\'est publié automatiquement. L\'équipe de modération n\'a accès qu\'à des données anonymes, elle ne peut pas vous identifier.' },
+          { q: 'Comment fonctionne la modération ?', a: 'Chaque signalement peut être lu par notre équipe indépendante dans les 72 heures. Nous vérifions la cohérence géographique, la clarté du témoignage, et le respect de la charte. Aucun signalement n\'est publié automatiquement. L\'équipe de modération n\'a accès qu\'à des données anonymes, elle ne peut pas vous identifier.' },
           { q: 'L\'établissement peut-il contester un signalement ?', a: 'Oui. Chaque établissement reçoit une notification anonymisée et dispose de 14 jours pour contester avec des éléments factuels. La contestation est examinée par un comité indépendant. L\'établissement ne sait jamais qui a témoigné, votre protection est absolue.' },
           { q: 'La note d’équité, c’est quoi ?', a: 'Une note de 0 à 100 par établissement : 70 × (1 − discrimination vécue moyenne) + 30 × part des retours positifs, calculé uniquement sur les témoignages vérifiés par la modération et seulement à partir de 5 témoignages vérifiés. Aucune donnée individuelle n\'est publiée pour l\'obtenir. La formule complète est sur la page Méthodologie.' },
         ]
