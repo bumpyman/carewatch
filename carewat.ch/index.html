@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261206k';</script>
+    <script>window.CW_I18N_VERSION = '20261206l';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -2672,18 +2672,34 @@ function PitchProbleme() {
 
 function PitchParcours() {
   const [ref, vu] = useVisibleUneFois(0.2);
-  const etapes = [
+  const [point, setPoint] = useState('patient');
+  const etapesPatient = [
     { moment: 'Avant', vecu: 'Une mauvaise expérience passée la fait hésiter à consulter.', apport: 'Elle fait valoir ses droits et trouve une aide près de chez elle.' },
     { moment: 'Pendant', vecu: 'Aux urgences, sa douleur est mise en doute et l’attente se prolonge.', apport: 'Elle décrit les faits en quelques minutes, de façon anonyme. Une soignante ou un proche-aidant peut aussi saluer une bonne pratique.' },
     { moment: 'Après', vecu: 'Elle veut être entendue et éviter que cela se reproduise.', apport: 'L’équipe CareWatch vérifie le témoignage, l’hôpital répond sous 14 jours et le service concerné met en place des mesures correctives. L’établissement suit l’évolution de sa note d’équité.' },
   ];
+  const etapesSoignant = [
+    { moment: 'Avant', vecu: 'Les remarques sur sa couleur de peau se répètent et elle doute d’être écoutée.', apport: 'Elle connaît ses droits et les devoirs de son employeur, et trouve le soutien de pairs.' },
+    { moment: 'Pendant', vecu: 'Un patient refuse ses soins à cause de sa couleur de peau et sa hiérarchie minimise les faits.', apport: 'Elle décrit les faits de façon anonyme, par un canal indépendant de son employeur.' },
+    { moment: 'Après', vecu: 'Elle veut exercer son métier dans une équipe qui la protège.', apport: 'Les signalements réunis rendent le problème visible et son service dispose d’indicateurs pour agir.' },
+  ];
+  const points = [
+    { id: 'patient', nom: 'Côté patient·e', intro: 'Par exemple, une personne vivant avec une drépanocytose se rend aux urgences pour une crise douloureuse.', etapes: etapesPatient },
+    { id: 'soignant', nom: 'Côté soignant·e', intro: 'Par exemple, une infirmière racisée des urgences subit des remarques racistes pendant son service.', etapes: etapesSoignant },
+  ];
+  const choisi = points.find(x => x.id === point);
   return (
     <section className="cwp-section" aria-labelledby="cwp-parcours-titre">
       <div className="cwp-conteneur">
         <h2 id="cwp-parcours-titre" className="cwp-titre">CareWatch accompagne chaque étape du parcours de soins</h2>
-        <p className="cwp-intro">Par exemple, une personne vivant avec une drépanocytose se rend aux urgences pour une crise douloureuse.</p>
+        <div className="cwp-onglets" role="radiogroup" aria-label="Choisir un point de vue">
+          {points.map(x => (
+            <button key={x.id} type="button" role="radio" aria-checked={x.id === point} onClick={() => setPoint(x.id)} className={'cwp-onglet' + (x.id === point ? ' cwp-onglet-actif' : '')}>{x.nom}</button>
+          ))}
+        </div>
+        <p className="cwp-intro" style={{ marginTop: 0 }} aria-live="polite">{choisi.intro}</p>
         <ol ref={ref} className={'cwp-frise' + (vu ? ' cwp-vu' : '')}>
-          {etapes.map((e, i) => (
+          {choisi.etapes.map((e, i) => (
             <li key={e.moment} className="cwp-frise-etape" style={{ animationDelay: (i * 0.25) + 's' }}>
               <span className="cwp-frise-point" aria-hidden="true">{i + 1}</span>
               <h3 className="cwp-frise-moment">{e.moment}</h3>
