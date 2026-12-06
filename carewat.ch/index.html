@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261206d';</script>
+    <script>window.CW_I18N_VERSION = '20261206e';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -2312,7 +2312,7 @@ function CareWatchRoot() {
   // Entrée directe seulement si l'accès a été mémorisé ET l'accord de confidentialité en vigueur est signé sur cet appareil
   const [unlocked, setUnlocked] = useState(() => cwStore.get('cw_alpha') === '1' && cwStore.get('cw_nda') === CW_NDA_VERSION);
 
-  // Les personnes concernées entrent sans code ni accord. Seul l'espace professionnel·le reste sur invitation pendant le test.
+  // Plus de porte d'entrée : personnes concernées et professionnel·le·s entrent sans code ni accord. AlphaGate n'est plus affichée.
   const [gatePro, setGatePro] = useState(false);
   const [entrerPro, setEntrerPro] = useState(false);
 
@@ -2770,7 +2770,7 @@ function PitchFeuilleRoute() {
           <div className="cwp-demande-grille cwp-demande-grille-3">
             <div>
               <h4 className="cwp-demande-sous">Aujourd’hui</h4>
-              <p>La version {CW_VERSION} est ouverte à toutes les personnes concernées. L’espace professionnel·le reste sur invitation pendant le test. Les témoignages reçus sont réels, relus par l’équipe et comptés dans la note d’équité.</p>
+              <p>La version {CW_VERSION} est ouverte à toutes les personnes concernées. Les témoignages reçus sont réels, relus par l’équipe et comptés dans la note d’équité.</p>
             </div>
             <div>
               <h4 className="cwp-demande-sous">Prochaine étape</h4>
@@ -3253,7 +3253,7 @@ function LoginModal() {
   };
   const validerAdmin = () => { if (estDemo) handleAdminLogin(); else connexionReelle(); };
   const handleAnonymous = () => {
-    if (loginType === 'professional' && !alphaOk) { setShowLogin(false); ouvrirAcces(); return; }
+
     setUserType(loginType);
     setShowLogin(false);
     setView(loginType === 'patient' ? 'patient-home' : 'professional-home');
