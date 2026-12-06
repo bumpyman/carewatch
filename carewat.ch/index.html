@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261206j';</script>
+    <script>window.CW_I18N_VERSION = '20261206k';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -2644,21 +2644,21 @@ function PitchProbleme() {
                 <details className="cwp-lire-plus">
                   <summary><span className="cwp-si-ferme">Lire plus</span><span className="cwp-si-ouvert">Replier</span></summary>
                   <div className="cwp-lire-plus-corps">
-                    <p className="cwp-texte">Les discriminations éloignent aussi des soins pourtant nécessaires. Aux États-Unis, <strong className="cwp-fort">environ 67 % des adultes</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences, plus souvent lorsqu’ils et elles avaient vécu des stigmatisations. <strong className="cwp-surligne">Repousser un passage aux urgences expose à des complications graves.</strong></p>
+                    <p className="cwp-texte">À force d’être discriminés et de vivre des stigmatisations, aux États-Unis, <strong className="cwp-fort">environ 67 % des adultes</strong> vivant avec une drépanocytose disent avoir retardé leur venue aux urgences. <strong className="cwp-surligne">Repousser un passage pourtant nécessaire aux urgences expose à des complications graves et potentiellement létales.</strong></p>
                     <CwpSource s="abdallah2020" />
-                    <p className="cwp-texte">Pourtant, il est connu que lorsqu’un traitement est rapidement mis en place, cela change tout. Par exemple, si des antidouleurs et de l’hydratation sont administrés dans la première heure suivant l’arrivée aux urgences, la fréquence des hospitalisations qui suivent un passage aux urgences passe de <strong className="cwp-fort">52 %</strong> à <strong className="cwp-surligne">18 %</strong>.</p>
+                    <p className="cwp-texte">En effet, il est connu que lorsqu’un traitement est rapidement mis en place, cela change tout. Par exemple, si des antidouleurs et de l’hydratation sont administrés dans la première heure suivant l’arrivée aux urgences, la fréquence des hospitalisations qui suivent un passage aux urgences passe de <strong className="cwp-fort">52 %</strong> à <strong className="cwp-surligne">18 %</strong>.</p>
                     <CwpSource s="joung2024" />
                     <p className="cwp-texte">En conclusion, ces hospitalisations pèsent lourd. En France, elles représentent <strong className="cwp-surligne">près de 90 % du coût</strong> pour cette maladie.</p>
                     <CwpSource s="beillat2023" />
                     <p className="cwp-texte">Le coût annuel des soins est élevé. En France, il atteint en moyenne <strong className="cwp-fort">25’680 euros par personne</strong>, contre 3’227 euros pour des personnes comparables sans la maladie. Aux États-Unis, les hospitalisations seules coûtent <strong className="cwp-fort">entre 11’978 et 59’851 dollars par personne et par an</strong>, selon une synthèse de 40 études.</p>
                     <CwpSource s="beillat2023" />
                     <CwpSource s="baldwin2022" />
+                    <p className="cwp-texte">Un exemple réel en Suisse. Pour une personne vivant avec une drépanocytose, les soins décomptés ont atteint <strong className="cwp-surligne">76’527.50 CHF en 2025, sans aucune hospitalisation</strong>. Son reste à charge, primes comprises, s’élève à 7’028.15 CHF.</p>
                     <p className="cwp-texte">La maladie coûte aussi hors de l’hôpital. Dans une étude américaine, <strong className="cwp-fort">seules 30 % des personnes ont un emploi</strong>, et les crises leur font perdre en moyenne <strong className="cwp-fort">15’103 dollars par an</strong> en absences et en baisse de rendement. Au Royaume-Uni et en France, <strong className="cwp-fort">deux proches aidants sur trois</strong> rapportent des difficultés financières. En France, chacun perd l’équivalent de 3’485 à 9’319 euros de travail par an.</p>
                     <CwpSource s="holdford2021" />
                     <CwpSource s="besser2024" />
                     <p className="cwp-texte">Ces coûts indirects sont rarement mesurés. Aucune des 40 études réunies dans la synthèse américaine ne les compte. <strong className="cwp-surligne">Les chiffres disponibles sous-estiment donc le coût réel de la maladie.</strong></p>
                     <CwpSource s="baldwin2022" />
-                    <p className="cwp-texte">Un exemple réel en Suisse. Pour une personne vivant avec une drépanocytose, les soins décomptés ont atteint <strong className="cwp-surligne">76’527.50 CHF en 2025, sans aucune hospitalisation</strong>. Son reste à charge, primes comprises, s’élève à 7’028.15 CHF.</p>
                   </div>
                 </details>
               </div>
@@ -2681,7 +2681,7 @@ function PitchParcours() {
     <section className="cwp-section" aria-labelledby="cwp-parcours-titre">
       <div className="cwp-conteneur">
         <h2 id="cwp-parcours-titre" className="cwp-titre">CareWatch accompagne chaque étape du parcours de soins</h2>
-        <p className="cwp-intro">Une personne vivant avec une drépanocytose se rend aux urgences pour une crise douloureuse.</p>
+        <p className="cwp-intro">Par exemple, une personne vivant avec une drépanocytose se rend aux urgences pour une crise douloureuse.</p>
         <ol ref={ref} className={'cwp-frise' + (vu ? ' cwp-vu' : '')}>
           {etapes.map((e, i) => (
             <li key={e.moment} className="cwp-frise-etape" style={{ animationDelay: (i * 0.25) + 's' }}>
