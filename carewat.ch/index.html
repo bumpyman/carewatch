@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261206g';</script>
+    <script>window.CW_I18N_VERSION = '20261206h';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -465,6 +465,24 @@
         .cwp-surtitre::before { content: ''; width: 2.25rem; height: 1px; background: currentColor; flex: none; border-radius: 0; box-shadow: none; opacity: 1; }
         .cwp-titre { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif; font-weight: 500; letter-spacing: -0.015em; }
         @media (prefers-reduced-motion: reduce) { .cwp-hero-btn { transition: none; } .cwp-hero-btn:hover { transform: none; } }
+        /* Cohérence éditoriale sur toutes les pages : titres à empattements, fonds chauds, pied sombre, bouton crème */
+        main h1:not(.cwp-hero-h1), main h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif; font-weight: 500 !important; letter-spacing: -0.015em; }
+        #contenu .bg-gray-50, #contenu .from-gray-50 { background-color: #f7f3ea; }
+        #contenu .bg-gradient-to-b.from-gray-50 { background-image: linear-gradient(180deg, #f7f3ea, #ffffff); }
+        .cwp-fond-gris { background: radial-gradient(60rem 26rem at 92% -8%, #efe8d6 0%, rgba(239,232,214,0) 62%), #f7f3ea; }
+        .cwp-demande { background: radial-gradient(40rem 20rem at 100% 0%, rgba(94,234,212,0.16), transparent 60%), radial-gradient(30rem 16rem at 0% 100%, rgba(217,199,154,0.12), transparent 60%), linear-gradient(180deg, #0a2523 0%, #0e3633 100%); }
+        .cwp-demande-titre { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif; font-weight: 500; font-size: 1.9rem; letter-spacing: -0.015em; }
+        .cwp-demande-sous { color: #e3d3a8; letter-spacing: 0.16em; }
+        .cwp-bouton { background: #f6f1e7; color: #0a2523; font-weight: 600; box-shadow: none; padding: 1rem 1.7rem; }
+        .cwp-bouton:hover { background: #ffffff; }
+        .cwp-bouton:focus-visible { outline: 3px solid #efe2bd; outline-offset: 3px; }
+        .cwp-lien-projet { border: 1px solid #0f3d3a; color: #0f3d3a; font-weight: 600; padding: 0.75rem 1.5rem; }
+        footer.bg-gray-100 { background: #0a2523 !important; border-color: transparent !important; }
+        footer.bg-gray-100 * { color: #c5dcd7 !important; }
+        footer.bg-gray-100 .text-teal-700 { color: #e3d3a8 !important; letter-spacing: 0.12em; }
+        footer.bg-gray-100 button, footer.bg-gray-100 a, footer.bg-gray-100 summary { color: #f1ece0 !important; }
+        footer.bg-gray-100 button:hover, footer.bg-gray-100 a:hover, footer.bg-gray-100 summary:hover { color: #efe2bd !important; text-decoration: underline; }
+        @media (min-width: 768px) { .cwp-grille-3.cwp-grille-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     </style>
 </head>
 <body>
@@ -818,7 +836,7 @@ const cwStore = {
 };
 
 // Aide immédiate : affichée en haut de chaque parcours de témoignage.
-function AideImmediate() {
+function AideImmediate({ court }) {
   const lien = { color: '#0f3d3a', fontWeight: 700, textDecoration: 'underline' };
   return (
     <p role="note" aria-label="Aide immédiate" className="text-sm mb-4 px-3 py-2 rounded-lg" style={{ background: '#f0fdfa', border: '1px solid #99f6e4', color: '#111827', lineHeight: 1.6 }}>
@@ -826,8 +844,8 @@ function AideImmediate() {
       <a href="tel:144" style={lien}>Urgences 144</a>{' · '}
       <a href="tel:117" style={lien}>Police 117</a>{' · '}
       <a href="tel:143" style={lien}>La Main Tendue 143</a>{' · '}
-      <a href="tel:142" style={lien}>Aide aux victimes 142</a>{' · '}
-      <a href="https://www.aide-aux-victimes.ch/fr/" target="_blank" rel="noopener noreferrer" style={lien}>Centres d’aide aux victimes (LAVI)</a>
+      <a href="tel:142" style={lien}>Aide aux victimes 142</a>
+      {!court && <>{' · '}<a href="https://www.aide-aux-victimes.ch/fr/" target="_blank" rel="noopener noreferrer" style={lien}>Centres d’aide aux victimes (LAVI)</a></>}
     </p>
   );
 }
@@ -2950,7 +2968,7 @@ function Landing() {
               <Stethoscope className="w-5 h-5" /> Je suis professionnel·le
             </button>
           </div>
-          <div className="cwp-hero-aide"><AideImmediate /></div>
+          <div className="cwp-hero-aide"><AideImmediate court /></div>
           <p className="cwp-hero-liens"><button onClick={() => setView('pour-institutions')}>Pour les institutions</button><span aria-hidden="true">·</span><button onClick={() => setView('vos-donnees')}>Vos données</button></p>
         </div>
       </section>
@@ -14493,7 +14511,7 @@ function PourInstitutionsPage() {
       <section className="cwp-section" aria-labelledby="pi-collab">
         <div className="cwp-conteneur">
           <h2 id="pi-collab" className="cwp-titre">Les façons de collaborer</h2>
-          <ul className="cwp-grille-3" style={{ listStyle: 'none', padding: 0 }}>
+          <ul className="cwp-grille-3 cwp-grille-4" style={{ listStyle: 'none', padding: 0 }}>
             {formes.map(f => (
               <li key={f.t} className="cwp-carte">
                 <h3 className="cwp-carte-titre">{f.t}</h3>
