@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261206n';</script>
+    <script>window.CW_I18N_VERSION = '20261206o';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -2547,6 +2547,7 @@ const CWP_SOURCES = {
   baldwin2022: { court: 'Baldwin et al., PharmacoEconomics Open, 2022', url: 'https://pubmed.ncbi.nlm.nih.gov/35471578/' },
   holdford2021: { court: 'Holdford et al., Value in Health, 2021', url: 'https://pubmed.ncbi.nlm.nih.gov/34372974/' },
   besser2024: { court: 'Besser et al., Journal of Patient-Reported Outcomes, 2024', url: 'https://pubmed.ncbi.nlm.nih.gov/39325265/' },
+  glassberg2017: { court: 'Glassberg, Hematology ASH Education Program, 2017', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6142537/' },
   haywood2014: { court: 'Haywood et al., Journal of Pain and Symptom Management, 2014', url: 'https://pubmed.ncbi.nlm.nih.gov/24742787/' },
 };
 const cwpFormat = (n, dec = 0) => {
@@ -2641,6 +2642,8 @@ function PitchProbleme() {
                 <CwpSource s="dnnfrance2024" />
                 <p className="cwp-texte">Dans les soins, les personnes vivant avec une drépanocytose sont particulièrement défavorisées. Elles rapportent que des médecins leur accordent <strong className="cwp-fort">moins d’attention à cause de leur maladie</strong>, plus souvent qu’à cause de leur <strong className="cwp-fort">couleur de peau</strong>. Ces discriminations vont de pair avec <strong className="cwp-surligne">des douleurs plus fortes</strong>.</p>
                 <CwpSource s="haywood2014" />
+                <p className="cwp-texte">Les crises provoquent des <strong className="cwp-fort">douleurs très fortes</strong>, souvent traitées par des opioïdes (des antidouleurs puissants proches de la morphine). Des soignant·e·s soupçonnent alors une dépendance ou une douleur exagérée. Pourtant, la dépendance touche <strong className="cwp-surligne">2 à 5 % des personnes</strong> vivant avec une drépanocytose, un taux proche de celui de la population générale.</p>
+                <CwpSource s="glassberg2017" />
                 <details className="cwp-lire-plus">
                   <summary><span className="cwp-si-ferme">Lire plus</span><span className="cwp-si-ouvert">Replier</span></summary>
                   <div className="cwp-lire-plus-corps">
@@ -2719,7 +2722,7 @@ function PitchParcours() {
 const CWP_ACTEURS = [
   { id: 'patients', nom: 'Patient·e·s et proches', moins: ['Silence après une mauvaise expérience', 'Démarches seul·e et sans repères'], plus: ['Une écoute et une réponse de l’établissement', 'Des droits connus et une aide proche', 'Des soins plus justes'] },
   { id: 'soignants', nom: 'Soignant·e·s', moins: ['Tensions non dites', 'Critiques sans contexte'], plus: ['Bonnes pratiques reconnues', 'Un canal indépendant de l’employeur', 'Des données par service pour agir'] },
-  { id: 'hopitaux', nom: 'Hôpitaux', moins: ['Angles morts sur l’équité', 'Problèmes révélés tardivement', 'Plaintes et frais d’avocats évitables', 'Départs de soignant·e·s (rotation du personnel)'], plus: ['Des indicateurs par service', 'Un droit de réponse de 14 jours', 'Des preuves pour le plan qualité de la LAMal'] },
+  { id: 'hopitaux', nom: 'Hôpitaux', moins: ['Angles morts sur l’équité', 'Problèmes révélés tardivement', 'Plaintes et frais d’avocats évitables', 'Départs de soignant·e·s (rotation du personnel)'], plus: ['Des indicateurs par service', 'Un droit de réponse', 'Des preuves pour le plan qualité de la LAMal'] },
   { id: 'financeurs', nom: 'Services et financeurs', moins: ['Projets sans mesure d’effet concret'], plus: ['Des indicateurs communs, avant et après', 'Des données ouvertes et réutilisables'] },
   { id: 'cantons', nom: 'Cantons et assureurs', moins: ['Décisions prises sans données sur l’équité'], plus: ['Un rapport annuel par canton', 'Un suivi des démarches qualité'] },
   { id: 'societe', nom: 'Société', moins: ['Renoncement aux soins', 'Défiance envers le système de santé'], plus: ['Confiance et transparence', 'Égalité de traitement'] },
@@ -5907,8 +5910,8 @@ function NewReport() {
                 {[
                   { step: 1, title: 'Lecture et vérification', desc: 'Un membre de l\'équipe CareWatch™ peut lire votre témoignage dans les 72 heures. Il vérifie que le signalement est complet et cohérent. Votre ressenti est toujours respecté.', time: 'Sous 72h', status: 'active' },
                   { step: 2, title: 'Anonymisation', desc: 'Votre code postal est déjà effacé (vérifié localement uniquement). Toute information permettant de vous identifier est retirée. Si votre témoignage décrit une situation trop spécifique (petit service, date précise), les détails sont généralisés par la modération pour qu\'il ne puisse pas être relié à une seule personne.', time: 'Modération', status: 'pending' },
-                  { step: 3, title: 'Droit de réponse', desc: 'L\'établissement concerné est informé du signalement (sans vos données personnelles) et dispose de 14 jours pour apporter son point de vue. Cela garantit l\'équité de la démarche.', time: '14 jours', status: 'pending' },
-                  { step: 4, title: 'Agrégation et impact', desc: 'Une fois le délai de réponse écoulé, votre témoignage rejoint ceux des autres usager·ère·s pour former des indicateurs d\'équité publics. L\'accumulation des voix crée le changement.', time: 'En continu', status: 'pending' },
+                  { step: 3, title: 'Droit de réponse', desc: 'L\'établissement concerné est informé du signalement (sans vos données personnelles) et peut apporter son point de vue. Cela garantit l\'équité de la démarche.', time: 'Ensuite', status: 'pending' },
+                  { step: 4, title: 'Agrégation et impact', desc: 'Après ce droit de réponse, votre témoignage rejoint ceux des autres usager·ère·s pour former des indicateurs d\'équité publics. L\'accumulation des voix crée le changement.', time: 'En continu', status: 'pending' },
                 ].map((item, i) => (
                   <div key={item.step} className="flex items-start gap-3">
                     <div className="flex flex-col items-center">
@@ -6075,7 +6078,7 @@ function EspaceEtablissement() {
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
         <Tuile v={t.verifies || 0} l="Témoignages vérifiés" c={`${t.signalements || 0} signalements · ${t.positifs || 0} positifs · ${t.enquetes || 0} questionnaire`} />
         <Tuile v={t.ressenti != null ? Math.round(t.ressenti * 100) + ' %' : '-'} l="Discrimination vécue" c="0 % : jamais vécue. 100 % : toujours vécue" />
-        <Tuile v={pct(t.repondus_14j || 0, (t.repondus || 0) + (t.en_retard || 0))} l="Réponses dans les 14 jours" c={`${t.a_repondre || 0} en attente · ${t.en_retard || 0} en retard`} />
+        <Tuile v={t.repondus || 0} l="Réponses apportées" c={`${t.a_repondre || 0} en attente`} />
         <Tuile v={t.renoncement_repondu ? pct(t.renoncement_oui || 0, t.renoncement_repondu) : '-'} l="Renoncement aux soins" c="part des personnes ayant renoncé après l’expérience" />
         <Tuile v={t.epuisement != null ? t.epuisement + ' / 10' : '-'} l="Épuisement du personnel" c={t.personnel ? `${t.personnel} réponses du personnel, quatre dernières semaines` : 'pas encore assez de réponses'} />
         <Tuile v={t.leadership != null ? t.leadership + ' / 10' : '-'} l="Leadership vécu" c="« ma ou mon responsable se met au service de l’équipe »" />
@@ -6127,7 +6130,7 @@ function EspaceEtablissement() {
 
       <Card className="p-4 mb-4">
         <h3 className="font-semibold mb-1">Droit de réponse</h3>
-        <p className="text-xs text-gray-500 mb-3">Réponse sous 14 jours, publiée avec la fiche.</p>
+        <p className="text-xs text-gray-500 mb-3">Réponse publiée avec la fiche.</p>
         {msg && <p role="status" className="text-sm text-teal-800 mb-2">{msg}</p>}
         {aRepondre.length === 0 && <p className="text-sm text-gray-500">Aucun témoignage en attente de réponse.</p>}
         <div className="space-y-3">
@@ -10121,7 +10124,6 @@ function LegalGuide() {
     { delai: '7 ans', desc: 'Prescription pour abus d\'autorité (art. 312 CP)', type: 'penal', urgency: 'low', detail: 'Délai de prescription de l\'action pénale.' },
     { delai: '10 ans', desc: 'Prescription absolue dommages-intérêts (art. 60 al. 1 CO)', type: 'civil', urgency: 'low', detail: 'Indépendamment de la connaissance du dommage.' },
     { delai: '72h', desc: 'Délai de modération CareWatch™', type: 'carewatch', urgency: 'info', detail: 'Votre signalement CareWatch™ peut être lu dans les 72 heures.' },
-    { delai: '14 jours', desc: 'Délai de contestation établissement (CareWatch™)', type: 'carewatch', urgency: 'info', detail: 'L\'établissement dispose de 14 jours pour contester un signalement vérifié.' },
   ];
 
   const cantonalContacts = {
@@ -11917,7 +11919,7 @@ function AdminDashboard() {
           </div>
           <p className="text-2xl font-bold text-gray-900">{totalContested}</p>
           <p className="text-sm text-gray-700">Contestés par l'établissement</p>
-          <p className="text-xs text-gray-400 cw-legende">Droit de réponse exercé (14 jours)</p>
+          <p className="text-xs text-gray-400 cw-legende">Droit de réponse exercé</p>
         </Card>
         <Card className="p-4">
           <div className="flex items-center justify-between mb-2">
@@ -12214,13 +12216,6 @@ function AdminConfig() {
                 <p className="text-sm text-gray-600">Temps maximum pour examiner un signalement</p>
               </div>
               <span className="px-3 py-1 bg-gray-100 rounded-lg text-sm flex-shrink-0">72 heures</span>
-            </div>
-            <div className="flex items-center justify-between gap-3">
-              <div className="min-w-0">
-                <p className="font-medium text-sm">Période de contestation</p>
-                <p className="text-sm text-gray-600">Délai pour les établissements</p>
-              </div>
-              <span className="px-3 py-1 bg-gray-100 rounded-lg text-sm flex-shrink-0">14 jours</span>
             </div>
             <div className="flex items-center justify-between gap-3">
               <div className="min-w-0">
@@ -12571,7 +12566,7 @@ function AboutPage() {
               { icon: Eye, color: 'teal', title: 'Créer une mémoire collective des expériences de soins', desc: 'Chaque signalement est anonymisé, horodaté et rattaché à un établissement. Les expériences isolées deviennent des données structurées.' },
               { icon: BarChart3, color: 'indigo', title: 'Produire des indicateurs d\'équité publics', desc: 'Les données regroupées permettent de calculer des scores par établissement, par canton, par type de discrimination. En open data, accessibles à toutes et tous.' },
               { icon: TrendingUp, color: 'amber', title: 'Outiller le plaidoyer', desc: 'Les associations partenaires s\'appuient sur des chiffres concrets pour dialoguer avec les politiques et les institutions.' },
-              { icon: Building, color: 'teal', title: 'Accompagner les établissements', desc: 'Les établissements accèdent à leurs données, peuvent répondre à un signalement sous 14 jours, et montrent les améliorations mises en place. L\'objectif : que les scores progressent.' },
+              { icon: Building, color: 'teal', title: 'Accompagner les établissements', desc: 'Les établissements accèdent à leurs données, peuvent répondre à un signalement, et montrent les améliorations mises en place. L\'objectif : que les scores progressent.' },
             ].map((item, i) => (
               <div key={i} className="flex gap-3">
                 <div className={`w-8 h-8 rounded-lg bg-${item.color}-100 flex items-center justify-center flex-shrink-0 mt-0.5`}>
@@ -12703,7 +12698,7 @@ const CW_MATURITE = [
     'Un canal interne de plainte existe et les patient·e·s en sont informé·e·s.',
     'Les équipes s’engagent à signaler et à soutenir les personnes qui signalent. Chaque cadre s’engage à répondre sans représailles et en reçoit un retour.',
     'Le canal interne permet d’indiquer un motif de discrimination. Un accusé de réception est envoyé sous dix jours. Une protection écrite contre les représailles existe.',
-    'Un canal externe indépendant est reconnu. L’établissement répond aux témoignages vérifiés dans les 14 jours.',
+    'Un canal externe indépendant est reconnu. L’établissement répond aux témoignages vérifiés.',
     'Chaque signalement convergent fait l’objet d’une analyse des causes. Les personnes reçoivent un retour d’information. Les délais sont suivis en interne.',
     'Personnel et patient·e·s déclarent leur confiance dans le dispositif (enquête annuelle). Le taux de réponse et les actions sont publiés.',
   ]},
@@ -13049,7 +13044,7 @@ function EtatProjetPage() {
     ['Modération et vérification', 'Relecture par l’équipe, journal des décisions, second facteur', 'Opérationnel'],
     ['Note d’équité et niveaux', 'Calculés automatiquement, la même formule pour tous', 'Opérationnel'],
     ['Fiches résumées et données ouvertes', 'Anonymisées, avec l’accord de la personne, en CSV', 'Opérationnel'],
-    ['Droit de réponse des établissements', 'Compte établissement, réponse sous 14 jours visible par la personne et sur la fiche publiée', 'En test'],
+    ['Droit de réponse des établissements', 'Compte établissement, réponse visible par la personne et sur la fiche publiée', 'En test'],
     ['Tableau de bord par établissement', 'Indicateurs par service, par motif et par mois, sans texte libre, export CSV', 'En test'],
     ['Rapport annuel aux autorités cantonales', 'Chiffres par canton et par type d’établissement, recommandations', 'Prévu'],
     ['Actualités et veille', 'Annonces de l’équipe et titres relevés automatiquement', 'Opérationnel'],
@@ -13107,7 +13102,7 @@ function EtatProjetPage() {
         <h3 className="font-semibold text-gray-900 mb-2">Boucle d’amélioration avec les établissements</h3>
         <ol className="text-sm text-gray-700 space-y-1 list-disc pl-6">
           <li>Mesurer : témoignages et questionnaire rapide, vérifiés par l’équipe.</li>
-          <li>Restituer : indice, niveaux et indicateurs par service et par motif, transmis à l’établissement avec droit de réponse de 14 jours.</li>
+          <li>Restituer : indice, niveaux et indicateurs par service et par motif, transmis à l’établissement avec droit de réponse.</li>
           <li>Agir : actions correctives décidées et documentées par l’établissement dans son plan qualité.</li>
           <li>Réévaluer : suivre la note à six et douze mois.</li>
         </ol>
@@ -13172,7 +13167,7 @@ function MethodologyPage() {
           <ul className="list-disc pl-6 text-gray-600 space-y-1 text-sm">
             <li>Vérification du code postal</li>
             <li>Lecture possible sous 72h</li>
-            <li>Droit de contestation (14 jours)</li>
+            <li>Droit de contestation</li>
             <li>Note d’équité calculée seulement dès 5 témoignages vérifiés</li>
           </ul>
         </Card>
@@ -13189,7 +13184,7 @@ function MethodologyPage() {
         </Card>
         <Card className="p-6">
           <h3 className="font-semibold mb-3">6. Boucle d’amélioration avec les établissements</h3>
-          <p className="text-gray-600 text-sm mb-2">Mesurer, restituer, agir, réévaluer. L’établissement reçoit ses indicateurs par service et par motif, avec un droit de réponse de 14 jours, documente ses actions correctives dans son plan qualité, et suit l’évolution à six et douze mois.</p>
+          <p className="text-gray-600 text-sm mb-2">Mesurer, restituer, agir, réévaluer. L’établissement reçoit ses indicateurs par service et par motif, avec un droit de réponse, documente ses actions correctives dans son plan qualité, et suit l’évolution à six et douze mois.</p>
           <p className="text-gray-600 text-sm">Les effets suivis : discrimination vécue par établissement et par service, retours positifs, délai et contenu des réponses, actions correctives, renoncement aux soins, épuisement, leadership vécu, sens de cohérence au travail et partenariat de soins.</p>
         </Card>
         <Card className="p-6">
@@ -13202,7 +13197,7 @@ function MethodologyPage() {
                 {[
                   ['Ressenti de discrimination (DMS)', 'Moyenne par service, questionnaire rapide et signalements vérifiés', 'Baisse de 20 % entre la période de référence et le mois 24'],
                   ['Retours positifs', 'Part des témoignages vérifiés de type positif, par établissement', 'Au moins 30 % dans les services participants'],
-                  ['Réponse des établissements', 'Part des témoignages vérifiés ayant reçu une réponse dans les 14 jours', '100 % dans les établissements partenaires'],
+                  ['Réponse des établissements', 'Part des témoignages vérifiés ayant reçu une réponse', '100 % dans les établissements partenaires'],
                   ['Actions correctives', 'Actions documentées dans le plan qualité, par service et par semestre', 'Au moins une action par service participant et par semestre'],
                   ['Renoncement aux soins', 'Réponse à la question « avez-vous renoncé à des soins après cette expérience ? »', 'Baisse de 25 % entre référence et mois 24'],
                   ['Confiance dans le canal', 'Enquête annuelle auprès des patient·e·s et du personnel des services participants', 'Au moins 60 % de confiance déclarée au mois 24'],
@@ -13246,8 +13241,8 @@ function FAQPage() {
     { q: 'Quels mécanismes de sécurité sont en place ?', a: 'Chiffrement : toutes les communications sont chiffrées en transit (HTTPS) et la base de données est chiffrée au repos par l\'hébergeur. Anonymat : votre identité n\'est pas demandée, l\'anonymat fait partie de la conception. Code personnel haché : votre code n\'est jamais stocké en clair, seule son empreinte l\'est, et il est indispensable pour lire, modifier ou retirer un signalement. Accès cloisonné : la base n\'est pas accessible directement depuis le navigateur, seules des fonctions contrôlées le sont, et seule l\'équipe de modération, tenue au secret par contrat, lit les récits. Journal : chaque opération (envoi, modification, retrait) est journalisée avec le numéro du signalement, sans information sur la personne. Vérification locale : le code postal est traité uniquement dans votre navigateur et n\'est jamais envoyé. Protection contre les abus : limites de fréquence côté base. Le détail figure dans la politique de confidentialité.' },
           { q: 'Je suis professionnel·le, risque de représailles ?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication. Le CO art. 328 et 336 protègent les lanceurs d\'alerte : un licenciement faisant suite à un signalement de bonne foi est juridiquement abusif.' },
     { q: 'Comment fonctionne la vérification ?', a: 'Le code postal est vérifié localement dans votre navigateur pour s\'assurer de la cohérence géographique avec l\'établissement signalé. Il n\'est jamais transmis ni stocké, seul le résultat (cohérent ou incohérent) est envoyé. Un signalement géographiquement incohérent sera flaggé pour vérification manuelle.' },
-    { q: 'Combien de temps prend la modération ?', a: 'Chaque signalement peut être lu dans les 72 heures par notre équipe indépendante. L\'établissement dispose ensuite de 14 jours pour apporter son point de vue avant toute publication des données regroupées.' },
-    { q: 'L\'établissement peut-il contester ?', a: 'Oui, chaque établissement dispose de 14 jours pour contester un signalement avec des éléments factuels. L\'objectif est constructif : accompagner l\'amélioration, pas punir. La contestation se fait sur la base de données strictement anonymisées, l\'établissement ne sait jamais qui a témoigné et ne peut pas vous identifier.' },
+    { q: 'Combien de temps prend la modération ?', a: 'Chaque signalement peut être lu dans les 72 heures par notre équipe indépendante. L\'établissement peut ensuite apporter son point de vue avant toute publication des données regroupées.' },
+    { q: 'L\'établissement peut-il contester ?', a: 'Oui, chaque établissement peut contester un signalement avec des éléments factuels. L\'objectif est constructif : accompagner l\'amélioration, pas punir. La contestation se fait sur la base de données strictement anonymisées, l\'établissement ne sait jamais qui a témoigné et ne peut pas vous identifier.' },
     { q: 'Comment un établissement est-il évalué ?', a: 'Par un indice d\'équité de 0 à 100, calculé automatiquement à partir des seuls témoignages vérifiés par la modération, et seulement dès 5 témoignages vérifiés : 70 % pour le ressenti moyen de discrimination (questionnaire DMS, inversé) et 30 % pour la part de retours positifs. Il n\'y a pas de « score de fiabilité » ni de pondération cachée : la formule est publique, sur la page Méthodologie.' },
     { q: 'Qui peut accéder aux données ?', a: 'Les données regroupées sont en open data (licence CC BY-NC-SA 4.0) : chercheurs, journalistes, associations, citoyens. Les signalements individuels restent strictement anonymes et ne sont jamais publiés tels quels.' },
     { q: 'Professionnel·le de santé, suis-je exposé·e à des représailles ?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication, et votre employeur ne voit que des indicateurs globaux. De plus, le droit suisse protège les lanceurs et lanceuses d\'alerte : le CO art. 328 impose à l\'employeur de protéger votre personnalité, et le CO art. 336 qualifie d\'abusif tout licenciement faisant suite à un signalement de bonne foi. CareWatch™ vous fournit les bases légales et peut vous orienter vers un·e délégué·e pour vous accompagner.' },
@@ -14426,7 +14421,7 @@ const LEGAL_SECTIONS = [
   { title: 'Éditeur', body: ['CareWatch™, [forme juridique et adresse postale], contact@carewat.ch. Responsable de la publication : [nom].'] },
   { title: 'Hébergement', body: ['Site : Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève. Base de données : Supabase (voir la section 7 de la politique de confidentialité).'] },
   { title: 'Nature du service', body: ['CareWatch™ recueille des témoignages d’expérience de soins et publie des chiffres d’ensemble. Il ne constitue ni un service d’urgence, ni un conseil médical ou juridique, ni une autorité de plainte. En cas d’urgence, composez le 144 (urgences médicales) ou le 117 (police). Pour une écoute, le 143 (La Main Tendue) ; pour toute violence subie, le 142 (ligne nationale d’aide aux victimes, gratuite et confidentielle, 24h/24).'] },
-  { title: 'Modération et droit de réponse', body: ['Chaque témoignage peut être lu par l’équipe dans les 72 heures. Les éléments permettant d’identifier une personne tierce sont retirés ou généralisés avant toute agrégation. L’établissement concerné dispose de 14 jours pour apporter son point de vue sur des éléments dépersonnalisés. Un signalement délibérément faux peut engager la responsabilité de son auteur·e (art. 173 ss CP).'] },
+  { title: 'Modération et droit de réponse', body: ['Chaque témoignage peut être lu par l’équipe dans les 72 heures. Les éléments permettant d’identifier une personne tierce sont retirés ou généralisés avant toute agrégation. L’établissement concerné peut apporter son point de vue sur des éléments dépersonnalisés. Un signalement délibérément faux peut engager la responsabilité de son auteur·e (art. 173 ss CP).'] },
   { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY-NC-SA 4.0 : réutilisation autorisée avec attribution, sans usage commercial, et partage aux mêmes conditions.'] },
   { title: 'Responsabilité', body: ['Les témoignages reflètent le vécu de leurs auteur·e·s. CareWatch™ n’en garantit pas l’exactitude factuelle et n’en tire aucune accusation individuelle. Les évaluations d’établissement affichées pendant la phase alpha sont des données de démonstration.'] },
   { title: 'Droit applicable et for', body: ['Droit suisse. For : [siège de l’entité].'] },
@@ -14837,7 +14832,7 @@ function PublicPageContenu() {
               {[
                 { step: '1', label: 'Signalement', desc: 'Anonyme, guidé', time: '5-10 min' },
                 { step: '2', label: 'Modération', desc: 'Vérification', time: '< 72h' },
-                { step: '3', label: 'Contestation', desc: 'Droit de réponse', time: '14 jours' },
+                { step: '3', label: 'Contestation', desc: 'Droit de réponse', time: 'Ensuite' },
                 { step: '4', label: 'Publication', desc: 'Données regroupées', time: 'Continu' },
               ].map((s, i) => (
                 <div key={s.step} className="flex-1 flex items-center gap-3">
@@ -15008,7 +15003,7 @@ function PublicPageContenu() {
               {[
                 { title: 'Vérification géographique', desc: 'Le code postal est vérifié localement dans le navigateur puis immédiatement effacé. Seul le résultat de cohérence est conservé, jamais le code postal lui-même.' },
                 { title: 'Modération humaine', desc: 'Chaque signalement peut être lu par notre équipe dans les 72 heures.' },
-                { title: 'Droit de contestation', desc: 'Les établissements disposent de 14 jours pour contester avec des éléments factuels.' },
+                { title: 'Droit de contestation', desc: 'Les établissements peuvent contester avec des éléments factuels.' },
                 { title: 'Seuil de 5 témoignages vérifiés', desc: 'Aucune note n’est publiée en dessous de ce seuil.' },
               ].map(p => (
                 <div key={p.title} className="p-3 bg-white rounded-xl">
@@ -15071,7 +15066,7 @@ function PublicPageContenu() {
         color: 'emerald',
         items: [
           { q: 'Comment fonctionne la modération ?', a: 'Chaque signalement peut être lu par notre équipe indépendante dans les 72 heures. Nous vérifions la cohérence géographique, la clarté du témoignage, et le respect de la charte. Aucun signalement n\'est publié automatiquement. L\'équipe de modération n\'a accès qu\'à des données anonymes, elle ne peut pas vous identifier.' },
-          { q: 'L\'établissement peut-il contester un signalement ?', a: 'Oui. Chaque établissement reçoit une notification anonymisée et dispose de 14 jours pour contester avec des éléments factuels. La contestation est examinée par un comité indépendant. L\'établissement ne sait jamais qui a témoigné, votre protection est absolue.' },
+          { q: 'L\'établissement peut-il contester un signalement ?', a: 'Oui. Chaque établissement reçoit une notification anonymisée et peut contester avec des éléments factuels. À terme, un comité indépendant examinera la contestation. L\'établissement ne sait jamais qui a témoigné, votre protection est absolue.' },
           { q: 'La note d’équité, c’est quoi ?', a: 'Une note de 0 à 100 par établissement : 70 × (1 − discrimination vécue moyenne) + 30 × part des retours positifs, calculé uniquement sur les témoignages vérifiés par la modération et seulement à partir de 5 témoignages vérifiés. Aucune donnée individuelle n\'est publiée pour l\'obtenir. La formule complète est sur la page Méthodologie.' },
         ]
       },
