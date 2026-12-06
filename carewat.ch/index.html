@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261206c';</script>
+    <script>window.CW_I18N_VERSION = '20261206d';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -2123,7 +2123,7 @@ function NdaGate({ invitation, onSigne }) {
   );
 }
 
-function AlphaGate({ onUnlock }) {
+function AlphaGate({ onUnlock, onRetour }) {
   const [code, setCode] = useState('');
   const [demande, setDemande] = useState({ ouvert: false, email: '', nom: '', organisation: '', message: '', busy: false, envoye: false, erreur: '' });
   const envoyerDemande = async () => {
@@ -2180,7 +2180,9 @@ function AlphaGate({ onUnlock }) {
   return (
     <div className="relative min-h-screen bg-gradient-to-b from-teal-50 to-white flex items-center justify-center px-6 py-12" style={{ paddingTop: '4.5rem' }}>
       <div className="absolute right-3" style={{ top: '0.75rem' }}><SelecteurLangue /></div>
+      {onRetour && <div className="absolute left-3" style={{ top: '0.75rem' }}><button type="button" onClick={onRetour} className="underline text-sm font-semibold" style={{ color: '#0f3d3a' }}>Retour à l’accueil</button></div>}
       <div className="max-w-md w-full text-center">
+        <div className="text-left mb-4"><AideImmediate /></div>
         <div className="flex justify-center mb-4">
           <Logo size="xl" />
         </div>
@@ -2190,7 +2192,7 @@ function AlphaGate({ onUnlock }) {
         <p className="text-sm text-gray-400 mb-8">Version de test {CW_VERSION} · Accès sur invitation · Suisse romande</p>
         
         <div className={`bg-white rounded-2xl shadow-lg border p-6 ${shaking ? 'animate-shake' : ''}`}>
-          <p className="text-gray-600 mb-4">Saisissez votre code d'invitation pour accéder à la plateforme.</p>
+          <p className="text-gray-600 mb-4">Espace professionnel·le, en version de test sur invitation. Saisissez votre code d'invitation pour y accéder.</p>
           <div className="space-y-3">
             <input
               type="password"
@@ -2310,19 +2312,24 @@ function CareWatchRoot() {
   // Entrée directe seulement si l'accès a été mémorisé ET l'accord de confidentialité en vigueur est signé sur cet appareil
   const [unlocked, setUnlocked] = useState(() => cwStore.get('cw_alpha') === '1' && cwStore.get('cw_nda') === CW_NDA_VERSION);
 
-  if (!unlocked) return (
+  // Les personnes concernées entrent sans code ni accord. Seul l'espace professionnel·le reste sur invitation pendant le test.
+  const [gatePro, setGatePro] = useState(false);
+  const [entrerPro, setEntrerPro] = useState(false);
+
+  if (gatePro && !unlocked) return (
     <>
-      <AlphaGate onUnlock={() => { cwStore.set('cw_alpha', '1'); setUnlocked(true); }} />
+      <AlphaGate onUnlock={() => { cwStore.set('cw_alpha', '1'); setUnlocked(true); setEntrerPro(true); setGatePro(false); }} onRetour={() => setGatePro(false)} />
       <StorageNotice />
     </>
   );
-  return <GardeAffichage><CareWatch /></GardeAffichage>;
+  return <GardeAffichage><CareWatch alphaOk={unlocked} ouvrirAcces={() => setGatePro(true)} entrerPro={entrerPro} /></GardeAffichage>;
 }
 
-function CareWatch() {
+function CareWatch({ alphaOk, ouvrirAcces, entrerPro } = {}) {
   const [view, setView] = useState(() => (/moderation|type=recovery|access_token=|error_code=/.test((window.location.hash || '') + (window.location.search || '')) ? 'moderation' : 'landing'));
   const [legalDocRequest, setLegalDocRequest] = useState(null);
   const [userType, setUserType] = useState(null);
+  useEffect(() => { if (entrerPro) { setUserType('professional'); setView('professional-home'); } }, []);
 
   // Scroll to top on view change
   useEffect(() => { if (view !== 'opendata-spec') window.scrollTo({ top: 0, behavior: 'smooth' }); }, [view]);
@@ -2420,6 +2427,7 @@ function CareWatch() {
 
   const contextValue = {
     view, setView,
+    alphaOk, ouvrirAcces,
     legalDocRequest, setLegalDocRequest,
     userType, setUserType,
     user, setUser,
@@ -2738,7 +2746,7 @@ function PitchRealisations() {
 function PitchFeuilleRoute() {
   const [ref, vu] = useVisibleUneFois(0.2);
   const jalons = [
-    { an: '2026', t: 'Version de test', d: 'Ouverture aux personnes invitées, modération et note d’équité en service.' },
+    { an: '2026', t: 'Version de test', d: 'Ouverture à toutes les personnes concernées, modération et note d’équité en service.' },
     { an: '2027', t: 'Validation et pilotes', d: 'Validation scientifique des questionnaires, premiers établissements pilotes avec droit de réponse.' },
     { an: '2028', t: 'Rapport et extension', d: 'Premier rapport aux autorités cantonales, extension aux soins à domicile et aux institutions sociales.' },
   ];
@@ -2762,7 +2770,7 @@ function PitchFeuilleRoute() {
           <div className="cwp-demande-grille cwp-demande-grille-3">
             <div>
               <h4 className="cwp-demande-sous">Aujourd’hui</h4>
-              <p>La version {CW_VERSION} est ouverte aux personnes invitées. Les témoignages reçus sont réels, relus par l’équipe et comptés dans la note d’équité.</p>
+              <p>La version {CW_VERSION} est ouverte à toutes les personnes concernées. L’espace professionnel·le reste sur invitation pendant le test. Les témoignages reçus sont réels, relus par l’équipe et comptés dans la note d’équité.</p>
             </div>
             <div>
               <h4 className="cwp-demande-sous">Prochaine étape</h4>
@@ -3147,7 +3155,7 @@ function Landing() {
 // ============================================
 
 function LoginModal() {
-  const { showLogin, setShowLogin, loginType, setLoginType, setUserType, setUser, setView, setGererPrefill, setEmailModeration, setOtpDemande } = useApp();
+  const { showLogin, setShowLogin, loginType, setLoginType, setUserType, setUser, setView, setGererPrefill, setEmailModeration, setOtpDemande, alphaOk, ouvrirAcces } = useApp();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
@@ -3245,6 +3253,7 @@ function LoginModal() {
   };
   const validerAdmin = () => { if (estDemo) handleAdminLogin(); else connexionReelle(); };
   const handleAnonymous = () => {
+    if (loginType === 'professional' && !alphaOk) { setShowLogin(false); ouvrirAcces(); return; }
     setUserType(loginType);
     setShowLogin(false);
     setView(loginType === 'patient' ? 'patient-home' : 'professional-home');
@@ -14409,7 +14418,7 @@ function PourInstitutionsPage() {
     { t: 'Bailleurs de fonds', d: 'Soutenir la validation scientifique, les établissements pilotes et l’extension à d’autres cantons.' },
   ];
   const jalons = [
-    { an: '2026', t: 'Version de test', d: 'Ouverture aux personnes invitées, relecture par l’équipe, premiers indicateurs.' },
+    { an: '2026', t: 'Version de test', d: 'Ouverture à toutes les personnes concernées, relecture par l’équipe, premiers indicateurs.' },
     { an: '2027', t: 'Validation et pilotes', d: 'Validation scientifique des questionnaires et premiers établissements pilotes.' },
     { an: '2028', t: 'Rapport et extension', d: 'Premier rapport aux autorités cantonales et extension à d’autres lieux de soins.' },
   ];
@@ -14419,7 +14428,7 @@ function PourInstitutionsPage() {
         <div className="cwp-conteneur">
           <p className="cwp-surtitre">Pour les institutions, les associations et les bailleurs de fonds</p>
           <h1 className="cwp-titre">Mesurer l’équité des soins avec les personnes qui la vivent</h1>
-          <p className="cwp-texte">CareWatch est un <strong className="cwp-fort">prototype en test</strong>, ouvert aux personnes invitées. Cette page présente le problème, notre réponse et les façons de s’y associer.</p>
+          <p className="cwp-texte">CareWatch est un <strong className="cwp-fort">prototype en test</strong>, ouvert aux personnes concernées. Cette page présente le problème, notre réponse et les façons de s’y associer.</p>
         </div>
       </section>
       <section className="cwp-section cwp-fond-gris" aria-labelledby="pi-probleme">
