@@ -7,8 +7,8 @@ abstract: >-
   fonctions de la base de données, et documents de cadrage. Les données publiées
   sont dé-identifiées et ne concernent que les témoignages vérifiés.
 type: software
-version: 0.4.6-alpha
-date-released: 2026-12-04
+version: 0.4.7-alpha
+date-released: 2026-12-07
 url: "https://carewat.ch"
 repository-code: "https://github.com/bumpyman/carewatch"
 license: AGPL-3.0-or-later

@@ -76,6 +76,7 @@ jobs:
               --exclude-glob .infomaniak-maintenance.html \
               --exclude-glob '*.stackdump' \
               . \"$FTP_DIR\";
+            rm -f \"$FTP_DIR/_index.html\";
             bye
           "
 
