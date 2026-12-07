@@ -28,6 +28,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24845915
     description: DOI de la version v0.4.6-alpha
+  - type: doi
+    value: 10.5281/zenodo.24913200
+    description: DOI de la version v0.4.7-alpha
 keywords:
   - équité des soins
   - discrimination
