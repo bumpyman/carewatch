@@ -443,7 +443,7 @@
         /* Parcours en pile : chaque étape reste en haut de l'écran et la suivante vient la recouvrir */
         .cwp-frise.cwp-pile { display: block; max-width: 58rem; margin-left: auto; margin-right: auto; }
         .cwp-frise.cwp-pile::before { content: none; }
-        .cwp-frise.cwp-pile .cwp-frise-etape { margin-bottom: 1.25rem; padding: 1.25rem 1.25rem 1.25rem 3.75rem; box-shadow: 0 -16px 30px -22px rgba(18,48,46,0.45), 0 14px 30px -14px rgba(18,48,46,0.2); }
+        .cwp-frise.cwp-pile .cwp-frise-etape { margin-bottom: 1.25rem; padding: 1.25rem 1.25rem 1.25rem 3.75rem; box-shadow: 0 -6px 14px -10px rgba(18,48,46,0.4), 0 8px 18px -12px rgba(18,48,46,0.22); }
         .cwp-frise.cwp-pile .cwp-frise-etape:last-child { margin-bottom: 0; }
         .cwp-frise.cwp-pile .cwp-frise-point { left: 1rem; top: 1.25rem; }
         @media (min-height: 640px) { .cwp-frise.cwp-pile .cwp-frise-etape { position: sticky; top: calc(var(--cwp-pile-haut, 6rem) + 1rem + var(--i, 0) * 3.5rem); } }
@@ -454,20 +454,26 @@
           .cwp-frise.cwp-pile .cwp-frise-apport { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; align-self: stretch; }
         }
         /* Bande de logos qui défile, en pause au survol et au clavier */
-        .cw-defile { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
-        .cw-defile-piste { display: flex; width: max-content; animation: cwDefile 48s linear infinite; }
+        .cw-defile { position: relative; overflow: hidden; }
+        .cw-defile::before, .cw-defile::after { content: ''; position: absolute; top: 0; bottom: 0; width: 4.5rem; z-index: 1; pointer-events: none; }
+        .cw-defile::before { left: 0; background: linear-gradient(90deg, #ffffff, rgba(255,255,255,0)); }
+        .cw-defile::after { right: 0; background: linear-gradient(270deg, #ffffff, rgba(255,255,255,0)); }
+        .cw-defile-piste { display: flex; width: max-content; animation: cwDefile 48s linear infinite; will-change: transform; }
         .cw-defile:hover .cw-defile-piste, .cw-defile:focus-within .cw-defile-piste { animation-play-state: paused; }
         .cw-defile-lot { display: flex; align-items: center; gap: 3.5rem; padding-right: 3.5rem; flex: none; }
-        .cw-defile-lot > * { height: 56px; display: flex; align-items: center; flex: none; }
-        .cw-defile-lot img { max-height: 100%; max-width: 11rem; width: auto; height: auto; }
+        .cw-defile-lot > * { height: 72px; display: flex; align-items: center; flex: none; }
+        .cw-defile-lot img { height: 44px; width: auto; max-width: none; }
+        .cw-defile-lot img.cw-logo-haut { height: 70px; }
         @keyframes cwDefile { to { transform: translateX(-50%); } }
         @media (prefers-reduced-motion: reduce) {
-          .cw-defile { -webkit-mask-image: none; mask-image: none; }
+          .cw-defile::before, .cw-defile::after { content: none; }
           .cw-defile-piste { animation: none; width: auto; display: block; }
           .cw-defile-lot { flex-wrap: wrap; justify-content: center; gap: 1.25rem 2rem; padding-right: 0; }
           .cw-defile-lot[aria-hidden="true"] { display: none; }
         }
-        .cwp-hero-fils { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+        .cwp-hero-fils { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0; transition: opacity 1.4s ease; transform: translateZ(0); }
+        .cwp-hero-fils-pret { opacity: 1; }
+        @media (prefers-reduced-motion: reduce) { .cwp-hero-fils { transition: none; } }
         .cwp-hero-in { position: relative; max-width: 64rem; margin: 0 auto; padding: 4.25rem 1.5rem 3.75rem; text-align: left; }
         @media (min-width: 768px) { .cwp-hero-in { padding: 7rem 2rem 6rem; } }
         .cwp-hero-eyebrow { display: flex; align-items: center; gap: 1rem; margin: 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #e3d3a8; }
@@ -2539,21 +2545,21 @@ function CareWatch({ alphaOk, ouvrirAcces, entrerPro } = {}) {
 
 // Soutiens : logo dans carewat.ch/logos/<id>.(svg|png), lien vers le site. Sans fichier, le nom s'affiche.
 const CW_SOUTIENS = [
-  { id: 'heg', nom: 'HEG-Genève (HES-SO)', url: 'https://www.hesge.ch/heg' },
-  { id: 'unisante', nom: 'Unisanté', url: 'https://www.unisante.ch' },
+  { id: 'heg', ext: 'png', nom: 'HEG-Genève (HES-SO)', url: 'https://www.hesge.ch/heg' },
+  { id: 'unisante', ext: 'png', nom: 'Unisanté', url: 'https://www.unisante.ch' },
   { id: 'hug', nom: 'Hôpitaux universitaires de Genève', url: 'https://www.hug.ch' },
-  { id: 'bfh', nom: 'Berner Fachhochschule', url: 'https://www.bfh.ch' },
-  { id: 'profa', nom: 'Fondation PROFA', url: 'https://www.profa.ch' },
-  { id: 'faang', nom: 'FAANG', url: 'https://www.faang.ch' },
-  { id: 'avenir', nom: 'Avenir Syndical', url: 'https://www.avenirsyndical.ch' },
-  { id: 'kimbocare', nom: 'KimboCare', url: 'https://www.kimbocare.com' },
-  { id: 'shne', nom: 'Swiss Health Network for Equity', url: 'https://health-equity-network.ch' },
+  { id: 'bfh', ext: 'png', haut: true, nom: 'Berner Fachhochschule', url: 'https://www.bfh.ch' },
+  { id: 'profa', ext: 'png', haut: true, nom: 'Fondation PROFA', url: 'https://www.profa.ch' },
+  { id: 'faang', ext: 'png', nom: 'FAANG', url: 'https://www.faang.ch' },
+  { id: 'avenir', ext: 'png', nom: 'Avenir Syndical', url: 'https://www.avenirsyndical.ch' },
+  { id: 'kimbocare', ext: 'png', nom: 'KimboCare', url: 'https://www.kimbocare.com' },
+  { id: 'shne', ext: 'png', nom: 'Swiss Health Network for Equity', url: 'https://health-equity-network.ch' },
 ];
 function LogoSoutien({ soutien, cache }) {
-  const [etat, setEtat] = useState('svg'); // svg → png → nom
+  const [etat, setEtat] = useState(soutien.ext || 'svg'); // svg → png → nom
   const contenu = etat === 'nom'
     ? <span className="px-3 py-1.5 rounded-full text-xs bg-gray-50 border border-gray-200 text-gray-800">{soutien.nom}</span>
-    : <img src={`logos/${soutien.id}.${etat}`} alt={soutien.nom} title={soutien.nom} style={{ objectFit: 'contain' }} onError={() => setEtat(etat === 'svg' ? 'png' : 'nom')} />;
+    : <img src={`logos/${soutien.id}.${etat}`} alt={soutien.nom} title={soutien.nom} className={soutien.haut ? 'cw-logo-haut' : undefined} decoding="async" style={{ objectFit: 'contain' }} onError={() => setEtat(etat === 'svg' ? 'png' : 'nom')} />;
   return soutien.url
     ? <a href={soutien.url} target="_blank" rel="noopener noreferrer" className="hover:opacity-80" title={soutien.nom} tabIndex={cache ? -1 : undefined}>{contenu}</a>
     : <span>{contenu}</span>;
@@ -2631,6 +2637,7 @@ function CwpSource({ s, page }) {
 
 // Fond de l'en-tête : des fils dispersés à gauche qui se rassemblent à droite (des voix isolées, un signal commun).
 // Décoratif, ignoré des lecteurs d'écran, figé si l'utilisateur·rice préfère moins d'animations.
+// Léger : un seul tracé par image, 30 images par seconde, pause pendant le défilement et hors de l'écran.
 function FilsHero() {
   const ref = useRef(null);
   useEffect(() => {
@@ -2639,57 +2646,74 @@ function FilsHero() {
     if (!cv || !hote || !cv.getContext) return;
     const ctx = cv.getContext('2d');
     const reduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const N = 38;
+    const N = 30;
     const fils = Array.from({ length: N }, (_, i) => {
       const a = Math.sin(i * 12.9898) * 43758.5453, b = Math.sin(i * 78.233) * 12543.123;
       const r1 = a - Math.floor(a), r2 = b - Math.floor(b);
-      return { t: i / (N - 1), f: 3 + r1 * 5, v: 0.12 + r2 * 0.22, ph: r1 * 6.283, amp: 0.5 + r2 * 0.9 };
+      return { t: i / (N - 1) - 0.5, f: 3 + r1 * 5, v: 0.12 + r2 * 0.22, ph: r1 * 6.283, amp: 0.5 + r2 * 0.9 };
     });
-    let w = 0, h = 0, raf = 0, visible = true, mx = -9999, my = -9999, debut = performance.now();
+    let w = 0, h = 0, raf = 0, visible = true, mx = -9999, my = -9999, debut = 0, dernier = 0, defile = 0, large = false, degrade = null;
+    let xs = [], us = [], ec = [], ec7 = [], centre = [];
     const lisse = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
     const taille = () => {
       const r = hote.getBoundingClientRect();
-      const d = Math.min(2, window.devicePixelRatio || 1);
-      w = r.width; h = r.height;
+      const nw = Math.round(r.width), nh = Math.round(r.height);
+      if (nw === w && nh === h) return false;
+      w = nw; h = nh; large = w >= 900;
+      const d = Math.min(1.5, window.devicePixelRatio || 1);
       cv.width = Math.round(w * d); cv.height = Math.round(h * d);
       ctx.setTransform(d, 0, 0, d, 0, 0);
-    };
-    const dessine = (now) => {
-      const T = reduit ? 4 : (now - debut) / 1000;
-      ctx.clearRect(0, 0, w, h);
-      const large = w >= 900;
-      const g = ctx.createLinearGradient(0, 0, w, 0);
-      g.addColorStop(0, 'rgba(239,226,189,0)');
-      g.addColorStop(large ? 0.45 : 0.2, 'rgba(94,234,212,' + (large ? 0.07 : 0.12) + ')');
-      g.addColorStop(0.72, 'rgba(160,236,214,' + (large ? 0.5 : 0.28) + ')');
-      g.addColorStop(1, 'rgba(239,226,189,' + (large ? 0.78 : 0.4) + ')');
-      ctx.strokeStyle = g; ctx.lineWidth = 1.15;
-      const pas = Math.max(8, w / 120);
-      for (let i = 0; i < N; i++) {
-        const fl = fils[i];
-        ctx.beginPath();
-        for (let x = -pas; x <= w + pas; x += pas) {
-          const u = x / w;
-          const ecart = 1 - 0.9 * lisse(0.08, 0.66, u);
-          const centre = h * (0.52 + 0.13 * Math.sin(u * 2.4 + T * 0.16) + (large ? 0 : 0.2));
-          let y = centre + (fl.t - 0.5) * h * 1.05 * ecart
-            + Math.sin(u * fl.f + T * fl.v + fl.ph) * h * 0.075 * fl.amp * Math.pow(ecart, 0.7)
-            + Math.sin(u * 9 + T * 0.35 + fl.ph * 2) * 5 * (1 - ecart);
-          const dx = x - mx, dy = y - my;
-          const pres = Math.exp(-(dx * dx) / 22000) * Math.exp(-Math.abs(dy) / 70);
-          y += (dy >= 0 ? 1 : -1) * 26 * pres;
-          if (x === -pas) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-        }
-        ctx.stroke();
+      const pas = Math.max(14, w / 80);
+      xs = []; us = []; ec = []; ec7 = [];
+      for (let x = -pas; x <= w + pas; x += pas) {
+        const u = x / w, e = 1 - 0.9 * lisse(0.08, 0.66, u);
+        xs.push(x); us.push(u); ec.push(e); ec7.push(Math.pow(e, 0.7));
       }
+      centre = new Array(xs.length);
+      degrade = ctx.createLinearGradient(0, 0, w, 0);
+      degrade.addColorStop(0, 'rgba(239,226,189,0)');
+      degrade.addColorStop(large ? 0.45 : 0.2, 'rgba(94,234,212,' + (large ? 0.07 : 0.12) + ')');
+      degrade.addColorStop(0.72, 'rgba(160,236,214,' + (large ? 0.5 : 0.28) + ')');
+      degrade.addColorStop(1, 'rgba(239,226,189,' + (large ? 0.78 : 0.4) + ')');
+      return true;
     };
-    const boucle = (now) => { dessine(now); if (visible && !reduit) raf = requestAnimationFrame(boucle); };
-    const relance = () => { cancelAnimationFrame(raf); if (reduit) dessine(0); else if (visible) raf = requestAnimationFrame(boucle); };
+    const dessine = (T) => {
+      ctx.clearRect(0, 0, w, h);
+      ctx.strokeStyle = degrade; ctx.lineWidth = 1.15;
+      const n = xs.length, souris = mx > -999;
+      for (let k = 0; k < n; k++) centre[k] = h * (0.52 + 0.13 * Math.sin(us[k] * 2.4 + T * 0.16) + (large ? 0 : 0.2));
+      ctx.beginPath();
+      for (let i = 0; i < N; i++) {
+        const fl = fils[i], av = T * fl.v + fl.ph, av2 = T * 0.35 + fl.ph * 2, ha = h * 0.075 * fl.amp, th = fl.t * h * 1.05;
+        for (let k = 0; k < n; k++) {
+          const x = xs[k], u = us[k], e = ec[k];
+          let y = centre[k] + th * e + Math.sin(u * fl.f + av) * ha * ec7[k] + Math.sin(u * 9 + av2) * 5 * (1 - e);
+          if (souris) {
+            const dx = x - mx;
+            if (dx > -420 && dx < 420) { const dy = y - my; y += (dy >= 0 ? 1 : -1) * 26 * Math.exp(-(dx * dx) / 22000) * Math.exp(-Math.abs(dy) / 70); }
+          }
+          if (k === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+      }
+      ctx.stroke();
+    };
+    const boucle = (now) => {
+      raf = 0;
+      if (!visible) return;
+      if (!debut) debut = now;
+      if (now - dernier >= 32 && now - defile > 140) { dernier = now; dessine((now - debut) / 1000 + 4); }
+      raf = requestAnimationFrame(boucle);
+    };
+    const relance = () => { if (reduit) { dessine(4); return; } if (visible && !raf) raf = requestAnimationFrame(boucle); };
     const bouge = (e) => { const r = hote.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; };
     const sort = () => { mx = -9999; my = -9999; };
-    const surTaille = () => { taille(); relance(); };
-    taille(); relance();
+    const surTaille = () => { if (taille()) { if (reduit) dessine(4); else if (w) dessine(debut ? (performance.now() - debut) / 1000 + 4 : 4); } };
+    const surDefile = () => { defile = performance.now(); };
+    taille(); dessine(4);
+    // Départ après le chargement de la page, pour une apparition douce.
+    const depart = setTimeout(() => { cv.classList.add('cwp-hero-fils-pret'); relance(); }, 500);
     window.addEventListener('resize', surTaille);
+    window.addEventListener('scroll', surDefile, { passive: true });
     let ro = null, io = null;
     if ('ResizeObserver' in window) { ro = new ResizeObserver(surTaille); ro.observe(hote); }
     if ('IntersectionObserver' in window) {
@@ -2698,10 +2722,11 @@ function FilsHero() {
     }
     const surOnglet = () => { visible = !document.hidden; relance(); };
     document.addEventListener('visibilitychange', surOnglet);
-    if (!reduit) { hote.addEventListener('pointermove', bouge); hote.addEventListener('pointerleave', sort); }
+    if (!reduit) { hote.addEventListener('pointermove', bouge, { passive: true }); hote.addEventListener('pointerleave', sort); }
     return () => {
-      cancelAnimationFrame(raf);
+      clearTimeout(depart); cancelAnimationFrame(raf);
       window.removeEventListener('resize', surTaille);
+      window.removeEventListener('scroll', surDefile);
       document.removeEventListener('visibilitychange', surOnglet);
       hote.removeEventListener('pointermove', bouge); hote.removeEventListener('pointerleave', sort);
       if (ro) ro.disconnect(); if (io) io.disconnect();
