@@ -440,6 +440,34 @@
         /* Style éditorial : grands titres à empattements, filets fins, boutons arrondis, accueil sombre et calme */
         .cwp-hero { position: relative; overflow: hidden; color: #f6f1e7; background: radial-gradient(56rem 28rem at 88% -8%, rgba(94,234,212,0.16), transparent 62%), radial-gradient(36rem 22rem at -4% 112%, rgba(217,199,154,0.12), transparent 60%), linear-gradient(180deg, #0a2523 0%, #0e3633 100%); }
         .cwp-hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(246,241,231,0.35), transparent); }
+        /* Parcours en pile : chaque étape reste en haut de l'écran et la suivante vient la recouvrir */
+        .cwp-frise.cwp-pile { display: block; max-width: 58rem; margin-left: auto; margin-right: auto; }
+        .cwp-frise.cwp-pile::before { content: none; }
+        .cwp-frise.cwp-pile .cwp-frise-etape { margin-bottom: 1.25rem; padding: 1.25rem 1.25rem 1.25rem 3.75rem; box-shadow: 0 -16px 30px -22px rgba(18,48,46,0.45), 0 14px 30px -14px rgba(18,48,46,0.2); }
+        .cwp-frise.cwp-pile .cwp-frise-etape:last-child { margin-bottom: 0; }
+        .cwp-frise.cwp-pile .cwp-frise-point { left: 1rem; top: 1.25rem; }
+        @media (min-height: 640px) { .cwp-frise.cwp-pile .cwp-frise-etape { position: sticky; top: calc(var(--cwp-pile-haut, 6rem) + 1rem + var(--i, 0) * 3.5rem); } }
+        @media (min-width: 768px) {
+          .cwp-frise.cwp-pile .cwp-frise-etape { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; align-content: start; padding: 1.5rem 1.75rem 1.75rem 4.5rem; }
+          .cwp-frise.cwp-pile .cwp-frise-point { left: 1.5rem; top: 1.5rem; }
+          .cwp-frise.cwp-pile .cwp-frise-moment, .cwp-frise.cwp-pile .cwp-frise-vecu { grid-column: 1; }
+          .cwp-frise.cwp-pile .cwp-frise-apport { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; align-self: stretch; }
+        }
+        /* Bande de logos qui défile, en pause au survol et au clavier */
+        .cw-defile { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+        .cw-defile-piste { display: flex; width: max-content; animation: cwDefile 48s linear infinite; }
+        .cw-defile:hover .cw-defile-piste, .cw-defile:focus-within .cw-defile-piste { animation-play-state: paused; }
+        .cw-defile-lot { display: flex; align-items: center; gap: 3.5rem; padding-right: 3.5rem; flex: none; }
+        .cw-defile-lot > * { height: 56px; display: flex; align-items: center; flex: none; }
+        .cw-defile-lot img { max-height: 100%; max-width: 11rem; width: auto; height: auto; }
+        @keyframes cwDefile { to { transform: translateX(-50%); } }
+        @media (prefers-reduced-motion: reduce) {
+          .cw-defile { -webkit-mask-image: none; mask-image: none; }
+          .cw-defile-piste { animation: none; width: auto; display: block; }
+          .cw-defile-lot { flex-wrap: wrap; justify-content: center; gap: 1.25rem 2rem; padding-right: 0; }
+          .cw-defile-lot[aria-hidden="true"] { display: none; }
+        }
+        .cwp-hero-fils { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
         .cwp-hero-in { position: relative; max-width: 64rem; margin: 0 auto; padding: 4.25rem 1.5rem 3.75rem; text-align: left; }
         @media (min-width: 768px) { .cwp-hero-in { padding: 7rem 2rem 6rem; } }
         .cwp-hero-eyebrow { display: flex; align-items: center; gap: 1rem; margin: 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #e3d3a8; }
@@ -2521,13 +2549,13 @@ const CW_SOUTIENS = [
   { id: 'kimbocare', nom: 'KimboCare', url: 'https://www.kimbocare.com' },
   { id: 'shne', nom: 'Swiss Health Network for Equity', url: 'https://health-equity-network.ch' },
 ];
-function LogoSoutien({ soutien }) {
+function LogoSoutien({ soutien, cache }) {
   const [etat, setEtat] = useState('svg'); // svg → png → nom
   const contenu = etat === 'nom'
     ? <span className="px-3 py-1.5 rounded-full text-xs bg-gray-50 border border-gray-200 text-gray-800">{soutien.nom}</span>
     : <img src={`logos/${soutien.id}.${etat}`} alt={soutien.nom} title={soutien.nom} style={{ objectFit: 'contain' }} onError={() => setEtat(etat === 'svg' ? 'png' : 'nom')} />;
   return soutien.url
-    ? <a href={soutien.url} target="_blank" rel="noopener noreferrer" className="hover:opacity-80" title={soutien.nom}>{contenu}</a>
+    ? <a href={soutien.url} target="_blank" rel="noopener noreferrer" className="hover:opacity-80" title={soutien.nom} tabIndex={cache ? -1 : undefined}>{contenu}</a>
     : <span>{contenu}</span>;
 }
 
@@ -2601,6 +2629,86 @@ function CwpSource({ s, page }) {
   );
 }
 
+// Fond de l'en-tête : des fils dispersés à gauche qui se rassemblent à droite (des voix isolées, un signal commun).
+// Décoratif, ignoré des lecteurs d'écran, figé si l'utilisateur·rice préfère moins d'animations.
+function FilsHero() {
+  const ref = useRef(null);
+  useEffect(() => {
+    const cv = ref.current;
+    const hote = cv && cv.parentElement;
+    if (!cv || !hote || !cv.getContext) return;
+    const ctx = cv.getContext('2d');
+    const reduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const N = 38;
+    const fils = Array.from({ length: N }, (_, i) => {
+      const a = Math.sin(i * 12.9898) * 43758.5453, b = Math.sin(i * 78.233) * 12543.123;
+      const r1 = a - Math.floor(a), r2 = b - Math.floor(b);
+      return { t: i / (N - 1), f: 3 + r1 * 5, v: 0.12 + r2 * 0.22, ph: r1 * 6.283, amp: 0.5 + r2 * 0.9 };
+    });
+    let w = 0, h = 0, raf = 0, visible = true, mx = -9999, my = -9999, debut = performance.now();
+    const lisse = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
+    const taille = () => {
+      const r = hote.getBoundingClientRect();
+      const d = Math.min(2, window.devicePixelRatio || 1);
+      w = r.width; h = r.height;
+      cv.width = Math.round(w * d); cv.height = Math.round(h * d);
+      ctx.setTransform(d, 0, 0, d, 0, 0);
+    };
+    const dessine = (now) => {
+      const T = reduit ? 4 : (now - debut) / 1000;
+      ctx.clearRect(0, 0, w, h);
+      const large = w >= 900;
+      const g = ctx.createLinearGradient(0, 0, w, 0);
+      g.addColorStop(0, 'rgba(239,226,189,0)');
+      g.addColorStop(large ? 0.45 : 0.2, 'rgba(94,234,212,' + (large ? 0.07 : 0.12) + ')');
+      g.addColorStop(0.72, 'rgba(160,236,214,' + (large ? 0.5 : 0.28) + ')');
+      g.addColorStop(1, 'rgba(239,226,189,' + (large ? 0.78 : 0.4) + ')');
+      ctx.strokeStyle = g; ctx.lineWidth = 1.15;
+      const pas = Math.max(8, w / 120);
+      for (let i = 0; i < N; i++) {
+        const fl = fils[i];
+        ctx.beginPath();
+        for (let x = -pas; x <= w + pas; x += pas) {
+          const u = x / w;
+          const ecart = 1 - 0.9 * lisse(0.08, 0.66, u);
+          const centre = h * (0.52 + 0.13 * Math.sin(u * 2.4 + T * 0.16) + (large ? 0 : 0.2));
+          let y = centre + (fl.t - 0.5) * h * 1.05 * ecart
+            + Math.sin(u * fl.f + T * fl.v + fl.ph) * h * 0.075 * fl.amp * Math.pow(ecart, 0.7)
+            + Math.sin(u * 9 + T * 0.35 + fl.ph * 2) * 5 * (1 - ecart);
+          const dx = x - mx, dy = y - my;
+          const pres = Math.exp(-(dx * dx) / 22000) * Math.exp(-Math.abs(dy) / 70);
+          y += (dy >= 0 ? 1 : -1) * 26 * pres;
+          if (x === -pas) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+      }
+    };
+    const boucle = (now) => { dessine(now); if (visible && !reduit) raf = requestAnimationFrame(boucle); };
+    const relance = () => { cancelAnimationFrame(raf); if (reduit) dessine(0); else if (visible) raf = requestAnimationFrame(boucle); };
+    const bouge = (e) => { const r = hote.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; };
+    const sort = () => { mx = -9999; my = -9999; };
+    const surTaille = () => { taille(); relance(); };
+    taille(); relance();
+    window.addEventListener('resize', surTaille);
+    let ro = null, io = null;
+    if ('ResizeObserver' in window) { ro = new ResizeObserver(surTaille); ro.observe(hote); }
+    if ('IntersectionObserver' in window) {
+      io = new IntersectionObserver(es => { visible = es.some(e => e.isIntersecting) && !document.hidden; relance(); });
+      io.observe(hote);
+    }
+    const surOnglet = () => { visible = !document.hidden; relance(); };
+    document.addEventListener('visibilitychange', surOnglet);
+    if (!reduit) { hote.addEventListener('pointermove', bouge); hote.addEventListener('pointerleave', sort); }
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener('resize', surTaille);
+      document.removeEventListener('visibilitychange', surOnglet);
+      hote.removeEventListener('pointermove', bouge); hote.removeEventListener('pointerleave', sort);
+      if (ro) ro.disconnect(); if (io) io.disconnect();
+    };
+  }, []);
+  return <canvas ref={ref} className="cwp-hero-fils" aria-hidden="true" />;
+}
 function PitchProbleme() {
   const [refBarres, barresVues] = useVisibleUneFois(0.4);
   return (
@@ -2675,6 +2783,17 @@ function PitchProbleme() {
 
 function PitchParcours() {
   const [ref, vu] = useVisibleUneFois(0.2);
+  // La pile se cale sous l'en-tête fixe du site, dont la hauteur change selon l'écran.
+  useEffect(() => {
+    const el = ref.current, tete = document.querySelector('.sticky.top-0.z-40');
+    if (!el || !tete) return;
+    const regle = () => el.style.setProperty('--cwp-pile-haut', tete.offsetHeight + 'px');
+    regle();
+    window.addEventListener('resize', regle);
+    const ro = 'ResizeObserver' in window ? new ResizeObserver(regle) : null;
+    if (ro) ro.observe(tete);
+    return () => { window.removeEventListener('resize', regle); if (ro) ro.disconnect(); };
+  }, []);
   const [point, setPoint] = useState('patient');
   const etapesPatient = [
     { moment: 'Avant', vecu: 'Une mauvaise expérience passée la fait hésiter à consulter.', apport: 'Elle fait valoir ses droits et trouve une aide près de chez elle.' },
@@ -2701,9 +2820,9 @@ function PitchParcours() {
           ))}
         </div>
         <p className="cwp-intro" style={{ marginTop: 0 }} aria-live="polite">{choisi.intro}</p>
-        <ol ref={ref} className={'cwp-frise' + (vu ? ' cwp-vu' : '')}>
+        <ol ref={ref} className={'cwp-frise cwp-pile' + (vu ? ' cwp-vu' : '')}>
           {choisi.etapes.map((e, i) => (
-            <li key={e.moment} className="cwp-frise-etape" style={{ animationDelay: (i * 0.25) + 's' }}>
+            <li key={e.moment} className="cwp-frise-etape" style={{ animationDelay: (i * 0.25) + 's', '--i': i }}>
               <span className="cwp-frise-point" aria-hidden="true">{i + 1}</span>
               <h3 className="cwp-frise-moment">{e.moment}</h3>
               <p className="cwp-frise-vecu">{e.vecu}</p>
@@ -2967,6 +3086,7 @@ function Landing() {
       <main id="contenu" tabIndex={-1}>
       {/* ===== HERO ===== */}
       <section className="cwp-hero">
+        <FilsHero />
         <div className="cwp-hero-in">
           <p className="cwp-hero-eyebrow">Plateforme participative</p>
           <h1 className="cwp-hero-h1">
@@ -3143,8 +3263,11 @@ function Landing() {
       <section className="bg-white border-b border-gray-200">
         <div className="max-w-4xl mx-auto px-6 py-10">
           <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-5 text-center">Merci à nos partenaires et soutiens</p>
-          <div className="cw-soutiens">
-            {CW_SOUTIENS.map(x => <LogoSoutien key={x.id} soutien={x} />)}
+          <div className="cw-defile">
+            <div className="cw-defile-piste">
+              <div className="cw-defile-lot">{CW_SOUTIENS.map(x => <LogoSoutien key={x.id} soutien={x} />)}</div>
+              <div className="cw-defile-lot" aria-hidden="true">{CW_SOUTIENS.map(x => <LogoSoutien key={x.id} soutien={x} cache />)}</div>
+            </div>
           </div>
         </div>
       </section>
