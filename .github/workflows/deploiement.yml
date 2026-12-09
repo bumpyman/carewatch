@@ -76,9 +76,6 @@ jobs:
               --exclude-glob .infomaniak-maintenance.html \
               --exclude-glob '*.stackdump' \
               . \"$FTP_DIR\";
-            rm -f \"$FTP_DIR/index.html.bak\";
-            rm -f \"$FTP_DIR/index.html.avant-supabase\";
-            rm -f \"$FTP_DIR/carewatch_v2_supabase_patch.md\";
             bye
           "
 
