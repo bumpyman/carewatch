@@ -2089,7 +2089,7 @@ function MobileNav({ items, view, setView, handleLogout }) {
 // ============================================
 // ALPHA FERMÉE : version, accord de confidentialité et signature électronique
 // ============================================
-const CW_VERSION = '0.4.7-alpha';
+const CW_VERSION = '0.4.8-alpha';
 const CW_NDA_VERSION = '2026-09-03';
 
 const NDA_SECTIONS = [
@@ -2918,7 +2918,7 @@ function PitchRealisations() {
   const chiffres = [
     { v: DB.institutions.length, l: 'établissements référencés' },
     { v: cantons, l: 'cantons romands' },
-    { v: 8, l: 'versions de test publiées' },
+    { v: 9, l: 'versions de test publiées' },
     { v: 5, l: 'langues' },
   ];
   if (!showDemo && realStats && typeof realStats.recus === 'number') chiffres.push({ v: realStats.recus, l: 'témoignages reçus' });
