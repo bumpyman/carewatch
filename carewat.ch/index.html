@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261207a';</script>
+    <script>window.CW_I18N_VERSION = '20261209a';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3842,7 +3842,7 @@ function AppShell() {
     patient: [
       { icon: Home, label: 'Accueil', v: 'patient-home' },
       { icon: Plus, label: 'Signaler une discrimination', v: 'new-report' },
-      { icon: TrendingUp, label: 'Questionnaire rapide', v: 'barometre' },
+      { icon: BarChart3, label: 'Résultats du questionnaire', v: 'barometre' },
       { icon: BarChart3, label: 'Rapports', v: 'rapports' },
       { icon: ClipboardList, label: 'Mes témoignages', v: 'my-reports' },
       { icon: Building, label: 'Établissements', v: 'institutions' },
@@ -3865,7 +3865,7 @@ function AppShell() {
       { icon: Users, label: 'Pair-aidance', v: 'peer-support' },
       { icon: GraduationCap, label: 'Formations', v: 'formations' },
       { icon: TrendingUp, label: 'Maturité en équité', v: 'maturite' },
-      { icon: TrendingUp, label: 'Questionnaire rapide', v: 'barometre' },
+      { icon: BarChart3, label: 'Résultats du questionnaire', v: 'barometre' },
       { icon: BarChart3, label: 'Rapports', v: 'rapports' },
       { icon: Building, label: 'Établissements', v: 'institutions' },
       { icon: Users, label: 'Votre situation', v: 'situations' },
@@ -4106,11 +4106,13 @@ const CW_TUILES_TEMOIGNER = {
 };
 const CW_TUILES_CONSULTER = {
   patient: [
+    { icon: TrendingUp, titre: 'Résultats du questionnaire', texte: 'Je lis comment les patient·e·s sont traité·e·s et associé·e·s à leurs soins.', v: 'barometre', couleur: 'emerald' },
     { icon: BarChart3, titre: 'Rapports', texte: 'Je lis les indicateurs par établissement et par service.', v: 'rapports', couleur: 'indigo' },
     { icon: ClipboardList, titre: 'Mes témoignages', texte: 'Je retrouve, complète ou retire mes témoignages.', v: 'my-reports', couleur: 'teal' },
     { icon: MapPin, titre: 'Trouver de l’aide', texte: 'Selon ma situation.', v: 'aide', couleur: 'amber' },
   ],
   professional: [
+    { icon: TrendingUp, titre: 'Résultats du questionnaire', texte: 'Qualité de vie au travail, épuisement, leadership et partenariat avec les patient·e·s.', v: 'barometre', couleur: 'emerald' },
     { icon: BarChart3, titre: 'Rapports', texte: 'Je lis les indicateurs par établissement et par service.', v: 'rapports', couleur: 'indigo' },
     { icon: ClipboardList, titre: 'Mes témoignages', texte: 'Je retrouve, complète ou retire mes témoignages.', v: 'my-reports', couleur: 'teal' },
     { icon: Users, titre: 'Pair-aidance', texte: 'Je trouve du soutien entre pairs et des formations.', v: 'peer-support', couleur: 'amber' },
@@ -7321,7 +7323,15 @@ function RapportsPage() {
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <div className="flex items-center gap-2 mb-1"><h2 className="text-xl font-bold">Rapports</h2>{showDemo && <span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">démonstration</span>}</div>
-      <p className="text-gray-600 mb-5">Indicateurs par établissement, service et trimestre. Export CSV.</p>
+      <p className="text-gray-600 mb-4">Indicateurs par établissement, service et trimestre. Export CSV.</p>
+      <Card className="p-4 mb-5 flex items-center gap-4" onClick={() => setView('barometre')}>
+        <TrendingUp className="w-7 h-7 text-emerald-600 flex-shrink-0" />
+        <div className="flex-1 min-w-0">
+          <p className="font-semibold text-base text-gray-900">Qualité de vie au travail et partenariat de soins</p>
+          <p className="text-sm text-gray-600">Épuisement, leadership, sens de cohérence, partenariat vu par les patient·e·s et par le personnel.</p>
+        </div>
+        <ChevronRight className="w-5 h-5 text-gray-400 flex-shrink-0" />
+      </Card>
 
       <Onglets valeur={onglet} onChange={setOnglet} options={[['synthese', 'Synthèse'], ['cantons', 'Cantons'], ['etablissements', 'Établissements'], ['services', 'Services'], ['periodes', 'Périodes'], ['methode', 'Méthode']]} />
       {/* Filtres : dans les onglets de résultats, pas dans la méthode */}
