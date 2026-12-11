@@ -3216,7 +3216,7 @@
   "La decisiun da l’instituziun."
  ],
  "Fonction responsable": [
-  "Responsible function",
+  "Accountable role",
   "Verantwortliche Funktion",
   "Funzione responsabile",
   "Funcziun responsabla"
@@ -3760,5 +3760,179 @@
   "Über eine systematische und vergleichbare Messung der Chancengerechtigkeit in der Versorgung verfügen, verknüpft mit der Qualität der Leistungen, und Diskriminierung in der Versorgung verfolgen, einschliesslich Rassismus.",
   "Disporre di una misura sistematica e comparabile dell’equità delle cure, legata alla qualità delle prestazioni, e seguire le discriminazioni nelle cure, compreso il razzismo.",
   "Avair ina mesira sistematica e cumparabla da l’equitad da la tgira, colliada cun la qualitad da las prestaziuns, e suandar las discriminaziuns en la tgira, inclus il rassissem."
+ ],
+ "Alerte examinée par le comité": [
+  "Alert under review by the committee",
+  "Warnung wird vom Komitee geprüft",
+  "Allerta in esame al comitato",
+  "Alarm vegn examinà dal cumitè"
+ ],
+ "Alerte transmise, mesure demandée": [
+  "Alert sent, measure requested",
+  "Warnung weitergeleitet, Massnahme verlangt",
+  "Allerta trasmessa, misura richiesta",
+  "Alarm transmess, mesira dumandada"
+ ],
+ "Dès 3 témoignages vérifiés sur le même service et le même motif, le comité d’éthique et de vigilance examine la situation. Dès 5, l’établissement doit décider d’une mesure.": [
+  "From 3 verified accounts on the same department and ground, the ethics and vigilance committee reviews the situation. From 5, the institution must decide on a measure.",
+  "Ab 3 geprüften Erfahrungsberichten zur selben Abteilung und zum selben Grund prüft das Ethik- und Vigilanzkomitee die Lage. Ab 5 muss die Einrichtung eine Massnahme beschliessen.",
+  "Da 3 testimonianze verificate sullo stesso servizio e lo stesso motivo, il comitato etico e di vigilanza esamina la situazione. Da 5, l’istituto deve decidere una misura.",
+  "A partir da 3 perditgas verifitgadas davart il medem servetsch ed il medem motiv examinescha il cumitè d’etica e da vigilanza la situaziun. A partir da 5 sto l’instituziun decider ina mesira."
+ ],
+ "Le comité examine la situation. L’établissement la reçoit dès 5 témoignages.": [
+  "The committee is reviewing the situation. The institution receives it from 5 accounts.",
+  "Das Komitee prüft die Lage. Die Einrichtung erhält sie ab 5 Erfahrungsberichten.",
+  "Il comitato esamina la situazione. L’istituto la riceve da 5 testimonianze.",
+  "Il cumitè examinescha la situaziun. L’instituziun la retschaiva a partir da 5 perditgas."
+ ],
+ "Bilan de la mesure": [
+  "Outcome of the measure",
+  "Bilanz der Massnahme",
+  "Bilancio della misura",
+  "Bilanz da la mesira"
+ ],
+ "Dès 3 témoignages vérifiés sur le même service et le même motif, en 12 mois, le comité d’éthique et de vigilance examine la situation": [
+  "From 3 verified accounts on the same department and ground, within 12 months, the ethics and vigilance committee reviews the situation",
+  "Ab 3 geprüften Erfahrungsberichten zur selben Abteilung und zum selben Grund innerhalb von 12 Monaten prüft das Ethik- und Vigilanzkomitee die Lage",
+  "Da 3 testimonianze verificate sullo stesso servizio e lo stesso motivo, in 12 mesi, il comitato etico e di vigilanza esamina la situazione",
+  "A partir da 3 perditgas verifitgadas davart il medem servetsch ed il medem motiv, entaifer 12 mais, examinescha il cumitè d’etica e da vigilanza la situaziun"
+ ],
+ "Dès 5, l’établissement reçoit l’alerte et décide d’une mesure": [
+  "From 5, the institution receives the alert and decides on a measure",
+  "Ab 5 erhält die Einrichtung die Warnung und beschliesst eine Massnahme",
+  "Da 5, l’istituto riceve l’allerta e decide una misura",
+  "A partir da 5 retschaiva l’instituziun l’alarm e decida ina mesira"
+ ],
+ "La mesure faite, l’établissement écrit son bilan et clôt l’alerte": [
+  "Once the measure is done, the institution writes its outcome and closes the alert",
+  "Nach Umsetzung der Massnahme schreibt die Einrichtung die Bilanz und schliesst die Warnung",
+  "Attuata la misura, l’istituto ne scrive il bilancio e chiude l’allerta",
+  "Suenter la mesira scriva l’instituziun la bilanz e serra l’alarm"
+ ],
+ "Les personnes qui ont témoigné voient la décision, la date prévue et le bilan de la mesure.": [
+  "People who shared an account see the decision, the planned date and the outcome of the measure.",
+  "Personen mit einem Erfahrungsbericht sehen den Entscheid, das geplante Datum und die Bilanz der Massnahme.",
+  "Chi ha testimoniato vede la decisione, la data prevista e il bilancio della misura.",
+  "Las persunas che han dà ina perditga vesan la decisiun, la data planisada e la bilanz da la mesira."
+ ],
+ "Vous recevez une alerte dès 5 témoignages vérifiés sur le même service et le même motif, en 12 mois. Décidez d’une mesure, nommez une fonction responsable et fixez une date. Une fois la mesure faite, écrivez son bilan pour clore l’alerte.": [
+  "You receive an alert from 5 verified accounts on the same department and ground, within 12 months. Decide on a measure, name an accountable role and set a date. Once the measure is done, write its outcome to close the alert.",
+  "Sie erhalten eine Warnung ab 5 geprüften Erfahrungsberichten zur selben Abteilung und zum selben Grund innerhalb von 12 Monaten. Beschliessen Sie eine Massnahme, bestimmen Sie eine verantwortliche Funktion und legen Sie ein Datum fest. Nach Umsetzung schreiben Sie die Bilanz, um die Warnung zu schliessen.",
+  "Riceve un’allerta da 5 testimonianze verificate sullo stesso servizio e lo stesso motivo, in 12 mesi. Decida una misura, nomini una funzione responsabile e fissi una data. Attuata la misura, ne scriva il bilancio per chiudere l’allerta.",
+  "Vus retschavais in alarm a partir da 5 perditgas verifitgadas davart il medem servetsch ed il medem motiv, entaifer 12 mais. Decidai ina mesira, numnai ina funcziun responsabla e fixai ina data. Suenter la mesira scrivai la bilanz per serrar l’alarm."
+ ],
+ "Écrivez son bilan pour clore l’alerte.": [
+  "Write its outcome to close the alert.",
+  "Schreiben Sie die Bilanz, um die Warnung zu schliessen.",
+  "Ne scriva il bilancio per chiudere l’allerta.",
+  "Scrivai la bilanz per serrar l’alarm."
+ ],
+ "Changement obtenu et mesures gardées.": [
+  "Change achieved and measures kept.",
+  "Erzielte Veränderung und beibehaltene Massnahmen.",
+  "Cambiamento ottenuto e misure mantenute.",
+  "Midada cuntanschida e mesiras mantegnidas."
+ ],
+ "Examen par le comité": [
+  "Committee review",
+  "Prüfung durch das Komitee",
+  "Esame del comitato",
+  "Examinaziun dal cumitè"
+ ],
+ "Alertes": [
+  "Alerts",
+  "Warnungen",
+  "Allerte",
+  "Alarms"
+ ],
+ "Dès 3 témoignages vérifiés sur le même service et le même motif, en 12 mois. L’établissement reçoit l’alerte dès 5.": [
+  "From 3 verified accounts on the same department and ground, within 12 months. The institution receives the alert from 5.",
+  "Ab 3 geprüften Erfahrungsberichten zur selben Abteilung und zum selben Grund innerhalb von 12 Monaten. Die Einrichtung erhält die Warnung ab 5.",
+  "Da 3 testimonianze verificate sullo stesso servizio e lo stesso motivo, in 12 mesi. L’istituto riceve l’allerta da 5.",
+  "A partir da 3 perditgas verifitgadas davart il medem servetsch ed il medem motiv, entaifer 12 mais. L’instituziun retschaiva l’alarm a partir da 5."
+ ],
+ "Aucune alerte.": [
+  "No alerts.",
+  "Keine Warnungen.",
+  "Nessuna allerta.",
+  "Nagins alarms."
+ ],
+ "Ouverte le": [
+  "Opened on",
+  "Eröffnet am",
+  "Aperta il",
+  "Avert ils"
+ ],
+ "Les mots de cette page": [
+  "Words used on this page",
+  "Begriffe auf dieser Seite",
+  "Le parole di questa pagina",
+  "Ils pleds da questa pagina"
+ ],
+ "Alerte": [
+  "Alert",
+  "Warnung",
+  "Allerta",
+  "Alarm"
+ ],
+ "Signal qu’un même problème se répète dans un service. Elle s’ouvre quand 3 témoignages vérifiés visent le même service pour le même motif, en 12 mois.": [
+  "A sign that the same problem keeps recurring in a department. It opens when 3 verified accounts concern the same department for the same ground, within 12 months.",
+  "Ein Hinweis, dass sich dasselbe Problem in einer Abteilung wiederholt. Sie wird eröffnet, wenn 3 geprüfte Erfahrungsberichte dieselbe Abteilung aus demselben Grund betreffen, innerhalb von 12 Monaten.",
+  "Segnale che lo stesso problema si ripete in un servizio. Si apre quando 3 testimonianze verificate riguardano lo stesso servizio per lo stesso motivo, in 12 mesi.",
+  "Indizi ch’il medem problem sa repeta en in servetsch. El vegn avert cura che 3 perditgas verifitgadas pertutgan il medem servetsch per il medem motiv, entaifer 12 mais."
+ ],
+ "Le texte que l’établissement écrit pour clore une alerte. Il dit ce qui a changé, par exemple « interprète présent·e à 9 consultations sur 10 ».": [
+  "The text the institution writes to close an alert. It says what changed, for example “interpreter present at 9 out of 10 consultations”.",
+  "Der Text, den die Einrichtung schreibt, um eine Warnung zu schliessen. Er sagt, was sich verändert hat, zum Beispiel «Dolmetscher:in bei 9 von 10 Konsultationen anwesend».",
+  "Il testo che l’istituto scrive per chiudere un’allerta. Dice cosa è cambiato, per esempio «interprete presente a 9 consultazioni su 10».",
+  "Il text che l’instituziun scriva per serrar in alarm. El di tge ch’è sa midà, per exempel «interpret preschent tar 9 da 10 consultaziuns»."
+ ],
+ "Comité d’éthique et de vigilance": [
+  "Ethics and vigilance committee",
+  "Ethik- und Vigilanzkomitee",
+  "Comitato etico e di vigilanza",
+  "Cumitè d’etica e da vigilanza"
+ ],
+ "Le comité qui encadre CareWatch, indépendant des établissements. Il examine chaque alerte avant de la transmettre.": [
+  "The committee overseeing CareWatch, independent of institutions. It reviews each alert before passing it on.",
+  "Das Komitee, das CareWatch begleitet, unabhängig von den Einrichtungen. Es prüft jede Warnung, bevor es sie weiterleitet.",
+  "Il comitato che supervisiona CareWatch, indipendente dagli istituti. Esamina ogni allerta prima di trasmetterla.",
+  "Il cumitè che accumpogna CareWatch, independent da las instituziuns. El examinescha mintga alarm avant ch’al transmetter."
+ ],
+ "Le poste chargé de la mesure, par exemple « cheffe de service de pédiatrie ». On indique le poste, pas le nom.": [
+  "The position in charge of the measure, for example “head of paediatrics”. The position is given, not the name.",
+  "Die für die Massnahme zuständige Stelle, zum Beispiel «Chefärztin Pädiatrie». Angegeben wird die Stelle, nicht der Name.",
+  "Il posto incaricato della misura, per esempio «primaria di pediatria». Si indica il posto, non il nome.",
+  "Il post incumbensà da la mesira, per exempel «scheffa da pediatria». Ins inditgescha il post, betg il num."
+ ],
+ "Mesure": [
+  "Measure",
+  "Massnahme",
+  "Misura",
+  "Mesira"
+ ],
+ "Une action décidée par l’établissement pour corriger le problème, par exemple réserver un·e interprète pour chaque consultation.": [
+  "An action decided by the institution to fix the problem, for example booking an interpreter for every consultation.",
+  "Eine von der Einrichtung beschlossene Handlung, um das Problem zu beheben, zum Beispiel für jede Konsultation eine Dolmetscherin oder einen Dolmetscher zu reservieren.",
+  "Un’azione decisa dall’istituto per correggere il problema, per esempio prenotare un interprete per ogni consultazione.",
+  "Ina acziun decidida da l’instituziun per curreger il problem, per exempel reservar in interpret per mintga consultaziun."
+ ],
+ "Motif": [
+  "Ground",
+  "Grund",
+  "Motivo",
+  "Motiv"
+ ],
+ "La raison pour laquelle la personne pense avoir été moins bien traitée : langue, origine, handicap, âge, etc.": [
+  "The reason the person thinks they were treated worse: language, origin, disability, age, etc.",
+  "Der Grund, aus dem die Person glaubt, schlechter behandelt worden zu sein: Sprache, Herkunft, Behinderung, Alter usw.",
+  "Il motivo per cui la persona pensa di essere stata trattata peggio: lingua, origine, disabilità, età, ecc.",
+  "Il motiv pertge che la persuna crai d’esser vegnida tractada mender: lingua, origin, impediment, vegliadetgna, etc."
+ ],
+ "Un témoignage relu par l’équipe de modération et jugé cohérent. L’indice ne compte que ces témoignages.": [
+  "An account read by the moderation team and judged consistent. The index counts only these accounts.",
+  "Ein vom Moderationsteam gelesener und als stimmig beurteilter Erfahrungsbericht. Der Index zählt nur diese Berichte.",
+  "Una testimonianza riletta dal team di moderazione e giudicata coerente. L’indice conta solo queste testimonianze.",
+  "Ina perditga legida dal team da moderaziun e giuditgada coerenta. L’indice quinta mo questas perditgas."
  ]
 }

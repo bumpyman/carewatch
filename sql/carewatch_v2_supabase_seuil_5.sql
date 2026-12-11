@@ -4,7 +4,8 @@
 -- témoignages ou réponses, comme sur les pages publiques et dans la page « Vos données ».
 -- Le seuil de convergence des alertes (trois témoignages vérifiés) reste inchangé.
 -- À coller dans SQL Editor puis Run. Ré-exécutable sans risque.
--- Prérequis : personnel.sql, alertes_securite.sql.
+-- Prérequis : etablissements.sql (cw_est_moderateur), personnel.sql, alertes_securite.sql.
+-- Contenu : tableau de bord masqué sous 5 ; alertes vues par le comité dès 3, par l'établissement et le public dès 5.
 -- =============================================================================
 
 create or replace function public.etab_tableau_de_bord()
@@ -101,3 +102,138 @@ begin
 end $$;
 revoke execute on function public.etab_tableau_de_bord() from public, anon;
 grant  execute on function public.etab_tableau_de_bord() to authenticated;
+
+-- =============================================================================
+-- Alertes : le comité les voit dès 3 témoignages vérifiés, l'établissement et le public dès 5.
+-- Décision du 11 déc. 2026. Sous 5, on pourrait deviner qui a témoigné dans un petit service.
+-- =============================================================================
+
+create or replace function public.etab_alertes()
+returns jsonb language plpgsql security definer set search_path = public, extensions as $$
+declare
+  v_etab text := public.cw_etablissement_courant();
+begin
+  if v_etab is null then raise exception 'Accès réservé aux comptes établissement' using errcode = '42501'; end if;
+  return coalesce((
+    select jsonb_agg(jsonb_build_object(
+      'service', a.service, 'motif', a.motif, 'n', a.n, 'ouverte_le', a.ouverte_le, 'derniere', a.derniere,
+      'decision', s.decision, 'responsable', s.responsable, 'echeance', s.echeance,
+      'cloture_le', s.cloture_le, 'cloture_note', s.cloture_note, 'maj_le', s.maj_le,
+      'etat', public.cw_alerte_etat(s, a.derniere)
+    ) order by a.ouverte_le)
+    from public.cw_alertes() a
+    left join public.alertes_suivi s on s.etablissement_id = a.etablissement_id and s.service = a.service and s.motif = a.motif
+    where a.etablissement_id = v_etab and a.n >= 5
+  ), '[]'::jsonb);
+end $$;
+revoke execute on function public.etab_alertes() from public, anon;
+grant  execute on function public.etab_alertes() to authenticated;
+
+create or replace function public.etab_alerte_suivre(p jsonb)
+returns jsonb language plpgsql security definer set search_path = public, extensions as $$
+declare
+  v_etab     text := public.cw_etablissement_courant();
+  v_service  text := coalesce(p->>'service', '');
+  v_motif    text := coalesce(p->>'motif', '');
+  v_decision text := nullif(trim(coalesce(p->>'decision', '')), '');
+  v_resp     text := nullif(trim(coalesce(p->>'responsable', '')), '');
+  v_ech      date;
+  v_clore    boolean := coalesce((p->>'cloturer')::boolean, false);
+  v_note     text := nullif(trim(coalesce(p->>'cloture_note', '')), '');
+begin
+  if v_etab is null then raise exception 'Accès réservé aux comptes établissement' using errcode = '42501'; end if;
+  if not exists (select 1 from public.cw_alertes() a where a.etablissement_id = v_etab and a.service = v_service and a.motif = v_motif and a.n >= 5) then
+    raise exception 'Alerte introuvable';
+  end if;
+  if v_decision is null or length(v_decision) < 20 then raise exception 'Décrivez la décision en 20 caractères au moins'; end if;
+  if v_resp is null then raise exception 'Indiquez la fonction responsable'; end if;
+  begin v_ech := (p->>'echeance')::date; exception when others then v_ech := null; end;
+  if v_ech is null then raise exception 'Indiquez une échéance'; end if;
+  if v_clore and (v_note is null or length(v_note) < 20) then raise exception 'Écrivez le bilan en 20 caractères au moins pour clore'; end if;
+  insert into public.alertes_suivi (etablissement_id, service, motif, decision, responsable, echeance, cloture_le, cloture_note, maj_le, maj_par)
+  values (v_etab, v_service, v_motif, left(v_decision, 1500), left(v_resp, 120), v_ech,
+          case when v_clore then now() end, case when v_clore then left(v_note, 1500) end, now(), auth.uid())
+  on conflict (etablissement_id, service, motif) do update
+    set decision = excluded.decision, responsable = excluded.responsable, echeance = excluded.echeance,
+        cloture_le = excluded.cloture_le, cloture_note = excluded.cloture_note, maj_le = now(), maj_par = auth.uid();
+  return jsonb_build_object('ok', true);
+end $$;
+revoke execute on function public.etab_alerte_suivre(jsonb) from public, anon;
+grant  execute on function public.etab_alerte_suivre(jsonb) to authenticated;
+
+create or replace function public.alertes_publiques()
+returns jsonb language sql stable security definer set search_path = public, extensions as $$
+  select coalesce(jsonb_object_agg(etablissement_id, jsonb_build_object(
+           'ouvertes', ouvertes, 'sans_decision_90j', sans_decision_90j, 'cloturees', cloturees)), '{}'::jsonb)
+  from (
+    select a.etablissement_id,
+           count(*) filter (where public.cw_alerte_etat(s, a.derniere) <> 'cloturee') as ouvertes,
+           count(*) filter (where s.decision is null and a.ouverte_le < now() - interval '90 days') as sans_decision_90j,
+           count(*) filter (where public.cw_alerte_etat(s, a.derniere) = 'cloturee') as cloturees
+    from public.cw_alertes() a
+    left join public.alertes_suivi s on s.etablissement_id = a.etablissement_id and s.service = a.service and s.motif = a.motif
+    where a.n >= 5
+    group by a.etablissement_id
+  ) t
+$$;
+revoke execute on function public.alertes_publiques() from public;
+grant  execute on function public.alertes_publiques() to anon, authenticated;
+
+-- Vue du comité (équipe de modération) : toutes les alertes dès 3 témoignages.
+create or replace function public.comite_alertes()
+returns jsonb language plpgsql security definer set search_path = public, extensions as $$
+begin
+  if not public.cw_est_moderateur() then raise exception 'Accès refusé' using errcode = '42501'; end if;
+  return coalesce((
+    select jsonb_agg(jsonb_build_object(
+      'etablissement_id', a.etablissement_id, 'service', a.service, 'motif', a.motif, 'n', a.n, 'ouverte_le', a.ouverte_le,
+      'etat', case when a.n < 5 then 'comite' else public.cw_alerte_etat(s, a.derniere) end
+    ) order by a.n desc, a.ouverte_le)
+    from public.cw_alertes() a
+    left join public.alertes_suivi s on s.etablissement_id = a.etablissement_id and s.service = a.service and s.motif = a.motif
+  ), '[]'::jsonb);
+end $$;
+revoke execute on function public.comite_alertes() from public, anon;
+grant  execute on function public.comite_alertes() to authenticated;
+
+-- Lecture par la personne : sous 5 témoignages, l'alerte apparaît « en examen par le comité », sans décision.
+create or replace function public.lire_recit(p_numero text, p_code text)
+returns jsonb language plpgsql security definer set search_path = public, extensions as $$
+declare
+  v_emp text := public.cw_empreinte_client();
+  v_id  uuid;
+  r     public.recits;
+begin
+  if v_emp is not null then
+    perform public.cw_controler_quota('ip:lire:' || v_emp, 60, interval '1 hour');
+  end if;
+  v_id := public.cw_verifier(p_numero, p_code);
+  if v_id is null then return null; end if;
+  select * into r from public.recits where id = v_id;
+  return jsonb_build_object(
+    'numero', r.numero, 'type', r.type, 'statut', r.statut, 'cree_le', r.cree_le, 'modifie_le', r.modifie_le,
+    'role', r.role, 'source_professionnel', r.source_professionnel,
+    'canton', r.canton, 'etablissement_nom', r.etablissement_nom, 'service', r.service,
+    'date_incident', r.date_incident, 'type_incident', r.type_incident,
+    'dms_score', r.dms_score, 'dms_max', r.dms_max,
+    'recevoir_resultats', r.recevoir_resultats, 'recontact_echange', r.recontact_echange,
+    'recontact_etude', r.recontact_etude, 'publier_fiche', r.publier_fiche,
+    'usage_recherche', r.usage_recherche,
+    'lecture_texte_complet', r.lecture_texte_complet, 'accepte_recontact_email', r.accepte_recontact_email,
+    'renoncement', r.renoncement, 'confiance', r.confiance, 'verification_pro', r.verification_pro, 'verifie_le', r.verifie_le,
+    'reponse_etablissement', (select jsonb_build_object('texte', texte, 'cree_le', cree_le) from public.reponses_etablissement where numero = r.numero),
+    'alertes', case when r.statut in ('verifie', 'publie') and r.type = 'signalement' then coalesce((
+      select jsonb_agg(case when a.n < 5 then jsonb_build_object('motif', a.motif, 'ouverte_le', a.ouverte_le, 'etat', 'comite')
+                       else jsonb_build_object('motif', a.motif, 'ouverte_le', a.ouverte_le, 'decision', s.decision,
+                                          'responsable', s.responsable, 'echeance', s.echeance,
+                                          'cloture_le', s.cloture_le, 'cloture_note', s.cloture_note,
+                                          'etat', public.cw_alerte_etat(s, a.derniere)) end)
+      from public.cw_alertes() a
+      left join public.alertes_suivi s on s.etablissement_id = a.etablissement_id and s.service = a.service and s.motif = a.motif
+      where a.etablissement_id = r.etablissement_id
+        and a.service = coalesce(nullif(r.service, ''), 'Non précisé')
+        and r.motifs_percus ? a.motif
+    ), '[]'::jsonb) else '[]'::jsonb end
+  );
+end $$;
+grant execute on function public.lire_recit(text, text) to anon, authenticated;

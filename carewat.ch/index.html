@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211c';</script>
+    <script>window.CW_I18N_VERSION = '20261211d';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -1123,7 +1123,7 @@ function SuiviEtapes({ recit: r }) {
   if (verifie && !enquete && r.etablissement_nom) {
     etapes.push({ fait: true, titre: 'Compté dans les chiffres de l’établissement', detail: 'L’établissement voit des totaux. Votre texte et votre identité restent cachés.' });
     etapes.push({ fait: !!rep, titre: rep ? 'L’établissement a répondu' : 'Réponse de l’établissement attendue', detail: rep ? d(r.reponse_etablissement.cree_le) : 'Délai demandé, quatorze jours.' });
-    etapes.push({ fait: alertes.length > 0, titre: alertes.length ? 'Alerte ouverte, mesure demandée' : 'Pas d’alerte pour l’instant', detail: alertes.length ? '' : 'Trois témoignages vérifiés sur le même service et le même motif ouvrent une alerte. L’établissement doit alors décider d’une mesure.' });
+    etapes.push({ fait: alertes.length > 0, titre: !alertes.length ? 'Pas d’alerte pour l’instant' : alertes.every(a => a.etat === 'comite') ? 'Alerte examinée par le comité' : 'Alerte transmise, mesure demandée', detail: alertes.length ? '' : 'Dès 3 témoignages vérifiés sur le même service et le même motif, le comité d’éthique et de vigilance examine la situation. Dès 5, l’établissement doit décider d’une mesure.' });
   }
   if (verifie && enquete) etapes.push({ fait: true, titre: 'Compté dans les résultats', detail: 'Votre réponse entre dans les moyennes publiées, jamais seule.' });
   return (
@@ -1142,8 +1142,8 @@ function SuiviEtapes({ recit: r }) {
           {alertes.map((a, i) => { const [etat, cls] = CW_ALERTE_ETATS[a.etat] || [a.etat, 'bg-gray-100 text-gray-700']; return (
             <div key={i} className="bg-white border border-gray-200 rounded-lg p-2.5 text-sm">
               <p className="flex flex-wrap items-center gap-2"><span className="font-medium">Alerte ouverte le {d(a.ouverte_le)}</span><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></p>
-              {a.decision ? <p className="text-gray-700 mt-1"><strong>Décision</strong> {a.decision}{a.echeance ? ` Échéance prévue le ${d(a.echeance)}.` : ''}</p> : <p className="text-gray-600 mt-1">L’établissement n’a pas encore inscrit de décision.</p>}
-              {a.cloture_note && <p className="text-gray-700 mt-1"><strong>Effet constaté</strong> {a.cloture_note}</p>}
+              {a.etat === 'comite' ? <p className="text-gray-600 mt-1">Le comité examine la situation. L’établissement la reçoit dès 5 témoignages.</p> : a.decision ? <p className="text-gray-700 mt-1"><strong>Décision</strong> {a.decision}{a.echeance ? ` Échéance prévue le ${d(a.echeance)}.` : ''}</p> : <p className="text-gray-600 mt-1">L’établissement n’a pas encore inscrit de décision.</p>}
+              {a.cloture_note && <p className="text-gray-700 mt-1"><strong>Bilan de la mesure</strong> {a.cloture_note}</p>}
             </div>
           ); })}
         </div>
@@ -6418,7 +6418,11 @@ function EtabAlertesPage() {
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <h2 className="text-xl font-bold mb-4">Alertes et plan d’action</h2>
-      <ol className="grid sm:grid-cols-4 gap-2 mb-5 text-sm">{['Trois témoignages vérifiés visent le même service pour le même motif, en douze mois', 'L’établissement décide d’une mesure', 'Une fonction en répond, avec une date', 'La mesure faite, l’établissement décrit son effet et ferme l’alerte'].map((t, i) => <li key={t} className="p-3 rounded-xl bg-gray-50 border border-gray-200"><span className="block text-xs text-teal-700 font-semibold">Étape {i + 1}</span>{t}</li>)}</ol>
+      <ol className="grid sm:grid-cols-4 gap-2 mb-5 text-sm">{['Dès 3 témoignages vérifiés sur le même service et le même motif, en 12 mois, le comité d’éthique et de vigilance examine la situation', 'Dès 5, l’établissement reçoit l’alerte et décide d’une mesure', 'Une fonction en répond, avec une date', 'La mesure faite, l’établissement écrit son bilan et clôt l’alerte'].map((t, i) => <li key={t} className="p-3 rounded-xl bg-gray-50 border border-gray-200"><span className="block text-xs text-teal-700 font-semibold">Étape {i + 1}</span>{t}</li>)}</ol>
+      <details className="mb-4 bg-gray-50 border border-gray-200 rounded-xl p-3 text-sm">
+        <summary className="cursor-pointer font-semibold">Les mots de cette page</summary>
+        <dl className="mt-2 space-y-1.5">{CW_GLOSSAIRE_TERMES.filter(([t]) => ['Alerte', 'Motif', 'Témoignage vérifié', 'Comité d’éthique et de vigilance', 'Mesure', 'Fonction responsable', 'Bilan de la mesure'].includes(t)).map(([t, d]) => <div key={t}><dt className="inline font-medium">{t}. </dt><dd className="inline text-gray-700">{d}</dd></div>)}</dl>
+      </details>
       <Card className="p-4 mb-4">
         <h3 className="font-semibold mb-1">Alertes par établissement</h3>
         <p className="text-xs text-gray-500 mb-3">La page publie des nombres, sans service et sans motif.</p>
@@ -6436,7 +6440,7 @@ function EtabAlertesPage() {
         <h3 className="font-semibold mb-1">Qui voit quoi</h3>
         <ul className="list-disc pl-5 text-sm text-gray-700 space-y-1">
           <li>L’établissement voit le service, le motif, le nombre de témoignages et inscrit le suivi.</li>
-          <li>Les personnes qui ont témoigné voient la décision, la date prévue et l’effet constaté.</li>
+          <li>Les personnes qui ont témoigné voient la décision, la date prévue et le bilan de la mesure.</li>
           <li>Le public voit les nombres de ce tableau.</li>
         </ul>
         <Button size="sm" className="mt-3" onClick={() => setView('moderation')}>Se connecter avec un compte établissement</Button>
@@ -6503,9 +6507,9 @@ function EtabGouvernancePage() {
   );
 }
 
-// Alertes de convergence : trois témoignages vérifiés ou plus, même service, même motif, sur douze mois.
+// Alertes : le comité les voit dès 3 témoignages vérifiés (même service, même motif, 12 mois), l'établissement dès 5.
 // L'établissement inscrit une décision, une fonction responsable, une échéance, puis la clôture écrite.
-const CW_ALERTE_ETATS = { a_traiter: ['À traiter', 'bg-rose-100 text-rose-800'], en_cours: ['En cours', 'bg-sky-100 text-sky-800'], en_retard: ['Échéance dépassée', 'bg-amber-100 text-amber-800'], cloturee: ['Clôturée', 'bg-emerald-100 text-emerald-800'], rouverte: ['Rouverte après de nouveaux témoignages', 'bg-rose-100 text-rose-800'] };
+const CW_ALERTE_ETATS = { comite: ['Examen par le comité', 'bg-gray-100 text-gray-700'], a_traiter: ['À traiter', 'bg-rose-100 text-rose-800'], en_cours: ['En cours', 'bg-sky-100 text-sky-800'], en_retard: ['Échéance dépassée', 'bg-amber-100 text-amber-800'], cloturee: ['Clôturée', 'bg-emerald-100 text-emerald-800'], rouverte: ['Rouverte après de nouveaux témoignages', 'bg-rose-100 text-rose-800'] };
 function AlertesEtablissement({ motifLibelle }) {
   const [liste, setListe] = useState(null);
   const [erreur, setErreur] = useState('');
@@ -6534,7 +6538,7 @@ function AlertesEtablissement({ motifLibelle }) {
   return (
     <div>
       <Card className="p-4 mb-4 bg-gray-50">
-        <p className="text-sm text-gray-700">Trois témoignages vérifiés sur le même service et le même motif, en douze mois, ouvrent une alerte. Décidez d’une mesure, nommez une fonction responsable et fixez une date. Une fois la mesure faite, décrivez son effet pour fermer l’alerte.</p>
+        <p className="text-sm text-gray-700">Vous recevez une alerte dès 5 témoignages vérifiés sur le même service et le même motif, en 12 mois. Décidez d’une mesure, nommez une fonction responsable et fixez une date. Une fois la mesure faite, écrivez son bilan pour clore l’alerte.</p>
         <p className="text-sm text-gray-700 mt-2">Les personnes concernées voient la suite donnée. Le public voit seulement le nombre d’alertes restées sans décision écrite plus de trois mois.</p>
       </Card>
       {msg && <p role="status" className="text-sm text-teal-800 mb-3">{msg}</p>}
@@ -6546,7 +6550,7 @@ function AlertesEtablissement({ motifLibelle }) {
             <div className="flex flex-wrap items-center gap-2 mb-1"><h3 className="font-semibold">{a.service} · {motifLibelle(a.motif)}</h3><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></div>
             <p className="text-xs text-gray-500 mb-3">{a.n} témoignages vérifiés · alerte ouverte le {cwDateCourte(String(a.ouverte_le).slice(0, 10))}{a.maj_le ? ' · mise à jour le ' + cwDateCourte(String(a.maj_le).slice(0, 10)) : ''}</p>
             {a.etat === 'cloturee' ? (
-              <div className="text-sm text-gray-700 space-y-1"><p><strong>Décision</strong> {a.decision}</p><p><strong>Responsable</strong> {a.responsable}</p><p><strong>Effet constaté</strong> {a.cloture_note}</p></div>
+              <div className="text-sm text-gray-700 space-y-1"><p><strong>Décision</strong> {a.decision}</p><p><strong>Responsable</strong> {a.responsable}</p><p><strong>Bilan de la mesure</strong> {a.cloture_note}</p></div>
             ) : (<>
               <label className="block text-sm font-semibold text-gray-800 mb-1" htmlFor={'dec-' + k}>Décision</label>
               <textarea id={'dec-' + k} value={f.decision || ''} onChange={e => maj(k, 'decision', e.target.value)} maxLength={1500} rows={3} placeholder="La décision de l’établissement." className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm mb-3" />
@@ -6554,8 +6558,8 @@ function AlertesEtablissement({ motifLibelle }) {
                 <Input label="Fonction responsable" value={f.responsable || ''} onChange={v => maj(k, 'responsable', v)} placeholder="Par exemple direction des soins" />
                 <Input label="Échéance" type="date" value={f.echeance || ''} onChange={v => maj(k, 'echeance', v)} />
               </div>
-              <CwSwitch id={'clore-' + k} checked={!!f.cloturer} onChange={v => maj(k, 'cloturer', v)} titre="La mesure est faite" detail="Décrivez son effet pour fermer l’alerte." />
-              {f.cloturer && <textarea value={f.cloture_note || ''} onChange={e => maj(k, 'cloture_note', e.target.value)} maxLength={1500} rows={3} aria-label="Effet constaté" placeholder="Effet constaté et mesures gardées." className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm mt-2" />}
+              <CwSwitch id={'clore-' + k} checked={!!f.cloturer} onChange={v => maj(k, 'cloturer', v)} titre="La mesure est faite" detail="Écrivez son bilan pour clore l’alerte." />
+              {f.cloturer && <textarea value={f.cloture_note || ''} onChange={e => maj(k, 'cloture_note', e.target.value)} maxLength={1500} rows={3} aria-label="Bilan de la mesure" placeholder="Changement obtenu et mesures gardées." className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm mt-2" />}
               <Button size="sm" className="mt-3" onClick={() => enregistrer(a)} disabled={busy === k}>{busy === k ? 'Enregistrement…' : 'Enregistrer le suivi'}</Button>
               <MesuresProposees declencheurs={['motif:' + a.motif, 'alerte:' + (a.etat === 'a_traiter' && new Date(a.ouverte_le) < new Date(Date.now() - 90 * 864e5) ? 'sans_decision' : a.etat)]} max={2} />
             </>)}
@@ -7078,6 +7082,28 @@ function QuestionsPage() {
 }
 
 // Équipe : répondre aux questions, publier, archiver
+// Toutes les alertes, dès 3 témoignages vérifiés, pour le comité d'éthique et de vigilance.
+function ComiteAlertes({ signaler }) {
+  const { DB } = useApp();
+  const nomEtab = id => { const i = (DB.institutions || []).find(x => x.id === id); return i ? i.fullName : id; };
+  const [l, setL] = useState(null);
+  useEffect(() => { window.cwDb.rpc('comite_alertes').then(({ data, error }) => { if (error) { signaler('Alertes indisponibles : ' + (error.message || '')); setL([]); } else setL(Array.isArray(data) ? data : []); }); }, []);
+  const d = v => v ? cwDateCourte(String(v).slice(0, 10)) : '';
+  if (!l) return <p className="text-sm text-gray-600">Chargement…</p>;
+  return (
+    <Card className="p-4">
+      <h3 className="font-semibold mb-1">Alertes</h3>
+      <p className="text-sm text-gray-600 mb-3">Dès 3 témoignages vérifiés sur le même service et le même motif, en 12 mois. L’établissement reçoit l’alerte dès 5.</p>
+      {l.length === 0 ? <p className="text-sm text-gray-600">Aucune alerte.</p> : (
+        <table className="w-full text-sm"><thead><tr className="text-left text-gray-500"><th className="py-1 pr-3">Établissement</th><th className="py-1 pr-3">Service</th><th className="py-1 pr-3">Motif</th><th className="py-1 pr-3">Témoignages</th><th className="py-1 pr-3">Ouverte le</th><th className="py-1">État</th></tr></thead>
+          <tbody>{l.map((a, i) => { const [etat, cls] = CW_ALERTE_ETATS[a.etat] || [a.etat, 'bg-gray-100 text-gray-700']; return (
+            <tr key={i} className="border-t border-gray-100"><td data-label="Établissement" className="py-1 pr-3">{nomEtab(a.etablissement_id)}</td><td data-label="Service" className="py-1 pr-3">{a.service}</td><td data-label="Motif" className="py-1 pr-3">{a.motif}</td><td data-label="Témoignages" className="py-1 pr-3">{a.n}</td><td data-label="Ouverte le" className="py-1 pr-3">{d(a.ouverte_le)}</td><td data-label="État" className="py-1"><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></td></tr>
+          ); })}</tbody></table>
+      )}
+    </Card>
+  );
+}
+
 function AdminQuestions({ signaler }) {
   const [liste, setListe] = useState(null);
   const [brouillons, setBrouillons] = useState({});
@@ -13601,18 +13627,24 @@ function FeedbackPage() {
 
 // Glossaire : sigles et mots peu courants, en langage simple.
 const CW_GLOSSAIRE_TERMES = [
+  ['Alerte', 'Signal qu’un même problème se répète dans un service. Elle s’ouvre quand 3 témoignages vérifiés visent le même service pour le même motif, en 12 mois.'],
   ['ANQ', 'Association nationale pour le développement de la qualité dans les hôpitaux et les cliniques. Elle organise des enquêtes nationales auprès des patient·e·s.'],
   ['API (interface de programmation)', 'Un moyen pour un programme informatique de lire les données ouvertes de CareWatch.'],
   ['Autoévaluation', 'Un établissement se situe lui-même sur la grille de maturité. Son résultat est confronté aux données mesurées.'],
+  ['Bilan de la mesure', 'Le texte que l’établissement écrit pour clore une alerte. Il dit ce qui a changé, par exemple « interprète présent·e à 9 consultations sur 10 ».'],
   ['CC BY, AGPL', 'Licences libres. CC BY permet de réutiliser des données en citant la source. AGPL oblige à publier le code modifié sous la même licence.'],
+  ['Comité d’éthique et de vigilance', 'Le comité qui encadre CareWatch, indépendant des établissements. Il examine chaque alerte avant de la transmettre.'],
   ['CER-VD', 'Commission cantonale d’éthique de la recherche sur l’être humain du canton de Vaud.'],
   ['CIRS', 'Système interne de déclaration des incidents de sécurité, géré par chaque établissement.'],
   ['Culture juste', 'Une organisation où l’on peut signaler un problème sans craindre de sanction injuste, et où l’on cherche les causes plutôt que des coupables.'],
   ['Discrimination vécue', 'Le fait d’avoir été moins bien traité·e que les autres, par exemple moins de courtoisie, de respect ou de qualité de soins.'],
   ['DMS', 'Échelle Discrimination in Medical Settings. Questionnaire de sept questions sur la façon dont on est traité·e dans les soins.'],
   ['Équité', 'Chaque personne reçoit ce dont elle a besoin pour être bien soignée, avec la même courtoisie, le même respect et la même qualité de soins que toute autre personne.'],
+  ['Fonction responsable', 'Le poste chargé de la mesure, par exemple « cheffe de service de pédiatrie ». On indique le poste, pas le nom.'],
   ['Inégalité', 'Une différence mesurable entre des groupes de personnes, par exemple l’espérance de vie selon le revenu.'],
   ['Inéquité (ou iniquité)', 'Une inégalité que l’on pourrait éviter et que l’on juge injuste. Le terme est employé en santé publique.'],
+  ['Mesure', 'Une action décidée par l’établissement pour corriger le problème, par exemple réserver un·e interprète pour chaque consultation.'],
+  ['Motif', 'La raison pour laquelle la personne pense avoir été moins bien traitée : langue, origine, handicap, âge, etc.'],
   ['Note d’équité', 'Note par établissement, de 0 à 100. Elle est publiée à partir de cinq témoignages vérifiés. Plus elle est haute, mieux c’est.'],
   ['LAMal', 'Loi fédérale sur l’assurance-maladie.'],
   ['LAVI', 'Loi fédérale sur l’aide aux victimes d’infractions. Les centres LAVI conseillent et aident gratuitement.'],
@@ -13625,7 +13657,7 @@ const CW_GLOSSAIRE_TERMES = [
   ['Sens de cohérence', 'Le sentiment de comprendre sa situation, de pouvoir y faire face et de lui trouver du sens. Notion du chercheur Aaron Antonovsky.'],
   ['Stade de maturité', 'Un niveau de la grille, de 0 (non démarré) à 6 (exemplaire).'],
   ['Stratifié', 'Les résultats sont séparés par groupe, par exemple par service ou par motif, pour voir les écarts.'],
-  ['Témoignage vérifié', 'Un témoignage relu par l’équipe de modération et jugé cohérent. Seuls ces témoignages comptent dans l’indice.'],
+  ['Témoignage vérifié', 'Un témoignage relu par l’équipe de modération et jugé cohérent. L’indice ne compte que ces témoignages.'],
 ];
 function GlossairePage() {
   return (
@@ -14805,7 +14837,7 @@ function ModerationPage({ integre }) {
     <>
     {carteCompte}
     <div className="flex flex-wrap gap-1.5 mb-4">
-      {[['tableau', 'Tableau de bord'], ['moderation', 'Modération'], ['questions', 'Questions'], ...(estAdmin ? [['referentiels', 'Référentiels'], ['acces', 'Accès et comptes']] : [])].map(([v, l]) => (
+      {[['tableau', 'Tableau de bord'], ['moderation', 'Modération'], ['questions', 'Questions'], ['alertes', 'Alertes'], ...(estAdmin ? [['referentiels', 'Référentiels'], ['acces', 'Accès et comptes']] : [])].map(([v, l]) => (
         <button key={v} onClick={() => setOnglet(v)} className={`px-3 py-1.5 rounded-full text-sm font-medium ${onglet === v ? 'bg-gray-800 text-white' : 'bg-gray-100 text-gray-700'}`}>{l}{v === 'moderation' && tousRecits ? ` · ${tousRecits.filter(r => !['verifie', 'publie', 'rejete', 'retire'].includes(r.statut)).length} à relire` : ''}</button>
       ))}
     </div>
@@ -14813,6 +14845,7 @@ function ModerationPage({ integre }) {
     {estAdmin && onglet === 'referentiels' && <AdminReferentiels signaler={setMsg} />}
     {estAdmin && onglet === 'acces' && <><AdminAcces signaler={setMsg} dateFr={dateFr} />{carteNda}</>}
     {onglet === 'questions' && <AdminQuestions signaler={setMsg} />}
+    {onglet === 'alertes' && <ComiteAlertes signaler={setMsg} />}
     {onglet === 'moderation' && (<>
     {!estAdmin && carteNda}
     {panneauModeration}
