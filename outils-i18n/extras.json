@@ -19366,5 +19366,17 @@
   "Zum Beispiel: Gebäude B, 2. Stock, Notfall",
   "Per esempio: edificio B, 2° piano, pronto soccorso",
   "Per exempel: edifizi B, 2. plaun, urgenza"
+ ],
+ "Quel service de l’établissement? (facultatif)": [
+  "Which department of the institution? (optional)",
+  "Welcher Dienst der Einrichtung? (freiwillig)",
+  "Quale reparto della struttura? (facoltativo)",
+  "Tge servetsch da l’instituziun? (facultativ)"
+ ],
+ "Tapez le nom d’un service": [
+  "Type the name of a department",
+  "Namen eines Dienstes eingeben",
+  "Digitate il nome di un reparto",
+  "Tippai il num d’in servetsch"
  ]
 }

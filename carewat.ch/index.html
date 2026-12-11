@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212t';</script>
+    <script>window.CW_I18N_VERSION = '20261212u';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6844,7 +6844,7 @@ const CW_LIEUX_OBS = [['accueil_principal', 'Accueil principal'], ['urgences', '
 const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le'], ['responsable', 'Responsable'], ['auditeur', 'Auditeur·rice ou inspecteur·rice'], ['citoyen', 'Citoyen·ne']];
 const cwObsCle = (d, q) => 'd' + d + 'q' + q;
 function ObservationCitoyenne() {
-  const { DB, setView } = useApp();
+  const { DB, setView, ref: refDonnees } = useApp();
   const [sourcesOuvertes] = useState(() => { try { const v = sessionStorage.getItem('cw_obs_sources') === '1'; sessionStorage.removeItem('cw_obs_sources'); return v; } catch (e) { return false; } });
   const refSources = useRef(null);
   useEffect(() => { if (sourcesOuvertes && refSources.current) setTimeout(() => refSources.current.scrollIntoView({ behavior: 'smooth', block: 'start' }), 300); }, []);
@@ -6853,6 +6853,12 @@ function ObservationCitoyenne() {
   const [profil, setProfil] = useState('');
   const [lieu, setLieu] = useState('');
   const [lieuPrecis, setLieuPrecis] = useState('');
+  // Service observé : choisi dans la même liste que les signalements, pour pouvoir regrouper et comparer.
+  const groupesServices = (() => {
+    const propres = refDonnees && Array.isArray(refDonnees.services_etablissement) ? refDonnees.services_etablissement.filter(x => x.etablissement_id === etab).map(x => ({ cat: x.categorie, items: Array.isArray(x.items) ? x.items : [] })) : [];
+    return propres.length ? propres : (DB.services || []).map(g => ({ cat: g.cat, items: g.items }));
+  })();
+  useEffect(() => { setLieuPrecis(''); }, [etab]);
   const [ouvert, setOuvert] = useState(0);
   const [rep, setRep] = useState({});
   const [notes, setNotes] = useState('');
@@ -6937,7 +6943,7 @@ function ObservationCitoyenne() {
       </div>
       <div className="grid sm:grid-cols-2 gap-3 mb-5">
         <Select label="Quel lieu de l’établissement avez-vous observé?" value={lieu} onChange={setLieu} options={[{ value: '', label: 'Choisissez' }, ...CW_LIEUX_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
-        <Input label="Où exactement dans l’établissement? (facultatif)" value={lieuPrecis} onChange={v => setLieuPrecis(v.slice(0, 120))} placeholder="Par exemple: bâtiment B, 2e étage, urgences" />
+        <SearchableSelect label="Quel service de l’établissement? (facultatif)" value={lieuPrecis} onChange={setLieuPrecis} groups={groupesServices} placeholder="Tapez le nom d’un service" />
       </div>
       <p className="text-xs text-gray-500 -mt-3 mb-5">Remplissez une grille par lieu visité, par exemple une pour l’accueil des urgences et une pour l’accueil de la maternité. Deux accueils d’un même hôpital peuvent fonctionner très différemment.</p>
       {etab && pub && !pub.absent && (
