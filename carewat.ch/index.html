@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211n';</script>
+    <script>window.CW_I18N_VERSION = '20261211o';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6315,7 +6315,7 @@ const CW_ROLES_ETAB = [
   { id: 'audit', ref: 'canton', label: 'Audit et inspection', court: 'Audit interne et externe, Cour des comptes, inspection cantonale, patient·e·s auditeur·rice·s', interet: 'Préparer une visite avec des données continues et vérifiées, puis vérifier sur place.',
     indicateurs: ['Note d’équité et motifs signalés, sur 12 mois', 'Alertes avec décision, échéance et bilan', 'Écart entre le stade de maturité déclaré et les données mesurées'],
     outils: [['etab-gouvernance', 'Rapport et grille de contrôle'], ['observation', 'Grille d’observation'], ['etab-alertes', 'Alertes par établissement'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
-  { id: 'citoyen', ref: 'canton', label: 'Patient·e·s, proches, citoyen·ne·s et associations', court: 'Toute personne ou association qui veut vérifier les engagements d’un établissement', interet: 'Observer sur place et vérifier les engagements d’un établissement. Cette pratique s’appelle la sous-veillance. Le NHS anglais l’organise avec des patient·e·s (15 Steps Challenge, PLACE). Les sources sont sur la page Observer un établissement.',
+  { id: 'citoyen', ref: 'canton', label: 'Patient·e·s, proches, citoyen·ne·s et associations', court: 'Toute personne ou association qui veut vérifier les engagements d’un établissement', interet: 'Quelques outils pour observer sur place et vérifier les engagements d’un établissement. Cette pratique de sous-veillance est courante dans le système de soins de santé anglais (NHS), et est menée en partie par des patient·e·s.', enSavoirPlus: true,
     indicateurs: ['Alertes publiques par établissement et suites données', 'Note d’équité et motifs signalés', 'Stade de maturité déclaré par l’établissement'],
     outils: [['observation', 'Grille d’observation'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Questions à poser'], ['opendata', 'Données ouvertes']] },
   { id: 'commune', ref: 'canton', label: 'Communes', court: 'Exécutif communal, action sociale, intégration, EMS et soins à domicile', interet: 'Selon le canton, les communes gèrent ou financent des EMS, l’aide et les soins à domicile, l’action sociale et l’intégration. CareWatch les aide à repérer les obstacles aux soins de leurs habitant·e·s et à agir avec les associations locales.',
@@ -6613,7 +6613,7 @@ function EtabAccueil() {
           <section aria-live="polite" className="rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden">
             <div className="p-5 flex items-start gap-4" style={{ background: 'linear-gradient(180deg,#0a2523,#0e3633)', color: '#f6f1e7' }}>
               <span className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: '#efe2bd', color: '#0b2523' }}><IconeRole className="w-6 h-6" /></span>
-              <div><h3 className="text-lg font-bold">{r.label}</h3>{r.court && <p className="text-sm opacity-80">{r.court}</p>}<p className="text-sm mt-2" style={{ color: '#e8efe9' }}>{r.interet}</p></div>
+              <div><h3 className="text-lg font-bold">{r.label}</h3>{r.court && <p className="text-sm opacity-80">{r.court}</p>}<p className="text-sm mt-2" style={{ color: '#e8efe9' }}>{r.interet}</p>{r.enSavoirPlus && <button onClick={() => { try { sessionStorage.setItem('cw_obs_sources', '1'); } catch (e) {} setView('observation'); }} className="mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold" style={{ background: '#efe2bd', color: '#0a2523' }}>En savoir plus <ArrowRight className="w-4 h-4" /></button>}</div>
             </div>
             <div className="grid md:grid-cols-2 gap-5 p-5">
               <div>
@@ -6774,6 +6774,9 @@ const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['profe
 const cwObsCle = (d, q) => 'd' + d + 'q' + q;
 function ObservationCitoyenne() {
   const { DB, setView } = useApp();
+  const [sourcesOuvertes] = useState(() => { try { const v = sessionStorage.getItem('cw_obs_sources') === '1'; sessionStorage.removeItem('cw_obs_sources'); return v; } catch (e) { return false; } });
+  const refSources = useRef(null);
+  useEffect(() => { if (sourcesOuvertes && refSources.current) setTimeout(() => refSources.current.scrollIntoView({ behavior: 'smooth', block: 'start' }), 300); }, []);
   const [etab, setEtab] = useState('');
   const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
   const [profil, setProfil] = useState('');
@@ -6823,7 +6826,7 @@ function ObservationCitoyenne() {
           <li><a className="underline" href="https://www.aphp.fr/patient-public/label-hospitalite/label-hospitalite-la-methodologie" target="_blank" rel="noopener noreferrer">Label Hospitalité de l’AP-HP</a> et <a className="underline" href="https://www.chuv.ch/fileadmin/sites/dso/documents/dso-congres-asi-accueillir-aux-urgences-poster.pdf" target="_blank" rel="noopener noreferrer">CHUV, accueillir aux urgences</a>.</li>
         </ul>
       </details>
-      <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
+      <details id="cw-obs-sources" ref={refSources} open={sourcesOuvertes} className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
         <summary className="cursor-pointer font-semibold text-gray-900">Sources et cadre légal</summary>
         <ul className="text-sm text-gray-700 space-y-2 mt-2">
           <li><strong>Un concept étudié.</strong> La sous-veillance désigne l’observation des institutions par les personnes qu’elles servent. Le terme vient de Mann, Nolan et Wellman (2003). <a className="underline" href="https://doi.org/10.24908/ss.v1i3.3344" target="_blank" rel="noopener noreferrer">Article, Surveillance & Society</a></li>
