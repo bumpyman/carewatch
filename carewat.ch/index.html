@@ -39,7 +39,7 @@
       .items-baseline{align-items:baseline}.list-decimal{list-style-type:decimal}.max-h-\[92vh\]{max-height:92vh}
       .bg-amber-700{background-color:#b45309}
       .bg-teal-700{background-color:#0f766e}.bg-white\/20{background-color:rgba(255,255,255,.2)}.h-9{height:2.25rem}.w-9{width:2.25rem}.leading-snug{line-height:1.375}
-      .top-3{top:.75rem}.no-underline{text-decoration:none}.w-60{width:15rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      .top-3{top:.75rem}.w-11{width:2.75rem}.h-11{height:2.75rem}.opacity-80{opacity:.8}.no-underline{text-decoration:none}.w-60{width:15rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
       /* Identité visuelle de l'espace connecté, alignée sur l'accueil public */
       .cw-menu{background:linear-gradient(180deg,#0a2523 0%,#0e3633 100%);color:#e8efe9}
       .cw-menu-logo{color:#f6f1e7;border-bottom:1px solid rgba(239,226,189,.15)}
@@ -63,7 +63,7 @@
       main#contenu.flex-1 .bg-gray-50{background-color:#f6f8f7}
       @media (min-width:640px){.sm\:flex-1{flex:1 1 0%}.sm\:gap-4{gap:1rem}.sm\:mb-0{margin-bottom:0}}
       @media (min-width:768px){.md\:mx-8{margin-left:2rem;margin-right:2rem}.md\:px-8{padding-left:2rem;padding-right:2rem}}
-      @media (min-width:1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+      @media (min-width:1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:grid{display:grid}.lg\:block{display:block}.lg\:hidden{display:none}.lg\:gap-6{gap:1.5rem}.lg\:sticky{position:sticky}.lg\:top-4{top:1rem}}
         * { font-family: system-ui, -apple-system, sans-serif; }
         
         /* ============================================
@@ -6363,7 +6363,7 @@ function FicheMesure({ f, ouverte }) {
             ) : <p>{f.en_pratique}</p>}
           </Bloc>
           {Array.isArray(f.outils) && f.outils.length > 0 && <Bloc icone={Download} titre="Outils prêts à l’emploi"><ul className="space-y-1">{f.outils.map((t, i) => <li key={i}>{t.url ? <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline font-medium">{t.nom}</a> : <span className="font-medium">{t.nom}</span>}{t.type ? <span className="text-xs text-gray-500"> · {t.type}</span> : null}{t.description ? <span className="block text-xs text-gray-600">{t.description}</span> : null}</li>)}</ul></Bloc>}
-          <Bloc icone={Star} titre="Pour aller plus loin"><ul className="space-y-2">{(Array.isArray(f.innovations) ? f.innovations : []).map((t, i) => <li key={i} className="rounded-lg bg-amber-50 border border-amber-100 p-2.5">{(t.titre || t.nom) && <span className="font-medium text-gray-900">{t.titre || t.nom} </span>}{t.texte || t.comment || t.description}{t.url ? <> <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline text-xs">source</a></> : null}{Array.isArray(t.references) && t.references.length > 0 && <span className="block text-xs text-gray-500 mt-1">{t.references.map((r, j) => <React.Fragment key={j}>{j > 0 ? ' · ' : ''}<a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{String(r.texte || '').split('.')[0]}</a></React.Fragment>)}</span>}</li>)}<li className="rounded-lg bg-white border border-gray-200 p-2.5"><a href="/policy/" className="underline font-medium">CareWatch Policy</a> estime l’effet des lois et des votations de votre canton sur l’accès aux soins et les inégalités de santé.</li></ul></Bloc>
+          {Array.isArray(f.innovations) && f.innovations.length > 0 && <Bloc icone={Star} titre="Pour aller plus loin"><ul className="space-y-2">{f.innovations.map((t, i) => <li key={i} className="rounded-lg bg-amber-50 border border-amber-100 p-2.5">{(t.titre || t.nom) && <span className="font-medium text-gray-900">{t.titre || t.nom} </span>}{t.texte || t.comment || t.description}{t.url ? <> <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline text-xs">source</a></> : null}{Array.isArray(t.references) && t.references.length > 0 && <span className="block text-xs text-gray-500 mt-1">{t.references.map((r, j) => <React.Fragment key={j}>{j > 0 ? ' · ' : ''}<a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{String(r.texte || '').split('.')[0]}</a></React.Fragment>)}</span>}</li>)}</ul></Bloc>}
           {f.indicateur_suivi && <Bloc icone={TrendingUp} titre="Indicateur de suivi">{typeof f.indicateur_suivi === 'string' ? <p>{f.indicateur_suivi}</p> : <p>{f.indicateur_suivi.indicateur}<span className="block text-xs text-gray-500">{[f.indicateur_suivi.source && 'Source : ' + f.indicateur_suivi.source, f.indicateur_suivi.frequence].filter(Boolean).join(' · ')}</span></p>}</Bloc>}
           <Bloc icone={BookOpen} titre="État des preuves">
             <p>{f.pourquoi}</p>
@@ -6450,7 +6450,7 @@ function ReferentielPage() {
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <EnteteVolet titre="Référentiel des mesures" icone={BookOpen}>Bonnes pratiques et mesures correctives pour améliorer l’équité des soins et le climat de travail. Chaque fiche du référentiel dit comment mettre en place la mesure, l’état des preuves et ses limites.</EnteteVolet>
       {ref && ref.revise_le && <p className="text-sm text-gray-500 mb-3">{`Dernière révision le ${cwDateCourte(ref.revise_le)}.`}</p>}
-      <a href="/policy/" className="flex items-center gap-3 rounded-xl border border-gray-200 bg-white shadow-sm p-3 mb-5 hover:bg-teal-50 no-underline"><Scale className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1 text-sm text-gray-800"><strong>CareWatch Policy</strong> estime l’effet des lois et des votations suisses sur l’accès aux soins, les années de vie en bonne santé et les inégalités. Choisissez un canton, ajoutez des lois, l’impact s’affiche.</span><ExternalLink className="w-4 h-4 text-gray-500" /></a>
+      <a href="/policy/" className="flex items-center gap-4 rounded-2xl p-4 mb-5 no-underline shadow-sm" style={{ background: 'linear-gradient(180deg,#0a2523,#0e3633)', color: '#f6f1e7' }}><span className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: '#efe2bd', color: '#0b2523' }}><Scale className="w-6 h-6" /></span><span className="flex-1 text-sm"><strong>CareWatch Policy</strong> estime l’effet des lois et des votations suisses sur l’accès aux soins, les années de vie en bonne santé et les inégalités. Choisissez un canton, ajoutez des lois, l’impact s’affiche.</span><ExternalLink className="w-5 h-5" style={{ color: '#efe2bd' }} /></a>
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
       {ref && fiches.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Le référentiel est en préparation. Les premières fiches sont en cours de vérification.</p></Card>}
       {fiches.length > 0 && (<>
@@ -6506,55 +6506,54 @@ function EnteteVolet({ surtitre, titre, icone: I, children }) {
 
 function EtabAccueil() {
   const { setView } = useApp();
-  const [role, setRoleEtat] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
-  const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} setTimeout(() => { const el = document.getElementById('cw-fiche-role'); if (el) { el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); el.focus({ preventScroll: true }); } }, 50); };
-  const r = CW_ROLES_ETAB.find(x => x.id === role);
-  const IconeRole = r ? (CW_ROLE_ICONES[r.id] || Building) : Building;
+  const [role, setRoleEtat] = useState(() => { try { return localStorage.getItem('cw_role_etab') || 'direction'; } catch (e) { return 'direction'; } });
+  const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} };
+  const r = CW_ROLES_ETAB.find(x => x.id === role) || CW_ROLES_ETAB[0];
+  const IconeRole = CW_ROLE_ICONES[r.id] || Building;
   return (
-    <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet titre="Choisissez votre rôle" icone={Building} />
-      <div role="radiogroup" aria-label="Votre rôle">
-        {CW_GROUPES_ROLES.map(([titre, ids]) => (
-          <section key={titre} className="mb-5">
-            <h3 className="text-sm font-semibold text-gray-500 mb-2">{titre}</h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
-              {ids.map(id => CW_ROLES_ETAB.find(x => x.id === id)).filter(Boolean).map(x => { const I = CW_ROLE_ICONES[x.id] || Building; const actif = role === x.id; return (
-                <button key={x.id} role="radio" aria-checked={actif} onClick={() => setRole(x.id)} className={`text-left flex items-start gap-3 p-3 rounded-xl border-2 transition-colors ${actif ? 'border-teal-600 bg-teal-50' : 'border-gray-200 bg-white hover:border-teal-300'}`}>
-                  <span className={`w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 ${actif ? 'bg-teal-600 text-white' : 'bg-teal-50 text-teal-700'}`}><I className="w-5 h-5" /></span>
-                  <span><span className="block font-semibold text-gray-900 text-sm leading-snug">{x.label}</span>{x.court && <span className="block text-xs text-gray-500 mt-0.5">{x.court}</span>}</span>
+    <div className="p-4 md:p-8 max-w-6xl mx-auto">
+      <EnteteVolet titre="Votre rôle" icone={Building} />
+      <div className="lg:hidden mb-4">
+        <Select label="Choisissez votre rôle" value={r.id} onChange={setRole} options={CW_GROUPES_ROLES.flatMap(([, ids]) => ids.map(id => CW_ROLES_ETAB.find(x => x.id === id)).filter(Boolean).map(x => ({ value: x.id, label: x.label })))} />
+      </div>
+      <div className="lg:grid lg:grid-cols-3 lg:gap-6 items-start">
+        <nav aria-label="Rôles" className="hidden lg:block rounded-2xl border border-gray-200 bg-white shadow-sm p-2">
+          {CW_GROUPES_ROLES.map(([titre, ids]) => (
+            <div key={titre} className="mb-1">
+              <p className="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wide text-gray-500">{titre}</p>
+              {ids.map(id => CW_ROLES_ETAB.find(x => x.id === id)).filter(Boolean).map(x => { const I = CW_ROLE_ICONES[x.id] || Building; const actif = r.id === x.id; return (
+                <button key={x.id} aria-current={actif ? 'true' : undefined} onClick={() => setRole(x.id)} className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-left text-sm transition-colors ${actif ? 'cw-menu-actif' : 'text-gray-800 hover:bg-teal-50'}`}>
+                  <I className="w-4 h-4 flex-shrink-0" /><span className="leading-snug">{x.label}</span>
                 </button>); })}
             </div>
+          ))}
+        </nav>
+        <div className="lg:col-span-2 space-y-4 lg:sticky lg:top-4">
+          <section aria-live="polite" className="rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+            <div className="p-5 flex items-start gap-4" style={{ background: 'linear-gradient(180deg,#0a2523,#0e3633)', color: '#f6f1e7' }}>
+              <span className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: '#efe2bd', color: '#0b2523' }}><IconeRole className="w-6 h-6" /></span>
+              <div><h3 className="text-lg font-bold">{r.label}</h3>{r.court && <p className="text-sm opacity-80">{r.court}</p>}<p className="text-sm mt-2" style={{ color: '#e8efe9' }}>{r.interet}</p></div>
+            </div>
+            <div className="grid md:grid-cols-2 gap-5 p-5">
+              <div>
+                <h4 className="text-sm font-semibold text-gray-900 mb-2">Vos outils</h4>
+                <div className="space-y-2">{r.outils.map(([v, l]) => { const I = CW_OUTIL_ICONES[v] || ArrowRight; return (
+                  <button key={v} onClick={() => setView(v)} className="w-full flex items-center gap-3 p-2.5 rounded-xl border border-gray-200 hover:border-teal-400 hover:bg-teal-50 text-left transition-colors">
+                    <I className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1 text-sm font-medium text-gray-900">{l}</span><ChevronRight className="w-4 h-4 text-gray-500" />
+                  </button>); })}</div>
+              </div>
+              <div>
+                <h4 className="text-sm font-semibold text-gray-900 mb-2">Vos indicateurs</h4>
+                <ul className="space-y-2">{r.indicateurs.map(i => <li key={i} className="flex gap-2 text-sm text-gray-700"><BarChart3 className="w-4 h-4 text-teal-700 flex-shrink-0 mt-0.5" /><span>{i}</span></li>)}</ul>
+              </div>
+            </div>
           </section>
-        ))}
-      </div>
-      {r && (
-        <div id="cw-fiche-role" tabIndex={-1} style={{ scrollMarginTop: '1rem' }} className="rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden mb-6 focus:outline-none">
-          <div className="bg-teal-700 text-white p-5 flex items-start gap-4">
-            <span className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0"><IconeRole className="w-6 h-6" /></span>
-            <div><h3 className="text-lg font-bold">{r.label}</h3><p className="text-sm text-teal-50 mt-1">{r.interet}</p></div>
-          </div>
-          <div className="grid md:grid-cols-2 gap-6 p-5">
-            <div>
-              <h4 className="text-sm font-semibold text-gray-900 mb-2">Vos indicateurs</h4>
-              <ul className="space-y-2">{r.indicateurs.map(i => <li key={i} className="flex gap-2 text-sm text-gray-700"><BarChart3 className="w-4 h-4 text-teal-600 flex-shrink-0 mt-0.5" /><span>{i}</span></li>)}</ul>
-            </div>
-            <div>
-              <h4 className="text-sm font-semibold text-gray-900 mb-2">Vos outils</h4>
-              <div className="space-y-2">{r.outils.map(([v, l]) => { const I = CW_OUTIL_ICONES[v] || ArrowRight; return (
-                <button key={v} onClick={() => setView(v)} className="w-full flex items-center gap-3 p-2.5 rounded-xl border border-gray-200 hover:border-teal-400 hover:bg-teal-50 text-left transition-colors">
-                  <I className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1 text-sm font-medium text-gray-900">{l}</span><ChevronRight className="w-4 h-4 text-gray-400" />
-                </button>); })}</div>
-            </div>
+          <div className="rounded-2xl border border-gray-200 bg-white p-4 flex flex-col sm:flex-row sm:items-center gap-3">
+            <Lock className="w-6 h-6 text-teal-700 flex-shrink-0" />
+            <p className="flex-1 text-sm text-gray-700"><strong className="text-gray-900">Résultats de votre établissement.</strong> Service par service, avec le droit de réponse. Accès sur demande à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a>.</p>
+            <Button size="sm" onClick={() => setView('moderation')}>J’ai déjà un accès</Button>
           </div>
         </div>
-      )}
-      <div className="rounded-2xl border border-gray-200 bg-gray-50 p-5 flex flex-col sm:flex-row sm:items-center gap-4">
-        <Lock className="w-8 h-8 text-teal-700 flex-shrink-0" />
-        <div className="flex-1">
-          <h3 className="font-semibold text-gray-900">Les résultats de votre établissement</h3>
-          <p className="text-sm text-gray-700">Service par service, avec le droit de réponse. Accès sur demande à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a>.</p>
-        </div>
-        <Button size="sm" onClick={() => setView('moderation')}>J’ai déjà un accès</Button>
       </div>
     </div>
   );
