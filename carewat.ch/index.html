@@ -60,6 +60,7 @@
       .cw-etape-obs{display:flex;gap:.75rem;align-items:flex-start}
       .cw-pastilles{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.cw-pastilles > button{white-space:nowrap;flex-shrink:0}
       @media (min-width:640px){.cw-etape-obs{display:block}.cw-etape-obs > span:first-child{margin-bottom:.5rem}.cw-pastilles{flex-wrap:wrap;overflow:visible}}
+      .cw-onglets{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.cw-onglets::-webkit-scrollbar{display:none}
       .cw-accordeon > summary{list-style:none}.cw-accordeon > summary::-webkit-details-marker{display:none}
       .cw-accordeon[open] .cw-accordeon-fleche{transform:rotate(180deg)}
       .cw-impression-seule{display:none}
@@ -6588,7 +6589,7 @@ function Onglets({ onglets: o1, options, valeur, onChange }) {
   const refs = useRef({});
   const clavier = (e, i) => { const n = onglets.length; const j = e.key === 'ArrowRight' ? (i + 1) % n : e.key === 'ArrowLeft' ? (i - 1 + n) % n : null; if (j === null) return; e.preventDefault(); onChange(onglets[j][0]); const el = refs.current[onglets[j][0]]; if (el) el.focus(); };
   return (
-    <div role="tablist" className="flex gap-1 overflow-x-auto mb-5 border-b border-gray-200 cw-sans-impression">
+    <div role="tablist" className="cw-onglets flex gap-1 mb-5 border-b border-gray-200 cw-sans-impression">
       {onglets.map(([v, l, I], i) => (
         <button key={v} ref={el => { refs.current[v] = el; }} role="tab" aria-selected={valeur === v} tabIndex={valeur === v ? 0 : -1} onKeyDown={e => clavier(e, i)} onClick={() => onChange(v)} className={`flex items-center gap-2 px-4 py-2.5 text-sm font-medium whitespace-nowrap border-b-2 -mb-px ${valeur === v ? 'border-teal-700 text-teal-800' : 'border-transparent text-gray-600 hover:text-gray-900'}`}>
           {I && <I className="w-4 h-4" />}{l}
