@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212y';</script>
+    <script>window.CW_I18N_VERSION = '20261213a';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3257,7 +3257,7 @@ function Landing() {
       {/* ===== ÉQUITÉ, INÉGALITÉ, INÉQUITÉ ===== */}
       <section className="bg-gray-50 border-t border-gray-200">
         <div className="max-w-3xl mx-auto px-6 py-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-5">Équité, inégalité, inéquité: quelle différence?</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-5">Différence entre équité, inégalité et inéquité</h2>
           <dl className="space-y-3">
             <div><dt className="font-semibold text-gray-900 inline">Inégalité. </dt><dd className="inline text-gray-700">Une différence mesurable entre des groupes, par exemple l’espérance de vie selon le revenu.</dd></div>
             <div><dt className="font-semibold text-gray-900 inline">Inéquité. </dt><dd className="inline text-gray-700">Une inégalité que l’on pourrait éviter et que l’on juge injuste.</dd></div>
@@ -5915,7 +5915,7 @@ function NewReport() {
             <h2 className="text-lg font-semibold mb-2">Motifs perçus de discrimination</h2>
             
             <div className="bg-blue-50 rounded-xl p-4 mb-4 border border-blue-100">
-              <p className="text-sm text-blue-900 mb-2"><strong>Qu'est-ce qu'un « motif » de discrimination?</strong></p>
+              <p className="text-sm text-blue-900 mb-2"><strong>Définition d’un « motif » de discrimination</strong></p>
               <p className="text-sm text-blue-800 mb-2">{rt.step5Explain}</p>
               <p className="text-sm text-blue-700">{rt.step5Ressenti}</p>
             </div>
@@ -6445,7 +6445,7 @@ function FicheMesure({ f, ouverte }) {
   const Bloc = ({ icone: I, titre, children }) => <section className="rounded-lg bg-white border border-gray-200 p-3"><h4 className="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-1.5"><I className="w-4 h-4 text-teal-700" />{titre}</h4>{children}</section>;
   const etapes = Array.isArray(f.etapes) ? f.etapes : [];
   const aOutils = (Array.isArray(f.outils) && f.outils.length) || (Array.isArray(f.innovations) && f.innovations.length) || (Array.isArray(f.exemples) && f.exemples.length) || (Array.isArray(f.presse) && f.presse.length);
-  const vues = [['etapes', 'Comment la mettre en place'], ['preuves', 'Ce que montrent les études'], ...(aOutils ? [['outils', 'Outils et exemples']] : [])];
+  const vues = [['etapes', 'Comment la mettre en place'], ['preuves', 'Résultats des études'], ...(aOutils ? [['outils', 'Outils et exemples']] : [])];
   return (
     <div className={`border border-gray-300 border-l-4 ${o ? 'border-l-teal-700' : 'border-l-teal-400'} rounded-xl bg-white shadow-sm overflow-hidden`}>
       <button className="w-full text-left p-4 hover:bg-teal-50" aria-expanded={o} onClick={() => setO(!o)}>
@@ -6485,7 +6485,7 @@ function FicheMesure({ f, ouverte }) {
 }
 
 // Mesures proposées automatiquement selon les déclencheurs (motif, indicateur, état d'alerte)
-function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures recommandées', contexte = 'Fiches du référentiel, de la mesure la mieux démontrée à la moins démontrée. Chaque fiche explique comment mettre en place la mesure et ce que disent les études.' }) {
+function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures recommandées', contexte = 'Fiches du référentiel, de la mesure la mieux démontrée à la moins démontrée. Chaque fiche explique comment mettre en place la mesure et résume les résultats des études.' }) {
   const { setView } = useApp();
   const ref = useReferentiel();
   if (!ref || !ref.fiches.length) return null;
@@ -6567,7 +6567,7 @@ function ReferentielPage() {
       {vue === 'lacunes' && fiches.length > 0 && <LacunesRecherche fiches={fiches} />}
       {vue === 'mesures' && fiches.length > 0 && (<>
         <details className="cw-accordeon rounded-2xl border-2 border-teal-200 bg-teal-50 p-4 mb-4">
-          <summary className="cursor-pointer flex items-center gap-3"><BookOpen className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1"><span className="block font-semibold text-gray-900">Que veulent dire les niveaux de preuve?</span><span className="block text-sm text-gray-700">Cliquez pour lire l’explication de chaque niveau, d’« Efficace » à « Pratique recommandée sans évaluation ».</span></span><ChevronDown className="w-5 h-5 text-teal-700 cw-accordeon-fleche flex-shrink-0" /></summary>
+          <summary className="cursor-pointer flex items-center gap-3"><BookOpen className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1"><span className="block font-semibold text-gray-900">Comment interpréter les niveaux de preuve</span><span className="block text-sm text-gray-700">Cliquez pour lire l’explication de chaque niveau.</span></span><ChevronDown className="w-5 h-5 text-teal-700 cw-accordeon-fleche flex-shrink-0" /></summary>
           <ul className="space-y-1.5 text-sm mt-3">{[
             ['Efficace', 'Plusieurs essais contrôlés, résumés dans une revue systématique, montrent un effet sur les patient·e·s ou le personnel.'],
             ['Probablement efficace', 'Des essais vont dans le même sens, avec des incertitudes.'],
@@ -6738,7 +6738,7 @@ function EtabAlertesPage() {
   const lignes = d && d.liste ? Object.entries(d.liste).sort((a, b) => (b[1].sans_decision_90j - a[1].sans_decision_90j) || (b[1].ouvertes - a[1].ouvertes)) : [];
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet titre="Alertes et plan d’action" icone={AlertTriangle} />
+      <EnteteVolet titre="Alertes et plan d’action" icone={AlertTriangle}>Une alerte signale qu’un groupe de patient·e·s semble moins bien traité dans un service, par exemple en raison de sa langue, de son origine ou d’un handicap.</EnteteVolet>
       <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
         {[[Users, 'Dès 3 témoignages', 'Si des signalements sont effectués dans le même service, pour le même motif, sur une même période de 12 mois, la situation est examinée.'],
           [Bell, 'Dès 5 témoignages', 'L’établissement reçoit l’alerte et décide d’une mesure.'],
@@ -6786,7 +6786,7 @@ function EtabAlertesPage() {
           </li>))}</ul>
         <Button size="sm" className="mt-3" onClick={() => setView('moderation')}>Se connecter avec un compte établissement</Button>
       </Card>
-      <MesuresProposees declencheurs={['alerte:sans_decision', 'alerte:en_retard', 'alerte:rouverte']} titre="Quelques mesures à mettre en place pour favoriser le suivi d’un signalement" contexte="Chaque fiche explique comment mettre en place la mesure et ce que disent les études." />
+      <MesuresProposees declencheurs={['alerte:sans_decision', 'alerte:en_retard', 'alerte:rouverte']} titre="Quelques mesures à mettre en place pour favoriser le suivi d’un signalement" contexte="Chaque fiche explique comment mettre en place la mesure et résume les résultats des études." />
     </div>
   );
 }
@@ -6796,7 +6796,7 @@ function EtabRhPage() {
   return (
     <div>
       <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-4xl mx-auto">
-        <EnteteVolet titre="Ressources humaines" icone={Users}>Un climat de travail sain est important pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</EnteteVolet>
+        <EnteteVolet titre="Ressources humaines" icone={Users}>Un climat de travail sain est important pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger. Le manque de temps touche d’abord les patient·e·s qui ont besoin de plus d’explications: personnes qui parlent peu le français, personnes âgées ou en situation de handicap.</EnteteVolet>
         <p className="text-sm text-gray-700 mb-4">Cette page suit le climat de travail par service, à partir des réponses anonymes du personnel.</p>
         <Onglets valeur={ongletRh} onChange={setOngletRh} onglets={[['resultats', 'Résultats du personnel', BarChart3], ['questionnaire', 'Questionnaire rapide', ClipboardList], ['mesures', 'Mesures recommandées', BookOpen]]} />
         {ongletRh === 'mesures' && <MesuresProposees max={5} declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} titre="Mesures recommandées contre l’épuisement du personnel, la peur de signaler une erreur et les représailles" />}
@@ -6979,9 +6979,9 @@ function ObservationCitoyenne() {
       <h2 className="text-lg font-bold text-gray-900 mb-1 mt-6">Pour en savoir plus</h2>
       <p className="text-sm text-gray-700 mb-3">Trois compléments d’information, à ouvrir si vous le souhaitez.</p>
       <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-2">
-        <summary className="cursor-pointer font-semibold text-gray-900">L’accueil est le premier soin<span className="block text-sm font-normal text-gray-600 mt-0.5">Pourquoi la grille insiste sur le guichet, le téléphone et la salle d’attente.</span></summary>
+        <summary className="cursor-pointer font-semibold text-gray-900">L’accueil est le premier soin<span className="block text-sm font-normal text-gray-600 mt-0.5">Le rôle du guichet, du téléphone et de la salle d’attente dans la qualité des soins.</span></summary>
         <p className="text-sm text-gray-700">La qualité des soins est souvent décidée dès l’arrivée au guichet d’accueil, un premier triage téléphonique, ou le confort et la prise en charge dans la salle d’attente. Par exemple, une personne mal reçue comprendra moins bien, sera moins réceptive, attendra plus longtemps, ou renoncera plus souvent à des soins.</p>
-        <p className="text-sm text-gray-700 mt-2">C’est pourquoi il est important que les agent·e·s d’accueil soient formé·e·s au triage et à l’accueil des patient·e·s. Ils et elles le font souvent sans formation.</p>
+        <p className="text-sm text-gray-700 mt-2">Il est donc important que les agent·e·s d’accueil soient formé·e·s au triage et à l’accueil des patient·e·s. Ils et elles le font souvent sans formation.</p>
         <p className="text-sm text-gray-700 mt-2">Dans la grille d’observation plus bas sur cette page, trois parties portent sur l’accueil: « Accueil au guichet », « Accueil par téléphone et en ligne » et « Attente ».</p>
         <ul className="text-xs text-gray-600 list-disc pl-5 mt-2 space-y-0.5">
           <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/23561784/" target="_blank" rel="noopener noreferrer">Hammond et al., British Journal of General Practice, 2013</a> : les réceptionnistes priorisent des patient·e·s avec peu de temps, d’information et de formation.</li>
@@ -6991,12 +6991,12 @@ function ObservationCitoyenne() {
         </ul>
       </details>
       <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-2">
-        <summary className="cursor-pointer font-semibold text-gray-900">D’où vient la grille d’observation?<span className="block text-sm font-normal text-gray-600 mt-0.5">Comment elle a été construite et sur quels modèles.</span></summary>
+        <summary className="cursor-pointer font-semibold text-gray-900">Comment la grille d’observation a été construite<span className="block text-sm font-normal text-gray-600 mt-0.5">Méthode et modèles utilisés.</span></summary>
         <p className="text-sm text-gray-700 mt-2">La grille compte {CW_GRILLE_OBSERVATION.reduce((n, [, l]) => n + l.length, 0)} points répartis en {CW_GRILLE_OBSERVATION.length} parties, de l’arrivée sur le site jusqu’à la sortie. L’équipe CareWatch l’a construite en s’inspirant de trois démarches où des patient·e·s évaluent des lieux de soins: le « 15 Steps Challenge » du NHS, les évaluations PLACE des hôpitaux anglais et le Label Hospitalité de l’AP-HP. Leurs sources sont citées dans le bloc « Sources et cadre légal ».</p>
         <p className="text-sm text-gray-700 mt-2">Chaque point décrit un fait que l’on peut voir sans interroger personne, par exemple « L’attente au guichet dure moins de 5 minutes ». La partie « Pendant vos soins » est réservée aux patient·e·s et à leurs proches. La grille n’a pas encore été validée par une étude scientifique.</p>
       </details>
       <details id="cw-obs-sources" ref={refSources} open={sourcesOuvertes} className="rounded-2xl border border-gray-200 bg-white p-4 mb-2">
-        <summary className="cursor-pointer font-semibold text-gray-900">Sources et cadre légal<span className="block text-sm font-normal text-gray-600 mt-0.5">Les études, les pratiques à l’étranger et ce que permet la loi suisse.</span></summary>
+        <summary className="cursor-pointer font-semibold text-gray-900">Sources et cadre légal<span className="block text-sm font-normal text-gray-600 mt-0.5">Les études, les pratiques à l’étranger et le cadre de la loi suisse.</span></summary>
         <ul className="text-sm text-gray-700 space-y-2 mt-2">
           <li><strong>Un concept étudié.</strong> La sous-veillance désigne l’observation des institutions par les personnes qu’elles servent. Le terme vient de Mann, Nolan et Wellman (2003). <a className="underline" href="https://doi.org/10.24908/ss.v1i3.3344" target="_blank" rel="noopener noreferrer">Article, Surveillance & Society</a></li>
           <li><strong>Une pratique officielle en Angleterre.</strong> Le NHS utilise le « 15 Steps Challenge »: une petite équipe, avec des patient·e·s, note ses premières impressions en entrant dans un service. <a className="underline" href="https://www.england.nhs.uk/publication/the-fifteen-steps-challenge-quality-from-a-patients-perspective-a-guide-for-commissioners/" target="_blank" rel="noopener noreferrer">Guide NHS England</a></li>
@@ -7098,7 +7098,7 @@ function EtabGouvernancePage() {
               };
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet titre="Rapport de gouvernance" icone={FileText}>Ces rapports s’adressent aux conseils d’administration, aux autorités de surveillance, aux auditeurs et aux auditrices. Ils montrent comment les alertes sont suivies et donnent les questions de contrôle à poser à la direction.</EnteteVolet>
+      <EnteteVolet titre="Rapport de gouvernance" icone={FileText}>Ces rapports s’adressent aux conseils d’administration, aux autorités de surveillance, aux auditeurs et aux auditrices. Ils montrent les services et les motifs de discrimination les plus souvent signalés, le suivi des alertes et les questions de contrôle à poser à la direction.</EnteteVolet>
       <Onglets valeur={onglet} onChange={setOnglet} onglets={[['rapport', 'Rapport d’un établissement', FileText], ['questions', 'Questions de contrôle', ClipboardList], ['audit', 'Mener un audit', Search], ['exemple', 'Exemple anglais', BookOpen]]} />
       {onglet === 'rapport' && (<>
       <div className="mb-4 cw-sans-impression"><ChoixEtablissement value={etab} onChange={setEtab} label="Quel établissement voulez-vous consulter?" /></div>
@@ -7274,6 +7274,8 @@ function MesuresEtablissement({ tb }) {
 function EspaceEtablissement() {
   const { DB, user } = useApp();
   const [tb, setTb] = useState(null);
+  // Moyenne de la discrimination vécue dans l’établissement, pondérée par le nombre de témoignages des services affichés.
+  const moyRessenti = (() => { const v = ((tb && tb.par_service) || []).filter(x => x.ressenti != null && x.n); const n = v.reduce((t, x) => t + x.n, 0); return n ? v.reduce((t, x) => t + x.ressenti * x.n, 0) / n : null; })();
   const [erreur, setErreur] = useState('');
   const [reponses, setReponses] = useState({});
   const [busy, setBusy] = useState(false);
@@ -7353,10 +7355,11 @@ function EspaceEtablissement() {
 
       <Card className="p-4 mb-4">
         <div className="flex items-center justify-between mb-3"><h3 className="font-semibold">Par service</h3><Button size="sm" variant="secondary" onClick={exporter}>Exporter (CSV)</Button></div>
+        {moyRessenti != null && <p className="text-sm text-gray-700 mb-2">Discrimination vécue en moyenne dans les services affichés: {Math.round(moyRessenti * 100)} %. Entre parenthèses, l’écart de chaque service avec cette moyenne. En rouge, les services au-dessus de la moyenne.</p>}
         <div className="overflow-x-auto">
           <table className="cw-tableau w-full text-sm">
             <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Service</th><th className="py-1 pr-3">Témoignages</th><th className="py-1 pr-3">Discrimination vécue</th><th className="py-1 pr-3">Positifs</th><th className="py-1 pr-3">Épuisement</th><th className="py-1 pr-3">Leadership</th></tr></thead>
-            <tbody>{tb.par_service.map(x => <tr key={x.service} className="border-b border-gray-100"><td data-label="Service" className="py-1 pr-3">{x.service}</td><td data-label="Témoignages" className="py-1 pr-3">{x.masque ? 'moins de 5' : x.n}</td><td data-label="Discrimination vécue" className="py-1 pr-3">{x.ressenti != null ? Math.round(x.ressenti * 100) + ' %' : '-'}</td><td data-label="Positifs" className="py-1 pr-3">{x.positifs ?? '-'}</td><td data-label="Épuisement" className="py-1 pr-3">{x.epuisement != null ? x.epuisement + ' / 10' : '-'}</td><td data-label="Leadership" className="py-1 pr-3">{x.leadership != null ? x.leadership + ' / 10' : '-'}</td></tr>)}</tbody>
+            <tbody>{tb.par_service.map(x => <tr key={x.service} className="border-b border-gray-100"><td data-label="Service" className="py-1 pr-3">{x.service}</td><td data-label="Témoignages" className="py-1 pr-3">{x.masque ? 'moins de 5' : x.n}</td><td data-label="Discrimination vécue" className="py-1 pr-3">{x.ressenti != null ? <>{Math.round(x.ressenti * 100)} %{moyRessenti != null && Math.round((x.ressenti - moyRessenti) * 100) !== 0 && <span className={`ml-1.5 text-xs font-semibold ${x.ressenti > moyRessenti ? 'text-rose-700' : 'text-teal-700'}`}>({x.ressenti > moyRessenti ? '+' : '−'}{Math.abs(Math.round((x.ressenti - moyRessenti) * 100))} points)</span>}</> : '-'}</td><td data-label="Positifs" className="py-1 pr-3">{x.positifs ?? '-'}</td><td data-label="Épuisement" className="py-1 pr-3">{x.epuisement != null ? x.epuisement + ' / 10' : '-'}</td><td data-label="Leadership" className="py-1 pr-3">{x.leadership != null ? x.leadership + ' / 10' : '-'}</td></tr>)}</tbody>
           </table>
         </div>
       </Card>
@@ -7372,7 +7375,9 @@ function EspaceEtablissement() {
       <div className="grid sm:grid-cols-2 gap-4 mb-4">
         <Card className="p-4">
           <h3 className="font-semibold mb-3">Motifs perçus</h3>
-          <div className="space-y-1.5 text-sm">{tb.par_motif.length === 0 && <p className="text-gray-500">Aucun motif renseigné.</p>}{tb.par_motif.map(x => <div key={x.motif} className="flex justify-between gap-2"><span className="text-gray-700">{motifLibelle(x.motif)}</span><span className="font-semibold">{x.masque ? 'masqué' : x.n}</span></div>)}</div>
+          <div className="space-y-1.5 text-sm">{tb.par_motif.length === 0 && <p className="text-gray-500">Aucun motif renseigné.</p>}{(() => { const vis = tb.par_motif.filter(x => !x.masque && x.n); const tot = vis.reduce((t, x) => t + x.n, 0); const moy = vis.length ? 100 / vis.length : 0; return (<>
+            {vis.length > 1 && <p className="text-xs text-gray-600 mb-1">Part de chaque motif parmi les signalements. Un motif réparti au hasard pèserait {Math.round(moy)} %. En rouge, les motifs au-dessus de cette part.</p>}
+            {tb.par_motif.map(x => { const pc = !x.masque && tot ? Math.round(100 * x.n / tot) : null; return <div key={x.motif} className="flex justify-between gap-2"><span className="text-gray-700">{motifLibelle(x.motif)}</span><span className={`font-semibold ${pc != null && vis.length > 1 && pc > moy ? 'text-rose-700' : ''}`}>{x.masque ? 'masqué' : <>{x.n}{pc != null && <span className="font-normal text-gray-600"> ({pc} %)</span>}</>}</span></div>; })}</>); })()}</div>
         </Card>
         <Card className="p-4">
           <h3 className="font-semibold mb-3">Par mois</h3>
@@ -10359,7 +10364,7 @@ function PLAFAModule() {
 
                 <div className="bg-teal-50 rounded-xl p-3">
                   <p className="text-sm text-teal-700 font-medium mb-1">Section 4, Refus explicites</p>
-                  <p className="text-sm text-teal-600">Écrivez ce que vous refusez. Un refus écrit à l’avance a plus de poids qu’un refus exprimé pendant une crise.</p>
+                  <p className="text-sm text-teal-600">Écrivez vos refus. Un refus écrit à l’avance a plus de poids qu’un refus exprimé pendant une crise.</p>
                 </div>
                 <TextArea
                   label="Mes refus"
@@ -10492,7 +10497,7 @@ function PLAFAModule() {
         <div className="space-y-4">
           <Card className="p-4 bg-amber-50 border-amber-100">
             <p className="text-sm text-amber-800">
-              <strong>Quand utiliser ce formulaire?</strong> Utilisez ce formulaire si vous craignez qu’un PLAFA soit ordonné contre vous, par exemple après un conflit avec un·e soignant·e, un diagnostic contesté ou une pression de l’établissement. Ce que vous écrivez aujourd’hui montre votre lucidité et votre capacité de discernement à la date de rédaction.
+              <strong>Quand utiliser ce formulaire?</strong> Utilisez ce formulaire si vous craignez qu’un PLAFA soit ordonné contre vous, par exemple après un conflit avec un·e soignant·e, un diagnostic contesté ou une pression de l’établissement. Vos écrits d’aujourd’hui montrent votre lucidité et votre capacité de discernement à la date de rédaction.
             </p>
           </Card>
 
@@ -12559,7 +12564,7 @@ function PeerSupportView() {
         <div className="space-y-4">
           <Card className="p-4 bg-amber-50 border-amber-100">
             <p className="text-sm text-amber-800">
-              <strong>La pair-aidance, c’est quoi?</strong> Il s'agit d'un accompagnement par des personnes qui ont vécu des expériences similaires aux vôtres. Elles peuvent vous écouter, vous conseiller et vous orienter, en toute confidentialité.
+              <strong>Pair-aidance.</strong> Il s'agit d'un accompagnement par des personnes qui ont vécu des expériences similaires aux vôtres. Elles peuvent vous écouter, vous conseiller et vous orienter, en toute confidentialité.
             </p>
           </Card>
 
@@ -14313,7 +14318,7 @@ const CW_GLOSSAIRE_TERMES = [
   ['PatBox', 'Service national de signalement d’incidents, du point de vue des patient·e·s.'],
   ['PLAFA', 'Placement à des fins d’assistance: une hospitalisation décidée sans l’accord de la personne, selon les articles 426 à 439 du Code civil.'],
   ['PREMs', 'Mesures de l’expérience rapportées par les patient·e·s: des questionnaires sur leur vécu.'],
-  ['Qualité de vie au travail', 'Ce que vit le personnel au travail: le sens qu’il y trouve, ses ressources et son stress.'],
+  ['Qualité de vie au travail', 'Le vécu du personnel au travail: le sens qu’il y trouve, ses ressources et son stress.'],
   ['Représailles', 'Une sanction ou un désavantage subi parce qu’on a signalé un problème.'],
   ['Sens de cohérence (capacité à comprendre et à gérer sa situation)', 'Le sentiment de comprendre sa situation, de pouvoir y faire face et de lui trouver du sens. Notion du chercheur Aaron Antonovsky.'],
   ['Stade de maturité', 'Un niveau de la grille, de 0 (non démarré) à 6 (exemplaire).'],
@@ -14545,18 +14550,18 @@ function FAQPage() {
     { q: 'Comment empêchez-vous qu\'on me reconnaisse à travers mon témoignage ?', a: 'Même sans votre nom, plusieurs détails précis réunis (date, petit service, motif rare) pourraient permettre de deviner qui a témoigné. Avant toute publication, l’équipe de modération généralise donc les détails trop précis. Par exemple, « 3 février » devient « février 2026 », et « Unité 4B de médecine interne » devient « Médecine interne ». Une vérification automatique est en préparation: elle contrôlera que chaque combinaison de détails publiés correspond à au moins 5 personnes. Votre témoignage complet est conservé pour l’analyse statistique. Les données publiques sont toujours généralisées. Le risque qu’on vous reconnaisse devient très faible. Aucun système ne peut toutefois garantir un anonymat absolu.' },
     { q: 'Comment sont stockées les données?', a: 'Le site est hébergé chez Infomaniak à Genève (certifié ISO 27001). Les signalements sont enregistrés dans une base de données Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos par l\'hébergeur. La base contient : votre récit et son impact, le canton, l\'établissement et le service, le type d\'incident, les motifs perçus, le score de ressenti, le résultat de cohérence géographique, vos choix de suivi, ainsi que le numéro du signalement et l\'empreinte (hachage) de votre code personnel. Votre adresse e-mail et votre adresse IP n\'y sont pas conservées ; une empreinte non réversible de l\'IP sert uniquement à limiter les abus, 24 heures au plus. La notification à l\'équipe part depuis l\'hébergement suisse du site. Les données regroupées sont publiées en open data (licence CC BY 4.0). Le détail figure dans la politique de confidentialité, conforme à la nLPD.' },
     { q: 'Quels mécanismes de sécurité sont en place?', a: 'Chiffrement : toutes les communications sont chiffrées en transit (HTTPS) et la base de données est chiffrée au repos par l\'hébergeur. Anonymat : votre identité n\'est pas demandée, l\'anonymat fait partie de la conception. Code personnel haché : votre code n\'est jamais stocké en clair, seule son empreinte l\'est, et il est indispensable pour lire, modifier ou retirer un signalement. Accès cloisonné : la base n\'est pas accessible directement depuis le navigateur, seules des fonctions contrôlées le sont, et seule l\'équipe de modération, tenue au secret par contrat, lit les récits. Journal : chaque opération (envoi, modification, retrait) est journalisée avec le numéro du signalement, sans information sur la personne. Vérification locale : le code postal est traité uniquement dans votre navigateur et n\'est jamais envoyé. Protection contre les abus : limites de fréquence côté base. Le détail figure dans la politique de confidentialité.' },
-          { q: 'Je suis professionnel·le de santé. Est-ce que je risque des représailles?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication. Le CO art. 328 et 336 protègent les lanceurs d\'alerte : un licenciement faisant suite à un signalement de bonne foi est juridiquement abusif.' },
+          { q: 'Je suis professionnel·le de santé. Puis-je subir des représailles?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication. Le CO art. 328 et 336 protègent les lanceurs d\'alerte : un licenciement faisant suite à un signalement de bonne foi est juridiquement abusif.' },
     { q: 'Comment fonctionne la vérification?', a: 'Le code postal est vérifié dans votre navigateur, pour s’assurer qu’il est cohérent avec l’établissement signalé. Il reste dans votre navigateur. Le serveur reçoit seulement le résultat: cohérent ou incohérent. Un signalement incohérent est transmis à l’équipe pour une vérification manuelle.' },
     { q: 'Combien de temps prend la modération?', a: 'Chaque signalement peut être lu dans les 72 heures par notre équipe indépendante. L\'établissement peut ensuite apporter son point de vue avant toute publication des données regroupées.' },
     { q: 'L\'établissement peut-il contester ?', a: 'Oui, chaque établissement peut contester un signalement avec des éléments factuels. Le but est d’aider l’établissement à s’améliorer. La contestation porte uniquement sur des données anonymisées. L’établissement ne sait jamais qui a témoigné et ne peut pas vous identifier.' },
     { q: 'Comment un établissement est-il évalué?', a: 'Par une note d’équité de 0 à 100, calculée automatiquement à partir des seuls témoignages vérifiés par la modération, et seulement à partir de 5 témoignages vérifiés. La discrimination vécue en moyenne compte pour 70 % (questionnaire DMS: moins il y en a, plus la note est haute). La part de retours positifs compte pour 30 %. La formule est publique, sur la page Méthodologie, sans pondération cachée.' },
     { q: 'Qui peut accéder aux données?', a: 'Les données regroupées sont publiées en données ouvertes (licence CC BY 4.0). Tout le monde peut les utiliser: chercheur·euse·s, journalistes, associations, citoyen·ne·s. Les signalements individuels restent strictement anonymes et ne sont jamais publiés tels quels.' },
     { q: 'Professionnel·le de santé, suis-je exposé·e à des représailles?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication, et votre employeur ne voit que des indicateurs globaux. De plus, le droit suisse protège les lanceurs et lanceuses d\'alerte : le CO art. 328 impose à l\'employeur de protéger votre personnalité, et le CO art. 336 qualifie d\'abusif tout licenciement faisant suite à un signalement de bonne foi. CareWatch™ vous fournit les bases légales et peut vous orienter vers un·e délégué·e pour vous accompagner.' },
-    { q: "Le module « Accès aux soins », c’est quoi?", a: "En plus de documenter comment les patient·e·s sont traité·e·s, CareWatch™ recense l’accès aux soins spécialisés: équipements (par exemple pose de voie veineuse écho-guidée ou aphérèse), consultations pour les maladies rares (par exemple drépanocytose ou thalassémie), programmes pour les personnes vulnérables (personnes migrantes, sans papiers) et services d’interprétariat. Le but est de savoir si l’on est bien traité·e et si les soins dont on a besoin existent là où l’on vit." },
+    { q: "À quoi sert le module « Accès aux soins »?", a: "En plus de documenter comment les patient·e·s sont traité·e·s, CareWatch™ recense l’accès aux soins spécialisés: équipements (par exemple pose de voie veineuse écho-guidée ou aphérèse), consultations pour les maladies rares (par exemple drépanocytose ou thalassémie), programmes pour les personnes vulnérables (personnes migrantes, sans papiers) et services d’interprétariat. Le but est de savoir si l’on est bien traité·e et si les soins dont on a besoin existent là où l’on vit." },
     { q: 'D\'où proviennent les données d\'accès aux soins ?', a: 'Les informations proviennent des sites institutionnels des établissements, des réseaux européens de référence (ERN EuroBloodNet), d\'ORPHANET Suisse et de nos partenaires. Elles sont vérifiées régulièrement et mises à jour par notre équipe indépendante. Consulter ces données ne laisse aucune trace, votre navigation est anonyme.' },
-    { q: 'Pourquoi inclure les maladies rares et négligées?', a: 'Parce que l’accès aux soins spécialisés est un enjeu majeur d’équité. Cela concerne les maladies du sang comme la drépanocytose, les syndromes d’Ehlers-Danlos (délai de diagnostic de 10 à 15 ans), l’endométriose (7 à 10 ans), le COVID long (feuille de route de l’Office fédéral de la santé publique en cours, peu de consultations dédiées), la polyarthrite rhumatoïde (souvent plus de 3 consultations avant le diagnostic), le trouble du déficit de l’attention (TDAH) chez l’adulte (sous-diagnostiqué chez les femmes), les troubles du spectre de l’autisme (listes d’attente de 12 à 24 mois) ou le syndrome de fatigue chronique (presque aucun spécialiste en Suisse). Rendre cette information visible est un premier pas vers l’équité. La liste de ces consultations se consulte de façon anonyme sur CareWatch™.' },
+    { q: 'Les maladies rares et négligées ont-elles leur place dans CareWatch?', a: 'Oui. L’accès aux soins spécialisés est un enjeu majeur d’équité. Cela concerne les maladies du sang comme la drépanocytose, les syndromes d’Ehlers-Danlos (délai de diagnostic de 10 à 15 ans), l’endométriose (7 à 10 ans), le COVID long (feuille de route de l’Office fédéral de la santé publique en cours, peu de consultations dédiées), la polyarthrite rhumatoïde (souvent plus de 3 consultations avant le diagnostic), le trouble du déficit de l’attention (TDAH) chez l’adulte (sous-diagnostiqué chez les femmes), les troubles du spectre de l’autisme (listes d’attente de 12 à 24 mois) ou le syndrome de fatigue chronique (presque aucun spécialiste en Suisse). Rendre cette information visible est un premier pas vers l’équité. La liste de ces consultations se consulte de façon anonyme sur CareWatch™.' },
     { q: 'Quelles extensions sont prévues pour la plateforme?', a: 'CareWatch™ évolue par phases. Phase 1 (actuelle) : établissements hospitaliers et cliniques de Suisse romande, avec précision au niveau du service, département, consultation ou unité. Phase 2 : offices AI, bureaux d\'expertise des assurances, institutions sociales et de protection de l\'enfance (SPMi, DGEJ, APEA/KESB), et services de soins à domicile (IMAD, CMS Vaud, etc.). Phase 3 : cabinets et professionnel·le·s de santé pluri-disciplinaires (physiothérapie, ergothérapie, ostéopathie, chiropraxie). L\'objectif est de couvrir l\'ensemble du parcours de soins, pas seulement l\'hôpital, avec les mêmes garanties de protection de l\'identité à chaque étape.' },
-    { q: 'Les hôpitaux n\'ont-ils pas déjà un système de signalement ?', a: 'Si. Chaque hôpital suisse dispose d’un système interne (CIRS, Critical Incident Reporting System). Ces systèmes ont toutefois des limites bien documentées. Au Royaume-Uni, le scandale de Mid Staffordshire (2005-2009) a montré que les signalements internes ne fonctionnent pas quand la culture de l’institution décourage la parole: des centaines de décès évitables n’avaient jamais été signalés. De plus, les systèmes internes ne couvrent pas les discriminations vécues. Personne ne remplit un formulaire CIRS pour signaler qu’on l’a fait attendre plus longtemps à cause de son accent. CareWatch™ est complémentaire: externe, indépendant, anonymisé (détails généralisés) et centré sur l’équité. Il mesure ce que les dispositifs internes ne mesurent pas.' },
+    { q: 'Les hôpitaux n\'ont-ils pas déjà un système de signalement ?', a: 'Si. Chaque hôpital suisse dispose d’un système interne (CIRS, Critical Incident Reporting System). Ces systèmes ont toutefois des limites bien documentées. Au Royaume-Uni, le scandale de Mid Staffordshire (2005-2009) a montré que les signalements internes ne fonctionnent pas quand la culture de l’institution décourage la parole: des centaines de décès évitables n’avaient jamais été signalés. De plus, les systèmes internes ne couvrent pas les discriminations vécues. Personne ne remplit un formulaire CIRS pour signaler qu’on l’a fait attendre plus longtemps à cause de son accent. CareWatch™ est complémentaire: externe, indépendant, anonymisé (détails généralisés) et centré sur l’équité. Il mesure des aspects absents des dispositifs internes.' },
   ];
 
   return (
@@ -16170,7 +16175,7 @@ function PublicPageContenu() {
                 <Info className="w-6 h-6 text-amber-600" />
               </div>
               <div>
-                <h2 className="text-xl font-bold text-amber-900">Et les systèmes de signalement internes aux hôpitaux?</h2>
+                <h2 className="text-xl font-bold text-amber-900">Lien avec les systèmes de signalement internes aux hôpitaux</h2>
                 <p className="text-sm text-amber-700">Un angle différent et complémentaire</p>
               </div>
             </div>
@@ -16235,7 +16240,7 @@ function PublicPageContenu() {
             <p className="text-gray-600 mb-4">En croisant des centaines de témoignages, ces perceptions révèlent des tendances collectives et orientent la prévention.</p>
             
             <div className="bg-purple-50 rounded-xl p-4 mb-4">
-              <p className="text-sm font-medium text-purple-900 mb-2">L’intersectionnalité, c’est quoi?</p>
+              <p className="text-sm font-medium text-purple-900 mb-2">Définition de l’intersectionnalité</p>
               <p className="text-sm text-gray-700 mb-3">Ce concept a été introduit par la juriste Kimberlé Crenshaw en 1989. Il décrit la façon dont nos différentes identités se combinent. Une femme noire atteinte d’une maladie chronique vit une expérience particulière, née de ce croisement. Comprendre ces croisements permet d’agir plus efficacement.</p>
               <div className="grid sm:grid-cols-2 gap-2 mb-3">
                 {[
@@ -16308,7 +16313,7 @@ function PublicPageContenu() {
           <details className="rounded-2xl border-2 border-teal-200 bg-white p-5 mb-6">
             <summary className="cursor-pointer list-none flex items-start gap-3">
               <span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0"><Building className="w-5 h-5" /></span>
-              <span className="flex-1"><span className="block font-bold text-gray-900">Comment CareWatch complète-t-il l’ANQ et les commissions fédérales?</span><span className="block text-sm text-gray-600 mt-0.5">Cliquez pour lire ce que fait chaque organisme et ce que CareWatch y ajoute.</span></span>
+              <span className="flex-1"><span className="block font-bold text-gray-900">Complémentarité avec l’ANQ et les commissions fédérales</span><span className="block text-sm text-gray-600 mt-0.5">Cliquez pour lire la mission de chaque organisme et l’apport de CareWatch.</span></span>
               <ChevronDown className="w-5 h-5 text-teal-700 flex-shrink-0 mt-2" />
             </summary>
             <p className="text-gray-700 mt-4 mb-3">Ces organismes mesurent la qualité des soins ou conseillent la Confédération. Aucun ne mesure la discrimination vécue par les patient·e·s, établissement par établissement et service par service. CareWatch couvre ce besoin et ne remplace aucun d’entre eux.</p>
@@ -16322,8 +16327,8 @@ function PublicPageContenu() {
               ].map(([nom, fait, ajoute, url]) => (
                 <div key={nom} className="rounded-xl bg-gray-50 border border-gray-200 p-4">
                   <p className="font-semibold text-gray-900">{url ? <a href={url} target="_blank" rel="noopener noreferrer" className="cw-lien underline">{nom}</a> : nom}</p>
-                  <p className="text-sm text-gray-700 mt-1"><span className="font-semibold">Ce qu’il fait: </span>{fait}</p>
-                  <p className="text-sm text-teal-900 mt-1"><span className="font-semibold">Ce que CareWatch ajoute: </span>{ajoute}</p>
+                  <p className="text-sm text-gray-700 mt-1"><span className="font-semibold">Sa mission: </span>{fait}</p>
+                  <p className="text-sm text-teal-900 mt-1"><span className="font-semibold">Apport de CareWatch: </span>{ajoute}</p>
                 </div>
               ))}
             </div>
@@ -16375,11 +16380,11 @@ function PublicPageContenu() {
         color: 'teal',
         items: [
           { q: 'Quelle est la différence entre inégalité, inéquité et équité?', a: 'Une inégalité est une différence mesurable entre des groupes de personnes, par exemple l’espérance de vie selon le revenu. Une inéquité est une inégalité que l’on pourrait éviter et que l’on juge injuste, par exemple parce qu’elle vient de la façon dont les soins sont organisés. L’équité est le but: que chaque personne reçoive ce dont elle a besoin pour être bien soignée.' },
-          { q: 'Un exemple concret?', a: 'Deux patient·e·s ont le même problème de santé. L’un·e est écouté·e, informé·e et soigné·e avec respect. L’autre attend plus longtemps ou n’est pas compris·e, faute d’interprète. Leur besoin de soins est identique. La différence de traitement est une inéquité.' },
-          { q: 'Et du point de vue d’un·e soignant·e?', a: 'L’équité a deux faces pour le personnel de santé. La première concerne les soins. Il faut du temps, des moyens, de la formation et, si nécessaire, un·e interprète pour donner à chaque patient·e ce dont il ou elle a besoin. La seconde concerne le travail. Chaque soignant·e mérite le même respect que ses collègues, quels que soient son origine, son genre, sa langue ou son statut, et doit pouvoir signaler un problème sans craindre de représailles. CareWatch donne la parole au personnel avec un canal de signalement indépendant de l’employeur et un questionnaire sur la qualité de vie au travail.' },
-          { q: 'Un exemple du côté des soignant·e·s?', a: 'Une infirmière a dix minutes par patient·e. Un patient qui ne parle pas français a besoin de plus de temps et d’un·e interprète. Sans ces moyens, l’équipe ne peut pas soigner tout le monde de la même façon. L’inéquité vient alors de l’organisation du travail.' },
-          { q: 'Équité ou égalité: est-ce la même chose?', a: 'Non. L’égalité donne la même chose à tout le monde. L’équité donne à chacun·e selon ses besoins. Une personne qui ne parle pas français a besoin d’un·e interprète, une autre n’en a pas besoin. Soigner de façon équitable demande de s’adapter à chaque situation.' },
-          { q: 'Inéquité ou iniquité: quel mot est juste?', a: 'Les deux existent. Iniquité est le mot courant, au sens large d’injustice. Inéquité est le terme employé en santé publique pour une inégalité de santé évitable et injuste. CareWatch utilise inéquité dans ce sens.' },
+          { q: 'Existe-t-il un exemple concret d’inéquité?', a: 'Deux patient·e·s ont le même problème de santé. L’un·e est écouté·e, informé·e et soigné·e avec respect. L’autre attend plus longtemps ou n’est pas compris·e, faute d’interprète. Leur besoin de soins est identique. La différence de traitement est une inéquité.' },
+          { q: 'L’équité concerne-t-elle aussi les soignant·e·s?', a: 'L’équité a deux faces pour le personnel de santé. La première concerne les soins. Il faut du temps, des moyens, de la formation et, si nécessaire, un·e interprète pour donner à chaque patient·e ce dont il ou elle a besoin. La seconde concerne le travail. Chaque soignant·e mérite le même respect que ses collègues, quels que soient son origine, son genre, sa langue ou son statut, et doit pouvoir signaler un problème sans craindre de représailles. CareWatch donne la parole au personnel avec un canal de signalement indépendant de l’employeur et un questionnaire sur la qualité de vie au travail.' },
+          { q: 'Existe-t-il un exemple du côté des soignant·e·s?', a: 'Une infirmière a dix minutes par patient·e. Un patient qui ne parle pas français a besoin de plus de temps et d’un·e interprète. Sans ces moyens, l’équipe ne peut pas soigner tout le monde de la même façon. L’inéquité vient alors de l’organisation du travail.' },
+          { q: 'L’égalité et l’équité désignent-elles la même chose?', a: 'Non. L’égalité donne la même chose à tout le monde. L’équité donne à chacun·e selon ses besoins. Une personne qui ne parle pas français a besoin d’un·e interprète, une autre n’en a pas besoin. Soigner de façon équitable demande de s’adapter à chaque situation.' },
+          { q: 'Faut-il dire inéquité ou iniquité?', a: 'Les deux existent. Iniquité est le mot courant, au sens large d’injustice. Inéquité est le terme employé en santé publique pour une inégalité de santé évitable et injuste. CareWatch utilise inéquité dans ce sens.' },
           { q: 'Comment CareWatch mesure-t-elle l’équité des soins?', a: 'CareWatch demande aux personnes comment elles ont été traitées: courtoisie, respect, qualité des soins. Les témoignages vérifiés sont regroupés en une note d’équité par établissement, de 0 à 100. Plus la note est haute, plus les personnes se sont senties traitées de la même façon que les autres.' },
         ]
       },
@@ -16402,7 +16407,7 @@ function PublicPageContenu() {
         items: [
           { q: 'Comment fonctionne la modération?', a: 'Chaque signalement peut être lu par notre équipe indépendante dans les 72 heures. Nous vérifions la cohérence géographique, la clarté du témoignage, et le respect de la charte. Aucun signalement n\'est publié automatiquement. L\'équipe de modération n\'a accès qu\'à des données anonymes, elle ne peut pas vous identifier.' },
           { q: 'L\'établissement peut-il contester un signalement ?', a: 'Oui. Chaque établissement reçoit une notification anonymisée et peut contester avec des éléments factuels. À terme, un comité indépendant examinera la contestation. L’établissement ne sait jamais qui a témoigné.' },
-          { q: 'La note d’équité, c’est quoi?', a: 'Une note de 0 à 100 par établissement: 70 × (1 − discrimination vécue moyenne) + 30 × part des retours positifs. Elle est calculée uniquement sur les témoignages vérifiés par la modération, et seulement à partir de 5 témoignages vérifiés. Aucune donnée individuelle n’est publiée pour l’obtenir. La formule complète est sur la page Méthodologie.' },
+          { q: 'Comment la note d’équité est-elle calculée?', a: 'Une note de 0 à 100 par établissement: 70 × (1 − discrimination vécue moyenne) + 30 × part des retours positifs. Elle est calculée uniquement sur les témoignages vérifiés par la modération, et seulement à partir de 5 témoignages vérifiés. Aucune donnée individuelle n’est publiée pour l’obtenir. La formule complète est sur la page Méthodologie.' },
         ]
       },
       {
@@ -16431,9 +16436,9 @@ function PublicPageContenu() {
         icon: TrendingUp,
         color: 'indigo',
         items: [
-          { q: 'Pourquoi préciser le service en plus de l’établissement?', a: 'Un hôpital universitaire comme les HUG ou le CHUV compte des dizaines de services, et la qualité peut varier considérablement d\'un service à l\'autre. Préciser le contexte exact rend votre témoignage plus utile et plus protecteur : les équipes qui font bien leur travail ne sont pas pénalisées par les difficultés d\'un autre service. Votre témoignage reste anonyme quel que soit le niveau de détail.' },
+          { q: 'Faut-il préciser le service en plus de l’établissement?', a: 'Un hôpital universitaire comme les HUG ou le CHUV compte des dizaines de services, et la qualité peut varier considérablement d\'un service à l\'autre. Préciser le contexte exact rend votre témoignage plus utile et plus protecteur : les équipes qui font bien leur travail ne sont pas pénalisées par les difficultés d\'un autre service. Votre témoignage reste anonyme quel que soit le niveau de détail.' },
           { q: 'Quelles extensions sont prévues?', a: 'CareWatch™ évolue par phases. Phase 1 (actuelle) : établissements hospitaliers et cliniques de Suisse romande, avec précision au niveau du service, département, consultation ou unité. Phase 2 : offices AI, bureaux d\'expertise des assurances, institutions sociales et de protection de l\'enfance (SPMi, DGEJ, APEA/KESB), et services de soins à domicile (IMAD, CMS Vaud, etc.). Phase 3 : cabinets et professionnel·le·s de santé pluri-disciplinaires, physiothérapie, ergothérapie, ostéopathie, chiropraxie. L\'objectif est de couvrir l\'ensemble du parcours de soins, avec les mêmes garanties de protection de l\'identité à chaque étape.' },
-          { q: 'Pourquoi CareWatch s’intéresse-t-il aux maladies rares et au COVID long?', a: 'Les patient·e·s atteint·e·s de maladies chroniques comme le COVID long, la drépanocytose ou la polyarthrite rhumatoïde rencontrent des difficultés majeures dans un système qui ne reconnaît pas toujours leur pathologie. Documenter ces parcours, en toute sécurité et anonymement, aide à identifier les lacunes et à faire bouger les choses. Votre expérience est précieuse, même si elle semble isolée.' },
+          { q: 'Les maladies rares et le COVID long ont-ils leur place dans CareWatch?', a: 'Les patient·e·s atteint·e·s de maladies chroniques comme le COVID long, la drépanocytose ou la polyarthrite rhumatoïde rencontrent des difficultés majeures dans un système qui ne reconnaît pas toujours leur pathologie. Documenter ces parcours, en toute sécurité et anonymement, aide à identifier les lacunes et à faire bouger les choses. Votre expérience est précieuse, même si elle semble isolée.' },
           { q: 'Les offices AI et assurances seront-ils inclus?', a: 'Oui, en Phase 2, ainsi que les institutions sociales et de protection de l\'enfance. Les bureaux d\'expertise AI, les offices AI et les institutions comme le SPMi ou l\'APEA représentent des points de friction majeurs pour les patient·e·s et les familles. L\'intégration de ces acteurs permettra de documenter l\'ensemble du parcours, avec les mêmes garanties de protection de l\'identité et de protection contre les représailles.' },
         ]
       },
