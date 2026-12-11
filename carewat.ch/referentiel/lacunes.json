@@ -243,5 +243,33 @@
     "verifie_le": "2026-12-11"
    }
   ]
+ },
+ {
+  "id": "renoncement-apres-discrimination",
+  "titre": "Le renoncement aux soins après une discrimination est observé dans des enquêtes, aucune mesure n'a été évaluée pour le réduire",
+  "en_clair": "Une revue de 70 études trouve un lien entre le racisme vécu et le fait de retarder ou de ne pas obtenir des soins, avec peu d'études. En France, une enquête auprès de 21'761 personnes montre que la discrimination vécue dans les soins explique jusqu'à un tiers de l'écart de renoncement, par exemple 32 % pour les personnes venues d'Afrique subsaharienne. En Allemagne, deux tiers des 3'246 adultes interrogés en 2025 rapportent au moins une expérience de discrimination dans les soins, liée au renoncement. Ces études décrivent un lien. Aucune ne teste une mesure pour réduire ce renoncement, et aucune ne vient de Suisse.",
+  "fiches": [
+   "navigation-patients",
+   "reduire-obstacles-financiers",
+   "acces-soins-sans-papiers"
+  ],
+  "mesure_carewatch": "Chaque témoignage demande si la personne a renoncé à des soins après l'expérience. Par établissement, par service et par motif, cette question donne une mesure suisse du renoncement lié à la discrimination, répétée avant et après une mesure.",
+  "references": [
+   {
+    "texte": "Ben J, Cormack D, Harris R, Paradies Y. Racism and health service utilisation: A systematic review and meta-analysis. PLoS One. 2017;12(12):e0189900. doi 10.1371/journal.pone.0189900 PMID 29253855",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29253855/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Rivenbark JG, Ichou M. Discrimination in healthcare as a barrier to care: experiences of socially disadvantaged populations in France from a nationally representative survey. BMC Public Health. 2020;20(1):31. doi 10.1186/s12889-019-8124-z PMID 31918699",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31918699/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "von dem Knesebeck O, Dingoyan D, Makowski A, Klein J. Frequency of interpersonal discrimination experiences - differences between inpatient and outpatient care and associations with delayed and forgone care. Int J Equity Health. 2025;24(1):139. doi 10.1186/s12939-025-02512-4 PMID 40382570",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40382570/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
  }
 ]
