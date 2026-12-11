@@ -38,6 +38,7 @@
       .pl-5{padding-left:1.25rem}.pb-0{padding-bottom:0}.mr-2{margin-right:.5rem}.mx-4{margin-left:1rem;margin-right:1rem}
       .items-baseline{align-items:baseline}.list-decimal{list-style-type:decimal}.max-h-\[92vh\]{max-height:92vh}
       .bg-amber-700{background-color:#b45309}
+      .bg-teal-700{background-color:#0f766e}.bg-white\/20{background-color:rgba(255,255,255,.2)}.h-9{height:2.25rem}.w-9{width:2.25rem}.leading-snug{line-height:1.375}
       .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
       @media (min-width:768px){.md\:mx-8{margin-left:2rem;margin-right:2rem}}
         * { font-family: system-ui, -apple-system, sans-serif; }
@@ -4054,7 +4055,7 @@ function AppShell() {
           {items.map(i => (
             <button key={i.v} aria-current={view === i.v ? 'page' : undefined} aria-label={i.label} onClick={() => setView(i.v)} className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors ${view === i.v ? 'bg-teal-50 text-teal-700' : 'text-gray-600 hover:bg-gray-50'}`}>
               <i.icon className="w-5 h-5 flex-shrink-0" />
-              {sidebarOpen && <span className="text-sm">{i.label}</span>}
+              {sidebarOpen && <span className="text-sm text-left leading-snug">{i.label}</span>}
             </button>
           ))}
         </nav>
@@ -6384,37 +6385,65 @@ function ReferentielPage() {
   );
 }
 
+const CW_ROLE_ICONES = { direction: Building, qualite: ShieldCheck, rh: Users, equipe: Stethoscope, conseil: Briefcase, canton: MapPin, surveillance: Scale, commune: Home, federal: Globe };
+const CW_OUTIL_ICONES = { rapports: BarChart3, 'etab-alertes': AlertTriangle, 'etab-gouvernance': FileText, opendata: Download, referentiel: BookOpen, 'etab-rh': Users, maturite: TrendingUp, methodology: BookOpen, moderation: Lock };
+const CW_GROUPES_ROLES = [
+  ['Dans l’établissement', ['direction', 'qualite', 'rh', 'equipe', 'conseil']],
+  ['Autorités et surveillance', ['canton', 'surveillance', 'commune', 'federal']],
+];
 function EtabAccueil() {
   const { setView } = useApp();
   const [role, setRoleEtat] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
   const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} };
   const r = CW_ROLES_ETAB.find(x => x.id === role);
+  const IconeRole = r ? (CW_ROLE_ICONES[r.id] || Building) : Building;
   return (
-    <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <h2 className="text-xl font-bold mb-4">Choisissez votre rôle</h2>
-      <div role="radiogroup" aria-label="Votre rôle" className="grid sm:grid-cols-2 gap-2 mb-6">
-        {CW_ROLES_ETAB.map(x => (
-          <button key={x.id} role="radio" aria-checked={role === x.id} onClick={() => setRole(x.id)} className={`text-left p-3 rounded-xl border-2 transition-colors ${role === x.id ? 'border-teal-600 bg-teal-50' : 'border-gray-200 bg-white hover:border-teal-300'}`}>
-            <span className="block font-semibold text-gray-900 text-sm">{x.label}</span>
-            {x.court && <span className="block text-xs text-gray-500">{x.court}</span>}
-          </button>
+    <div className="p-4 md:p-8 max-w-4xl mx-auto">
+      <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Espace des responsables</p>
+      <h2 className="text-2xl font-bold text-gray-900 mb-5">Choisissez votre rôle</h2>
+      <div role="radiogroup" aria-label="Votre rôle">
+        {CW_GROUPES_ROLES.map(([titre, ids]) => (
+          <section key={titre} className="mb-5">
+            <h3 className="text-sm font-semibold text-gray-500 mb-2">{titre}</h3>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              {ids.map(id => CW_ROLES_ETAB.find(x => x.id === id)).filter(Boolean).map(x => { const I = CW_ROLE_ICONES[x.id] || Building; const actif = role === x.id; return (
+                <button key={x.id} role="radio" aria-checked={actif} onClick={() => setRole(x.id)} className={`text-left flex items-start gap-3 p-3 rounded-xl border-2 transition-colors ${actif ? 'border-teal-600 bg-teal-50' : 'border-gray-200 bg-white hover:border-teal-300'}`}>
+                  <span className={`w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 ${actif ? 'bg-teal-600 text-white' : 'bg-teal-50 text-teal-700'}`}><I className="w-5 h-5" /></span>
+                  <span><span className="block font-semibold text-gray-900 text-sm leading-snug">{x.label}</span>{x.court && <span className="block text-xs text-gray-500 mt-0.5">{x.court}</span>}</span>
+                </button>); })}
+            </div>
+          </section>
         ))}
       </div>
       {r && (
-        <Card className="p-5 mb-5">
-          <h3 className="font-semibold text-gray-900 mb-1">{r.label}</h3>
-          <p className="text-sm text-gray-700 mb-4">{r.interet}</p>
-          <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-2">Vos indicateurs</p>
-          <ul className="list-disc pl-5 text-sm text-gray-700 mb-4 space-y-0.5">{r.indicateurs.map(i => <li key={i}>{i}</li>)}</ul>
-          <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-2">Vos outils</p>
-          <div className="flex flex-wrap gap-2">{r.outils.map(([v, l]) => <Button key={v} size="sm" variant="outline" onClick={() => setView(v)}>{l}</Button>)}</div>
-        </Card>
+        <div className="rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden mb-6">
+          <div className="bg-teal-700 text-white p-5 flex items-start gap-4">
+            <span className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0"><IconeRole className="w-6 h-6" /></span>
+            <div><h3 className="text-lg font-bold">{r.label}</h3><p className="text-sm text-teal-50 mt-1">{r.interet}</p></div>
+          </div>
+          <div className="grid md:grid-cols-2 gap-6 p-5">
+            <div>
+              <h4 className="text-sm font-semibold text-gray-900 mb-2">Vos indicateurs</h4>
+              <ul className="space-y-2">{r.indicateurs.map(i => <li key={i} className="flex gap-2 text-sm text-gray-700"><BarChart3 className="w-4 h-4 text-teal-600 flex-shrink-0 mt-0.5" /><span>{i}</span></li>)}</ul>
+            </div>
+            <div>
+              <h4 className="text-sm font-semibold text-gray-900 mb-2">Vos outils</h4>
+              <div className="space-y-2">{r.outils.map(([v, l]) => { const I = CW_OUTIL_ICONES[v] || ArrowRight; return (
+                <button key={v} onClick={() => setView(v)} className="w-full flex items-center gap-3 p-2.5 rounded-xl border border-gray-200 hover:border-teal-400 hover:bg-teal-50 text-left transition-colors">
+                  <I className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1 text-sm font-medium text-gray-900">{l}</span><ChevronRight className="w-4 h-4 text-gray-400" />
+                </button>); })}</div>
+            </div>
+          </div>
+        </div>
       )}
-      <Card className="p-5 bg-gray-50">
-        <h3 className="font-semibold text-gray-900 mb-1">Les résultats de votre établissement</h3>
-        <p className="text-sm text-gray-700 mb-3">Votre établissement peut voir ses propres résultats, service par service, et répondre aux témoignages. Demandez un accès à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a>.</p>
+      <div className="rounded-2xl border border-gray-200 bg-gray-50 p-5 flex flex-col sm:flex-row sm:items-center gap-4">
+        <Lock className="w-8 h-8 text-teal-700 flex-shrink-0" />
+        <div className="flex-1">
+          <h3 className="font-semibold text-gray-900">Les résultats de votre établissement</h3>
+          <p className="text-sm text-gray-700">Service par service, avec le droit de réponse. Accès sur demande à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a>.</p>
+        </div>
         <Button size="sm" onClick={() => setView('moderation')}>J’ai déjà un accès</Button>
-      </Card>
+      </div>
     </div>
   );
 }
@@ -6452,7 +6481,7 @@ function EtabAlertesPage() {
         )}
       </Card>
       <Card className="p-4 mb-4">
-        <h3 className="font-semibold mb-1">Qui voit quoi</h3>
+        <h3 className="font-semibold mb-1">Accès aux informations</h3>
         <ul className="list-disc pl-5 text-sm text-gray-700 space-y-1">
           <li>Le comité d’éthique et de vigilance voit chaque alerte dès 3 témoignages.</li>
           <li>L’établissement voit l’alerte dès 5 témoignages, avec le service, le motif et le nombre, et inscrit le suivi.</li>
@@ -6482,13 +6511,24 @@ function EtabRhPage() {
   );
 }
 
-const CW_QUESTIONS_CONSEIL = [
-  'Pour chaque alerte ouverte, quelle décision a été prise, par quelle fonction, avec quelle échéance ?',
-  'Qui tranche un désaccord entre responsables, et où cette règle est-elle écrite ?',
-  'Les personnes qui signalent reçoivent-elles une réponse, et dans quel délai ?',
-  'Le personnel se sent-il en sécurité pour déclarer une erreur ? Que montrent les réponses des cadres et des équipes ?',
-  'Sur quels critères écrits les recrutements, les mutations et les responsabilités supplémentaires sont-ils décidés ?',
-  'Quelles mesures prises en période de crise sont maintenues, et qui en répond ?',
+// Questions de contrôle, regroupées sur le modèle des « quality statements » de la Care Quality Commission (Angleterre).
+const CW_QUESTIONS_CONTROLE = [
+  { titre: 'Écouter les personnes et leur répondre', ou: 'Réponses aux témoignages, délais, plaintes', q: [
+    'Les personnes qui signalent reçoivent-elles une réponse, et dans quel délai?',
+    'Quelles pratiques ont changé cette année à la suite d’un témoignage ou d’une plainte?'] },
+  { titre: 'Équité des expériences', ou: 'Note d’équité par motif et par service, renoncement aux soins', q: [
+    'Quels groupes rapportent une moins bonne expérience, et dans quels services?',
+    'Quelles mesures visent ces groupes, avec quel résultat?'] },
+  { titre: 'Liberté de s’exprimer', ou: 'Questionnaire rapide du personnel', q: [
+    'Le personnel se sent-il en sécurité pour déclarer une erreur? Les cadres et les équipes répondent-ils de la même façon?',
+    'Des personnes ont-elles subi une mesure défavorable après un signalement? Comment l’établissement le vérifie-t-il?'] },
+  { titre: 'Égalité et inclusion du personnel', ou: 'Règlements RH, décisions de recrutement et de promotion', q: [
+    'Sur quels critères écrits les recrutements, les mutations et les responsabilités supplémentaires sont-ils décidés?',
+    'Qui vérifie l’absence de liens de parenté ou de conflits d’intérêts dans ces décisions?'] },
+  { titre: 'Gouvernance et suivi', ou: 'Alertes, registre des décisions, procès-verbaux', q: [
+    'Pour chaque alerte ouverte, quelle décision a été prise, par quelle fonction, avec quelle échéance?',
+    'Qui tranche un désaccord entre responsables, et où cette règle est-elle écrite?',
+    'Quelles mesures prises en période de crise sont maintenues, et qui en répond?'] },
 ];
 function EtabGouvernancePage() {
   const { DB } = useApp();
@@ -6503,7 +6543,7 @@ function EtabGouvernancePage() {
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <h2 className="text-xl font-bold mb-1">Rapport de gouvernance</h2>
-      <p className="text-gray-600 mb-4">Pour le conseil d’administration et les autorités. Le rapport montre si les alertes reçoivent une décision écrite et tenue, et donne les questions à poser à la direction.</p>
+      <p className="text-gray-600 mb-4">Pour le conseil d’administration, les autorités de surveillance, les auditeurs et les auditrices. Il montre le suivi des alertes et donne les questions de contrôle à poser à la direction.</p>
       <div className="mb-4 cw-sans-impression"><Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>
       {inst && (
         <Card className="p-5 mb-4">
@@ -6513,9 +6553,24 @@ function EtabGouvernancePage() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
             {[[a ? a.ouvertes : null, 'Alertes ouvertes'], [a ? a.sans_decision_90j : null, 'Sans décision depuis plus de trois mois'], [a ? a.cloturees : null, 'Alertes clôturées'], [m ? m.stade_declare : null, 'Stade de maturité déclaré, sur 6']].map(([x, l]) => <div key={l} className="text-center p-3 rounded-xl bg-gray-50 border border-gray-200"><p className="text-2xl font-extrabold text-gray-800">{v(x)}</p><p className="text-xs text-gray-600">{l}</p></div>)}
           </div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-2">Questions à poser à la direction</p>
-          <ol className="list-decimal pl-5 text-sm text-gray-700 space-y-1 mb-4">{CW_QUESTIONS_CONSEIL.map(x => <li key={x}>{x}</li>)}</ol>
-          <Button size="sm" variant="outline" className="cw-sans-impression" onClick={() => window.print()}>Imprimer le rapport</Button>
+          <h4 className="font-semibold text-gray-900 mb-1">Questions de contrôle</h4>
+          <p className="text-sm text-gray-600 mb-3">Le conseil d’administration ou l’autorité les pose à la direction. Chaque groupe indique où trouver les preuves.</p>
+          <div className="space-y-3 mb-5">{CW_QUESTIONS_CONTROLE.map(g => (
+            <div key={g.titre} className="rounded-xl border border-gray-200 p-3" style={{ breakInside: 'avoid' }}>
+              <p className="font-semibold text-teal-800">{g.titre}</p>
+              <ul className="list-disc pl-5 text-sm text-gray-800 space-y-1 mt-1">{g.q.map(x => <li key={x}>{x}</li>)}</ul>
+              <p className="text-xs text-gray-500 mt-2"><strong>Où trouver les preuves</strong> {g.ou}</p>
+            </div>))}</div>
+          <div className="flex flex-wrap gap-2 cw-sans-impression">
+            <Button size="sm" onClick={() => window.print()}>Télécharger le rapport (PDF)</Button>
+            <Button size="sm" variant="outline" onClick={() => {
+              const lignes = [['Établissement', inst.fullName], ['Date', new Date().toISOString().slice(0, 10)], ['Alertes ouvertes', a ? a.ouvertes : ''], ['Sans décision depuis plus de trois mois', a ? a.sans_decision_90j : ''], ['Alertes clôturées', a ? a.cloturees : ''], ['Stade de maturité déclaré, sur 6', m ? m.stade_declare : ''], [], ['Domaine', 'Question', 'Où trouver les preuves', 'Réponse de la direction']];
+              CW_QUESTIONS_CONTROLE.forEach(g => g.q.forEach(x => lignes.push([g.titre, x, g.ou, ''])));
+              const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
+              const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+              const el = document.createElement('a'); el.href = u; el.download = 'carewatch_controle_' + inst.id + '.csv'; el.click(); URL.revokeObjectURL(u);
+            }}>Grille de contrôle (Excel)</Button>
+          </div>
         </Card>
       )}
       <MesuresProposees declencheurs={['maturite:gouvernance', 'alerte:sans_decision']} titre="Mesures de gouvernance" />
