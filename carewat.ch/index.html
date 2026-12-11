@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211d';</script>
+    <script>window.CW_I18N_VERSION = '20261211e';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6361,7 +6361,7 @@ function ReferentielPage() {
           <Select label="Thème" value={theme} onChange={setTheme} options={[{ value: '', label: 'Tous les thèmes' }, ...Object.entries(CW_THEMES_REF).map(([v, l]) => ({ value: v, label: l }))]} />
           <Input label="Rechercher" value={q} onChange={setQ} placeholder="interprète, recrutement…" />
         </div>
-        <p className="text-sm text-gray-600 mb-3">{l.length} fiche{l.length > 1 ? 's' : ''}. <a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Comment le référentiel a été construit</a></p>
+        <p className="text-sm text-gray-600 mb-3">{l.length === fiches.length ? `${l.length} fiches.` : `${l.length} fiches sur ${fiches.length}.`} {l.length < fiches.length && <button className="underline mr-2" onClick={() => { setRole(''); setTheme(''); setQ(''); }}>Voir toutes les fiches</button>}<a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Comment le référentiel a été construit</a></p>
         <div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div>
         <Card className="p-4 mt-5 bg-gray-50"><p className="text-xs text-gray-600">Niveaux de preuve. <strong>Efficace</strong> : plusieurs études solides concordent. <strong>Probablement efficace</strong> : études favorables, moins nombreuses. <strong>Preuves mitigées</strong> : résultats contradictoires. <strong>Preuves faibles</strong> : peu d’effet démontré. <strong>Pratique recommandée sans évaluation</strong> : recommandée par des organismes reconnus, sans étude d’effet.</p></Card>
       </>)}
