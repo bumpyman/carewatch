@@ -20122,5 +20122,29 @@
   "Wer am Schalter, am Telefon oder im Wartezimmer schlecht empfangen wird, versteht weniger gut und verzichtet häufiger auf Behandlung.",
   "Una persona accolta male allo sportello, al telefono o in sala d’attesa capisce meno bene e rinuncia più spesso alle cure.",
   "Ina persuna retschavida mal al biro, al telefon u en la stanza da spetga chapescha mender e renunzia pli savens a las tgiras."
+ ],
+ "Exportable en Excel ou en CSV.": [
+  "Exportable as Excel or CSV.",
+  "Als Excel oder CSV exportierbar.",
+  "Esportabile in Excel o CSV.",
+  "Exportabel en Excel u CSV."
+ ],
+ "Tout télécharger (CSV, pour l’analyse)": [
+  "Download all (CSV, for analysis)",
+  "Alles herunterladen (CSV, für die Analyse)",
+  "Scaricare tutto (CSV, per l’analisi)",
+  "Telechargiar tut (CSV, per l’analisa)"
+ ],
+ "CSV, pour l’analyse": [
+  "CSV, for analysis",
+  "CSV, für die Analyse",
+  "CSV, per l’analisi",
+  "CSV, per l’analisa"
+ ],
+ "Les tableaux affichés se téléchargent en Excel, pour la lecture, ou en CSV, pour l’analyse, sous licence CC BY 4.0.": [
+  "The tables shown can be downloaded as Excel, for reading, or as CSV, for analysis, under a CC BY 4.0 licence.",
+  "Die angezeigten Tabellen lassen sich als Excel zum Lesen oder als CSV für die Analyse herunterladen, unter der Lizenz CC BY 4.0.",
+  "Le tabelle mostrate si scaricano in Excel, per la lettura, o in CSV, per l’analisi, con licenza CC BY 4.0.",
+  "Las tabellas mussadas sa laschan telechargiar en Excel, per leger, u en CSV, per l’analisa, sut la licenza CC BY 4.0."
  ]
 }

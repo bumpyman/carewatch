@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261213c';</script>
+    <script>window.CW_I18N_VERSION = '20261213d';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3393,7 +3393,7 @@ function Landing() {
             <BarChart3 className="w-8 h-8 text-teal-600 flex-shrink-0" />
             <div className="flex-1 min-w-0">
               <p className="font-semibold text-base text-gray-900">Rapports</p>
-              <p className="text-sm text-gray-600">Indicateurs par établissement, service et trimestre. Exportable en tableur Excel.</p>
+              <p className="text-sm text-gray-600">Indicateurs par établissement, service et trimestre. Exportable en Excel ou en CSV.</p>
             </div>
             <ChevronRight className="w-5 h-5 text-gray-400 flex-shrink-0" />
           </Card>
@@ -7298,6 +7298,14 @@ function EspaceEtablissement() {
     setReponses(p => ({ ...p, [numero]: '' }));
     charger();
   };
+  const exporterCsv = () => {
+    if (!tb) return;
+    const l = [['section', 'cle', 'n', 'ressenti', 'ecart_moyenne_points', 'positifs', 'epuisement', 'leadership', 'partenariat_patients', 'partenariat_personnel', 'qvt_coherence', 'qvt_ressources', 'qvt_stresseurs', 'coherence_patients']];
+    tb.par_service.forEach(x => l.push(['service', x.service, x.masque ? '<5' : x.n, x.ressenti ?? '', x.ressenti != null && moyRessenti != null ? Math.round((x.ressenti - moyRessenti) * 100) : '', x.positifs ?? '', x.epuisement ?? '', x.leadership ?? '', x.partenariat ?? '', x.partenariat_personnel ?? '', x.qvt_soc ?? '', x.qvt_ress ?? '', x.qvt_stress ?? '', x.sc_pat ?? '']));
+    tb.par_motif.forEach(x => l.push(['motif', x.motif, x.masque ? '<5' : x.n, '', '', '', '', '', '', '', '', '', '', '']));
+    tb.par_mois.forEach(x => l.push(['mois', x.mois, x.n, x.ressenti ?? '', '', '', '', '', '', '', '', '', '', '']));
+    cwTelecharger(`carewatch_${tb.etablissement_id}_${new Date().toISOString().slice(0, 10)}.csv`, l.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(';')).join('\r\n'));
+  };
   const exporter = () => {
     if (!tb) return;
     const pc = v => v == null ? '' : Math.round(v * 100) / 100;
@@ -7356,7 +7364,7 @@ function EspaceEtablissement() {
       </div>
 
       <Card className="p-4 mb-4">
-        <div className="flex items-center justify-between mb-3"><h3 className="font-semibold">Par service</h3><Button size="sm" variant="secondary" onClick={exporter}>Télécharger le tableau Excel</Button></div>
+        <div className="flex items-center justify-between mb-3"><h3 className="font-semibold">Par service</h3><div className="flex flex-wrap gap-2"><Button size="sm" variant="secondary" onClick={exporter}>Excel</Button><Button size="sm" variant="outline" onClick={exporterCsv}>CSV, pour l’analyse</Button></div></div>
         {moyRessenti != null && <p className="text-sm text-gray-700 mb-2">Discrimination vécue en moyenne dans les services affichés: {Math.round(moyRessenti * 100)} %. Entre parenthèses, l’écart de chaque service avec cette moyenne. En rouge, les services au-dessus de la moyenne.</p>}
         <div className="overflow-x-auto">
           <table className="cw-tableau w-full text-sm">
@@ -8462,6 +8470,11 @@ function RapportsPage() {
   const colonnes = ['section', 'cle', 'libelle', 'canton', 'temoignages', 'signalements', 'positifs', 'enquetes', 'verifies', 'discrimination_vecue', 'note_equite'];
   const ligne = (section, x) => ({ section, cle: x.cle, libelle: x.libelle || cwPeriodeLibelle(x.cle), canton: x.canton || '', temoignages: x.n, signalements: x.signalements, positifs: x.positifs, enquetes: x.enquetes, verifies: x.verifies, discrimination_vecue: x.ressenti == null ? '' : Math.round(x.ressenti * 100) / 100, note_equite: x.indice == null ? '' : x.indice });
   const lignes = { etablissements: parEtab.map(x => ligne('etablissement', x)), services: parService.map(x => ligne('service', { ...x, libelle: x.cle })), periodes: parPeriode.map(x => ligne('periode', x)) };
+  const exporterCsv = (section) => {
+    const l = section ? lignes[section] : [...lignes.etablissements, ...lignes.services, ...lignes.periodes];
+    const suffixe = [filtre.canton, filtre.etab, filtre.service, filtre.periode].filter(Boolean).map(v => v.toLowerCase().replace(/[^a-z0-9]+/g, '-')).join('_');
+    cwTelecharger(`carewatch_rapports_${section || 'complet'}${suffixe ? '_' + suffixe : ''}${showDemo ? '_demo' : ''}_${jour}.csv`, cwCsv(l, colonnes));
+  };
   const exporter = (section) => {
     const l = section ? lignes[section] : [...lignes.etablissements, ...lignes.services, ...lignes.periodes];
     const suffixe = [filtre.canton, filtre.etab, filtre.service, filtre.periode].filter(Boolean).map(v => v.toLowerCase().replace(/[^a-z0-9]+/g, '-')).join('_');
@@ -8476,6 +8489,7 @@ function RapportsPage() {
     <div className="flex items-center justify-between gap-3 mb-1">
       <div><h3 className="font-semibold">{titre}</h3>{sousTitre && <p className="text-xs text-gray-500">{sousTitre}</p>}</div>
       <Button size="sm" variant="secondary" icon={FileText} onClick={() => exporter(section)} disabled={!lignes[section].length}>Excel</Button>
+      <Button size="sm" variant="outline" icon={Download} onClick={() => exporterCsv(section)} disabled={!lignes[section].length}>CSV</Button>
     </div>
   );
   const Vide = ({ texte }) => <p className="text-sm text-gray-500 py-3">{texte}</p>;
@@ -8485,7 +8499,7 @@ function RapportsPage() {
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <div className="flex items-center gap-2 mb-1"><h2 className="text-xl font-bold">Rapports</h2>{showDemo && <span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">démonstration</span>}</div>
-      <p className="text-gray-600 mb-4">Indicateurs par établissement, service et trimestre. Exportable en tableur Excel.</p>
+      <p className="text-gray-600 mb-4">Indicateurs par établissement, service et trimestre. Exportable en Excel ou en CSV.</p>
       <Card className="p-4 mb-5 flex items-center gap-4" onClick={() => setView('barometre')}>
         <TrendingUp className="w-7 h-7 text-emerald-600 flex-shrink-0" />
         <div className="flex-1 min-w-0">
@@ -8514,6 +8528,7 @@ function RapportsPage() {
           <div className="flex gap-2">
             {filtreActif && <Button size="sm" variant="ghost" onClick={() => setFiltre({ canton: '', etab: '', service: '', periode: '' })}>Réinitialiser</Button>}
             <Button size="sm" variant="outline" icon={FileText} onClick={() => exporter(null)} disabled={enAttente}>Tout télécharger (Excel)</Button>
+            <Button size="sm" variant="outline" icon={Download} onClick={() => exporterCsv(null)} disabled={enAttente}>Tout télécharger (CSV, pour l’analyse)</Button>
           </div>
         </div>
       </Card>
@@ -8675,7 +8690,7 @@ function RapportsPage() {
           <li>La discrimination vécue est la moyenne des sept questions du questionnaire, de 0 % (jamais vécue) à 100 % (toujours vécue).</li>
           <li>Note d’équité = 70 × (1 − discrimination vécue) + 30 × part des retours positifs, sur témoignages vérifiés.</li>
           <li>Les totaux par établissement comptent tous les témoignages vérifiés; le détail par service et par période repose sur les fiches publiées avec accord.</li>
-          <li>Les fichiers Excel reprennent les tableaux affichés, sous licence CC BY 4.0.</li>
+          <li>Les tableaux affichés se téléchargent en Excel, pour la lecture, ou en CSV, pour l’analyse, sous licence CC BY 4.0.</li>
         </ul>
         <div className="flex flex-wrap gap-2 mt-4">
           <Button variant="outline" size="sm" onClick={() => setView('institutions')}>Établissements</Button>
