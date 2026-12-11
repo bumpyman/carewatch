@@ -62,7 +62,7 @@
       @media (min-width:640px){.cw-etape-obs{display:block}.cw-etape-obs > span:first-child{margin-bottom:.5rem}.cw-pastilles{flex-wrap:wrap;overflow:visible}}
       @media (min-width:640px){.sm\:col-span-2{grid-column:span 2/span 2}}
       .cw-cases>*{min-width:0;overflow-wrap:anywhere;hyphens:auto}
-      .border-slate-200{border-color:#e2e8f0}.cw-onglets{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.cw-onglets>button{flex-shrink:0}.cw-onglets::-webkit-scrollbar{display:none}
+      .border-slate-200{border-color:#e2e8f0}.divide-gray-200>:not([hidden])~:not([hidden]){border-color:#e5e7eb}.cw-onglets{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.cw-onglets>button{flex-shrink:0}.cw-onglets::-webkit-scrollbar{display:none}
       .cw-accordeon > summary{list-style:none}.cw-accordeon > summary::-webkit-details-marker{display:none}
       .cw-accordeon[open] .cw-accordeon-fleche{transform:rotate(180deg)}
       .cw-impression-seule{display:none}
@@ -7028,12 +7028,12 @@ function ObservationCitoyenne() {
           <h3 className="font-semibold text-gray-900 mb-1 flex flex-wrap items-center gap-2">{d}{CW_OBS_EQUITE.includes(i) && <span className="text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-900">Équité</span>}</h3>
             {CW_OBS_QUI[d] && <p className="text-sm text-gray-700 mb-3"><span className="font-semibold">Si ces points manquent, les plus désavantagées sont: </span>{CW_OBS_QUI[d]}</p>}
             {i === CW_OBS_SOINS[0] && <p className="text-sm text-gray-600 mb-3">Cette partie est réservée aux patient·e·s et aux proches, dans la chambre ou en consultation. Notez seulement les soins que vous avez reçus vous-même. Si vous avez vécu une discrimination, <button className="underline" onClick={() => setView('new-report')}>témoignez</button>.</p>}
-            <ul className="space-y-3">{l.map((x, j) => { const k = cwObsCle(i, j); return (
-              <li key={x} className="sm:flex sm:items-center sm:gap-4">
-                <p className="text-sm text-gray-800 mb-1.5 sm:mb-0 sm:flex-1">{x}</p>
+            <ol className="rounded-xl border border-gray-200 bg-white divide-y divide-gray-200 overflow-hidden">{l.map((x, j) => { const k = cwObsCle(i, j); return (
+              <li key={x} className={`px-3 py-3 sm:flex sm:items-center sm:gap-4 ${rep[k] ? 'bg-gray-50' : 'bg-white'}`}>
+                <p className="text-sm text-gray-900 mb-2 sm:mb-0 sm:flex-1 flex gap-2"><span className="flex-shrink-0 w-6 h-6 rounded-full bg-teal-50 text-teal-800 text-xs font-bold flex items-center justify-center">{j + 1}</span><span className="pt-0.5">{x}</span></p>
                 <div role="radiogroup" aria-label={x} className="flex gap-2 flex-shrink-0">{choix.map(([v, t]) => (
                   <button key={v} role="radio" aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
-              </li>); })}</ul>
+              </li>); })}</ol>
             {(() => { const suiv = grille[grille.findIndex(([, x]) => x === i) + 1]; return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => { setOuvert(suiv[1]); setTimeout(() => { const el = document.getElementById('cw-obs-parties'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); }}>Partie suivante: {suiv[0][0]}</Button> : null; })()}
         </section>
       ))}
