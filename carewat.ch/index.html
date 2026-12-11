@@ -39,7 +39,14 @@
       .items-baseline{align-items:baseline}.list-decimal{list-style-type:decimal}.max-h-\[92vh\]{max-height:92vh}
       .bg-amber-700{background-color:#b45309}
       .bg-teal-700{background-color:#0f766e}.bg-white\/20{background-color:rgba(255,255,255,.2)}.h-9{height:2.25rem}.w-9{width:2.25rem}.leading-snug{line-height:1.375}
-      .top-3{top:.75rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      .top-3{top:.75rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      /* Contraste de l'espace connecté : fond teinté, cartes blanches mieux détachées, textes secondaires plus foncés */
+      main#contenu.flex-1{background:#eef2f1}
+      main#contenu.flex-1 .border-gray-200,main#contenu.flex-1 .border-gray-200\/80{border-color:#cfd8d5}
+      main#contenu.flex-1 .shadow-sm{box-shadow:0 1px 3px rgba(16,42,38,.10),0 1px 2px rgba(16,42,38,.06)}
+      main#contenu.flex-1 .text-gray-500{color:#58606b}
+      main#contenu.flex-1 .text-gray-600{color:#3f4753}
+      main#contenu.flex-1 .bg-gray-50{background-color:#f6f8f7}
       @media (min-width:640px){.sm\:flex-1{flex:1 1 0%}.sm\:gap-4{gap:1rem}.sm\:mb-0{margin-bottom:0}}
       @media (min-width:768px){.md\:mx-8{margin-left:2rem;margin-right:2rem}}
       @media (min-width:1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -6325,11 +6332,11 @@ function FicheMesure({ f, ouverte }) {
   const Bloc = ({ icone: I, titre, children }) => <section className="pt-3 border-t border-gray-100"><h4 className="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-1.5"><I className="w-4 h-4 text-teal-700" />{titre}</h4>{children}</section>;
   const etapes = Array.isArray(f.etapes) ? f.etapes : [];
   return (
-    <div className="border border-gray-200 rounded-xl bg-white overflow-hidden">
-      <button className="w-full text-left p-4 hover:bg-gray-50" aria-expanded={o} onClick={() => setO(!o)}>
+    <div className={`border border-gray-200 border-l-4 ${o ? 'border-l-teal-600' : 'border-l-teal-300'} rounded-xl bg-white shadow-sm overflow-hidden`}>
+      <button className="w-full text-left p-4 hover:bg-teal-50" aria-expanded={o} onClick={() => setO(!o)}>
         <p className="flex flex-wrap items-center gap-2"><span className="font-semibold text-gray-900">{f.titre}</span><span className={`px-2 py-0.5 rounded text-xs ${CW_NIVEAUX[f.niveau] || 'bg-gray-100 text-gray-700'}`}>{f.niveau}</span></p>
         <p className="text-sm text-gray-600 mt-1">{f.probleme}</p>
-        <p className="text-xs text-teal-700 font-medium mt-2">{o ? 'Fermer la fiche' : 'Voir comment faire'}</p>
+        <p className="inline-flex items-center gap-1 text-sm text-teal-800 font-semibold mt-2">{o ? 'Fermer la fiche' : 'Voir comment faire'}<ChevronDown className={`w-4 h-4 transition-transform ${o ? 'rotate-180' : ''}`} /></p>
       </button>
       {o && (
         <div className="px-4 pb-4 space-y-3 text-sm text-gray-700">
