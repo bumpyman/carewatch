@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211h';</script>
+    <script>window.CW_I18N_VERSION = '20261211i';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6285,6 +6285,9 @@ const CW_ROLES_ETAB = [
   { id: 'surveillance', ref: 'canton', label: 'Commissions de surveillance', court: 'Professions de la santé et droits des patient·e·s', interet: 'Repérer tôt les établissements et les services où les problèmes se répètent, et vérifier qu’ils y répondent.',
     indicateurs: ['Alertes sans décision après 90 jours', 'Motifs les plus souvent signalés, par établissement', 'Renoncement à déclarer et mesures défavorables après un signalement'],
     outils: [['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures']] },
+  { id: 'audit', ref: 'canton', label: 'Audit et inspection', court: 'Audit interne et externe, Cour des comptes, inspection cantonale', interet: 'Préparer une visite avec des données continues et vérifiées, puis vérifier sur place.',
+    indicateurs: ['Note d’équité et motifs signalés, sur 12 mois', 'Alertes avec décision, échéance et bilan', 'Écart entre le stade de maturité déclaré et les données mesurées'],
+    outils: [['etab-gouvernance', 'Rapport et grille de contrôle'], ['etab-alertes', 'Alertes par établissement'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
   { id: 'commune', ref: 'canton', label: 'Communes', interet: 'Faciliter l’accès aux soins de la population et soutenir les associations locales.',
     indicateurs: ['Résultats du canton et de la région', 'Renoncement aux soins après une expérience', 'Motifs les plus souvent signalés'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures'], ['opendata', 'Données ouvertes']] },
@@ -6385,11 +6388,11 @@ function ReferentielPage() {
   );
 }
 
-const CW_ROLE_ICONES = { direction: Building, qualite: ShieldCheck, rh: Users, equipe: Stethoscope, conseil: Briefcase, canton: MapPin, surveillance: Scale, commune: Home, federal: Globe };
+const CW_ROLE_ICONES = { audit: ClipboardList, direction: Building, qualite: ShieldCheck, rh: Users, equipe: Stethoscope, conseil: Briefcase, canton: MapPin, surveillance: Scale, commune: Home, federal: Globe };
 const CW_OUTIL_ICONES = { rapports: BarChart3, 'etab-alertes': AlertTriangle, 'etab-gouvernance': FileText, opendata: Download, referentiel: BookOpen, 'etab-rh': Users, maturite: TrendingUp, methodology: BookOpen, moderation: Lock };
 const CW_GROUPES_ROLES = [
   ['Dans l’établissement', ['direction', 'qualite', 'rh', 'equipe', 'conseil']],
-  ['Autorités et surveillance', ['canton', 'surveillance', 'commune', 'federal']],
+  ['Autorités et surveillance', ['canton', 'surveillance', 'audit', 'commune', 'federal']],
 ];
 function EtabAccueil() {
   const { setView } = useApp();
@@ -6573,6 +6576,32 @@ function EtabGouvernancePage() {
           </div>
         </Card>
       )}
+      <Card className="p-5 mb-5 cw-sans-impression">
+        <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Audit et inspection</p>
+        <h3 className="font-semibold text-gray-900 mb-3">CareWatch complète l’audit</h3>
+        <div className="grid sm:grid-cols-3 gap-3">
+          {[
+            [Calendar, 'Avant la visite', 'Les données montrent où regarder : services, motifs, alertes sans décision.'],
+            [Search, 'Pendant la visite', 'La grille de contrôle guide les entretiens. L’auditeur vérifie les preuves sur place.'],
+            [TrendingUp, 'Après la visite', 'Les mesures décidées entrent dans le suivi des alertes. Leur effet se voit mois après mois.'],
+          ].map(([I, t, d]) => <div key={t} className="rounded-xl bg-gray-50 border border-gray-200 p-3"><I className="w-5 h-5 text-teal-700 mb-1" /><p className="text-sm font-semibold text-gray-900">{t}</p><p className="text-sm text-gray-700">{d}</p></div>)}
+        </div>
+        <p className="text-sm text-gray-700 mt-3">Méthode publique, code ouvert, données ouvertes. Un audit ponctuel donne une photo, CareWatch donne le film.</p>
+      </Card>
+      <Card className="p-5 mb-5 cw-sans-impression">
+        <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Exemple en Angleterre</p>
+        <h3 className="font-semibold text-gray-900 mb-3">« No One’s Listening » : quand les témoignages changent les soins</h3>
+        <ol className="space-y-3 border-l-2 border-teal-200 pl-4">
+          {[
+            ['2019', 'Evan Nathan Smith, 21 ans, vivant avec une drépanocytose, meurt au North Middlesex University Hospital, à Londres. Selon le coroner, une transfusion donnée plus tôt aurait pu le sauver.'],
+            ['2021', 'Un groupe parlementaire et la Sickle Cell Society publient « No One’s Listening » (personne n’écoute). Le rapport s’appuie sur les témoignages de patient·e·s et relève des soins inadaptés et des attitudes négatives.'],
+            ['2022', 'La Care Quality Commission, autorité de surveillance des soins, inspecte l’hôpital et exige des améliorations.'],
+            ['2022', 'NHS England lance la campagne nationale « Can you tell it’s sickle cell? » pour que les urgences reconnaissent une crise drépanocytaire.'],
+          ].map(([an, t]) => <li key={an}><p className="text-sm font-semibold text-teal-800">{an}</p><p className="text-sm text-gray-700">{t}</p></li>)}
+        </ol>
+        <p className="text-sm text-gray-800 mt-4">Des témoignages, une association, un parlement et une autorité ont fait bouger les choses. CareWatch fournit les mêmes leviers en Suisse : témoignages vérifiés, alertes suivies, données pour les autorités.</p>
+        <p className="text-xs text-gray-500 mt-2">Sources <a className="underline" href="https://www.sicklecellsociety.org/influencing-change/" target="_blank" rel="noopener noreferrer">rapport No One’s Listening (2021)</a> · <a className="underline" href="https://www.leighday.co.uk/news/news/2021-news/inquest-finds-failure-to-appreciate-sickle-cell-crisis-symptoms-in-the-death-of-21-year-old-evan-nathan-smith" target="_blank" rel="noopener noreferrer">conclusions de l’enquête du coroner (2021)</a> · <a className="underline" href="https://enfielddispatch.co.uk/inspector-slams-unacceptable-treatment-of-sickle-cell-patients-at-north-mid/" target="_blank" rel="noopener noreferrer">inspection de la CQC (2022)</a> · <a className="underline" href="https://www.england.nhs.uk/2022/06/nhs-launches-lifesaving-sickle-cell-campaign/" target="_blank" rel="noopener noreferrer">campagne de NHS England (2022)</a></p>
+      </Card>
       <MesuresProposees declencheurs={['maturite:gouvernance', 'alerte:sans_decision']} titre="Mesures de gouvernance" />
     </div>
   );

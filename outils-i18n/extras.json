@@ -4216,5 +4216,161 @@
   "Gerechtigkeitsnote",
   "Punteggio di equità",
   "Nota d’equitad"
+ ],
+ "Audit et inspection": [
+  "Audit and inspection",
+  "Audit und Inspektion",
+  "Audit e ispezione",
+  "Audit ed inspecziun"
+ ],
+ "Audit interne et externe, Cour des comptes, inspection cantonale": [
+  "Internal and external audit, Court of Audit, cantonal inspection",
+  "Interne und externe Revision, Rechnungshof, kantonale Inspektion",
+  "Audit interno ed esterno, Corte dei conti, ispezione cantonale",
+  "Audit intern ed extern, Dretgira da quint, inspecziun chantunala"
+ ],
+ "Préparer une visite avec des données continues et vérifiées, puis vérifier sur place.": [
+  "Prepare a visit with continuous, verified data, then check on site.",
+  "Einen Besuch mit laufenden, geprüften Daten vorbereiten und dann vor Ort überprüfen.",
+  "Preparare una visita con dati continui e verificati, poi verificare sul posto.",
+  "Preparar ina visita cun datas cuntinuantas e verifitgadas e lura controllar sin plaz."
+ ],
+ "Note d’équité et motifs signalés, sur 12 mois": [
+  "Equity score and reported grounds, over 12 months",
+  "Gerechtigkeitsnote und gemeldete Gründe, über 12 Monate",
+  "Nota di equità e motivi segnalati, su 12 mesi",
+  "Nota d’equitad e motivs annunziads, sur 12 mais"
+ ],
+ "Alertes avec décision, échéance et bilan": [
+  "Alerts with decision, deadline and outcome",
+  "Warnungen mit Entscheid, Frist und Bilanz",
+  "Allerte con decisione, scadenza e bilancio",
+  "Alarms cun decisiun, termin e bilanz"
+ ],
+ "Écart entre le stade de maturité déclaré et les données mesurées": [
+  "Gap between the declared maturity stage and measured data",
+  "Abweichung zwischen deklarierter Reifestufe und gemessenen Daten",
+  "Scarto tra lo stadio di maturità dichiarato e i dati misurati",
+  "Differenza tranter il stadi da madirezza declerà e las datas mesiradas"
+ ],
+ "Rapport et grille de contrôle": [
+  "Report and control grid",
+  "Bericht und Kontrollraster",
+  "Rapporto e griglia di controllo",
+  "Rapport e grilla da controlla"
+ ],
+ "CareWatch complète l’audit": [
+  "CareWatch complements the audit",
+  "CareWatch ergänzt das Audit",
+  "CareWatch completa l’audit",
+  "CareWatch cumplettescha l’audit"
+ ],
+ "Avant la visite": [
+  "Before the visit",
+  "Vor dem Besuch",
+  "Prima della visita",
+  "Avant la visita"
+ ],
+ "Les données montrent où regarder : services, motifs, alertes sans décision.": [
+  "The data show where to look: departments, grounds, alerts without a decision.",
+  "Die Daten zeigen, wo hinzuschauen ist: Abteilungen, Gründe, Warnungen ohne Entscheid.",
+  "I dati mostrano dove guardare: servizi, motivi, allerte senza decisione.",
+  "Las datas mussan nua guardar: servetschs, motivs, alarms senza decisiun."
+ ],
+ "Pendant la visite": [
+  "During the visit",
+  "Während des Besuchs",
+  "Durante la visita",
+  "Durant la visita"
+ ],
+ "La grille de contrôle guide les entretiens. L’auditeur vérifie les preuves sur place.": [
+  "The control grid guides the interviews. The auditor checks the evidence on site.",
+  "Das Kontrollraster leitet die Gespräche. Die Prüfperson kontrolliert die Belege vor Ort.",
+  "La griglia di controllo guida i colloqui. L’auditor verifica le prove sul posto.",
+  "La grilla da controlla guida ils discurs. L’auditur controllescha las cumprovas sin plaz."
+ ],
+ "Après la visite": [
+  "After the visit",
+  "Nach dem Besuch",
+  "Dopo la visita",
+  "Suenter la visita"
+ ],
+ "Les mesures décidées entrent dans le suivi des alertes. Leur effet se voit mois après mois.": [
+  "The measures decided enter the alert follow-up. Their effect shows month after month.",
+  "Die beschlossenen Massnahmen fliessen in die Nachverfolgung der Warnungen ein. Ihre Wirkung zeigt sich Monat für Monat.",
+  "Le misure decise entrano nel seguito delle allerte. Il loro effetto si vede mese dopo mese.",
+  "Las mesiras decididas entran en la cuntinuaziun dals alarms. Lur effect sa mussa mais per mais."
+ ],
+ "Méthode publique, code ouvert, données ouvertes. Un audit ponctuel donne une photo, CareWatch donne le film.": [
+  "Public method, open code, open data. A one-off audit gives a snapshot, CareWatch gives the film.",
+  "Öffentliche Methode, offener Code, offene Daten. Ein einmaliges Audit liefert eine Momentaufnahme, CareWatch den Film.",
+  "Metodo pubblico, codice aperto, dati aperti. Un audit puntuale dà una foto, CareWatch dà il film.",
+  "Metoda publica, code avert, datas avertas. In audit unic dat ina fotografia, CareWatch dat il film."
+ ],
+ "Exemple en Angleterre": [
+  "Example from England",
+  "Beispiel aus England",
+  "Esempio dall’Inghilterra",
+  "Exempel da l’Engalterra"
+ ],
+ "« No One’s Listening » : quand les témoignages changent les soins": [
+  "“No One’s Listening”: when accounts change care",
+  "«No One’s Listening»: wenn Erfahrungsberichte die Versorgung verändern",
+  "«No One’s Listening»: quando le testimonianze cambiano le cure",
+  "«No One’s Listening»: cura che perditgas midan la tgira"
+ ],
+ "Evan Nathan Smith, 21 ans, vivant avec une drépanocytose, meurt au North Middlesex University Hospital, à Londres. Selon le coroner, une transfusion donnée plus tôt aurait pu le sauver.": [
+  "Evan Nathan Smith, 21, living with sickle cell disease, dies at North Middlesex University Hospital in London. According to the coroner, an earlier transfusion could have saved him.",
+  "Evan Nathan Smith, 21, der mit einer Sichelzellkrankheit lebte, stirbt im North Middlesex University Hospital in London. Laut Coroner hätte ihn eine frühere Transfusion retten können.",
+  "Evan Nathan Smith, 21 anni, che viveva con l’anemia falciforme, muore al North Middlesex University Hospital di Londra. Secondo il coroner, una trasfusione più precoce avrebbe potuto salvarlo.",
+  "Evan Nathan Smith, 21 onns, che viveva cun ina drepanocitosa, mora en il North Middlesex University Hospital a Londra. Tenor il coroner avess ina transfusiun pli baud pudì al salvar."
+ ],
+ "Un groupe parlementaire et la Sickle Cell Society publient « No One’s Listening » (personne n’écoute). Le rapport s’appuie sur les témoignages de patient·e·s et relève des soins inadaptés et des attitudes négatives.": [
+  "A parliamentary group and the Sickle Cell Society publish “No One’s Listening”. The report draws on patients’ accounts and finds substandard care and negative attitudes.",
+  "Eine Parlamentariergruppe und die Sickle Cell Society veröffentlichen «No One’s Listening» (niemand hört zu). Der Bericht stützt sich auf Erfahrungsberichte von Patient:innen und stellt mangelhafte Versorgung und negative Haltungen fest.",
+  "Un gruppo parlamentare e la Sickle Cell Society pubblicano «No One’s Listening» (nessuno ascolta). Il rapporto si basa sulle testimonianze dei pazienti e rileva cure inadeguate e atteggiamenti negativi.",
+  "Ina gruppa parlamentara e la Sickle Cell Society publitgeschan «No One’s Listening» (nagin na tadla). Il rapport sa basa sin perditgas da pazientas e pazients e constatescha tgira insuffizienta ed attitudas negativas."
+ ],
+ "La Care Quality Commission, autorité de surveillance des soins, inspecte l’hôpital et exige des améliorations.": [
+  "The Care Quality Commission, the care regulator, inspects the hospital and requires improvements.",
+  "Die Care Quality Commission, die Aufsichtsbehörde für die Versorgung, inspiziert das Spital und verlangt Verbesserungen.",
+  "La Care Quality Commission, autorità di vigilanza delle cure, ispeziona l’ospedale ed esige miglioramenti.",
+  "La Care Quality Commission, autoritad da surveglianza da la tgira, inspectescha l’ospital e pretenda meglieraziuns."
+ ],
+ "NHS England lance la campagne nationale « Can you tell it’s sickle cell? » pour que les urgences reconnaissent une crise drépanocytaire.": [
+  "NHS England launches the national campaign “Can you tell it’s sickle cell?” so that emergency departments recognise a sickle cell crisis.",
+  "NHS England lanciert die nationale Kampagne «Can you tell it’s sickle cell?», damit Notfallstationen eine Sichelzellkrise erkennen.",
+  "NHS England lancia la campagna nazionale «Can you tell it’s sickle cell?» affinché il pronto soccorso riconosca una crisi falciforme.",
+  "NHS England lantscha la campagna naziunala «Can you tell it’s sickle cell?» per che las urgenzas renconuschian ina crisa da drepanocitosa."
+ ],
+ "Des témoignages, une association, un parlement et une autorité ont fait bouger les choses. CareWatch fournit les mêmes leviers en Suisse : témoignages vérifiés, alertes suivies, données pour les autorités.": [
+  "Accounts, an association, a parliament and a regulator brought change. CareWatch provides the same levers in Switzerland: verified accounts, tracked alerts, data for authorities.",
+  "Erfahrungsberichte, ein Verein, ein Parlament und eine Behörde haben etwas bewegt. CareWatch bietet in der Schweiz dieselben Hebel: geprüfte Erfahrungsberichte, nachverfolgte Warnungen, Daten für Behörden.",
+  "Testimonianze, un’associazione, un parlamento e un’autorità hanno cambiato le cose. CareWatch offre le stesse leve in Svizzera: testimonianze verificate, allerte seguite, dati per le autorità.",
+  "Perditgas, ina associaziun, in parlament ed ina autoritad han midà las chaussas. CareWatch porscha las medemas levas en Svizra: perditgas verifitgadas, alarms suandads, datas per las autoritads."
+ ],
+ "rapport No One’s Listening (2021)": [
+  "No One’s Listening report (2021)",
+  "Bericht No One’s Listening (2021)",
+  "rapporto No One’s Listening (2021)",
+  "rapport No One’s Listening (2021)"
+ ],
+ "conclusions de l’enquête du coroner (2021)": [
+  "coroner’s inquest findings (2021)",
+  "Ergebnisse der Untersuchung des Coroners (2021)",
+  "conclusioni dell’inchiesta del coroner (2021)",
+  "conclusiuns da l’enquista dal coroner (2021)"
+ ],
+ "inspection de la CQC (2022)": [
+  "CQC inspection (2022)",
+  "Inspektion der CQC (2022)",
+  "ispezione della CQC (2022)",
+  "inspecziun da la CQC (2022)"
+ ],
+ "campagne de NHS England (2022)": [
+  "NHS England campaign (2022)",
+  "Kampagne von NHS England (2022)",
+  "campagna di NHS England (2022)",
+  "campagna da NHS England (2022)"
  ]
 }
