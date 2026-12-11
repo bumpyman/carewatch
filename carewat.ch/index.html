@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211s';</script>
+    <script>window.CW_I18N_VERSION = '20261211u';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -872,7 +872,7 @@ const CW_GLOSSAIRE = [
 function GlossaireIndicateurs() {
   return (
     <details className="mb-4">
-      <summary className="text-sm font-semibold text-teal-700 cursor-pointer">Lecture des résultats</summary>
+      <summary className="text-sm font-semibold text-teal-700 cursor-pointer">Comment lire ou interpréter les résultats</summary>
       <div className="mt-2 text-sm text-gray-700 space-y-1.5">
         {CW_GLOSSAIRE.map(([t, d]) => <p key={t}><span className="font-semibold">{t}</span> : {d}</p>)}
       </div>
@@ -6430,7 +6430,7 @@ function FicheMesure({ f, ouverte }) {
 }
 
 // Mesures proposées automatiquement selon les déclencheurs (motif, indicateur, état d'alerte)
-function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures proposées', contexte }) {
+function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures recommandées', contexte = 'Fiches du référentiel classées de la mieux démontrée à la moins démontrée. Chaque fiche donne la marche à suivre et l’état des preuves.' }) {
   const { setView } = useApp();
   const ref = useReferentiel();
   if (!ref || !ref.fiches.length) return null;
@@ -6715,10 +6715,11 @@ function EtabRhPage() {
       <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-4xl mx-auto">
         <EnteteVolet titre="Ressources humaines" icone={Users}>Un climat de travail sain est important pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</EnteteVolet>
         <p className="text-sm text-gray-700 mb-4">Notre questionnaire rapide à destination du personnel permet de mesurer l’épuisement, le vécu du leadership, la qualité de vie au travail, le sentiment de sécurité pour parler, le taux de renoncement à déclarer et le taux de mesures défavorables mises en place après un signalement. Les réponses des cadres et celles des équipes sont présentées séparément. Pour protéger l’anonymat, les résultats d’un service s’affichent à partir de 5 réponses.</p>
-        <Onglets valeur={ongletRh} onChange={setOngletRh} onglets={[['resultats', 'Résultats du personnel', BarChart3], ['mesures', 'Mesures proposées', BookOpen]]} />
-        {ongletRh === 'mesures' && <MesuresProposees declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} />}
+        <Onglets valeur={ongletRh} onChange={setOngletRh} onglets={[['resultats', 'Résultats du personnel', BarChart3], ['questionnaire', 'Questionnaire rapide', ClipboardList], ['mesures', 'Mesures recommandées', BookOpen]]} />
+        {ongletRh === 'mesures' && <MesuresProposees max={5} declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} titre="Mesures recommandées contre l’épuisement, la peur de signaler et les représailles" contexte="Fiches du référentiel classées de la mieux démontrée à la moins démontrée. Aucune n’atteint encore le niveau « Efficace ». Chaque fiche donne la marche à suivre et l’état des preuves." />}
       </div>
-      {ongletRh === 'resultats' && <BarometreExperience mode="resultats" lectureInit="personnel" />}
+      {ongletRh === 'resultats' && <BarometreExperience mode="resultats" lectureInit="personnel" integre />}
+      {ongletRh === 'questionnaire' && <BarometreExperience mode="repondre" roleInit="professionnel" integre />}
     </div>
   );
 }
@@ -7825,13 +7826,13 @@ function BoutonsFlottants({ temoigner, libelle }) {
 }
 
 // Questionnaire rapide : mesure systématique de l'expérience de traitement, avec ou sans incident, sans récit.
-function BarometreExperience({ mode, lectureInit }) {
+function BarometreExperience({ mode, lectureInit, roleInit, integre }) {
   const { DB, setView, ref, showDemo, userType } = useApp();
   const [etape, setEtape] = useState(0);
   useScrollOnChange(etape);
   const onglet = mode === 'repondre' ? 'repondre' : 'resultats';
   const [lecture, setLecture] = useState(lectureInit || (userType === 'professional' ? 'personnel' : 'patients'));
-  const [d, setD] = useState({ canton: '', institution: '', service: '', periode: '', role: userType === 'professional' ? 'professionnel' : 'patient', vecu: false, dms: {}, motifs: [], renoncement: '', confiance: 0, epuisement: null, leadership: null, part: {}, qvt: {}, res: {}, securite: {}, signaler: {} });
+  const [d, setD] = useState({ canton: '', institution: '', service: '', periode: '', role: roleInit || (userType === 'professional' ? 'professionnel' : 'patient'), vecu: false, dms: {}, motifs: [], renoncement: '', confiance: 0, epuisement: null, leadership: null, part: {}, qvt: {}, res: {}, securite: {}, signaler: {} });
   const pro = d.role === 'professionnel';
   const questions = pro ? CW_DMS_PRO : d.role === 'proche' ? CW_DMS_PROCHE : CW_DMS_PATIENT;
   const [busy, setBusy] = useState(false);
@@ -7875,8 +7876,8 @@ function BarometreExperience({ mode, lectureInit }) {
   );
   return (
     <div className="p-4 md:p-8 max-w-2xl mx-auto">
-      <div className="flex items-center gap-2 mb-1"><h2 className="text-xl font-bold">{onglet === 'repondre' ? 'Questionnaire rapide' : 'Résultats du questionnaire'}</h2><span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">alpha</span></div>
-      <p className="text-gray-600 mb-5">{onglet === 'resultats' ? <>Réponses par service. Si vous souhaitez répondre au questionnaire rapide, <button onClick={() => setView('evaluer')} className="text-teal-700 underline">cliquez ici</button>.</> : <>{pro ? 'Comment vous traite-t-on au travail ? Quelques questions anonymes.' : d.role === 'proche' ? 'Comment a-t-on traité votre proche ? Quelques questions anonymes.' : 'Comment avez-vous été traité·e ? Quelques questions anonymes.'}<br />Pour détailler : <button onClick={() => setView('new-report')} className="text-teal-700 underline">Signaler</button>.</>}</p>
+      {!integre && <div className="flex items-center gap-2 mb-1"><h2 className="text-xl font-bold">{onglet === 'repondre' ? 'Questionnaire rapide' : 'Résultats du questionnaire'}</h2><span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">alpha</span></div>}
+      <p className="text-gray-600 mb-5">{onglet === 'resultats' ? <>Réponses par service.{!integre && <> <button onClick={() => setView('evaluer')} className="text-teal-700 underline">Répondre au questionnaire rapide</button></>}</> : <>{pro ? 'Comment vous traite-t-on au travail ? Quelques questions anonymes.' : d.role === 'proche' ? 'Comment a-t-on traité votre proche ? Quelques questions anonymes.' : 'Comment avez-vous été traité·e ? Quelques questions anonymes.'}<br />Pour détailler : <button onClick={() => setView('new-report')} className="text-teal-700 underline">Signaler</button>.</>}</p>
       {onglet === 'resultats' && <GlossaireIndicateurs />}
       {onglet === 'resultats' && (
         <Onglets valeur={lecture} onChange={setLecture} options={[['patients', 'Patient·e·s et proches'], ['personnel', 'Personnel']]} />
