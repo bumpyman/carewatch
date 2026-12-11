@@ -6427,7 +6427,7 @@ function ReferentielPage() {
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <EnteteVolet surtitre="Espace des responsables" titre="Référentiel des mesures" icone={BookOpen}>Bonnes pratiques et mesures correctives pour améliorer l’équité des soins et le climat de travail. Chaque fiche du référentiel dit comment mettre en place la mesure, l’état des preuves et ses limites.</EnteteVolet>
-      <p className="text-sm text-gray-600 mb-5">Les fiches sont proposées automatiquement dans les alertes et les tableaux de bord. Une veille les revoit chaque mois.{ref && ref.revise_le ? ` Dernière révision le ${cwDateCourte(ref.revise_le)}.` : ''}</p>
+      {ref && ref.revise_le && <p className="text-sm text-gray-500 mb-5">{`Dernière révision le ${cwDateCourte(ref.revise_le)}.`}</p>}
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
       {ref && fiches.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Le référentiel est en préparation. Les premières fiches sont en cours de vérification.</p></Card>}
       {fiches.length > 0 && (<>
