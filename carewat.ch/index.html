@@ -6434,7 +6434,8 @@ function ReferentielPage() {
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <EnteteVolet surtitre="Espace des responsables" titre="Référentiel des mesures" icone={BookOpen}>Bonnes pratiques et mesures correctives pour améliorer l’équité des soins et le climat de travail. Chaque fiche du référentiel dit comment mettre en place la mesure, l’état des preuves et ses limites.</EnteteVolet>
-      {ref && ref.revise_le && <p className="text-sm text-gray-500 mb-5">{`Dernière révision le ${cwDateCourte(ref.revise_le)}.`}</p>}
+      {ref && ref.revise_le && <p className="text-sm text-gray-500 mb-3">{`Dernière révision le ${cwDateCourte(ref.revise_le)}.`}</p>}
+      <a href="/policy/" className="flex items-center gap-3 rounded-xl border border-gray-200 bg-white shadow-sm p-3 mb-5 hover:bg-teal-50 no-underline"><Scale className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1 text-sm text-gray-800"><strong>CareWatch Policy</strong> · effets des lois et des votations sur la santé, par canton</span><ExternalLink className="w-4 h-4 text-gray-500" /></a>
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
       {ref && fiches.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Le référentiel est en préparation. Les premières fiches sont en cours de vérification.</p></Card>}
       {fiches.length > 0 && (<>
