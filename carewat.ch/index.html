@@ -6861,6 +6861,23 @@ const CW_GRILLE_OBSERVATION = [
 const CW_OBS_SOINS = CW_GRILLE_OBSERVATION.map(([d], i) => ['Pendant vos soins', 'Sortie et suite'].includes(d) ? i : -1).filter(i => i >= 0);
 const CW_LIEUX_OBS = [['accueil_principal', 'Accueil principal'], ['urgences', 'Urgences'], ['admission', 'Bureau des admissions'], ['maternite', 'Maternité et salle d’accouchement'], ['pediatrie', 'Pédiatrie'], ['consultation', 'Consultation ambulatoire'], ['hospitalisation', 'Unité d’hospitalisation'], ['soins_intensifs', 'Soins intensifs'], ['psychiatrie', 'Psychiatrie'], ['geriatrie', 'Gériatrie ou réadaptation'], ['ems', 'EMS ou long séjour'], ['imagerie', 'Imagerie ou laboratoire'], ['bloc', 'Chirurgie ambulatoire'], ['cafeteria', 'Cafétéria, boutique, espaces communs'], ['autre', 'Autre lieu']];
 const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le'], ['responsable', 'Responsable'], ['auditeur', 'Auditeur·rice ou inspecteur·rice'], ['citoyen', 'Citoyen·ne']];
+// Équité : les quatre parties qui mesurent directement l’équité de l’accueil, et qui est désavantagé quand une partie fait défaut.
+const CW_OBS_EQUITE = CW_GRILLE_OBSERVATION.map(([d], i) => ['Langue et compréhension', 'Accessibilité et handicap', 'Respect, dignité et non-discrimination', 'Droits, plaintes et signalement'].includes(d) ? i : -1).filter(i => i >= 0);
+const CW_OBS_QUI = {
+  'Arriver et s’orienter': 'les personnes qui lisent mal le français, les personnes malvoyantes et celles qui viennent pour la première fois.',
+  'Accueil au guichet': 'les personnes qui parlent peu le français, les personnes âgées et celles qui craignent d’être jugées.',
+  'Accueil par téléphone et en ligne': 'les personnes peu à l’aise avec le numérique, sans ordinateur ou malentendantes.',
+  'Attente': 'les personnes qui ont mal, les personnes en situation de handicap et les parents avec de jeunes enfants.',
+  'Langue et compréhension': 'les personnes qui parlent peu le français et celles qui lisent difficilement.',
+  'Accessibilité et handicap': 'les personnes en situation de handicap physique, sensoriel ou mental, et les personnes âgées.',
+  'Droits, plaintes et signalement': 'les personnes qui ne connaissent pas leurs droits et celles qui craignent des représailles.',
+  'Respect, dignité et non-discrimination': 'les personnes exposées au racisme, au sexisme, à l’homophobie ou à d’autres préjugés.',
+  'Confidentialité': 'les personnes avec une maladie qui fait l’objet de préjugés, les personnes sans titre de séjour et les victimes de violence.',
+  'Environnement': 'les personnes âgées, les personnes à mobilité réduite et les parents avec de jeunes enfants.',
+  'Personnel et organisation': 'les personnes qui ont besoin de plus de temps ou d’explications.',
+  'Pendant vos soins': 'les personnes qui comprennent mal les explications ou qui osent moins poser des questions.',
+  'Sortie et suite': 'les personnes seules, sans médecin de famille, ou qui comprennent mal les consignes.',
+};
 const cwObsCle = (d, q) => 'd' + d + 'q' + q;
 // Libellés lisibles pour les alertes issues des observations (service « lieu:… », motif « obs:dXqY »).
 const cwObsPoint = (cle) => { const m = /^d(\d+)q(\d+)$/.exec(cle || ''); if (!m) return null; const g = CW_GRILLE_OBSERVATION[+m[1]]; return g && g[1][+m[2]] ? g[1][+m[2]] : null; };
@@ -6881,15 +6898,18 @@ function ResultatsObservation({ etab, titre = true }) {
         if (v.n < 3) return <p key={lx} className="mt-2 text-teal-900"><span className="font-medium">{nomLieu}</span>: {v.n} observation{v.n > 1 ? 's' : ''} validée{v.n > 1 ? 's' : ''}. Les résultats seront publiés dès 3.</p>;
         const pts = v.points || {};
         let to = 0, tn = 0;
-        const parties = CW_GRILLE_OBSERVATION.map(([d, l], i) => { let o = 0, n = 0; l.forEach((x, j) => { const w = pts[cwObsCle(i, j)]; if (w) { o += w.oui; n += w.non; } }); to += o; tn += n; return [d, o, n, i]; }).filter(x => x[1] + x[2] > 0);
-        const faibles = CW_GRILLE_OBSERVATION.flatMap(([, l], i) => l.map((x, j) => { const w = pts[cwObsCle(i, j)]; return w && (w.oui + w.non) >= 3 ? [x, pc(w.oui, w.non)] : null; })).filter(x => x && x[1] < 50).sort((a, b) => a[1] - b[1]).slice(0, 3);
+        const parties = CW_GRILLE_OBSERVATION.map(([d, l], i) => { let o = 0, n = 0; l.forEach((x, j) => { const w = pts[cwObsCle(i, j)]; if (w) { o += w.oui; n += w.non; } }); to += o; tn += n; return [d, o, n, i]; }).filter(x => x[1] + x[2] > 0).sort((a, b) => (CW_OBS_EQUITE.includes(b[3]) ? 1 : 0) - (CW_OBS_EQUITE.includes(a[3]) ? 1 : 0));
+        const eq = parties.filter(x => CW_OBS_EQUITE.includes(x[3])); const eo = eq.reduce((t, x) => t + x[1], 0), en = eq.reduce((t, x) => t + x[2], 0);
+        const faibles = CW_GRILLE_OBSERVATION.flatMap(([d, l], i) => l.map((x, j) => { const w = pts[cwObsCle(i, j)]; return w && (w.oui + w.non) >= 3 ? [x, pc(w.oui, w.non), d] : null; })).filter(x => x && x[1] < 50).sort((a, b) => a[1] - b[1]).slice(0, 3);
         return (
           <div key={lx} className="mt-3 rounded-xl bg-white border border-teal-100 p-3">
-            <p className="font-semibold text-gray-900">{nomLieu}: {pc(to, tn)} % des points observés sont conformes</p>
+            <p className="font-semibold text-gray-900">{nomLieu}</p>
             <p className="text-xs text-gray-600 mb-2">{v.n} observations validées sur les 12 derniers mois.</p>
+            {(eo + en) > 0 && <p className="rounded-lg bg-amber-50 border border-amber-200 px-3 py-2 mb-2 text-amber-950"><span className="font-bold">Équité de l’accueil: {pc(eo, en)} % des points conformes.</span> Langue, handicap, respect et droits des patient·e·s.</p>}
+            <p className="text-gray-800 mb-1">Ensemble de la grille: {pc(to, tn)} % des points conformes.</p>
             <ul className="space-y-1">{parties.map(([d, o, n]) => { const p = pc(o, n); return (
-              <li key={d} className="flex items-center gap-2"><span className="flex-1 min-w-0 text-gray-800">{d}</span><span className="w-20 h-2 rounded bg-gray-100 overflow-hidden flex-shrink-0"><span className={`block h-full ${p < 50 ? 'bg-rose-500' : 'bg-teal-600'}`} style={{ width: p + '%' }} /></span><span className={`w-10 text-right font-semibold flex-shrink-0 ${p < 50 ? 'text-rose-700' : 'text-teal-900'}`}>{p} %</span></li>); })}</ul>
-            {faibles.length > 0 && <div className="mt-2"><p className="text-xs font-semibold text-rose-800">Points le plus souvent manqués</p><ul className="list-disc pl-5 text-xs text-gray-800">{faibles.map(([x, p]) => <li key={x}>{x} ({p} % de « Oui »)</li>)}</ul></div>}
+              <li key={d} className="flex items-center gap-2"><span className="flex-1 min-w-0 text-gray-800">{d}{CW_OBS_EQUITE.includes(CW_GRILLE_OBSERVATION.findIndex(g => g[0] === d)) && <span className="ml-1.5 text-xs font-bold px-1.5 rounded bg-amber-100 text-amber-900">Équité</span>}</span><span className="w-20 h-2 rounded bg-gray-100 overflow-hidden flex-shrink-0"><span className={`block h-full ${p < 50 ? 'bg-rose-500' : 'bg-teal-600'}`} style={{ width: p + '%' }} /></span><span className={`w-10 text-right font-semibold flex-shrink-0 ${p < 50 ? 'text-rose-700' : 'text-teal-900'}`}>{p} %</span></li>); })}</ul>
+            {faibles.length > 0 && <div className="mt-2"><p className="text-xs font-semibold text-rose-800">Points le plus souvent manqués</p><ul className="list-disc pl-5 text-xs text-gray-800">{faibles.map(([x, p, d]) => <li key={x}>{x} ({p} % de « Oui »){CW_OBS_QUI[d] && <span className="block text-gray-600">Désavantage surtout {CW_OBS_QUI[d]}</span>}</li>)}</ul></div>}
           </div>);
       })}
       {pub.n > 0 && <p className="text-xs text-teal-800 mt-2">Un point est conforme quand la personne a répondu « Oui ». Les réponses « Pas observé » ne comptent pas.</p>}
@@ -6912,14 +6932,14 @@ function ObservationCitoyenne() {
     return propres.length ? propres : (DB.services || []).map(g => ({ cat: g.cat, items: g.items }));
   })();
   useEffect(() => { setLieuPrecis(''); }, [etab]);
-  const [ouvert, setOuvert] = useState(0);
+  const [ouvert, setOuvert] = useState(() => CW_OBS_EQUITE[0] ?? 0);
   const [rep, setRep] = useState({});
   const [notes, setNotes] = useState('');
   const [etat, setEtat] = useState('');
   const inst = DB.institutions.find(i => i.id === etab);
   const choix = [['oui', 'Oui'], ['non', 'Non'], ['pasvu', 'Pas observé']];
   const soins = profil === 'patient' || profil === 'proche';
-  const grille = CW_GRILLE_OBSERVATION.map((g, i) => [g, i]).filter(([, i]) => soins || !CW_OBS_SOINS.includes(i));
+  const grille = CW_GRILLE_OBSERVATION.map((g, i) => [g, i]).filter(([, i]) => soins || !CW_OBS_SOINS.includes(i)).sort((a, b) => (CW_OBS_EQUITE.includes(b[1]) ? 1 : 0) - (CW_OBS_EQUITE.includes(a[1]) ? 1 : 0));
   const total = grille.reduce((n, [[, l]]) => n + l.length, 0);
   const horsSoins = k => !CW_OBS_SOINS.includes(+k.slice(1, k.indexOf('q')));
   const faits = Object.keys(rep).filter(k => soins || horsSoins(k)).length;
@@ -7001,12 +7021,13 @@ function ObservationCitoyenne() {
       <div id="cw-obs-parties" style={{ scrollMarginTop: 16 }} className="cw-pastilles flex gap-1.5 mb-3" role="tablist" aria-label="Parties de la grille d’observation">
         {grille.map(([[d, l], i]) => { const n = l.filter((x, j) => rep[cwObsCle(i, j)]).length; const actif = ouvertG === i; return (
           <button key={d} role="tab" aria-selected={actif} onClick={() => setOuvert(i)} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm border ${actif ? 'cw-menu-actif border-transparent' : n === l.length ? 'bg-teal-50 border-teal-200 text-teal-900' : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>
-            {n === l.length ? <Check className="w-3.5 h-3.5" /> : null}{d}<span className="text-xs opacity-70">{n}/{l.length}</span>
+            {n === l.length ? <Check className="w-3.5 h-3.5" /> : null}{CW_OBS_EQUITE.includes(i) && <span className="text-xs font-bold px-1.5 rounded bg-amber-100 text-amber-900">Équité</span>}{d}<span className="text-xs opacity-70">{n}/{l.length}</span>
           </button>); })}
       </div>
       {grille.filter(([, i]) => i === ouvertG).map(([[d, l], i]) => (
         <section key={d} className={`rounded-2xl border p-4 ${CW_OBS_SOINS.includes(i) ? 'border-teal-200 bg-teal-50' : 'border-gray-200 bg-white'}`}>
-          <h3 className="font-semibold text-gray-900 mb-3">{d}</h3>
+          <h3 className="font-semibold text-gray-900 mb-1 flex flex-wrap items-center gap-2">{d}{CW_OBS_EQUITE.includes(i) && <span className="text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-900">Équité</span>}</h3>
+            {CW_OBS_QUI[d] && <p className="text-sm text-gray-700 mb-3"><span className="font-semibold">Si ces points manquent, les plus désavantagées sont: </span>{CW_OBS_QUI[d]}</p>}
             {i === CW_OBS_SOINS[0] && <p className="text-sm text-gray-600 mb-3">Cette partie est réservée aux patient·e·s et aux proches, dans la chambre ou en consultation. Notez seulement les soins que vous avez reçus vous-même. Si vous avez vécu une discrimination, <button className="underline" onClick={() => setView('new-report')}>témoignez</button>.</p>}
             <ul className="space-y-3">{l.map((x, j) => { const k = cwObsCle(i, j); return (
               <li key={x} className="sm:flex sm:items-center sm:gap-4">
@@ -7014,7 +7035,7 @@ function ObservationCitoyenne() {
                 <div role="radiogroup" aria-label={x} className="flex gap-2 flex-shrink-0">{choix.map(([v, t]) => (
                   <button key={v} role="radio" aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
               </li>); })}</ul>
-            {(() => { const suiv = grille.find(([, x]) => x > i); return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => { setOuvert(suiv[1]); setTimeout(() => { const el = document.getElementById('cw-obs-parties'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); }}>Partie suivante: {suiv[0][0]}</Button> : null; })()}
+            {(() => { const suiv = grille[grille.findIndex(([, x]) => x === i) + 1]; return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => { setOuvert(suiv[1]); setTimeout(() => { const el = document.getElementById('cw-obs-parties'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); }}>Partie suivante: {suiv[0][0]}</Button> : null; })()}
         </section>
       ))}
       <div className="mt-4"><TextArea label="Vos notes: décrivez les faits observés, sans citer de nom" value={notes} onChange={setNotes} rows={4} maxLength={2000} /></div>
