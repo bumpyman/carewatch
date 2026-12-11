@@ -1,6 +1,8 @@
 # Grille de maturité en équité des soins · CareWatch
 
-Version 0.2, 14 octobre 2026. Licence CC BY 4.0 : toute reprise de la grille doit mentionner CareWatch.
+Version 0.3, 11 décembre 2026. Licence CC BY 4.0 : toute reprise de la grille doit mentionner CareWatch.
+
+Changements de la version 0.3 : la gouvernance exige au stade 3 une règle écrite pour trancher les désaccords entre responsables et des critères écrits pour les recrutements, mutations et responsabilités supplémentaires ; au stade 5, le maintien écrit des mesures prises en période de crise. Le signalement exige au stade 3 une protection contre les représailles qui couvre aussi les personnes anonymes. L’amélioration exige au stade 4 une décision écrite, une fonction responsable et une échéance pour chaque alerte CareWatch.
 
 Changements de la version 0.2 : ajout du stade 2 « Engagé » entre « Sensibilisé » et « Organisé » ; le stade 0 devient « Non démarré » ; les stades suivants sont décalés d’un cran.
 
@@ -34,9 +36,9 @@ Le stade 2 exige donc des actes : participation à des ateliers, charte signée,
 
 1. La direction a pris position par écrit sur l’équité des soins (charte, message interne ou public).
 2. La direction et chaque cadre prennent un engagement personnel écrit (charte signée, pratiques précises à changer) et reçoivent un retour sur leurs propres comportements.
-3. Une personne ou une fonction est responsable de l’équité des soins, avec un mandat écrit et du temps dédié.
+3. Une personne ou une fonction est responsable de l’équité des soins, avec un mandat écrit et du temps dédié. Une règle écrite dit qui tranche un désaccord entre responsables. Les recrutements, mutations et responsabilités supplémentaires suivent des critères écrits et sont consignés.
 4. Des objectifs d’équité chiffrés figurent dans le plan qualité annuel de l’établissement.
-5. La direction revoit les résultats d’équité au moins deux fois par an ; les décisions sont consignées.
+5. La direction revoit les résultats d’équité au moins deux fois par an ; les décisions sont consignées. Les mesures prises en période de crise sont maintenues par écrit, avec un responsable, après le départ des renforts.
 6. L’équité est un critère d’évaluation des cadres et des services ; les résultats sont publiés chaque année.
 
 ### 2. Données et suivi
@@ -70,7 +72,7 @@ Le stade 2 exige donc des actes : participation à des ateliers, charte signée,
 
 1. Un canal interne de plainte existe et les patient·e·s en sont informé·e·s.
 2. Les équipes s’engagent à signaler et à soutenir les personnes qui signalent ; chaque cadre s’engage à répondre sans représailles et en reçoit un retour.
-3. Le canal interne permet d’indiquer un motif de discrimination ; accusé de réception sous dix jours ; protection écrite contre les représailles.
+3. Le canal interne permet d’indiquer un motif de discrimination ; accusé de réception sous dix jours ; protection écrite contre les représailles, y compris pour les personnes qui signalent de façon anonyme.
 4. Un canal externe indépendant est reconnu ; l’établissement répond aux témoignages vérifiés dans les 14 jours.
 5. Chaque signalement convergent fait l’objet d’une analyse des causes ; retour d’information aux personnes ; délais suivis en interne.
 6. Personnel et patient·e·s déclarent leur confiance dans le dispositif (enquête annuelle) ; taux de réponse et actions publiés.
@@ -80,7 +82,7 @@ Le stade 2 exige donc des actes : participation à des ateliers, charte signée,
 1. Les situations sont traitées au cas par cas.
 2. Chaque équipe s’engage sur au moins une pratique à corriger, fixée avec elle, et reçoit un retour régulier sur ses progrès.
 3. Un plan d’action écrit découle des plaintes et incidents, avec responsable et échéance.
-4. Des actions correctives sont décidées à partir des indicateurs mesurés et revues à six mois.
+4. Des actions correctives sont décidées à partir des indicateurs mesurés et revues à six mois. Chaque alerte CareWatch reçoit une décision écrite, une fonction responsable et une échéance.
 5. L’effet des actions est mesuré (ressenti, retours positifs) et les actions sont ajustées.
 6. Les résultats d’équité s’améliorent deux années de suite et sont partagés avec d’autres établissements.
 

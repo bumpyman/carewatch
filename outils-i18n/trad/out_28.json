@@ -1,0 +1,458 @@
+{
+ "5693": null,
+ "5694": null,
+ "5695": null,
+ "5696": [
+  "The data published here comes directly from the observatory’s database, read-only, under the CC BY 4.0 licence. Never an individual account.",
+  "Die hier veröffentlichten Daten stammen direkt aus der Datenbank des Observatoriums, schreibgeschützt, unter der Lizenz CC BY 4.0. Nie ein individueller Erfahrungsbericht.",
+  "I dati pubblicati qui provengono direttamente dalla banca dati dell’osservatorio, in sola lettura, con licenza CC BY 4.0. Mai una testimonianza individuale.",
+  "Las datas publitgadas qua derivan directamain da la banca da datas da l’observatori, mo per leger, sut la licenza CC BY 4.0. Mai ina perditga individuala."
+ ],
+ "5697": [
+  "Content viewed and downloaded by the public. Summary sheets only appear with the person’s consent, after a “Publish” decision.",
+  "Inhalte, die von der Öffentlichkeit eingesehen und heruntergeladen werden. Die Kurzfassungen erscheinen nur mit der Einwilligung der Person, nach dem Entscheid „Veröffentlichen“.",
+  "Contenuto visibile e scaricabile dal pubblico. Le schede compaiono solo con il consenso della persona, dopo la decisione «Pubblica».",
+  "Cuntegn che vegn vesì e telechargià dal public. Las fatschas cuortas cumparan mo cun il consentiment da la persuna, suenter la decisiun «Publitgar»."
+ ],
+ "5698": [
+  "1. Public counters",
+  "1. Öffentliche Zähler",
+  "1. Contatori pubblici",
+  "1. Cumpturs publics"
+ ],
+ "5699": null,
+ "5700": null,
+ "5701": [
+  "Accounts withdrawn by their author and those rejected by moderation are not counted. The breakdown by canton is only published from 5 accounts per canton:",
+  "Von den Verfassenden zurückgezogene und von der Moderation abgelehnte Erfahrungsberichte werden nicht mitgezählt. Die Aufteilung nach Kanton wird erst ab 5 Erfahrungsberichten pro Kanton veröffentlicht:",
+  "Le testimonianze ritirate dall’autore o dall’autrice e quelle respinte dalla moderazione non vengono conteggiate. La ripartizione per cantone è pubblicata solo a partire da 5 testimonianze per cantone:",
+  "Las perditgas retiradas da lur autur(a) e quellas refusadas da la moderaziun na vegnan betg quintadas. La repartiziun tenor chantun vegn publitgada mo a partir da 5 perditgas per chantun:"
+ ],
+ "5702": [
+  "no canton has reached this threshold yet.",
+  "noch kein Kanton erreicht diesen Schwellenwert.",
+  "nessun cantone ha ancora raggiunto questa soglia.",
+  "nagin chantun n’ha anc cuntanschì questa limita."
+ ],
+ "5703": [
+  "2. Institutions: counts and equity index",
+  "2. Einrichtungen: Anzahl und Gerechtigkeitsindex",
+  "2. Strutture: conteggi e indice di equità",
+  "2. Instituziuns: cumpturs ed index d’equitad"
+ ],
+ "5704": [
+  "healthcare institutions listed in French-speaking Switzerland. The index (0 to 100) is only calculated from 5 verified accounts, using the formula published on the Methodology page.",
+  "Einrichtungen in der Westschweiz sind erfasst. Der Index (0 bis 100) wird erst ab 5 überprüften Erfahrungsberichten berechnet, nach der auf der Seite Methodik veröffentlichten Formel.",
+  "strutture censite nella Svizzera romanda. L’indice (da 0 a 100) è calcolato solo a partire da 5 testimonianze verificate, secondo la formula pubblicata nella pagina Metodologia.",
+  "instituziuns registradas en la Svizra romanda. L’index (da 0 a 100) vegn calculà mo a partir da 5 perditgas verifitgadas, tenor la formula publitgada sin la pagina Metodologia."
+ ],
+ "5705": null,
+ "5706": null,
+ "5707": null,
+ "5708": [
+  "No account received yet.",
+  "Bisher ist noch kein Erfahrungsbericht eingegangen.",
+  "Nessuna testimonianza ricevuta finora.",
+  "Fin ussa n’è anc vegnida endrizzada nagina perditga."
+ ],
+ "5709": [
+  "Download the CSV (",
+  "CSV herunterladen (",
+  "Scarica il CSV (",
+  "Telechargiar il CSV ("
+ ],
+ "5710": [
+  "rows)",
+  "Zeilen)",
+  "righe)",
+  "lingias)"
+ ],
+ "5711": [
+  "3. Summary sheets of published accounts",
+  "3. Kurzfassungen der veröffentlichten Erfahrungsberichte",
+  "3. Schede riassuntive delle testimonianze pubblicate",
+  "3. Fatschas cuortas da las perditgas publitgadas"
+ ],
+ "5712": [
+  "A sheet only appears if the person ticked “Publish the summary sheet” and if moderation has published the account. It contains: number, type, year, age group, canton, institution, department, type of incident or categories, perceived discrimination score. No narrative and no precise date.",
+  "Eine Kurzfassung erscheint nur, wenn die Person „Kurzfassung veröffentlichen“ angekreuzt hat und die Moderation den Erfahrungsbericht veröffentlicht hat. Sie enthält: Nummer, Art, Jahr, Altersgruppe, Kanton, Einrichtung, Abteilung, Art des Vorfalls oder Kategorien, Wert der wahrgenommenen Diskriminierung. Ohne Schilderung und ohne genaues Datum.",
+  "Una scheda compare solo se la persona ha spuntato «Pubblica la scheda riassuntiva» e se la moderazione ha pubblicato la testimonianza. Contiene: numero, tipo, anno, fascia d’età, cantone, struttura, reparto, tipo di incidente o categorie, punteggio di discriminazione percepita. Senza racconto né data precisa.",
+  "Ina fatscha cuorta cumpara mo sche la persuna ha marcà «Publitgar la fatscha cuorta» e sche la moderaziun ha publitgà la perditga. Ella cuntegna: numer, tip, onn, gruppa d’alter, chantun, instituziun, partiziun, tip d’incident u categorias, punctaziun da la discriminaziun percepida. Senza raquint e senza data precisa."
+ ],
+ "5713": null,
+ "5714": [
+  "No sheet published yet.",
+  "Bisher ist keine Kurzfassung veröffentlicht.",
+  "Nessuna scheda pubblicata finora.",
+  "Fin ussa n’è vegnida publitgada nagina fatscha cuorta."
+ ],
+ "5715": [
+  "Year",
+  "Jahr",
+  "Anno",
+  "Onn"
+ ],
+ "5716": [
+  "Score",
+  "Wert",
+  "Punteggio",
+  "Punctaziun"
+ ],
+ "5717": null,
+ "5718": [
+  "yes (",
+  "ja (",
+  "sì (",
+  "gea ("
+ ],
+ "5719": [
+  "sheets)",
+  "Kurzfassungen)",
+  "schede)",
+  "fatschas cuortas)"
+ ],
+ "5720": [
+  "4. Direct access for researchers and developers",
+  "4. Direkter Zugang für Forschende und Entwickelnde",
+  "4. Accesso diretto per ricercatori e sviluppatori",
+  "4. Access direct per scienziads e svilupaders"
+ ],
+ "5721": [
+  "The same data can be read programmatically, without an account. The key below is public: it gives access to these two datasets, read-only.",
+  "Dieselben Daten können maschinell gelesen werden, ohne Konto. Der untenstehende Schlüssel ist öffentlich: Er gibt schreibgeschützten Zugriff auf diese beiden Datensätze.",
+  "Gli stessi dati sono leggibili tramite programma, senza account. La chiave qui sotto è pubblica: dà accesso a questi due insiemi di dati, in sola lettura.",
+  "Las medemas datas pon vegnir legidas cun in program, senza conto. La clav sutvart è publica: ella dat access a questas duas seriras da datas, mo per leger."
+ ],
+ "5722": [
+  "Public counters and counts by institution (JSON)",
+  "Öffentliche Zähler und Anzahl pro Einrichtung (JSON)",
+  "Contatori pubblici e conteggi per struttura (JSON)",
+  "Cumpturs publics e cumpturs per instituziun (JSON)"
+ ],
+ "5723": null,
+ "5724": [
+  "Published summary sheets (JSON, filterable)",
+  "Veröffentlichte Kurzfassungen (JSON, filterbar)",
+  "Schede riassuntive pubblicate (JSON, filtrabile)",
+  "Fatschas cuortas publitgadas (JSON, filtrabel)"
+ ],
+ "5725": null,
+ "5726": [
+  "Filter syntax: PostgREST (eq., in., order=, limit=). The CSV downloads on this page are produced from these same calls.",
+  "Syntax der Filter: PostgREST (eq., in., order=, limit=). Die CSV-Downloads auf dieser Seite werden aus denselben Abfragen erzeugt.",
+  "Sintassi dei filtri: PostgREST (eq., in., order=, limit=). I download CSV di questa pagina sono prodotti a partire dalle stesse chiamate.",
+  "Sintaxa dals filters: PostgREST (eq., in., order=, limit=). Ils telechargiaments CSV da questa pagina vegnan prodotgs a partir da las medemas dumondas."
+ ],
+ "5727": [
+  "5. Licence and good practice",
+  "5. Lizenz und gute Praxis",
+  "5. Licenza e buone pratiche",
+  "5. Licenza e bunas pratitgas"
+ ],
+ "5728": [
+  "Creative Commons BY-NC-SA 4.0 licence",
+  "Lizenz Creative Commons BY-NC-SA 4.0",
+  "Licenza Creative Commons BY-NC-SA 4.0",
+  "Licenza Creative Commons BY-NC-SA 4.0"
+ ],
+ "5729": [
+  ": reuse is allowed with attribution “CareWatch™, carewat.ch”, without commercial use, and sharing under the same conditions.",
+  ": Die Weiterverwendung ist erlaubt, unter Nennung der Quelle „CareWatch™, carewat.ch“, ohne kommerzielle Nutzung und mit Weitergabe unter denselben Bedingungen.",
+  ": riutilizzo consentito con attribuzione «CareWatch™, carewat.ch», senza uso commerciale e con condivisione alle stesse condizioni.",
+  ": la reutilisaziun è lubida cun menziun da la funtauna «CareWatch™, carewat.ch», senza diever commerzial e cun cundivisiun sut las medemas cundiziuns."
+ ],
+ "5730": [
+  "Please do not try to re-identify people from this data: this goes against the licence, the data protection law and the spirit of the observatory. The publication thresholds exist for this reason.",
+  "Bitte versuchen Sie nicht, Personen anhand dieser Daten wieder zu identifizieren: Das widerspricht der Lizenz, dem Datenschutzgesetz und dem Geist des Observatoriums. Dafür gibt es die Schwellenwerte für die Veröffentlichung.",
+  "Non cerchi di reidentificare delle persone a partire da questi dati: è contrario alla licenza, alla legge sulla protezione dei dati e allo spirito dell’osservatorio. Le soglie di pubblicazione esistono per questo.",
+  "Na empruvai betg da reidentifitgar persunas a partir da questas datas: quai è cunter la licenza, cunter la lescha davart la protecziun da datas e cunter l’object da l’observatori. Las limitas da publicaziun existan per quest motiv."
+ ],
+ "5731": [
+  "2 September 2026",
+  "2. September 2026",
+  "2 settembre 2026",
+  "2 settember 2026"
+ ],
+ "5732": [
+  "1. Who is responsible for the processing?",
+  "1. Wer ist für die Bearbeitung verantwortlich?",
+  "1. Chi è il responsabile del trattamento?",
+  "1. Tgi è responsabel per il tractament?"
+ ],
+ "5733": [
+  "CareWatch™ is an independent, non-profit participatory observatory active in French-speaking Switzerland. The controller within the meaning of the Federal Act on Data Protection (nFADP) is: [name of the responsible entity or person], [postal address]. For any question about your data: contact@carewat.ch.",
+  "CareWatch™ ist ein unabhängiges, gemeinnütziges Beteiligungs-Observatorium, das in der Westschweiz tätig ist. Verantwortlich für die Bearbeitung im Sinne des Bundesgesetzes über den Datenschutz (DSG) ist: [Name der verantwortlichen Stelle oder Person], [Postadresse]. Bei Fragen zu Ihren Daten: contact@carewat.ch.",
+  "CareWatch™ è un osservatorio partecipativo indipendente, senza scopo di lucro, attivo nella Svizzera romanda. Il responsabile del trattamento ai sensi della legge federale sulla protezione dei dati (nLPD) è: [nome dell’entità o della persona responsabile], [indirizzo postale]. Per qualsiasi domanda sui Suoi dati: contact@carewat.ch.",
+  "CareWatch™ è in observatori participativ independent, senza finamira da gudogn, activ en la Svizra romanda. Il responsabel per il tractament en il senn da la lescha federala davart la protecziun da datas (nLPD) è: [num da l’entitad u da la persuna responsabla], [adressa postala]. Per tut las dumondas davart Vossas datas: contact@carewat.ch."
+ ],
+ "5734": [
+  "This policy applies to the carewat.ch site and its sub-pages. If a technical term is unclear, write to us: we reply in plain language.",
+  "Diese Erklärung gilt für die Website carewat.ch und ihre Unterseiten. Wenn Ihnen ein Fachbegriff unklar ist, schreiben Sie uns: Wir antworten in einfacher Sprache.",
+  "Questa informativa si applica al sito carewat.ch e alle sue sottopagine. Se un termine tecnico non Le è chiaro, ci scriva: rispondiamo in un linguaggio semplice.",
+  "Questa decleraziun vala per il website carewat.ch e per sias suppaginas. Sch’in term tecnic n’è betg clar, scrivai a nus: nus respundin en lingua simpla."
+ ],
+ "5735": [
+  "2. Our principle: the minimum of data",
+  "2. Unser Grundsatz: so wenig Daten wie möglich",
+  "2. Il nostro principio: il minimo di dati",
+  "2. Noss princip: il minimum da datas"
+ ],
+ "5736": [
+  "No account is needed. We do not ask for your surname, first name, date of birth or telephone number. The postcode entered at the start of a report is only used to check, in your browser, that it matches the location of the institution. Only the result of this check (“consistent”, “inconsistent” or “cannot be verified”) is sent, never the postcode itself.",
+  "Es ist kein Konto nötig. Wir fragen weder nach Name, Vorname, Geburtsdatum noch Telefonnummer. Die zu Beginn einer Meldung eingegebene Postleitzahl dient nur dazu, in Ihrem Browser zu prüfen, ob sie geografisch zur Einrichtung passt. Nur das Ergebnis dieser Prüfung („stimmig“, „nicht stimmig“ oder „nicht überprüfbar“) wird übermittelt, nie die Postleitzahl selbst.",
+  "Non serve alcun account. Non chiediamo né cognome, né nome, né data di nascita, né numero di telefono. Il codice postale inserito all’inizio di una segnalazione serve solo a verificare, nel Suo browser, la coerenza geografica con la struttura. Viene trasmesso solo l’esito di questa verifica («coerente», «incoerente» o «non verificabile»), mai il codice postale stesso.",
+  "Nagin conto n’è necessari. Nus na dumandain ni num, ni prenum, ni data da naschientscha, ni numer da telefon. Il numer postal endicà al cumenzament d’ina annunzia serva mo per verifitgar, en Voss navigatur, la coerenza geografica cun l’instituziun. Mo il resultat da questa verificaziun («coerent», «incoerent» u «betg verifitgabel») vegn transmess, mai il numer postal sez."
+ ],
+ "5737": [
+  "We use no tracking cookies, no third-party audience measurement tools and no advertising.",
+  "Wir verwenden keine Tracking-Cookies, keine Analysewerkzeuge von Dritten und keine Werbung.",
+  "Non utilizziamo cookie di tracciamento, strumenti di misurazione dell’audience di terzi né pubblicità.",
+  "Nus n’utilisain nagins cookies da persequitaziun, nagins instruments da mesiraziun d’audienza da terzas partidas e nagina reclama."
+ ],
+ "5738": [
+  "3. Data recorded when a report or positive feedback is submitted",
+  "3. Bei einer Meldung oder einer positiven Rückmeldung gespeicherte Daten",
+  "3. Dati registrati con una segnalazione o un riscontro positivo",
+  "3. Datas registradas tar ina annunzia u ina resposta positiva"
+ ],
+ "5739": [
+  "The fields you fill in: role (patient, relative, witness, health professional), age group if you give it, canton, institution, department, approximate period or date, type of incident, perceived reasons, your account, its impact, your answers to the experience questionnaire and the resulting score, as well as your answers to the “Your situation” and “Follow-up” boxes.",
+  "Die Felder, die Sie ausfüllen: Rolle (Patient:in, angehörige Person, Zeuge bzw. Zeugin, Fachperson), Altersgruppe, wenn Sie sie angeben, Kanton, Einrichtung, Abteilung, Zeitraum oder ungefähres Datum, Art des Vorfalls, wahrgenommene Gründe, Ihre Schilderung, deren Auswirkung, Ihre Antworten im Fragebogen zum Erleben und der daraus folgende Wert sowie Ihre Antworten in den Feldern „Ihre Situation“ und „Nachverfolgung“.",
+  "I campi che compila: ruolo (paziente, familiare, testimone, professionista della salute), fascia d’età se la indica, cantone, struttura, reparto, periodo o data approssimativa, tipo di incidente, motivi percepiti, il Suo racconto, il suo impatto, le Sue risposte al questionario sul vissuto e il punteggio che ne risulta, nonché le Sue risposte alle caselle «La Sua situazione» e «Seguito».",
+  "Ils champs che Vus emplenis: rol (pazient/pazienta, proxim, perditga, persuna spezialisada), gruppa d’alter sche Vus l’enditgais, chantun, instituziun, partiziun, perioda u data approximativa, tip d’incident, motivs percepids, Voss raquint, ses effect, Vossas respostas al questiunari davart l’experientscha e la punctaziun che resulta da quai, sco er Vossas respostas a las chaschas «Voss cas» e «Suandanza»."
+ ],
+ "5740": [
+  "Technical items: a report number (CW-year-number), the date of submission, and the cryptographic fingerprint (hash) of your personal code. The personal code itself is never stored: it is shown to you once only and we cannot retrieve it for you.",
+  "Technische Angaben: eine Meldenummer (CW-Jahr-Nummer), das Datum des Absendens und der kryptografische Fingerabdruck (Hash) Ihres persönlichen Codes. Der persönliche Code selbst wird nie gespeichert: Er wird Ihnen nur ein einziges Mal angezeigt, und wir können ihn nicht für Sie wiederfinden.",
+  "Elementi tecnici: un numero di segnalazione (CW-anno-numero), la data di invio e l’impronta crittografica (hash) del Suo codice personale. Il codice personale stesso non viene mai memorizzato: Le viene mostrato una sola volta e non possiamo ritrovarlo per Lei.",
+  "Elements tecnics: in numer d’annunzia (CW-onn-numer), la data da trametter ed il fingerprint criptografic (hash) da Voss code persunal. Il code persunal sez na vegn mai memorisà: el vegn mussà a Vus mo ina suletta giada e nus na pudain betg al chattar puspè per Vus."
+ ],
+ "5741": [
+  "Your account may contain sensitive data within the meaning of Art. 5 let. c nFADP, in particular health data. You keep control over it and can have it erased at any time (section 8).",
+  "Ihre Schilderung kann besonders schützenswerte Personendaten im Sinne von Art. 5 Bst. c DSG enthalten, insbesondere Gesundheitsdaten. Sie behalten die Kontrolle darüber und können sie jederzeit löschen lassen (Abschnitt 8).",
+  "Il Suo racconto può contenere dati sensibili ai sensi dell’art. 5 lett. c nLPD, in particolare dati sulla salute. Lei ne mantiene il controllo e può farli cancellare in qualsiasi momento (sezione 8).",
+  "Voss raquint po cuntegnair datas sensiblas en il senn da l’art. 5 lit. c nLPD, spezialmain datas davart la sanitad. Vus tegnis il controll sur quellas e pudais las laschar stizzar en mintga mument (secziun 8)."
+ ],
+ "5742": [
+  "4. Data not stored in the database",
+  "4. Daten, die nicht in der Datenbank gespeichert werden",
+  "4. Dati non memorizzati nella banca dati",
+  "4. Datas che na vegnan betg memorisadas en la banca da datas"
+ ],
+ "5743": [
+  "Your e-mail address. If you tick a follow-up box that requires it, it is passed to the team in the notification e-mail and does not enter the reports database.",
+  "Ihre E-Mail-Adresse. Wenn Sie ein Nachverfolgungsfeld ankreuzen, das sie braucht, wird sie dem Team in der Benachrichtigungs-E-Mail übermittelt und gelangt nicht in die Meldungsdatenbank.",
+  "Il Suo indirizzo e-mail. Se spunta una casella di seguito che lo richiede, viene trasmesso al team tramite l’e-mail di notifica e non entra nella banca dati delle segnalazioni.",
+  "Voss’adressa dad e-mail. Sche Vus marcais ina chascha da suandanza che dovra quella, vegn ella transmessa al team cun l’e-mail da notificaziun e na vegn betg memorisada en la banca da datas da las annunzias."
+ ],
+ "5744": [
+  "Your IP address. It is not recorded with your report. See however section 6 on protection against abuse and section 7 on technical providers.",
+  "Ihre IP-Adresse. Sie wird nicht zusammen mit Ihrer Meldung gespeichert. Siehe jedoch Abschnitt 6 zum Schutz vor Missbrauch und Abschnitt 7 zu den technischen Dienstleistern.",
+  "Il Suo indirizzo IP. Non viene registrato con la Sua segnalazione. Vedere tuttavia la sezione 6 sulla protezione contro gli abusi e la sezione 7 sui fornitori tecnici.",
+  "Vossa adressa IP. Ella na vegn betg registrada cun Vossa annunzia. Guardai per ordinari la secziun 6 davart la protecziun cunter abus e la secziun 7 davart ils prestaders tecnics."
+ ],
+ "5745": [
+  "Attachments (photos, documents) added to the form are not stored in the reports database.",
+  "Anhänge (Fotos, Dokumente), die dem Formular beigefügt werden, werden nicht in der Meldungsdatenbank gespeichert.",
+  "Gli allegati (foto, documenti) aggiunti al modulo non vengono memorizzati nella banca dati delle segnalazioni.",
+  "Las agiuntas (fotografias, documents) ch’vegnan agiuntadas al formular na vegnan betg memorisadas en la banca da datas da las annunzias."
+ ],
+ "5746": [
+  "5. Why we process this data and on what basis",
+  "5. Warum wir diese Daten bearbeiten und auf welcher Grundlage",
+  "5. Perché trattiamo questi dati e su quale base",
+  "5. Pertge che nus tractain questas datas e sin tge basa"
+ ],
+ "5747": [
+  "Purposes: to document experiences of equity in care, to produce anonymous overall figures by canton, type of institution and department, to allow the institution concerned to exercise a right of reply on de-identified items and, if you expressly agree, to support research, awareness-raising and training.",
+  "Zwecke: Erfahrungen mit Chancengerechtigkeit in der Gesundheitsversorgung dokumentieren, anonyme Gesamtzahlen nach Kanton, Art der Einrichtung und Abteilung erstellen, der betroffenen Einrichtung ein Recht auf Gegendarstellung zu anonymisierten Angaben ermöglichen und, wenn Sie ausdrücklich zustimmen, Forschung, Sensibilisierung und Weiterbildung unterstützen.",
+  "Finalità: documentare le esperienze di equità nelle cure, produrre cifre complessive anonime per cantone, tipo di struttura e reparto, permettere alla struttura interessata di esercitare un diritto di replica su elementi depersonalizzati e, se Lei lo accetta espressamente, alimentare la ricerca, la sensibilizzazione e la formazione.",
+  "Finamiras: documentar experientschas d’equitad en la tgira, producir cifras globalas anonimas tenor chantun, tip d’instituziun e partiziun, pussibilitar a l’instituziun pertutgada d’exercitar in dretg da replica sin elements depersonalisads e, sche Vus l’acceptais expressivamain, sustegnair la perscrutaziun, la sensibilisaziun e la furmaziun."
+ ],
+ "5748": [
+  "Basis: your consent, given by voluntarily submitting the form after accepting the charter and, for each optional use (results by e-mail, further contact, publication of a summary sheet, use of de-identified data for research, awareness-raising and training, reading of the full text by the team), by the box you tick. Each box can be unticked later (section 8). The processing respects the principles of lawfulness, good faith, proportionality and purpose limitation of Art. 6 nFADP.",
+  "Grundlage: Ihre Einwilligung, die Sie durch das freiwillige Absenden des Formulars nach Annahme der Charta geben, und für jede freiwillige Nutzung (Ergebnisse per E-Mail, erneute Kontaktaufnahme, Veröffentlichung einer Kurzfassung, Verwendung anonymisierter Daten für Forschung, Sensibilisierung und Weiterbildung, Lesen des vollständigen Textes durch das Team) durch das Feld, das Sie ankreuzen. Jedes Feld kann später wieder abgewählt werden (Abschnitt 8). Die Bearbeitung beachtet die Grundsätze der Rechtmässigkeit, von Treu und Glauben, der Verhältnismässigkeit und der Zweckbindung nach Art. 6 DSG.",
+  "Base giuridica: il Suo consenso, espresso con l’invio volontario del modulo dopo aver accettato la carta e, per ogni uso facoltativo (risultati per e-mail, ricontatto, pubblicazione di una scheda riassuntiva, uso di dati de-identificati a fini di ricerca, sensibilizzazione e formazione, lettura del testo completo da parte del team), con la casella che spunta. Ogni casella può essere deselezionata in seguito (sezione 8). I trattamenti rispettano i principi di liceità, buona fede, proporzionalità e finalità dell’art. 6 nLPD.",
+  "Basa: Voss consentiment, exprimì cun trametter voluntarmain il formular suenter avair acceptà la charta e, per mintga diever facultativ (resultats per e-mail, nova contactaziun, publicaziun d’ina fatscha cuorta, diever da datas de-identifitgadas per la perscrutaziun, la sensibilisaziun e la furmaziun, lectura dal text cumplain tras il team), tras la chascha che Vus marcais. Mintga chascha po vegnir deselecziunada pli tard (secziun 8). Ils tractaments respectan ils princips da la legalitad, da la buna fai, da la proporziunalitad e da la finamira da l’art. 6 nLPD."
+ ],
+ "5749": [
+  "6. Protection against abuse",
+  "6. Schutz vor Missbrauch",
+  "6. Protezione contro gli abusi",
+  "6. Protecziun cunter abus"
+ ],
+ "5750": [
+  "To prevent the automated submission of false reports, the database applies rate limits. A global limit counts submissions across the whole site, without any personal data. A second limit calculates, at the time of submission, a non-reversible fingerprint (salted hash) of the IP address. This fingerprint is not linked to the report, is not kept for more than 24 hours, and the IP address in clear is never written to the database.",
+  "Um das automatisierte Absenden falscher Meldungen zu verhindern, setzt die Datenbank Häufigkeitsgrenzen ein. Eine globale Grenze zählt die Sendungen auf der gesamten Website, ganz ohne personenbezogene Daten. Eine zweite Grenze berechnet beim Absenden einen nicht umkehrbaren Fingerabdruck (gesalzener Hash) der IP-Adresse. Dieser Fingerabdruck ist nicht mit der Meldung verknüpft, wird höchstens 24 Stunden aufbewahrt, und die IP-Adresse im Klartext wird nie in die Datenbank geschrieben.",
+  "Per impedire l’invio automatizzato di false segnalazioni, la banca dati applica dei limiti di frequenza. Un limite globale conta gli invii sull’insieme del sito, senza alcun dato personale. Un secondo limite calcola, al momento dell’invio, un’impronta non reversibile (hash con salt) dell’indirizzo IP. Questa impronta non è collegata alla segnalazione, non viene conservata oltre 24 ore e l’indirizzo IP in chiaro non viene mai scritto nella banca dati.",
+  "Per impedir la trametta automatisada da fauss annunzias applitga la banca da datas limitas da frequenza. Ina limita globala quinta las trametteduras sin tut il website, senza nagina data persunala. Ina segunda limita calculescha, il mument da trametter, in fingerprint betg reversibel (hash cun sal) da l’adressa IP. Quest fingerprint n’è betg collià cun l’annunzia, na vegn betg mantegnì pli ditg che 24 uras, e l’adressa IP en text cler na vegn mai scritta en la banca da datas."
+ ],
+ "5751": [
+  "A submission refused by these limits is not recorded in the database. The e-mail notification to the team remains possible and the confirmation screen tells you so.",
+  "Eine durch diese Grenzen abgelehnte Sendung wird nicht in der Datenbank gespeichert. Die Benachrichtigung per E-Mail an das Team bleibt möglich, und der Bestätigungsbildschirm weist Sie darauf hin.",
+  "Un invio rifiutato da questi limiti non viene registrato nella banca dati. La notifica via e-mail al team rimane possibile e la schermata di conferma Glielo indica.",
+  "Ina trametta refusada da questas limitas na vegn betg registrada en la banca da datas. La notificaziun per e-mail al team resta pussaivla e la maschera da conferma Vus al di."
+ ],
+ "5752": [
+  "7. Where the data is and who can access it",
+  "7. Wo die Daten liegen und wer Zugriff hat",
+  "7. Dove si trovano i dati e chi vi accede",
+  "7. Nua che las datas èn e tgi che ha access"
+ ],
+ "5753": [
+  "Website: hosted by Infomaniak Network SA, Geneva (Switzerland).",
+  "Website: gehostet von Infomaniak Network SA, Genf (Schweiz).",
+  "Sito web: ospitato da Infomaniak Network SA, Ginevra (Svizzera).",
+  "Website: ospità da Infomaniak Network SA, Genevra (Svizra)."
+ ],
+ "5754": [
+  "Reports database: Supabase, project hosted in Zurich (Switzerland, AWS eu-central-2 data centre). Supabase Inc. (United States) provides the service and acts as processor, bound by a data processing agreement. Requests pass through a content delivery network (Cloudflare) which may temporarily log technical metadata, including the IP address, for security purposes.",
+  "Datenbank der Meldungen: Supabase, in Zürich gehostetes Projekt (Schweiz, AWS-Rechenzentrum eu-central-2). Supabase Inc. (USA) erbringt den Dienst und handelt als Auftragsbearbeiter, gebunden durch einen Auftragsbearbeitungsvertrag. Die Anfragen laufen über ein Content-Delivery-Netzwerk (Cloudflare), das aus Sicherheitsgründen vorübergehend technische Metadaten, darunter die IP-Adresse, protokollieren kann.",
+  "Banca dati delle segnalazioni: Supabase, progetto ospitato a Zurigo (Svizzera, centro dati AWS eu-central-2). Supabase Inc. (Stati Uniti) fornisce il servizio e agisce come responsabile del trattamento, vincolato da un contratto di trattamento dei dati. Le richieste transitano attraverso una rete di distribuzione dei contenuti (Cloudflare) che può registrare temporaneamente metadati tecnici, tra cui l’indirizzo IP, per motivi di sicurezza.",
+  "Banca da datas da las annunzias: Supabase, project ospità a Turitg (Svizra, center da datas AWS eu-central-2). Supabase Inc. (Stadis Unids) furnescha il servetsch ed agescha sco encarschà dal tractament, liada da in contract da tractament da datas. Las dumondas passan tras ina rait da distribuziun da cuntegn (Cloudflare) che po protocollar temporarmain metadatas tecnicas, tranter auter l’adressa IP, per motivs da segirezza."
+ ],
+ "5755": [
+  "Notification to the team: the content of the report and, where applicable, your e-mail address are sent to contact@carewat.ch by an e-mail issued from the site’s Infomaniak hosting, in Switzerland. No third-party service outside Switzerland is involved in this notification.",
+  "Benachrichtigung des Teams: Der Inhalt der Meldung und gegebenenfalls Ihre E-Mail-Adresse werden per E-Mail an contact@carewat.ch gesendet, die vom Infomaniak-Hosting der Website in der Schweiz aus verschickt wird. An dieser Benachrichtigung ist kein Drittdienst ausserhalb der Schweiz beteiligt.",
+  "Notifica al team: il contenuto della segnalazione e, se del caso, il Suo indirizzo e-mail sono inviati a contact@carewat.ch tramite un’e-mail emessa dall’hosting Infomaniak del sito, in Svizzera. Nessun servizio di terzi al di fuori della Svizzera interviene in questa notifica.",
+  "Notificaziun al team: il cuntegn da l’annunzia e, sche necessari, Voss’adressa dad e-mail vegnan trametts a contact@carewat.ch cun in’e-mail tramessa dal hosting Infomaniak dal website, en Svizra. Nagin servetsch da terzas partidas ordaifer la Svizra na vegn involvì en questa notificaziun."
+ ],
+ "5756": [
+  "Human access: only members of the CareWatch™ team in charge of moderation, bound to secrecy by contract. Institutions only receive de-identified and aggregated items, never your account. We neither sell nor rent any data.",
+  "Zugriff durch Personen: ausschliesslich Mitglieder des CareWatch™-Teams, die für die Moderation zuständig sind und vertraglich zur Verschwiegenheit verpflichtet sind. Die Einrichtungen erhalten nur anonymisierte und zusammengefasste Angaben, nie Ihre Schilderung. Wir verkaufen oder vermieten keine Daten.",
+  "Accesso umano: solo i membri del team CareWatch™ incaricati della moderazione, tenuti al segreto per contratto. Le strutture ricevono solo elementi depersonalizzati e aggregati, mai il Suo racconto. Non vendiamo né affittiamo alcun dato.",
+  "Access da persunas: be ils commembers dal team CareWatch™ incumbensads cun la moderaziun, obligads per contract al secret. Las instituziuns survegnan be elements depersonalisads ed aggregads, mai Voss raquint. Nus na vendain ni na dain a fit naginas datas."
+ ],
+ "5757": [
+  "8. Your rights, and how to exercise them without an account",
+  "8. Ihre Rechte und wie Sie sie ohne Konto ausüben",
+  "8. I Suoi diritti e come esercitarli senza account",
+  "8. Vossas dretgs e co als exercitar senza conto"
+ ],
+ "5758": [
+  "With the report number and personal code received at the end of the submission, you can at any time, under “My accounts” then “Manage my report”: check the status of your report, change each of your permissions, or withdraw it. Withdrawal immediately erases the account, the impact, the questionnaire answers and the reasons. Only the number, the “withdrawn” status and the date remain, as a trace of the deletion.",
+  "Mit der Meldenummer und dem persönlichen Code, die Sie am Ende des Absendens erhalten haben, können Sie jederzeit unter „Meine Erfahrungsberichte“ und dann „Meine Meldung verwalten“ den Stand Ihrer Meldung einsehen, jede Ihrer Einwilligungen ändern oder die Meldung zurückziehen. Der Rückzug löscht sofort die Schilderung, die Auswirkung, die Antworten im Fragebogen und die Gründe. Nur die Nummer, der Status „zurückgezogen“ und das Datum bleiben als Spur der Löschung erhalten.",
+  "Con il numero di segnalazione e il codice personale ricevuti al termine dell’invio, può in qualsiasi momento, in «Le mie testimonianze» e poi «Gestire la mia segnalazione»: consultare lo stato della Sua segnalazione, modificare ciascuna delle Sue autorizzazioni, oppure ritirarla. Il ritiro cancella immediatamente il racconto, l’impatto, le risposte al questionario e i motivi. Restano solo il numero, lo stato «ritirata» e la data, come traccia della cancellazione.",
+  "Cun il numer d’annunzia ed il code persunal retschavids a la fin da la trametta pudais Vus en mintga mument, sut «Mias perditgas» e lura «Administrar mia annunzia»: consultar il status da Vossa annunzia, midar mintgina da Vossas autorisaziuns u la retrair. Il retrament stizza immediatamain il raquint, l’effect, las respostas al questiunari ed ils motivs. Mo il numer, il status «retratg» e la data restan, sco tracia da la stizzada."
+ ],
+ "5759": [
+  "Without the number and code, we cannot find your report, because we do not know who you are. This is the counterpart of anonymity: keep them safe.",
+  "Ohne Nummer und Code können wir Ihre Meldung nicht wiederfinden, denn wir wissen nicht, wer Sie sind. Das ist die Kehrseite der Anonymität: Bewahren Sie beides gut auf.",
+  "Senza numero né codice non possiamo ritrovare la Sua segnalazione, perché non sappiamo chi Lei sia. È la contropartita dell’anonimato: li conservi con cura.",
+  "Senza numer ni code na pudain nus betg chattar Vossa annunzia, perquai che nus na savain betg tgi che Vus essas. Quai è la cuntrapartida da l’anonimitad: tegnai-ls en salv."
+ ],
+ "5760": [
+  "You also have the rights of access (Art. 25 nFADP), rectification and erasure (Art. 32 nFADP), withdrawal of your consent and objection. Write to contact@carewat.ch. If you disagree, you can contact the Federal Data Protection and Information Commissioner (FDPIC), Feldeggweg 1, 3003 Bern.",
+  "Ausserdem haben Sie die Rechte auf Auskunft (Art. 25 DSG), Berichtigung und Löschung (Art. 32 DSG), Widerruf Ihrer Einwilligung und Widerspruch. Schreiben Sie an contact@carewat.ch. Bei Uneinigkeit können Sie sich an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB), Feldeggweg 1, 3003 Bern, wenden.",
+  "Dispone inoltre dei diritti di accesso (art. 25 nLPD), di rettifica e di cancellazione (art. 32 nLPD), di revoca del consenso e di opposizione. Scriva a contact@carewat.ch. In caso di disaccordo, può rivolgersi all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT), Feldeggweg 1, 3003 Berna.",
+  "Vus avais ultra da quai ils dretgs d’access (art. 25 nLPD), da rectificaziun e da stizzada (art. 32 nLPD), da retratga da Voss consentiment e d’opposiziun. Scrivai a contact@carewat.ch. En cas da dissens pudais Vus sa drizzar al Mandatari federal per la protecziun da datas e per la transparenza (MFPDT), Feldeggweg 1, 3003 Berna."
+ ],
+ "5761": [
+  "9. Retention periods",
+  "9. Aufbewahrungsdauer",
+  "9. Durate di conservazione",
+  "9. Duradas da conservaziun"
+ ],
+ "5762": [
+  "Reports: until you withdraw them. Without withdrawal, the full account is kept for at most [period to be set, for example 5 years] after submission, after which only aggregated, de-identified items are kept.",
+  "Meldungen: bis zu Ihrem Rückzug. Ohne Rückzug wird die vollständige Schilderung höchstens [Dauer festzulegen, zum Beispiel 5 Jahre] nach dem Absenden aufbewahrt, danach nur noch zusammengefasste, anonymisierte Angaben.",
+  "Segnalazioni: fino al Suo ritiro. Senza ritiro, il racconto integrale è conservato al massimo [durata da stabilire, ad esempio 5 anni] dopo l’invio; in seguito vengono conservati solo gli elementi aggregati e depersonalizzati.",
+  "Annunzias: fin a Voss retrament. Senza retrament vegn il raquint cumplain mantegnì il pli lung [durada da definir, per exempel 5 onns] suenter la trametta, lura vegnan mantegnids mo ils elements aggregads e depersonalisads."
+ ],
+ "5763": [
+  "Operations log (number, action, date): [period to be set, for example 2 years].",
+  "Protokoll der Vorgänge (Nummer, Aktion, Datum): [Dauer festzulegen, zum Beispiel 2 Jahre].",
+  "Registro delle operazioni (numero, azione, data): [durata da stabilire, ad esempio 2 anni].",
+  "Protocol da las operaziuns (numer, acziun, data): [durada da definir, per exempel 2 onns]."
+ ],
+ "5764": [
+  "Rate-limiting fingerprints: 24 hours at most.",
+  "Fingerabdrücke zur Häufigkeitsbegrenzung: höchstens 24 Stunden.",
+  "Impronte di limitazione della frequenza: al massimo 24 ore.",
+  "Fingerprints da limitaziun da la frequenza: 24 uras il pli ditg."
+ ],
+ "5765": [
+  "Notification e-mails received by the team: [period to be set], then deletion.",
+  "Von Team erhaltene Benachrichtigungs-E-Mails: [Dauer festzulegen], danach Löschung.",
+  "E-mail di notifica ricevute dal team: [durata da stabilire], poi cancellazione.",
+  "E-mails da notificaziun retschavidas dal team: [durada da definir], lura stizzada."
+ ],
+ "5766": [
+  "10. Security",
+  "10. Sicherheit",
+  "10. Sicurezza",
+  "10. Segirezza"
+ ],
+ "5767": [
+  "Encrypted communications (HTTPS). The personal code is stored only as a hash. The database is not directly accessible from the browser: only controlled functions, which check the number and the code, can read or modify a report. The public key present in the site gives no direct access to the data.",
+  "Verschlüsselte Kommunikation (HTTPS). Der persönliche Code wird nur als Hash gespeichert. Die Datenbank ist vom Browser aus nicht direkt zugänglich: Nur kontrollierte Funktionen, die Nummer und Code prüfen, können eine Meldung lesen oder ändern. Der in der Website enthaltene öffentliche Schlüssel gibt keinen direkten Zugriff auf die Daten.",
+  "Comunicazioni cifrate (HTTPS). Il codice personale è memorizzato solo sotto forma di hash. La banca dati non è accessibile direttamente dal browser: solo funzioni controllate, che verificano il numero e il codice, possono leggere o modificare una segnalazione. La chiave pubblica presente nel sito non dà alcun accesso diretto ai dati.",
+  "Communicaziuns criptadas (HTTPS). Il code persunal vegn memorisà mo sco hash. La banca da datas n’è betg directamain accessibla dal navigatur: be funcziuns controladas, che verifitgeschan il numer ed il code, pon leger u midar ina annunzia. La clav publica ch’è en il website na dat nagin access direct a las datas."
+ ],
+ "5768": [
+  "11. Data stored in your browser",
+  "11. In Ihrem Browser gespeicherte Daten",
+  "11. Dati memorizzati nel Suo browser",
+  "11. Datas memorisadas en Voss navigatur"
+ ],
+ "5769": [
+  "The site uses no cookies. It may keep locally, on your device only: your alpha access (so as not to ask for the invitation code again), your display preferences (for example showing the demonstration data) and the list of your accounts with their number, without attachments, for the “My accounts” screen. This information is not sent to us and disappears if you clear the site’s data in your browser. A banner informs you of this on your first visit and lets you choose “Remember nothing”: in that case, nothing is written to your device beyond the current session.",
+  "Die Website verwendet keine Cookies. Sie kann lokal, nur auf Ihrem Gerät, Folgendes speichern: Ihren Alpha-Zugang (damit der Einladungscode nicht erneut verlangt wird), Ihre Anzeigeeinstellungen (zum Beispiel die Anzeige der Demonstrationsdaten) und die Liste Ihrer Erfahrungsberichte mit ihrer Nummer, ohne Anhänge, für den Bildschirm „Meine Erfahrungsberichte“. Diese Angaben werden nicht an uns übermittelt und verschwinden, wenn Sie die Daten der Website in Ihrem Browser löschen. Ein Hinweisbanner informiert Sie beim ersten Besuch darüber und lässt Sie „Nichts speichern“ wählen: In diesem Fall wird über die laufende Sitzung hinaus nichts auf Ihrem Gerät geschrieben.",
+  "Il sito non utilizza alcun cookie. Può conservare localmente, solo sul Suo dispositivo: il Suo accesso alfa (per non richiedere di nuovo il codice d’invito), le Sue preferenze di visualizzazione (ad esempio la visualizzazione dei dati di dimostrazione) e l’elenco delle Sue testimonianze con il loro numero, senza allegati, per la schermata «Le mie testimonianze». Queste informazioni non ci vengono trasmesse e scompaiono se cancella i dati del sito nel Suo browser. Un banner La informa alla prima visita e Le permette di scegliere «Non memorizzare nulla»: in tal caso, nulla viene scritto sul Suo dispositivo oltre la sessione in corso.",
+  "Il website n’utilisescha nagins cookies. El po mantegnair localmain, mo sin Voss apparat: Voss access alfa (per betg dumandar danovamain il code d’invit), Vossas preferenzas da visualisaziun (per exempel la visualisaziun da las datas da demonstraziun) e la glista da Vossas perditgas cun lur numer, senza agiuntas, per la maschera «Mias perditgas». Questas infurmaziuns na vegnan betg transmessas a nus e svaneschan sche Vus stizzais las datas dal website en Voss navigatur. Ina bandiera Vus infurmescha da quai tar l’emprima visita e Vus lascha tscherner «Memorisar nagut»: en quest cas na vegn scrit nagut sin Voss apparat ultra da la sessiun currenta."
+ ],
+ "5770": [
+  "Your personal code is never memorised by the site, even on your device: make a note of it. Each entry in the list can be removed from the device with one click, without affecting the report itself.",
+  "Ihr persönlicher Code wird von der Website nie gespeichert, auch nicht auf Ihrem Gerät: Notieren Sie ihn sich. Jeder Eintrag der Liste kann mit einem Klick vom Gerät entfernt werden, ohne Auswirkung auf die Meldung selbst.",
+  "Il Suo codice personale non viene mai memorizzato dal sito, nemmeno sul Suo dispositivo: lo annoti. Ogni voce dell’elenco può essere rimossa dal dispositivo con un clic, senza effetto sulla segnalazione stessa.",
+  "Voss code persunal na vegn mai memorisà dal website, era betg sin Voss apparat: notai-al. Mintga endataziun da la glista po vegnir allontanada digl apparat cun in clic, senza effect sin l’annunzia sezza."
+ ],
+ "5771": [
+  "Team members who log in to the moderation area have an authentication session kept in their browser (Supabase token), protected by password and a second factor. This does not concern the people who submit accounts.",
+  "Teammitglieder, die sich im Moderationsbereich anmelden, haben eine in ihrem Browser gespeicherte Authentifizierungssitzung (Supabase-Token), geschützt durch Passwort und zweiten Faktor. Das betrifft nicht die Personen, die ihre Erfahrung schildern.",
+  "I membri del team che accedono all’area di moderazione hanno una sessione di autenticazione conservata nel loro browser (token Supabase), protetta da password e secondo fattore. Ciò non riguarda le persone che testimoniano.",
+  "Ils commembers dal team che sa annunzian en il spazi da moderaziun han ina sessiun d’autentificaziun mantegnida en lur navigatur (token Supabase), protegida cun pled-clav ed in segund factur. Quai na pertutga betg las persunas che dattan perditga."
+ ],
+ "5772": [
+  "12. Demonstration data",
+  "12. Demonstrationsdaten",
+  "12. Dati di dimostrazione",
+  "12. Datas da demonstraziun"
+ ],
+ "5773": [
+  "During the alpha phase, the institution ratings, the overall counters and the directory shown on the site are fictitious demonstration data, intended to illustrate how it works. They are labelled as such and can be hidden with the “Show demonstration data” box in the banner. The reports you submit, however, are real and are handled as described above.",
+  "Während der Alpha-Phase sind die auf der Website gezeigten Bewertungen von Einrichtungen, die Gesamtzähler und das Verzeichnis fiktive Demonstrationsdaten, die zeigen sollen, wie die Website funktioniert. Sie sind als solche gekennzeichnet und können mit dem Feld „Demonstrationsdaten anzeigen“ im Hinweisbanner ausgeblendet werden. Die Meldungen, die Sie absenden, sind dagegen echt und werden wie oben beschrieben bearbeitet.",
+  "Durante la fase alfa, le valutazioni delle strutture, i contatori complessivi e l’elenco presentati sul sito sono dati di dimostrazione, fittizi, destinati a illustrare il funzionamento. Sono segnalati come tali e possono essere nascosti con la casella «Mostra i dati di dimostrazione» del banner. Le segnalazioni che invia, invece, sono reali e trattate come descritto sopra.",
+  "Durant la fasa alfa èn las valitaziuns d’instituziuns, ils cumpturs globals e l’adressari preschentads sin il website datas da demonstraziun fictivas, destinadas ad illustrar il funcziunament. Ellas èn marcadas sco talas e pon vegnir zuppadas cun la chascha «Mussar las datas da demonstraziun» da la bandiera. Las annunzias che Vus trametteis èn en scadin cas reualas e vegnan tractadas sco descrit survart."
+ ],
+ "5774": [
+  "12b. Closed alpha phase and confidentiality agreement",
+  "12b. Geschlossene Alpha-Phase und Vertraulichkeitsvereinbarung",
+  "12b. Fase alfa chiusa e accordo di riservatezza",
+  "12b. Fasa alfa serrada ed accord da confidenzialitad"
+ ],
+ "5775": [
+  "During the alpha phase, access to the site is by invitation. On first entry, the invited person reads and electronically signs a confidentiality agreement. We then record their name, organisation, e-mail address, invitation code, the date, the version of the agreement, the identification of their browser and a non-reversible technical fingerprint of their connection, solely to establish that the agreement exists and to contact them about the alpha phase. This data is kept for five years after the end of the alpha phase and is never linked to the accounts.",
+  "Während der Alpha-Phase erfolgt der Zugang zur Website auf Einladung. Beim ersten Zugang liest die eingeladene Person eine Vertraulichkeitsvereinbarung und unterzeichnet sie elektronisch. Wir speichern dann ihren Namen, ihre Organisation, ihre E-Mail-Adresse, ihren Einladungscode, das Datum, die Version der Vereinbarung, die Kennung ihres Browsers und einen nicht umkehrbaren technischen Fingerabdruck ihrer Verbindung, nur um das Bestehen der Vereinbarung nachzuweisen und sie zur Alpha-Phase zu kontaktieren. Diese Daten werden fünf Jahre nach Ende der Alpha-Phase aufbewahrt und nie mit den Erfahrungsberichten verknüpft.",
+  "Durante la fase alfa, l’accesso al sito avviene su invito. Al primo ingresso, la persona invitata legge e firma elettronicamente un accordo di riservatezza. Registriamo allora il suo nome, la sua organizzazione, il suo indirizzo e-mail, il suo codice d’invito, la data, la versione dell’accordo, l’identificazione del suo browser e un’impronta tecnica non reversibile della sua connessione, unicamente per stabilire l’esistenza dell’accordo e contattarla riguardo alla fase alfa. Questi dati sono conservati cinque anni dopo la fine della fase alfa e non sono mai collegati alle testimonianze.",
+  "Durant la fasa alfa succeda l’access al website cun invit. Tar l’emprima entrada legia la persuna envidada in accord da confidenzialitad e al suttascriva electronicamain. Lura registrain nus ses num, sia organisaziun, ses’adressa dad e-mail, ses code d’invit, la data, la versiun da l’accord, l’identificaziun da ses navigatur ed in fingerprint tecnic betg reversibel da sia colliaziun, unicamain per cumprovar l’existenza da l’accord e per la contactar davart la fasa alfa. Questas datas vegnan mantegnidas tschintg onns suenter la fin da la fasa alfa e na vegnan mai colliadas cun las perditgas."
+ ],
+ "5776": [
+  "13. Minors",
+  "13. Minderjährige",
+  "13. Minorenni",
+  "13. Minorens"
+ ],
+ "5777": [
+  "The site is intended for people aged 16 and over. If you are under 16, please ask a trusted adult to go with you.",
+  "Die Website richtet sich an Personen ab 16 Jahren. Wenn Sie unter 16 Jahre alt sind, lassen Sie sich von einer erwachsenen Vertrauensperson begleiten.",
+  "Il sito si rivolge a persone di 16 anni e più. Se ha meno di 16 anni, si faccia accompagnare da un adulto o un’adulta di fiducia.",
+  "Il website sa drizza a persunas da 16 onns ed ultra. Sche Vus avais main che 16 onns, laschai Vus accumpagnar d’in vegl u d’ina vegliarda da confidenza."
+ ],
+ "5778": [
+  "14. Changes",
+  "14. Änderungen",
+  "14. Modifiche",
+  "14. Midadas"
+ ]
+}

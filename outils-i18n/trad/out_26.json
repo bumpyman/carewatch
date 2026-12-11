@@ -1,0 +1,443 @@
+{
+ "5338": [
+  "Every account — positive or negative — serves four purposes: gathering and structuring experiences from the field, producing publicly available equity indicators, equipping partner associations for their advocacy work, and offering institutions a mirror to improve. Only aggregated data is published — never individual accounts. The institution never sees your report: details that are too specific are automatically generalised before publication.",
+  "Jeder Erfahrungsbericht — ob positiv oder negativ — dient vier Zwecken: Erfahrungen aus der Praxis sammeln und ordnen, öffentlich frei zugängliche Indikatoren zur Chancengerechtigkeit erstellen, den Partnerverbänden Material für ihre Interessenvertretung liefern und den Einrichtungen einen Spiegel zur Verbesserung bieten. Veröffentlicht werden nur zusammengefasste Daten — nie einzelne Erfahrungsberichte. Die Einrichtung sieht Ihre Meldung nie: Zu spezifische Angaben werden vor der Veröffentlichung automatisch verallgemeinert.",
+  "Ogni testimonianza — positiva o negativa — serve a quattro scopi: raccogliere e strutturare le esperienze sul campo, produrre indicatori di equità pubblici e liberamente accessibili, fornire strumenti per l'advocacy alle associazioni partner e offrire alle strutture uno specchio per migliorare. Vengono pubblicati solo dati aggregati — mai testimonianze individuali. La struttura non vede mai la segnalazione: i dettagli troppo specifici vengono generalizzati automaticamente prima della pubblicazione.",
+  "Mintga perditga — positiva u negativa — serva a quatter intents: rimnar e structurar las experientas dal terren, producir indicaturs d'equitad publics e liberamain accessibels, porscher a las associaziuns partenarias meds per lur defensiun d'interess e porscher a las instituziuns in spievel per sa meglierar. Be datas cuntegnidas vegnan publitgadas — mai perditgas individualas. L'instituziun na vesa mai Vossa annunzia: detagls memia spezifics vegnan generalisads automaticamain avant la publicaziun."
+ ],
+ "5339": [
+  "Can I also report a good experience?",
+  "Kann ich auch eine gute Erfahrung melden?",
+  "Si può segnalare anche un'esperienza positiva?",
+  "Sa po era annunziar ina buna experientza?"
+ ],
+ "5340": [
+  "Yes, absolutely! Positive feedback helps recognise the teams who do things well, and it contributes to their equity score. Use the “Positive feedback” button from your area. As with negative reports, anonymity is total and no personal data is collected.",
+  "Ja, unbedingt! Positive Rückmeldungen würdigen die Teams, die ihre Arbeit gut machen, und fliessen in deren Wert für Chancengerechtigkeit ein. Nutzen Sie dazu die Schaltfläche «Positive Rückmeldung» in Ihrem Bereich. Wie bei negativen Meldungen sind Sie vollständig anonym, und es werden keine persönlichen Daten erhoben.",
+  "Sì, assolutamente! I riscontri positivi permettono di valorizzare i team che lavorano bene e contribuiscono al loro punteggio di equità. Usi il pulsante «Riscontro positivo» dal proprio spazio. Come per le segnalazioni negative, l'anonimato è totale e non viene raccolto alcun dato personale.",
+  "Gea, absolut! Las respostas positivas permettan da valurisar ils teams che fan bain lur lavur e contribueschan a lur punctaziun d'equitad. Duvrai il buttun «Resposta positiva» or da Voss spazi. Sco tar las annunzias negativas è l'anonimitad totala e na vegnan rimnadas naginas datas persunalas."
+ ],
+ "5341": [
+  "Is my data anonymous?",
+  "Sind meine Daten anonym?",
+  "I miei dati sono anonimi?",
+  "Èn mias datas anonimas?"
+ ],
+ "5342": [
+  "Yes. CareWatch™ does not ask for your identity: access is through an anonymous invitation code. Your IP address is not kept with your account; a non-reversible fingerprint limits abuse for 24 hours. Your postcode is checked in your browser and then erased. The institution only receives overall figures. If your account describes a situation that is too specific (small department, exact date), the details are generalised before publication (see next question).",
+  "Ja. CareWatch™ fragt nicht nach Ihrer Identität: Der Zugang erfolgt über einen anonymen Einladungscode. Ihre IP-Adresse wird nicht zusammen mit Ihrem Erfahrungsbericht gespeichert; ein nicht umkehrbarer Fingerabdruck begrenzt Missbrauch während 24 Stunden. Ihre Postleitzahl wird in Ihrem Browser geprüft und anschliessend gelöscht. Die Einrichtung erhält nur Gesamtzahlen. Beschreibt Ihr Erfahrungsbericht eine zu genaue Situation (kleine Abteilung, genaues Datum), werden die Angaben vor der Veröffentlichung verallgemeinert (siehe nächste Frage).",
+  "Sì. CareWatch™ non chiede la vostra identità: l'accesso avviene tramite un codice d'invito anonimo. Il vostro indirizzo IP non viene conservato insieme alla testimonianza; un'impronta non reversibile limita gli abusi per 24 ore. Il codice postale viene verificato nel browser e poi cancellato. La struttura riceve solo cifre d'insieme. Se la testimonianza descrive una situazione troppo precisa (piccolo reparto, data precisa), i dettagli vengono generalizzati prima della pubblicazione (vedi domanda successiva).",
+  "Gea. CareWatch™ na dumonda betg Vossa identitad: l'access succeda cun in code d'invit anonim. Voss'adressa IP na vegn betg tegnida cun Vossa perditga; ina impronta betg reversibla limitescha ils abuses durant 24 uras. Voss code postal vegn controllà en Voss navigatur e lura stizzà. L'instituziun survegn mo cifras cumplessivas. Sche Vossa perditga descriva ina situaziun memia precisa (pitschna partiziun, data precisa), vegnan ils detagls generalisads avant la publicaziun (vesair la proxima dumonda)."
+ ],
+ "5343": [
+  "How do you prevent me from being recognised through my account?",
+  "Wie verhindern Sie, dass man mich anhand meines Erfahrungsberichts erkennt?",
+  "Come evitate che io possa essere riconosciuto/a attraverso la mia testimonianza?",
+  "Co impedis Vus che jau vegnia renconuschì/renconuschida tras mia perditga?"
+ ],
+ "5344": [
+  "Even without your name, a combination of precise details (date, small department, rare reason) could in theory make it possible to guess who gave the account. To avoid this, before any publication the moderation team generalises details that are too precise (an automatic k-anonymity check, at least 5 people per combination, is being prepared): some details are generalised — for example, “3 February” becomes “February 2026”, or “Unit 4B of internal medicine” becomes “Internal medicine”. Your full account is kept for statistical analysis, but the data made public is always generalised. This greatly reduces the risk of anyone being able to identify you — even though no system in the world can guarantee 100% absolute anonymity.",
+  "Auch ohne Ihren Namen könnte eine Kombination genauer Angaben (Datum, kleine Abteilung, seltener Anlass) theoretisch erlauben zu erraten, wer den Bericht verfasst hat. Um das zu vermeiden, verallgemeinert das Moderationsteam vor jeder Veröffentlichung zu genaue Angaben (eine automatische Prüfung auf k-Anonymität, mindestens 5 Personen pro Kombination, ist in Vorbereitung): Einige Angaben werden verallgemeinert — zum Beispiel wird aus «3. Februar» «Februar 2026» oder aus «Station 4B der Inneren Medizin» «Innere Medizin». Ihr vollständiger Erfahrungsbericht wird für die statistische Auswertung aufbewahrt, die veröffentlichten Daten sind jedoch immer verallgemeinert. Das verringert das Risiko erheblich, dass man Sie identifizieren kann — auch wenn kein System der Welt eine absolute Anonymität zu 100 % garantieren kann.",
+  "Anche senza il vostro nome, una combinazione di dettagli precisi (data, piccolo reparto, motivo raro) potrebbe in teoria permettere di indovinare chi ha testimoniato. Per evitarlo, prima di ogni pubblicazione il team di moderazione generalizza i dettagli troppo precisi (è in preparazione una verifica automatica di k-anonimato, con almeno 5 persone per combinazione): alcuni dettagli vengono generalizzati — per esempio «3 febbraio» diventa «febbraio 2026», oppure «Unità 4B di medicina interna» diventa «Medicina interna». La testimonianza completa è conservata per l'analisi statistica, ma i dati resi pubblici sono sempre generalizzati. Ciò riduce considerevolmente il rischio che si possa risalire a voi — anche se nessun sistema al mondo può garantire un anonimato assoluto al 100%.",
+  "Era senza Voss num pudess ina cumbinaziun da detagls precis (data, pitschna partiziun, motiv rar) en teoria dar la pussaivladad da tschertgar tgi che ha rapportà. Per evitar quai generalisescha il team da moderaziun avant mintga publicaziun ils detagls memia precis (ina verificaziun automatica da k-anonimitad, almain 5 persunas per cumbinaziun, è en preparaziun): tschertgs detagls vegnan generalisads — per exempel daventa «3 favrer» «favrer 2026» u «Unitad 4B da medischina interna» «Medischina interna». Vossa perditga cumplaina vegn mantenida per l'analisa statistica, ma las datas rendidas publicas èn adina generalisadas. Quai reducescha considerablamain il scrutsch che Vus vegnias identifitgà/identifitgada — er sche nagin sistem al mund na po garantir in'anonimitad absoluta da 100%."
+ ],
+ "5345": [
+  "How is the data stored?",
+  "Wie werden die Daten gespeichert?",
+  "Come vengono conservati i dati?",
+  "Co vegnan memorisadas las datas?"
+ ],
+ "5346": [
+  "The site is hosted by Infomaniak in Geneva (ISO 27001 certified). Reports are stored in a Supabase database in Zurich (Switzerland, AWS eu-central-2 data centre), encrypted at rest by the host. The database contains: your account and its impact, the canton, the institution and department, the type of incident, the perceived reasons, the experience score, the result of the geographic consistency check, your follow-up choices, as well as the report number and the fingerprint (hash) of your personal code. Your email address and IP address are not kept there; a non-reversible fingerprint of the IP is used only to limit abuse, for 24 hours at most. The notification to the team is sent from the site's Swiss hosting. Aggregated data is published as open data (CC BY 4.0 licence). The details are in the privacy policy, which complies with the nFADP.",
+  "Die Website wird bei Infomaniak in Genf gehostet (ISO-27001-zertifiziert). Die Meldungen werden in einer Supabase-Datenbank in Zürich gespeichert (Schweiz, AWS-Rechenzentrum eu-central-2), die vom Hosting-Anbieter im ruhenden Zustand verschlüsselt wird. Die Datenbank enthält: Ihren Bericht und dessen Auswirkungen, den Kanton, die Einrichtung und die Abteilung, die Art des Vorfalls, die wahrgenommenen Gründe, den Wert des Empfindens, das Ergebnis der geografischen Plausibilitätsprüfung, Ihre Entscheidungen zur Nachverfolgung sowie die Nummer der Meldung und den Fingerabdruck (Hash) Ihres persönlichen Codes. Ihre E-Mail-Adresse und Ihre IP-Adresse werden dort nicht gespeichert; ein nicht umkehrbarer Fingerabdruck der IP dient nur dazu, Missbrauch zu begrenzen, höchstens 24 Stunden lang. Die Benachrichtigung des Teams wird vom Schweizer Hosting der Website aus versandt. Zusammengefasste Daten werden als Open Data veröffentlicht (Lizenz CC BY 4.0). Die Einzelheiten stehen in der Datenschutzerklärung, die dem nDSG entspricht.",
+  "Il sito è ospitato da Infomaniak a Ginevra (certificato ISO 27001). Le segnalazioni sono registrate in un database Supabase a Zurigo (Svizzera, centro dati AWS eu-central-2), cifrato a riposo dal fornitore. Il database contiene: il vostro racconto e il suo impatto, il cantone, la struttura e il reparto, il tipo di incidente, i motivi percepiti, il punteggio di percezione, il risultato della coerenza geografica, le vostre scelte di follow-up, il numero della segnalazione e l'impronta (hash) del vostro codice personale. Il vostro indirizzo e-mail e il vostro indirizzo IP non vi sono conservati; un'impronta non reversibile dell'IP serve solo a limitare gli abusi, per un massimo di 24 ore. La notifica al team parte dall'hosting svizzero del sito. I dati aggregati sono pubblicati come dati aperti (open data, licenza CC BY 4.0). I dettagli sono nell'informativa sulla privacy, conforme alla nLPD.",
+  "Il site è ospità tar Infomaniak a Genevra (certifitgà ISO 27001). Las annunzias vegnan memorisadas en ina banca da datas Supabase a Turitg (Svizra, center da datas AWS eu-central-2), cifrada en ruaus da l'hoster. La banca da datas cuntegna: Voss rapport e sia ripercussiun, il chantun, l'instituziun e la partiziun, il gener da l'incident, ils motivs percepids, la punctaziun dal sentiment, il resultat da la coerenza geografica, Voss tschernas da suandanza sco er il numer da l'annunzia e l'impronta (hash) da Voss code persunal. Vossa adressa dad e-mail e Voss'adressa IP na vegnan betg tegnidas là; ina impronta betg reversibla da l'IP serva mo per limitar ils abuses, 24 uras il maximum. La notificaziun al team vegn trameta dal hosting svizzer dal site. Las datas cuntegnidas vegnan publitgadas sco datas averts (open data, licenza CC BY 4.0). Ils detagls datti en la polititga da protecziun da datas, cunforma a la nLPD."
+ ],
+ "5347": [
+  "What security mechanisms are in place?",
+  "Welche Sicherheitsmechanismen gibt es?",
+  "Quali meccanismi di sicurezza sono in atto?",
+  "Tge mecanissems da segirezza datti?"
+ ],
+ "5348": [
+  "Encryption: all communications are encrypted in transit (HTTPS) and the database is encrypted at rest by the host. Anonymity: your identity is not requested; anonymity is part of the design. Hashed personal code: your code is never stored in plain text, only its fingerprint is, and it is required to read, edit or withdraw a report. Compartmentalised access: the database cannot be reached directly from the browser, only controlled functions can, and only the moderation team, bound to secrecy by contract, reads the accounts. Log: every operation (submission, edit, withdrawal) is logged with the report number, without any information about the person. Local check: the postcode is processed only in your browser and is never sent. Protection against abuse: rate limits on the database side. The details are in the privacy policy.",
+  "Verschlüsselung: Alle Übertragungen sind verschlüsselt (HTTPS), und die Datenbank wird vom Hosting-Anbieter im ruhenden Zustand verschlüsselt. Anonymität: Ihre Identität wird nicht verlangt, die Anonymität ist Teil des Konzepts. Gehashter persönlicher Code: Ihr Code wird nie im Klartext gespeichert, sondern nur sein Fingerabdruck, und er ist unerlässlich, um eine Meldung zu lesen, zu ändern oder zurückzuziehen. Abgeschotteter Zugriff: Auf die Datenbank kann vom Browser aus nicht direkt zugegriffen werden, nur über kontrollierte Funktionen, und nur das vertraglich zur Verschwiegenheit verpflichtete Moderationsteam liest die Berichte. Protokoll: Jeder Vorgang (Übermittlung, Änderung, Rückzug) wird mit der Nummer der Meldung protokolliert, ohne Angaben zur Person. Lokale Prüfung: Die Postleitzahl wird nur in Ihrem Browser verarbeitet und nie gesendet. Schutz vor Missbrauch: Häufigkeitsbegrenzungen auf Datenbankebene. Die Einzelheiten stehen in der Datenschutzerklärung.",
+  "Cifratura: tutte le comunicazioni sono cifrate in transito (HTTPS) e il database è cifrato a riposo dal fornitore. Anonimato: la vostra identità non viene richiesta, l'anonimato fa parte della progettazione. Codice personale sottoposto a hash: il codice non è mai conservato in chiaro, ne è conservata solo l'impronta, ed è indispensabile per leggere, modificare o ritirare una segnalazione. Accesso compartimentato: il database non è accessibile direttamente dal browser, lo sono solo funzioni controllate, e solo il team di moderazione, vincolato al segreto per contratto, legge i racconti. Registro: ogni operazione (invio, modifica, ritiro) viene registrata con il numero della segnalazione, senza informazioni sulla persona. Verifica locale: il codice postale è trattato solo nel vostro browser e non viene mai inviato. Protezione contro gli abusi: limiti di frequenza lato database. I dettagli sono nell'informativa sulla privacy.",
+  "Cifraziun: tut la communicaziun vegn cifrada en transit (HTTPS) e la banca da datas è cifrada en ruaus da l'hoster. Anonimitad: Vossa identitad na vegn betg dumandada, l'anonimitad è part da la concepziun. Code persunal cun hash: Voss code na vegn mai memorisà en text clar, be sia impronta, ed el è indispensabel per leger, modifitgar u retrair ina annunzia. Access separà: la banca da datas n'è betg accessibla directamain dal navigatur, be funcziuns controlladas èn accessiblas, e be il team da moderaziun, obligà al secret per contract, legia ils rapports. Protocol: mintga operaziun (trametter, modifitgar, retrair) vegn protocollada cul numer da l'annunzia, senza infurmaziuns davart la persuna. Verificaziun locala: il code postal vegn elaborà be en Voss navigatur e na vegn mai trametts. Protecziun cunter abuses: cunfins da frequenza da la vart da la banca da datas. Ils detagls datti en la polititga da protecziun da datas."
+ ],
+ "5349": [
+  "I am a professional — is there a risk of retaliation?",
+  "Ich bin Fachperson — drohen mir Repressalien?",
+  "Sono un/una professionista — c'è il rischio di ritorsioni?",
+  "Jau sun ina persuna spezialisada — datti il privel da represaglias?"
+ ],
+ "5350": [
+  "No. Your identity is never requested and your IP address is not kept with your account. Details that are too precise are generalised before publication. Articles 328 and 336 of the Code of Obligations protect whistleblowers: a dismissal following a good-faith report is legally abusive.",
+  "Nein. Ihre Identität wird nie verlangt, und Ihre IP-Adresse wird nicht zusammen mit Ihrem Erfahrungsbericht gespeichert. Zu genaue Angaben werden vor der Veröffentlichung verallgemeinert. Art. 328 und 336 OR schützen Hinweisgebende: Eine Kündigung als Folge einer Meldung in gutem Glauben ist rechtlich missbräuchlich.",
+  "No. La vostra identità non viene mai richiesta e il vostro indirizzo IP non viene conservato insieme alla testimonianza. I dettagli troppo precisi vengono generalizzati prima della pubblicazione. Gli art. 328 e 336 del Codice delle obbligazioni proteggono chi segnala illeciti: un licenziamento conseguente a una segnalazione in buona fede è giuridicamente abusivo.",
+  "Na. Vossa identitad na vegn mai dumandada e Voss'adressa IP na vegn betg tegnida cun Vossa perditga. Detagls memia precis vegnan generalisads avant la publicaziun. Ils art. 328 e 336 dal Cudesch d'obligaziuns protegian las persunas che rapportan malfatschentadas: ina desditga suenter ina annunzia en buna fai è giuridicamain abusiva."
+ ],
+ "5351": [
+  "How does the verification work?",
+  "Wie funktioniert die Überprüfung?",
+  "Come funziona la verifica?",
+  "Co funcziuna la verificaziun?"
+ ],
+ "5352": [
+  "The postcode is checked locally in your browser to make sure it is geographically consistent with the institution reported. It is never transmitted or stored — only the result (consistent or inconsistent) is sent. A report that is geographically inconsistent will be flagged for manual verification.",
+  "Die Postleitzahl wird lokal in Ihrem Browser geprüft, um sicherzustellen, dass sie geografisch zur gemeldeten Einrichtung passt. Sie wird nie übermittelt oder gespeichert — nur das Ergebnis (stimmig oder nicht stimmig) wird gesendet. Eine geografisch nicht stimmige Meldung wird zur manuellen Überprüfung markiert.",
+  "Il codice postale viene verificato localmente nel vostro browser per accertare la coerenza geografica con la struttura segnalata. Non viene mai trasmesso né conservato — viene inviato solo il risultato (coerente o incoerente). Una segnalazione geograficamente incoerente sarà contrassegnata per una verifica manuale.",
+  "Il code postal vegn controllà localmain en Voss navigatur per s'assegurar da la coerenza geografica cun l'instituziun annunziada. El na vegn mai trametts ni memorisà — be il resultat (coerent u incoerent) vegn trametts. Ina annunzia geograficamain incoerenta vegn marcada per ina verificaziun manuala."
+ ],
+ "5353": [
+  "How long does moderation take?",
+  "Wie lange dauert die Moderation?",
+  "Quanto tempo richiede la moderazione?",
+  "Quant lung dura la moderaziun?"
+ ],
+ "5354": [
+  "Every report is reviewed within 48 hours by our independent team. The institution then has 14 days to give its point of view before any publication of aggregated data.",
+  "Jede Meldung wird innert 48 Stunden von unserem unabhängigen Team geprüft. Die Einrichtung hat danach 14 Tage Zeit, ihre Sicht darzulegen, bevor zusammengefasste Daten veröffentlicht werden.",
+  "Ogni segnalazione viene esaminata entro 48 ore dal nostro team indipendente. La struttura dispone poi di 14 giorni per esprimere il proprio punto di vista prima di qualsiasi pubblicazione dei dati aggregati.",
+  "Mintga annunzia vegn examinada entaifer 48 uras da noss team independent. L'instituziun ha lura 14 dis per exprimer sia vista avant ch'ina publicaziun da datas cuntegnidas ha lieu."
+ ],
+ "5355": [
+  "Can the institution contest a report?",
+  "Kann die Einrichtung widersprechen?",
+  "La struttura può contestare?",
+  "Po l'instituziun cuntestar?"
+ ],
+ "5356": [
+  "Yes, every institution has 14 days to contest a report with factual evidence. The aim is constructive: to support improvement, not to punish. The challenge is made on strictly anonymised data — the institution never knows who gave the account and cannot identify you.",
+  "Ja, jede Einrichtung hat 14 Tage Zeit, eine Meldung mit sachlichen Belegen anzufechten. Das Ziel ist konstruktiv: Verbesserungen begleiten, nicht bestrafen. Die Anfechtung erfolgt auf der Grundlage streng anonymisierter Daten — die Einrichtung weiss nie, wer den Bericht verfasst hat, und kann Sie nicht identifizieren.",
+  "Sì, ogni struttura dispone di 14 giorni per contestare una segnalazione con elementi fattuali. L'obiettivo è costruttivo: accompagnare il miglioramento, non punire. La contestazione avviene sulla base di dati rigorosamente anonimizzati — la struttura non sa mai chi ha testimoniato e non può identificarvi.",
+  "Gea, mintga instituziun ha 14 dis per cuntestar ina annunzia cun elements factuals. L'object è constructiv: accumpagnar la meglieraziun, betg chastiar. La cuntestaziun succeda sin basa da datas strictamain anonimisadas — l'instituziun na sa mai tgi che ha rapportà e na po betg Vus identifitgar."
+ ],
+ "5357": [
+  "How is an institution assessed?",
+  "Wie wird eine Einrichtung bewertet?",
+  "Come viene valutata una struttura?",
+  "Co vegn evaluada ina instituziun?"
+ ],
+ "5358": [
+  "By an equity index from 0 to 100, calculated automatically from the accounts verified by moderation alone, and only from 5 verified accounts onwards: 70% for the average perceived discrimination (DMS questionnaire, inverted) and 30% for the share of positive feedback. There is no “reliability score” and no hidden weighting: the formula is public, on the Methodology page.",
+  "Durch einen Gerechtigkeitsindex von 0 bis 100, der automatisch allein aus den von der Moderation überprüften Erfahrungsberichten berechnet wird, und zwar erst ab 5 überprüften Berichten: 70 % entfallen auf das durchschnittliche Diskriminierungsempfinden (DMS-Fragebogen, umgekehrt) und 30 % auf den Anteil positiver Rückmeldungen. Es gibt keinen «Zuverlässigkeitswert» und keine versteckte Gewichtung: Die Formel ist öffentlich, auf der Seite Methodik.",
+  "Con un indice di equità da 0 a 100, calcolato automaticamente solo a partire dalle testimonianze verificate dalla moderazione, e solo da 5 testimonianze verificate: 70 % per la percezione media di discriminazione (questionario DMS, invertito) e 30 % per la quota di riscontri positivi. Non esiste alcun «punteggio di affidabilità» né ponderazione nascosta: la formula è pubblica, nella pagina Metodologia.",
+  "Cun in index d'equitad da 0 fin 100, calculà automaticamain unicamain a partir da las perditgas verifitgadas da la moderaziun, e be a partir da 5 perditgas verifitgadas: 70 % per il sentiment medi da discriminaziun (questiunari DMS, inversà) e 30 % per la part da respostas positivas. I na dat nagina «punctaziun da fidaivladad» ni ponderaziun zuppada: la formula è publica, sin la pagina Metodologia."
+ ],
+ "5359": [
+  "Who can access the data?",
+  "Wer hat Zugang zu den Daten?",
+  "Chi può accedere ai dati?",
+  "Tgi po acceder a las datas?"
+ ],
+ "5360": [
+  "Aggregated data is open data (CC BY 4.0 licence): researchers, journalists, associations, citizens. Individual reports remain strictly anonymous and are never published as they are.",
+  "Zusammengefasste Daten sind Open Data (Lizenz CC BY 4.0): für Forschende, Journalist:innen, Verbände und Bürger:innen. Einzelne Meldungen bleiben streng anonym und werden nie unverändert veröffentlicht.",
+  "I dati aggregati sono dati aperti (open data, licenza CC BY 4.0): ricercatori, giornalisti, associazioni, cittadini. Le segnalazioni individuali restano rigorosamente anonime e non vengono mai pubblicate così come sono.",
+  "Las datas cuntegnidas èn datas averts (open data, licenza CC BY 4.0): perscrutaders e perscrutadras, schurnalists e schurnalistas, associaziuns, burgais e burgaisas. Las annunzias individualas restan strictamain anonimas e na vegnan mai publitgadas sco ellas èn."
+ ],
+ "5361": [
+  "As a health professional, am I exposed to retaliation?",
+  "Bin ich als Fachperson im Gesundheitswesen von Repressalien bedroht?",
+  "Come professionista della salute, sono esposto/a a ritorsioni?",
+  "Sco persuna spezialisada da la sanadad, sun jau exponida a represaglias?"
+ ],
+ "5362": [
+  "No. Your identity is never requested and your IP address is not kept with your account. Details that are too precise are generalised before publication, and your employer only sees overall indicators. In addition, Swiss law protects whistleblowers: Article 328 of the Code of Obligations requires the employer to protect your personality rights, and Article 336 deems abusive any dismissal following a good-faith report. CareWatch™ provides you with the legal bases and can refer you to a delegate who can support you.",
+  "Nein. Ihre Identität wird nie verlangt, und Ihre IP-Adresse wird nicht zusammen mit Ihrem Erfahrungsbericht gespeichert. Zu genaue Angaben werden vor der Veröffentlichung verallgemeinert, und Ihr Arbeitgeber sieht nur Gesamtindikatoren. Zudem schützt das Schweizer Recht Hinweisgebende: Art. 328 OR verpflichtet den Arbeitgeber, Ihre Persönlichkeit zu schützen, und Art. 336 OR bezeichnet jede Kündigung als missbräuchlich, die auf eine Meldung in gutem Glauben folgt. CareWatch™ liefert Ihnen die rechtlichen Grundlagen und kann Sie an eine Vertrauensperson verweisen, die Sie begleitet.",
+  "No. La vostra identità non viene mai richiesta e il vostro indirizzo IP non viene conservato insieme alla testimonianza. I dettagli troppo precisi vengono generalizzati prima della pubblicazione e il datore di lavoro vede solo indicatori globali. Inoltre, il diritto svizzero protegge chi segnala illeciti: l'art. 328 CO impone al datore di lavoro di proteggere la personalità del lavoratore e l'art. 336 CO qualifica come abusivo qualsiasi licenziamento conseguente a una segnalazione in buona fede. CareWatch™ fornisce le basi legali e può indirizzare a un delegato o a una delegata per un accompagnamento.",
+  "Na. Vossa identitad na vegn mai dumandada e Voss'adressa IP na vegn betg tegnida cun Vossa perditga. Detagls memia precis vegnan generalisads avant la publicaziun e Voss patrun vesa be indicaturs globals. Ultra da quai protegia il dretg svizzer las persunas che rapportan malfatschentadas: l'art. 328 CO obligescha il patrun da protegir Voss'integritad persunala, e l'art. 336 CO declara abusiva mintga desditga suenter ina annunzia en buna fai. CareWatch™ Vi porscha las basas legalas e po Vus drizzar ad ina persuna delegada per Vus accumpagnar."
+ ],
+ "5363": [
+  "What is the “Access to care” module?",
+  "Was ist das Modul «Zugang zur Versorgung»?",
+  "Che cos'è il modulo «Accesso alle cure»?",
+  "Tge è il modul «Access a la tgira»?"
+ ],
+ "5364": [
+  "In addition to documenting how patients are treated, CareWatch™ maps access to specialised care: equipment (ultrasound-guided venous access, apheresis...), rare disease consultations (sickle cell disease, thalassaemia...), programmes for vulnerable populations (migrants, undocumented people...) and interpreting services. The aim: to know not only whether people are treated well, but also whether the care they need exists where they live.",
+  "Neben der Dokumentation, wie Patient:innen behandelt werden, bildet CareWatch™ den Zugang zu spezialisierter Versorgung ab: Ausstattung (ultraschallgesteuerte Venenpunktion, Apherese...), Sprechstunden für seltene Krankheiten (Sichelzellkrankheit, Thalassämie...), Programme für verletzliche Bevölkerungsgruppen (Migrant:innen, Sans-Papiers...) und Dolmetschdienste. Das Ziel: nicht nur zu wissen, ob man gut behandelt wird, sondern auch, ob die benötigte Versorgung dort existiert, wo man lebt.",
+  "Oltre a documentare come vengono trattati i pazienti, CareWatch™ mappa l'accesso alle cure specialistiche: attrezzature (accesso venoso ecoguidato, aferesi...), consultazioni per malattie rare (drepanocitosi, talassemia...), programmi per popolazioni vulnerabili (migranti, persone senza documenti...) e servizi di interpretariato. L'obiettivo: sapere non solo se si è trattati bene, ma anche se le cure di cui si ha bisogno esistono dove si vive.",
+  "Ultra da documentar co ils pazients e las pazientas vegnan tractads, cartographescha CareWatch™ l'access a la tgira spezialisada: equipaments (access venus guidà tras ultrason, afereisa...), consultaziuns per malsognas raras (malsogna a cellas falciformas, talassemia...), programs per populaziuns vulnerablas (migrants, persunas senza palpiers...) e servetschs d'interpretariat. L'object: savair betg be sch'ins vegn tractà bain, mabain era sche la tgira necessaria exista là nua che ins viva."
+ ],
+ "5365": [
+  "Where does the access to care data come from?",
+  "Woher stammen die Daten zum Zugang zur Versorgung?",
+  "Da dove provengono i dati sull'accesso alle cure?",
+  "Danunder derivan las datas davart l'access a la tgira?"
+ ],
+ "5366": [
+  "The information comes from the institutions' official websites, European reference networks (ERN EuroBloodNet), ORPHANET Switzerland and our partners. It is checked regularly and updated by our independent team. Consulting this data leaves no trace — your browsing is anonymous.",
+  "Die Informationen stammen von den offiziellen Websites der Einrichtungen, aus europäischen Referenznetzwerken (ERN EuroBloodNet), von ORPHANET Schweiz und von unseren Partnern. Sie werden regelmässig überprüft und von unserem unabhängigen Team aktualisiert. Das Abrufen dieser Daten hinterlässt keine Spuren — Ihr Surfen ist anonym.",
+  "Le informazioni provengono dai siti istituzionali delle strutture, dalle reti europee di riferimento (ERN EuroBloodNet), da ORPHANET Svizzera e dai nostri partner. Sono verificate regolarmente e aggiornate dal nostro team indipendente. Consultare questi dati non lascia alcuna traccia — la navigazione è anonima.",
+  "Las infurmaziuns derivan dals sites uffizials da las instituziuns, da las retschs europeicas da referenza (ERN EuroBloodNet), da ORPHANET Svizra e da noss partenaris. Ellas vegnan controlladas regularmain ed actualisadas da noss team independent. Consultar questas datas na lascha naginas fastizs — Vossa navigaziun è anonima."
+ ],
+ "5367": [
+  "Why include rare and neglected diseases?",
+  "Warum werden seltene und vernachlässigte Krankheiten einbezogen?",
+  "Perché includere le malattie rare e trascurate?",
+  "Pertge includer las malsognas raras e smanatschadas?"
+ ],
+ "5368": [
+  "Because access to specialised care is a major equity issue. This concerns blood diseases such as sickle cell disease, but also Ehlers-Danlos syndromes (diagnostic delay of 10-15 years), endometriosis (7-10 years), long COVID (roadmap of the Federal Office of Public Health under way, few dedicated consultations), rheumatoid arthritis (often 3+ consultations before diagnosis), adult attention deficit disorder (ADHD) (underdiagnosed in women), autism spectrum disorders (waiting lists of 12-24 months), or chronic fatigue syndrome (almost no specialists in Switzerland). Making this information visible is a first step towards equity. All these consultations are accessible anonymously via CareWatch™.",
+  "Weil der Zugang zu spezialisierter Versorgung ein zentrales Thema der Chancengerechtigkeit ist. Das betrifft Bluterkrankungen wie die Sichelzellkrankheit, aber auch das Ehlers-Danlos-Syndrom (Zeit bis zur Diagnose: 10–15 Jahre), die Endometriose (7–10 Jahre), Long COVID (Fahrplan des Bundesamts für Gesundheit in Arbeit, kaum spezialisierte Sprechstunden), die rheumatoide Arthritis (oft 3 und mehr Konsultationen bis zur Diagnose), die Aufmerksamkeitsdefizitstörung (ADHS) bei Erwachsenen (bei Frauen zu selten diagnostiziert), Störungen aus dem Autismus-Spektrum (Wartelisten von 12–24 Monaten) oder das chronische Erschöpfungssyndrom (in der Schweiz fast keine Fachpersonen). Diese Informationen sichtbar zu machen, ist ein erster Schritt zu mehr Chancengerechtigkeit. Alle diese Sprechstunden sind über CareWatch™ anonym zugänglich.",
+  "Perché l'accesso alle cure specialistiche è una questione centrale di equità. Riguarda le malattie del sangue come la drepanocitosi, ma anche le sindromi di Ehlers-Danlos (ritardo diagnostico di 10-15 anni), l'endometriosi (7-10 anni), il COVID lungo (tabella di marcia dell'Ufficio federale della sanità pubblica in corso, poche consultazioni dedicate), l'artrite reumatoide (spesso 3 o più consultazioni prima della diagnosi), il disturbo da deficit di attenzione (ADHD) negli adulti (sottodiagnosticato nelle donne), i disturbi dello spettro autistico (liste d'attesa di 12-24 mesi) o la sindrome da stanchezza cronica (quasi nessuno specialista in Svizzera). Rendere visibili queste informazioni è un primo passo verso l'equità. Tutte queste consultazioni sono accessibili in modo anonimo tramite CareWatch™.",
+  "Perquai che l'access a la tgira spezialisada è ina dumonda centrala d'equitad. Quai pertutga las malsognas dal sang sco la malsogna a cellas falciformas, ma era ils sindroms d'Ehlers-Danlos (retard da diagnosa da 10-15 onns), l'endometriosa (7-10 onns), il COVID lung (plan da via da l'Uffizi federal da sanadad publica en elavuraziun, paucas consultaziuns dedicadas), l'artrita reumatoida (savens 3 e dapli consultaziuns avant la diagnosa), la disturbanza da deficit d'attenziun (ADHD) tar creschids (diagnostitgada memia darar tar dunnas), las disturbanzas dal spectrum d'autissem (glistas d'spetga da 12-24 mais) u il sindrom da stanchezza cronica (strusch spezialists en Svizra). Render visibla questa infurmaziun è in emprim pass vers l'equitad. Tut questas consultaziuns èn accessiblas anonimamain via CareWatch™."
+ ],
+ "5369": [
+  "What extensions are planned for the platform?",
+  "Welche Erweiterungen sind für die Plattform geplant?",
+  "Quali estensioni sono previste per la piattaforma?",
+  "Tge extensiuns èn planisadas per la plattafurma?"
+ ],
+ "5370": [
+  "CareWatch™ is evolving in phases. Phase 1 (current): hospitals and clinics in French-speaking Switzerland, with precision down to the level of the department, division, consultation or unit. Phase 2: disability insurance offices, insurance assessment bodies, social and child protection institutions (SPMi, DGEJ, APEA/KESB), and home care services (IMAD, CMS Vaud, etc.). Phase 3: multidisciplinary practices and health professionals (physiotherapy, occupational therapy, osteopathy, chiropractic). The aim is to cover the whole care pathway, not just the hospital — with the same identity protection guarantees at every stage.",
+  "CareWatch™ entwickelt sich in Phasen. Phase 1 (aktuell): Spitäler und Kliniken der Westschweiz, mit Angaben bis auf die Ebene der Abteilung, des Departements, der Sprechstunde oder der Station. Phase 2: IV-Stellen, Gutachterstellen der Versicherungen, soziale Einrichtungen und Einrichtungen des Kindesschutzes (SPMi, DGEJ, APEA/KESB) sowie Spitex-Dienste (IMAD, CMS Vaud usw.). Phase 3: Praxen und Gesundheitsfachpersonen verschiedener Disziplinen (Physiotherapie, Ergotherapie, Osteopathie, Chiropraktik). Das Ziel ist, den gesamten Behandlungsweg abzudecken, nicht nur das Spital — mit denselben Garantien zum Schutz der Identität in jeder Phase.",
+  "CareWatch™ evolve per fasi. Fase 1 (attuale): ospedali e cliniche della Svizzera romanda, con precisione a livello di reparto, dipartimento, consultazione o unità. Fase 2: uffici AI, uffici peritali delle assicurazioni, istituzioni sociali e di protezione dell'infanzia (SPMi, DGEJ, APEA/KESB) e servizi di cure a domicilio (IMAD, CMS Vaud, ecc.). Fase 3: studi e professionisti della salute pluridisciplinari (fisioterapia, ergoterapia, osteopatia, chiropratica). L'obiettivo è coprire l'intero percorso di cura, non solo l'ospedale — con le stesse garanzie di protezione dell'identità a ogni tappa.",
+  "CareWatch™ sa sviluppescha en fasas. Fasa 1 (actuala): ospitals e clinicas da la Svizra franzosa, cun precisiun fin al nivel da la partiziun, dal departament, da la consultaziun u da l'unitad. Fasa 2: uffizis AI, uffizis d'expertisas da las assicuranzas, instituziuns socialas e da protecziun d'uffants (SPMi, DGEJ, APEA/KESB) e servetschs da tgira a chasa (IMAD, CMS Vaud, e.u.v.). Fasa 3: tgirs e persunal spezialisà da la sanadad pluridisciplinars (fisioterapia, ergoterapia, osteopatia, chiropractica). L'object è da cuvrir l'entir tragit da tgira, betg be l'ospital — cun las medemas garanzias da protecziun da l'identitad a mintga pass."
+ ],
+ "5371": [
+  "Don't hospitals already have a reporting system?",
+  "Haben die Spitäler nicht schon ein Meldesystem?",
+  "Gli ospedali non hanno già un sistema di segnalazione?",
+  "N'han ils ospitals betg gia in sistem d'annunzia?"
+ ],
+ "5372": [
+  "Yes, and it is important to know that. Every Swiss hospital has an internal system (CIRS — Critical Incident Reporting System). But these systems have well-documented structural limits: in the United Kingdom, the Mid Staffordshire scandal (2005-2009) showed that internal reports do not work when the institutional culture discourages speaking up — hundreds of avoidable deaths had never been reported. Moreover, internal systems do not cover perceived discrimination. Nobody fills in a CIRS form to report that they were made to wait longer because of their accent. CareWatch™ is complementary: external, independent, anonymised (generalised details), focused on equity — a measure beyond the reach of internal systems.",
+  "Doch, und das ist wichtig zu wissen. Jedes Schweizer Spital hat ein internes System (CIRS — Critical Incident Reporting System). Doch diese Systeme haben gut dokumentierte strukturelle Grenzen: Im Vereinigten Königreich zeigte der Skandal von Mid Staffordshire (2005–2009), dass interne Meldungen nicht funktionieren, wenn die Kultur der Institution das Sprechen entmutigt — Hunderte vermeidbare Todesfälle waren nie gemeldet worden. Zudem erfassen interne Systeme keine wahrgenommene Diskriminierung. Niemand füllt ein CIRS-Formular aus, um zu melden, dass man wegen seines Akzents länger warten musste. CareWatch™ ist ergänzend: extern, unabhängig, anonymisiert (verallgemeinerte Angaben), auf Chancengerechtigkeit ausgerichtet — eine Messung, die für interne Systeme unerreichbar ist.",
+  "Sì, ed è importante saperlo. Ogni ospedale svizzero dispone di un sistema interno (CIRS — Critical Incident Reporting System). Ma questi sistemi hanno limiti strutturali ben documentati: nel Regno Unito, lo scandalo di Mid Staffordshire (2005-2009) ha mostrato che le segnalazioni interne non funzionano quando la cultura istituzionale scoraggia la parola — centinaia di decessi evitabili non erano mai stati segnalati. Inoltre, i sistemi interni non coprono le discriminazioni percepite. Nessuno compila un modulo CIRS per segnalare di essere stato fatto attendere più a lungo a causa del proprio accento. CareWatch™ è complementare: esterno, indipendente, anonimizzato (dettagli generalizzati), incentrato sull'equità — una misura fuori dalla portata dei dispositivi interni.",
+  "Gea, ed è important da savair quai. Mintga ospital svizzer ha in sistem intern (CIRS — Critical Incident Reporting System). Ma questi sistems han cunfins structurals bain documentads: en il Reginavel Unì ha il scandal da Mid Staffordshire (2005-2009) mussà che las annunzias internas na funcziunan betg cur che la cultura instituziunala descuraschescha il pled — centinaias da mortoris evitablas n'eran mai vegnidas annunziadas. Ultra da quai na cuvran ils sistems interns betg las discriminaziuns percepidas. Nagin emplenescha in formular CIRS per annunziar ch'el è stà laschà spetgar pli ditg pervi da si'accent. CareWatch™ è cumplementar: extern, independent, anonimisà (detagls generalisads), concentrà sin l'equitad — ina mesira ordaifer la portada dals dispositivs interns."
+ ],
+ "5373": [
+  "Frequently asked questions",
+  "Häufige Fragen",
+  "Domande frequenti",
+  "Dumondas frequentas"
+ ],
+ "5374": null,
+ "5375": null,
+ "5376": null,
+ "5377": [
+  "A question not covered here?",
+  "Eine Frage, die hier nicht behandelt wird?",
+  "Una domanda non trattata qui?",
+  "Ina dumonda betg tractada qua?"
+ ],
+ "5378": null,
+ "5379": [
+  "The CareWatch™ team is available to answer any question.",
+  "Das CareWatch™-Team beantwortet gerne jede Frage.",
+  "Il team CareWatch™ è a disposizione per rispondere a qualsiasi domanda.",
+  "Il team CareWatch™ stat a disposiziun per respunder a mintga dumonda."
+ ],
+ "5380": null,
+ "5381": null,
+ "5382": [
+  "Contact the team",
+  "Team kontaktieren",
+  "Contattare il team",
+  "Contactar il team"
+ ],
+ "5383": [
+  "Project supporters",
+  "Unterstützer des Projekts",
+  "Sostenitori del progetto",
+  "Sustegn dal project"
+ ],
+ "5384": [
+  "Hôpitaux universitaires de Genève (HUG)",
+  "Hôpitaux universitaires de Genève (HUG)",
+  "Hôpitaux universitaires de Genève (HUG)",
+  "Hôpitaux universitaires de Genève (HUG)"
+ ],
+ "5385": [
+  "Berner Fachhochschule (BFH)",
+  "Berner Fachhochschule (BFH)",
+  "Berner Fachhochschule (BFH)",
+  "Berner Fachhochschule (BFH)"
+ ],
+ "5386": [
+  "PROFA Foundation (including the LAVI Centre Vaud)",
+  "Stiftung PROFA (einschliesslich der OHG-Beratungsstelle Waadt)",
+  "Fondazione PROFA (compreso il Centro LAVI Vaud)",
+  "Fundaziun PROFA (inclusiv il Center LAVI Vad)"
+ ],
+ "5387": [
+  "FAANG — Federation of Afro-descendant and Black associations of Geneva",
+  "FAANG — Föderation der afrostämmigen und schwarzen Vereine von Genf",
+  "FAANG — Federazione delle associazioni afrodiscendenti e nere di Ginevra",
+  "FAANG — Federaziun da las associaziuns afrodescendentas e nairas da Genevra"
+ ],
+ "5388": [
+  "Institutions",
+  "Institutionen",
+  "Istituzioni",
+  "Instituziuns"
+ ],
+ "5389": [
+  "HEG-Genève (HES-SO) — Convivens Lab, technical and scientific coordination",
+  "HEG-Genève (HES-SO) — Convivens Lab, technische und wissenschaftliche Koordination",
+  "HEG-Genève (HES-SO) — Convivens Lab, coordinamento tecnico e scientifico",
+  "HEG-Genève (HES-SO) — Convivens Lab, coordinaziun tecnica e scientifica"
+ ],
+ "5390": [
+  "Unisanté — University Centre for General Medicine and Public Health, Lausanne",
+  "Unisanté — Universitäres Zentrum für Hausarztmedizin und öffentliche Gesundheit, Lausanne",
+  "Unisanté — Centro universitario di medicina generale e sanità pubblica, Losanna",
+  "Unisanté — Center universitar da medischina generala e sanadad publica, Losanna"
+ ],
+ "5391": [
+  "HUG — Geneva University Hospitals, Medical Information Sciences Division (SIMED)",
+  "HUG — Universitätsspital Genf, Abteilung für medizinische Informationswissenschaften (SIMED)",
+  "HUG — Ospedali universitari di Ginevra, divisione di scienze dell'informazione medica (SIMED)",
+  "HUG — Ospitals universitars da Genevra, divisiun da las scienzas da l'infurmaziun medicinala (SIMED)"
+ ],
+ "5392": [
+  "Founding members",
+  "Gründungsmitglieder",
+  "Membri fondatori",
+  "Commembers fundaders"
+ ],
+ "5393": [
+  "Convivens Lab (HES-SO Geneva) — Technical & scientific coordination",
+  "Convivens Lab (HES-SO Genf) — Technische und wissenschaftliche Koordination",
+  "Convivens Lab (HES-SO Ginevra) — Coordinamento tecnico e scientifico",
+  "Convivens Lab (HES-SO Genevra) — Coordinaziun tecnica e scientifica"
+ ],
+ "5394": [
+  "Swiss Sickle Cell Disease Association (Suisse Drépano) — Patient expertise & advocacy",
+  "Schweizerische Vereinigung für Sichelzellkrankheit (Suisse Drépano) — Patientenexpertise und Interessenvertretung",
+  "Associazione svizzera della drepanocitosi (Suisse Drépano) — Competenza dei pazienti e advocacy",
+  "Associaziun svizra da la malsogna a cellas falciformas (Suisse Drépano) — Expertisa da pazients e defensiun d'interess"
+ ],
+ "5395": [
+  "KimboCare/Resilia — Health navigation",
+  "KimboCare/Resilia — Orientierung im Gesundheitssystem",
+  "KimboCare/Resilia — Orientamento sanitario",
+  "KimboCare/Resilia — Navigaziun en il sistem da sanadad"
+ ],
+ "5396": [
+  "Resource organisations",
+  "Fachorganisationen",
+  "Organizzazioni di riferimento",
+  "Organisaziuns da resursas"
+ ],
+ "5397": [
+  "FAANG — Intercultural mediation",
+  "FAANG — Interkulturelle Vermittlung",
+  "FAANG — Mediazione interculturale",
+  "FAANG — Mediaziun interculturala"
+ ],
+ "5398": [
+  "LAVI Centre — Legal support for victims",
+  "OHG-Beratungsstelle — Rechtliche Begleitung für Opfer",
+  "Centro LAVI — Accompagnamento giuridico alle vittime",
+  "Center LAVI — Accumpagnament giuridic per victimas"
+ ],
+ "5399": [
+  "Appartenances — Transcultural consultations & interpreting",
+  "Appartenances — Transkulturelle Sprechstunden und Dolmetschen",
+  "Appartenances — Consultazioni transculturali e interpretariato",
+  "Appartenances — Consultaziuns transculturalas ed interpretariat"
+ ],
+ "5400": [
+  "Pluriels — Transcultural psychiatry",
+  "Pluriels — Transkulturelle Psychiatrie",
+  "Pluriels — Psichiatria transculturale",
+  "Pluriels — Psichiatria transculturala"
+ ],
+ "5401": [
+  "Networks & references (access to care)",
+  "Netzwerke und Referenzen (Zugang zur Versorgung)",
+  "Reti e riferimenti (accesso alle cure)",
+  "Retschs e referenzas (access a la tgira)"
+ ],
+ "5402": [
+  "ERN EuroBloodNet — European Reference Network for rare blood diseases",
+  "ERN EuroBloodNet — Europäisches Referenznetzwerk für seltene Bluterkrankungen",
+  "ERN EuroBloodNet — Rete europea di riferimento per le malattie rare del sangue",
+  "ERN EuroBloodNet — Retsch europeica da referenza per las malsognas raras dal sang"
+ ],
+ "5403": [
+  "ORPHANET Switzerland — Rare diseases portal",
+  "ORPHANET Schweiz — Portal für seltene Krankheiten",
+  "ORPHANET Svizzera — Portale delle malattie rare",
+  "ORPHANET Svizra — Portal da las malsognas raras"
+ ],
+ "5404": [
+  "Interpret (formerly ISM) — Swiss community interpreting service",
+  "Interpret (früher ISM) — Schweizerische Fachstelle für interkulturelles Dolmetschen",
+  "Interpret (ex ISM) — Servizio svizzero di interpretariato comunitario",
+  "Interpret (ex ISM) — Servetsch svizzer d'interpretariat communitar"
+ ],
+ "5405": [
+  "Institutional partners (in development)",
+  "Institutionelle Partner (im Aufbau)",
+  "Partner istituzionali (in sviluppo)",
+  "Partenaris instituziunals (en svilup)"
+ ],
+ "5406": [
+  "BAG/OFSP — Institutional support",
+  "BAG/OFSP — Institutionelle Unterstützung",
+  "UFSP — Sostegno istituzionale",
+  "UFSP — Sustegn instituziunal"
+ ],
+ "5407": [
+  "OBSAN — Data partnership",
+  "OBSAN — Datenpartnerschaft",
+  "OBSAN — Partenariato sui dati",
+  "OBSAN — Partenadi da datas"
+ ],
+ "5408": [
+  "Partners & Ecosystem",
+  "Partner und Umfeld",
+  "Partner ed ecosistema",
+  "Partenaris ed ecosistem"
+ ],
+ "5409": null,
+ "5410": null,
+ "5411": null,
+ "5412": [
+  "To review",
+  "Zu überprüfen",
+  "Da rivedere",
+  "Per controllar"
+ ],
+ "5413": [
+  "Identifier (e.g. ge-hug-cluse, no spaces, fixed at creation)",
+  "Kennung (z. B. ge-hug-cluse, ohne Leerzeichen, bei der Erstellung festgelegt)",
+  "Identificativo (es. ge-hug-cluse, senza spazi, fissato alla creazione)",
+  "Identificaziun (p. ex. ge-hug-cluse, senza spazis, fixada cun la creaziun)"
+ ],
+ "5414": [
+  "Short name",
+  "Kurzname",
+  "Nome breve",
+  "Num curt"
+ ],
+ "5415": [
+  "Type (University hospital, Private clinic…)",
+  "Typ (Universitätsspital, Privatklinik…)",
+  "Tipo (Ospedale universitario, Clinica privata…)",
+  "Tip (Ospital universitar, Clinica privata…)"
+ ],
+ "5416": [
+  "Visible on the site",
+  "Auf der Website sichtbar",
+  "Visibile sul sito",
+  "Visibel sul site"
+ ],
+ "5417": [
+  "Service categories",
+  "Abteilungskategorien",
+  "Categorie di reparti",
+  "Categorias da partiziuns"
+ ],
+ "5418": [
+  "Display order",
+  "Anzeigereihenfolge",
+  "Ordine di visualizzazione",
+  "Successiun da visualisaziun"
+ ]
+}

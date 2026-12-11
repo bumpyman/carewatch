@@ -1,0 +1,497 @@
+{
+ "3631": null,
+ "3632": null,
+ "3633": [
+  "(optional but recommended)",
+  "(freiwillig, aber empfohlen)",
+  "(facoltativo ma consigliato)",
+  "(facultativ, ma recumandà)"
+ ],
+ "3634": null,
+ "3635": [
+  "Briefly describe your situation, for example: • “PLAFA (placement for care purposes) ordered on 15 January, I think it was not justified” • “My diagnosis changed 3 times in 2 weeks without explanation” • “I suspect different treatment because of my origin” • “I am accused of being aggressive in the notes without evidence”",
+  "Beschreiben Sie Ihre Situation kurz, zum Beispiel: • „FU (fürsorgerische Unterbringung) am 15. Januar angeordnet, ich denke, sie war nicht gerechtfertigt“ • „Meine Diagnose hat sich in 2 Wochen 3-mal ohne Erklärung geändert“ • „Ich vermute eine unterschiedliche Behandlung wegen meiner Herkunft“ • „In den Berichten wird mir ohne Beweis Aggressivität vorgeworfen“",
+  "Descriva brevemente la sua situazione, per esempio: • «CSA (collocamento a scopo di assistenza) disposto il 15 gennaio, penso che non fosse giustificato» • «La mia diagnosi è cambiata 3 volte in 2 settimane senza spiegazioni» • «Sospetto un trattamento diverso a causa della mia origine» • «Nelle note mi si accusa di aggressività senza prove»",
+  "Descrivai curtamain Vossa situaziun, per exempel: • «PLAFA urdinà ils 15 da schaner, jau pens ch'el n'era betg giustifitgà» • «Mia diagnosa ha midà 3 giadas en 2 emnas senza explicaziun» • «Jau suspectesch in tractament different pervia da mia derivanza» • «Ins m'accusa en las notizias d'agressivitad senza cumprovas»"
+ ],
+ "3636": null,
+ "3637": null,
+ "3638": [
+  "Points checked by the analysis:",
+  "Von der Analyse geprüfte Punkte:",
+  "Punti verificati dall'analisi:",
+  "Puncts controllads da l'analisa:"
+ ],
+ "3639": [
+  "PLAFA justified?",
+  "FU gerechtfertigt?",
+  "CSA giustificato?",
+  "PLAFA giustifitgà?"
+ ],
+ "3640": [
+  "Arts 426-439 Civil Code",
+  "Art. 426-439 ZGB",
+  "Art. 426-439 CC",
+  "Art. 426-439 CC"
+ ],
+ "3641": [
+  "Inconsistencies",
+  "Widersprüche",
+  "Incoerenze",
+  "Incoherenzas"
+ ],
+ "3642": [
+  "Contradictions, chronology",
+  "Widersprüche, zeitlicher Ablauf",
+  "Contraddizioni, cronologia",
+  "Contradicziuns, cronologia"
+ ],
+ "3643": [
+  "Hasty decisions",
+  "Voreilige Entscheidungen",
+  "Decisioni affrettate",
+  "Decisiuns precipitadas"
+ ],
+ "3644": [
+  "Insufficient assessment",
+  "Ungenügende Abklärung",
+  "Valutazione insufficiente",
+  "Evaluaziun nunsuffizienta"
+ ],
+ "3645": [
+  "Language, treatment",
+  "Sprache, Behandlung",
+  "Linguaggio, trattamento",
+  "Lingua, tractament"
+ ],
+ "3646": [
+  "Accusations without evidence",
+  "Beschuldigungen ohne Beweis",
+  "Accuse senza prove",
+  "Incolpaziuns senza cumprovas"
+ ],
+ "3647": [
+  "Undocumented allegations",
+  "Nicht belegte Behauptungen",
+  "Affermazioni non documentate",
+  "Allegaziuns nundocumentadas"
+ ],
+ "3648": [
+  "Delays, protocols",
+  "Verzögerungen, Abläufe",
+  "Ritardi, protocolli",
+  "Retards, protocols"
+ ],
+ "3649": [
+  "Information, consent",
+  "Information, Einwilligung",
+  "Informazione, consenso",
+  "Infurmaziun, consentiment"
+ ],
+ "3650": [
+  "Good practices",
+  "Gute Praxis",
+  "Buone pratiche",
+  "Bunas pratitgas"
+ ],
+ "3651": [
+  "Positive points identified",
+  "Festgestellte positive Punkte",
+  "Punti positivi individuati",
+  "Puncts positivs identifitgads"
+ ],
+ "3652": null,
+ "3653": null,
+ "3654": null,
+ "3655": [
+  "Analysing...",
+  "Analyse läuft...",
+  "Analisi in corso...",
+  "Analisa en cuors..."
+ ],
+ "3656": null,
+ "3657": null,
+ "3658": null,
+ "3659": [
+  "Risk:",
+  "Risiko:",
+  "Rischio:",
+  "Risc:"
+ ],
+ "3660": null,
+ "3661": null,
+ "3662": null,
+ "3663": [
+  "⚠️ Demo mode",
+  "⚠️ Demomodus",
+  "⚠️ Modalità dimostrativa",
+  "⚠️ Modus da demonstraziun"
+ ],
+ "3664": [
+  "— The analysis API is not available in this version of the prototype. The results below are simulated to illustrate how it works. In production, the AI will actually analyse the content of your documents.",
+  "— Die Analyse-Schnittstelle ist in dieser Prototyp-Version nicht verfügbar. Die folgenden Ergebnisse sind simuliert, um die Funktionsweise zu zeigen. Im Echtbetrieb analysiert die KI den Inhalt Ihrer Dokumente tatsächlich.",
+  "— L'API di analisi non è disponibile in questa versione del prototipo. I risultati qui sotto sono simulati per illustrare il funzionamento. In produzione, l'IA analizzerà davvero il contenuto dei suoi documenti.",
+  "— L'API d'analisa n'è betg disponibla en questa versiun dal prototyp. Ils resultats sutvart èn simulads per illustrar la funcziun. En producziun analisescha l'IA propi il cuntegn da Voss documents."
+ ],
+ "3665": [
+  "Analysis results (",
+  "Ergebnisse der Analyse (",
+  "Risultati dell'analisi (",
+  "Resultats da l'analisa ("
+ ],
+ "3666": [
+  "items)",
+  "Elemente)",
+  "elementi)",
+  "elements)"
+ ],
+ "3667": null,
+ "3668": null,
+ "3669": null,
+ "3670": null,
+ "3671": null,
+ "3672": [
+  "Source:",
+  "Quelle:",
+  "Fonte:",
+  "Funtauna:"
+ ],
+ "3673": null,
+ "3674": [
+  "Legal basis:",
+  "Rechtsgrundlage:",
+  "Base giuridica:",
+  "Basa legala:"
+ ],
+ "3675": null,
+ "3676": null,
+ "3677": null,
+ "3678": null,
+ "3679": [
+  "Possible legal actions",
+  "Mögliche rechtliche Schritte",
+  "Possibili azioni legali",
+  "Pussaivlas acziuns giuridicas"
+ ],
+ "3680": null,
+ "3681": null,
+ "3682": null,
+ "3683": [
+  "Recommended next steps",
+  "Empfohlene nächste Schritte",
+  "Prossimi passi consigliati",
+  "Proxims pass recumandads"
+ ],
+ "3684": null,
+ "3685": null,
+ "3686": [
+  "Warning",
+  "Hinweis",
+  "Avvertenza",
+  "Avertiment"
+ ],
+ "3687": null,
+ "3688": [
+  "This analysis is produced by artificial intelligence and does not constitute",
+  "Diese Analyse wurde von einer künstlichen Intelligenz erstellt und stellt",
+  "Questa analisi è prodotta da un'intelligenza artificiale e non costituisce",
+  "Questa analisa vegn creada d'ina intelligenza artifiziala e n'è"
+ ],
+ "3689": [
+  "legal or medical advice",
+  "keine rechtliche oder medizinische Beratung dar",
+  "un parere legale né medico",
+  "nagina cussegliaziun giuridica u medica"
+ ],
+ "3690": [
+  ". It identifies avenues to explore with a professional (lawyer, mediator, patient association). In the case of a PLAFA (placement for care purposes), the deadline to appeal is",
+  ". Sie zeigt Ansatzpunkte auf, die Sie mit einer Fachperson (Anwält:in, Mediator:in, Patientenorganisation) weiterverfolgen können. Bei einer FU (fürsorgerische Unterbringung) beträgt die Beschwerdefrist",
+  ". Individua piste da approfondire con un/una professionista (avvocato/avvocata, mediatore/mediatrice, associazione di pazienti). In caso di CSA (collocamento a scopo di assistenza), il termine di ricorso è di",
+  ". Ella mussa pussaivladads ch'ins po examinar cun ina persuna spezialisada (advocat/advocata, mediatur/mediatura, associaziun da pazients). En cas da PLAFA è il termin da recurs da"
+ ],
+ "3691": [
+  "(art. 439 Civil Code).",
+  "(Art. 439 ZGB).",
+  "(art. 439 CC).",
+  "(art. 439 CC)."
+ ],
+ "3692": null,
+ "3693": [
+  "Your documents and this analysis are neither stored nor kept. No data has been sent to CareWatch™.",
+  "Ihre Dokumente und diese Analyse werden weder gespeichert noch aufbewahrt. Es wurden keine Daten an CareWatch™ übermittelt.",
+  "I suoi documenti e questa analisi non vengono né archiviati né conservati. Nessun dato è stato trasmesso a CareWatch™.",
+  "Voss documents e questa analisa na vegnan ni memorisads ni conservads. Naginas datas n'èn vegnidas transmessas a CareWatch™."
+ ],
+ "3694": null,
+ "3695": [
+  "New analysis",
+  "Neue Analyse",
+  "Nuova analisi",
+  "Nova analisa"
+ ],
+ "3696": [
+  "View my rights",
+  "Meine Rechte ansehen",
+  "Consultare i miei diritti",
+  "Consultar mes dretgs"
+ ],
+ "3697": null,
+ "3698": [
+  "[Name of the management] [Institution] [Address] 1200 Genève",
+  "[Name der Direktion] [Einrichtung] [Adresse] 1200 Genève",
+  "[Nome della direzione] [Struttura] [Indirizzo] 1200 Genève",
+  "[Num da la direcziun] [Instituziun] [Adressa] 1200 Genève"
+ ],
+ "3699": [
+  "Dr [Name] Cantonal Medical Officer of Geneva Directorate General of Health Rue Ami-Lullin 4 1207 Genève",
+  "Dr. [Name] Kantonsarzt von Genf Generaldirektion Gesundheit Rue Ami-Lullin 4 1207 Genève",
+  "Dr. [Cognome] Medico cantonale di Ginevra Direzione generale della sanità Rue Ami-Lullin 4 1207 Genève",
+  "Dr. [Num] Medi chantunal da Genevra Direcziun generala da la sanadad Rue Ami-Lullin 4 1207 Genève"
+ ],
+ "3700": [
+  "Public Prosecutor's Office Place du Bourg-de-Four 1 PO Box 3565 1211 Genève 3",
+  "Staatsanwaltschaft Place du Bourg-de-Four 1 Postfach 3565 1211 Genève 3",
+  "Ministero pubblico Place du Bourg-de-Four 1 Casella postale 3565 1211 Genève 3",
+  "Ministeri public Place du Bourg-de-Four 1 Chaschetta postala 3565 1211 Genève 3"
+ ],
+ "3701": [
+  "HUG Mediation Service Rue Gabrielle-Perret-Gentil 4 1205 Genève",
+  "Mediationsstelle der HUG Rue Gabrielle-Perret-Gentil 4 1205 Genève",
+  "Spazio Mediazione degli HUG Rue Gabrielle-Perret-Gentil 4 1205 Genève",
+  "Plazza da mediaziun dals HUG Rue Gabrielle-Perret-Gentil 4 1205 Genève"
+ ],
+ "3702": [
+  "Commission for the Supervision of Health Professions and Patients' Rights Rue du Conseil-Général 3-5 1205 Genève",
+  "Aufsichtskommission für die Gesundheitsberufe und die Patientenrechte Rue du Conseil-Général 3-5 1205 Genève",
+  "Commissione di vigilanza sulle professioni sanitarie e i diritti dei pazienti Rue du Conseil-Général 3-5 1205 Genève",
+  "Cumissiun da surveglianza da las professiuns da sanadad e dals dretgs dals pazients Rue du Conseil-Général 3-5 1205 Genève"
+ ],
+ "3703": [
+  "[Name of the management] [Institution] [Address] 1000 Lausanne",
+  "[Name der Direktion] [Einrichtung] [Adresse] 1000 Lausanne",
+  "[Nome della direzione] [Struttura] [Indirizzo] 1000 Lausanne",
+  "[Num da la direcziun] [Instituziun] [Adressa] 1000 Lausanne"
+ ],
+ "3704": [
+  "Office of the Cantonal Medical Officer Public Health Service Avenue des Casernes 2 1014 Lausanne",
+  "Kantonsarztamt Dienststelle für öffentliche Gesundheit Avenue des Casernes 2 1014 Lausanne",
+  "Ufficio del medico cantonale Servizio della sanità pubblica Avenue des Casernes 2 1014 Lausanne",
+  "Uffizi dal medi chantunal Servetsch da sanadad publica Avenue des Casernes 2 1014 Lausanne"
+ ],
+ "3705": [
+  "Central Public Prosecutor's Office Avenue de Longemalle 1 1020 Renens",
+  "Zentrale Staatsanwaltschaft Avenue de Longemalle 1 1020 Renens",
+  "Ministero pubblico centrale Avenue de Longemalle 1 1020 Renens",
+  "Ministeri public central Avenue de Longemalle 1 1020 Renens"
+ ],
+ "3706": [
+  "Cantonal Health and Social Mediation Office Rue Caroline 2 1003 Lausanne",
+  "Kantonale Mediationsstelle Gesundheit und Soziales Rue Caroline 2 1003 Lausanne",
+  "Ufficio cantonale di mediazione sanità e sociale Rue Caroline 2 1003 Lausanne",
+  "Uffizi chantunal da mediaziun sanadad e social Rue Caroline 2 1003 Lausanne"
+ ],
+ "3707": [
+  "Commission for the Review of Complaints from Patients and Residents Public Health Service 1014 Lausanne",
+  "Kommission zur Prüfung von Beschwerden von Patient:innen und Bewohner:innen Dienststelle für öffentliche Gesundheit 1014 Lausanne",
+  "Commissione d'esame dei reclami dei pazienti e dei residenti Servizio della sanità pubblica 1014 Lausanne",
+  "Cumissiun d'examinaziun da las plaintas da pazients e da abitants Servetsch da sanadad publica 1014 Lausanne"
+ ],
+ "3708": [
+  "[Name of the management] [Institution] [Address] 1950 Sion",
+  "[Name der Direktion] [Einrichtung] [Adresse] 1950 Sion",
+  "[Nome della direzione] [Struttura] [Indirizzo] 1950 Sion",
+  "[Num da la direcziun] [Instituziun] [Adressa] 1950 Sion"
+ ],
+ "3709": [
+  "Cantonal Medical Officer Public Health Service Av. du Midi 7 1950 Sion",
+  "Kantonsarzt Dienststelle für öffentliche Gesundheit Av. du Midi 7 1950 Sion",
+  "Medico cantonale Servizio della sanità pubblica Av. du Midi 7 1950 Sion",
+  "Medi chantunal Servetsch da sanadad publica Av. du Midi 7 1950 Sion"
+ ],
+ "3710": [
+  "Public Prosecutor's Office of Central Valais Palais de Justice 1950 Sion",
+  "Staatsanwaltschaft des Zentralwallis Palais de Justice 1950 Sion",
+  "Ministero pubblico del Vallese centrale Palais de Justice 1950 Sion",
+  "Ministeri public dal Vallais central Palais de Justice 1950 Sion"
+ ],
+ "3711": [
+  "Health and Social Institutions Ombudsman Rue des Vergers 4 PO Box 211 1951 Sion",
+  "Ombudsstelle für Gesundheit und soziale Einrichtungen Rue des Vergers 4 Postfach 211 1951 Sion",
+  "Ombudsman della sanità e delle istituzioni sociali Rue des Vergers 4 Casella postale 211 1951 Sion",
+  "Ombudsman da la sanadad e da las instituziuns socialas Rue des Vergers 4 Chaschetta postala 211 1951 Sion"
+ ],
+ "3712": [
+  "[Name of the management] [Institution] [Address] 1700 Fribourg",
+  "[Name der Direktion] [Einrichtung] [Adresse] 1700 Fribourg",
+  "[Nome della direzione] [Struttura] [Indirizzo] 1700 Fribourg",
+  "[Num da la direcziun] [Instituziun] [Adressa] 1700 Fribourg"
+ ],
+ "3713": [
+  "Public Health Service Route des Cliniques 17 1700 Fribourg",
+  "Dienststelle für öffentliche Gesundheit Route des Cliniques 17 1700 Fribourg",
+  "Servizio della sanità pubblica Route des Cliniques 17 1700 Fribourg",
+  "Servetsch da sanadad publica Route des Cliniques 17 1700 Fribourg"
+ ],
+ "3714": [
+  "Public Prosecutor's Office Route André-Piller 21 1762 Givisiez",
+  "Staatsanwaltschaft Route André-Piller 21 1762 Givisiez",
+  "Ministero pubblico Route André-Piller 21 1762 Givisiez",
+  "Ministeri public Route André-Piller 21 1762 Givisiez"
+ ],
+ "3715": [
+  "Commission for the Supervision of Health Professions and Patients' Rights Directorate for Health and Social Affairs 1700 Fribourg",
+  "Aufsichtskommission für die Gesundheitsberufe und die Patientenrechte Direktion für Gesundheit und Soziales 1700 Fribourg",
+  "Commissione di vigilanza sulle professioni sanitarie e i diritti dei pazienti Direzione della sanità e degli affari sociali 1700 Fribourg",
+  "Cumissiun da surveglianza da las professiuns da sanadad e dals dretgs dals pazients Direcziun da la sanadad e dals fatschentas socialas 1700 Fribourg"
+ ],
+ "3716": [
+  "[Name of the management] [Institution] [Address] 2000 Neuchâtel",
+  "[Name der Direktion] [Einrichtung] [Adresse] 2000 Neuchâtel",
+  "[Nome della direzione] [Struttura] [Indirizzo] 2000 Neuchâtel",
+  "[Num da la direcziun] [Instituziun] [Adressa] 2000 Neuchâtel"
+ ],
+ "3717": [
+  "Public Health Service Cantonal Medical Officer Rue de Tivoli 28 2002 Neuchâtel",
+  "Dienststelle für öffentliche Gesundheit Kantonsarzt Rue de Tivoli 28 2002 Neuchâtel",
+  "Servizio della sanità pubblica Medico cantonale Rue de Tivoli 28 2002 Neuchâtel",
+  "Servetsch da sanadad publica Medi chantunal Rue de Tivoli 28 2002 Neuchâtel"
+ ],
+ "3718": [
+  "Public Prosecutor's Office Regional Prosecution Office 2000 Neuchâtel",
+  "Staatsanwaltschaft Regionale Staatsanwaltschaft 2000 Neuchâtel",
+  "Ministero pubblico Procura regionale 2000 Neuchâtel",
+  "Ministeri public Procura regiunala 2000 Neuchâtel"
+ ],
+ "3719": [
+  "Health Conciliation Authority Public Health Service Rue de Tivoli 28 2002 Neuchâtel",
+  "Schlichtungsbehörde im Gesundheitswesen Dienststelle für öffentliche Gesundheit Rue de Tivoli 28 2002 Neuchâtel",
+  "Autorità di conciliazione in materia sanitaria Servizio della sanità pubblica Rue de Tivoli 28 2002 Neuchâtel",
+  "Autoritad da cunciliaziun en chaussa da sanadad Servetsch da sanadad publica Rue de Tivoli 28 2002 Neuchâtel"
+ ],
+ "3720": [
+  "[Name of the management] [Institution] [Address] 2800 Delémont",
+  "[Name der Direktion] [Einrichtung] [Adresse] 2800 Delémont",
+  "[Nome della direzione] [Struttura] [Indirizzo] 2800 Delémont",
+  "[Num da la direcziun] [Instituziun] [Adressa] 2800 Delémont"
+ ],
+ "3721": [
+  "Cantonal Public Health Service 2800 Delémont",
+  "Kantonale Dienststelle für öffentliche Gesundheit 2800 Delémont",
+  "Servizio cantonale della sanità pubblica 2800 Delémont",
+  "Servetsch chantunal da sanadad publica 2800 Delémont"
+ ],
+ "3722": [
+  "Public Prosecutor's Office 2800 Delémont",
+  "Staatsanwaltschaft 2800 Delémont",
+  "Ministero pubblico 2800 Delémont",
+  "Ministeri public 2800 Delémont"
+ ],
+ "3723": [
+  "Cantonal Health Mediator Public Health Service 2800 Delémont",
+  "Kantonale Gesundheitsmediatorin Dienststelle für öffentliche Gesundheit 2800 Delémont",
+  "Mediatrice cantonale per la sanità Servizio della sanità pubblica 2800 Delémont",
+  "Mediatura chantunala da la sanadad Servetsch da sanadad publica 2800 Delémont"
+ ],
+ "3724": [
+  "[Name of the management] [Institution] [Address] 2502 Biel/Bienne",
+  "[Name der Direktion] [Einrichtung] [Adresse] 2502 Biel/Bienne",
+  "[Nome della direzione] [Struttura] [Indirizzo] 2502 Biel/Bienne",
+  "[Num da la direcziun] [Instituziun] [Adressa] 2502 Biel/Bienne"
+ ],
+ "3725": [
+  "Directorate of Health, Social Affairs and Integration Rathausgasse 1 3011 Bern",
+  "Gesundheits-, Sozial- und Integrationsdirektion Rathausgasse 1 3011 Bern",
+  "Direzione della sanità, delle questioni sociali e dell'integrazione Rathausgasse 1 3011 Berna",
+  "Direcziun da la sanadad, dals fatschentas socialas e da l'integraziun Rathausgasse 1 3011 Berna"
+ ],
+ "3726": [
+  "Regional Public Prosecutor's Office Bernese Jura 2740 Moutier",
+  "Regionale Staatsanwaltschaft Berner Jura 2740 Moutier",
+  "Ministero pubblico regionale Giura bernese 2740 Moutier",
+  "Ministeri public regiunal Jura bernais 2740 Moutier"
+ ],
+ "3727": [
+  "Hospital Sector Mediation Service 3011 Bern",
+  "Mediationsstelle des Spitalbereichs 3011 Bern",
+  "Servizio di mediazione del settore ospedaliero 3011 Berna",
+  "Servetsch da mediaziun dal sectur spitalier 3011 Berna"
+ ],
+ "3728": [
+  "[Your first and last name]",
+  "[Ihr Vor- und Nachname]",
+  "[Il suo nome e cognome]",
+  "[Vossa num e prenum]"
+ ],
+ "3729": [
+  "[Your address]",
+  "[Ihre Adresse]",
+  "[Il suo indirizzo]",
+  "[Vossa adressa]"
+ ],
+ "3730": [
+  "[Name of the institution]",
+  "[Name der Einrichtung]",
+  "[Nome della struttura]",
+  "[Num da l'instituziun]"
+ ],
+ "3731": [
+  "[Date of the incident]",
+  "[Datum des Vorfalls]",
+  "[Data dell'episodio]",
+  "[Data da l'incident]"
+ ],
+ "3732": [
+  "[Department concerned]",
+  "[Betroffene Abteilung]",
+  "[Reparto interessato]",
+  "[Partiziun pertutgada]"
+ ],
+ "3733": [
+  "[Describe the facts here, factually]",
+  "[Schildern Sie hier den Sachverhalt sachlich]",
+  "[Descriva qui i fatti in modo oggettivo]",
+  "[Descrivai qua ils fatgs en moda factica]"
+ ],
+ "3734": [
+  "[perceived grounds]",
+  "[wahrgenommene Gründe]",
+  "[motivi percepiti]",
+  "[motivs percepids]"
+ ],
+ "3735": [
+  "[Describe the consequences for your health and your care pathway]",
+  "[Beschreiben Sie die Folgen für Ihre Gesundheit und Ihren Behandlungsverlauf]",
+  "[Descriva le conseguenze sulla sua salute e sul suo percorso di cura]",
+  "[Descrivai las consequenzas per Vossa sanadad e Voss decurs da tractament]"
+ ],
+ "3736": [
+  "CareWatch™ reference: {0}",
+  "CareWatch™-Referenz: {0}",
+  "Riferimento CareWatch™: {0}",
+  "Referenza CareWatch™: {0}"
+ ],
+ "3737": [
+  "{0} {1} {2} {3} {4} For the attention of the Management {5} {6}, {7} Subject: Complaint — perceived discriminatory treatment {8} Dear Sir or Madam, I am writing to bring to your attention events that took place on {9} at your institution, in the department {10}. 1. STATEMENT OF FACTS {11} 2. PERCEIVED GROUNDS OF DISCRIMINATION I believe I was treated differently because of: {12}. I would like to make clear that this is how I felt as a patient. I am not making an accusation but I would like these facts to be examined. 3. CONSEQUENCES {13} 4. REQUESTS I ask you: — to take note of this complaint and record it in accordance with your internal complaints procedure; — to give me a written reply within 30 days; — to take the necessary measures to prevent such events from happening again. I reserve the right to refer the matter to the competent authorities if this complaint does not receive a satisfactory follow-up. Yours faithfully, {14} Attachments: — CareWatch™ report summary (if applicable) — [Other supporting documents]",
+  "{0} {1} {2} {3} {4} Zuhanden der Direktion {5} {6}, {7} Betreff: Beschwerde — wahrgenommene diskriminierende Behandlung {8} Sehr geehrte Damen und Herren, ich erlaube mir, Ihnen Vorfälle zur Kenntnis zu bringen, die sich am {9} in Ihrer Einrichtung, in der Abteilung {10}, ereignet haben. 1. SCHILDERUNG DES SACHVERHALTS {11} 2. WAHRGENOMMENE GRÜNDE DER DISKRIMINIERUNG Ich habe den Eindruck, aus folgenden Gründen unterschiedlich behandelt worden zu sein: {12}. Ich weise darauf hin, dass dies meinem Empfinden als Patient:in entspricht. Ich erhebe keine Anschuldigung, wünsche aber, dass diese Vorfälle geprüft werden. 3. FOLGEN {13} 4. FORDERUNGEN Ich bitte Sie: — diese Beschwerde zur Kenntnis zu nehmen und gemäss Ihrem internen Beschwerdeverfahren zu erfassen; — mir innert 30 Tagen schriftlich zu antworten; — die notwendigen Massnahmen zu treffen, damit sich solche Vorfälle nicht wiederholen. Ich behalte mir vor, die zuständigen Behörden anzurufen, falls diese Beschwerde nicht zufriedenstellend behandelt wird. Freundliche Grüsse {14} Beilagen: — CareWatch™-Meldungszusammenfassung (gegebenenfalls) — [Weitere Belege]",
+  "{0} {1} {2} {3} {4} All'attenzione della Direzione {5} {6}, {7} Oggetto: Reclamo — trattamento discriminatorio percepito {8} Gentili Signore e Signori, mi permetto di scrivere per portare a vostra conoscenza fatti avvenuti il {9} presso la vostra struttura, nel reparto {10}. 1. ESPOSIZIONE DEI FATTI {11} 2. MOTIVI DI DISCRIMINAZIONE PERCEPITI Ritengo di essere stato/a trattato/a in modo differenziato a causa di: {12}. Preciso che si tratta della mia percezione come paziente. Non muovo accuse, ma desidero che questi fatti siano esaminati. 3. CONSEGUENZE {13} 4. RICHIESTE Vi chiedo: — di prendere atto di questo reclamo e di registrarlo conformemente alla vostra procedura interna di gestione dei reclami; — di fornirmi una risposta scritta entro 30 giorni; — di adottare le misure necessarie per evitare che simili fatti si ripetano. Mi riservo il diritto di rivolgermi alle autorità competenti qualora questo reclamo non ricevesse un seguito soddisfacente. Distinti saluti. {14} Allegati: — Riepilogo della segnalazione CareWatch™ (se del caso) — [Altri documenti giustificativi]",
+  "{0} {1} {2} {3} {4} Ad attenziun da la direcziun {5} {6}, {7} Object: Reclamaziun — tractament discriminant percepi {8} Stimada dama, stimà signur, jau ma permet da Vus render attents a fatgs che han gì lieu ils {9} en Vossa instituziun, en la partiziun {10}. 1. PRESENTAZIUN DALS FATGS {11} 2. MOTIVS DA DISCRIMINAZIUN PERCEPIDS Jau hai l'impressiun d'esser vegnì/vegnida tractà/tractada differentamain a chaschun da: {12}. Jau constat che quai è mia perceziun sco pazient/pazienta. Jau na fatsch naginas incolpaziuns, mabain giavischel che quests fatgs vegnian examinads. 3. CONSEQUENZAS {13} 4. PETICIUNS Jau Vus dumond: — da prender enconuschientscha da questa reclamaziun e da registrar ella tenor Voss process intern per la tractaziun da reclamaziuns; — da Vus respunder per scrit entaifer 30 dis; — da prender las mesiras necessarias per evitar che talas chaussas capitan danovamain. Jau ma resalv il dretg da sa drizzar a las autoritads cumpetentas, sche questa reclamaziun na survegn nagina suita satisfacenta. Cun salids amiaivels {14} Agiuntas: — Resumaziun da l'annunzia CareWatch™ (sche pertinent) — [Auters documents giustificativs]"
+ ],
+ "3738": [
+  "{0} {1} {2} {3} {4} {5}, {6} Subject: Report of a malfunction — perceived discrimination in care {7} Dear Cantonal Medical Officer, In accordance with the provisions of the cantonal health law, I wish to bring the following facts to your attention. 1. INSTITUTION CONCERNED {8} Department: {9} Canton: {10} 2. FACTS On {11}, I experienced the following situation: {12} 3. PERCEIVED GROUNDS OF DISCRIMINATION I believe I was treated differently because of: {13}. This is how I felt. I am not making an accusation but reporting a situation that seems to me contrary to patients' rights as guaranteed by the cantonal health law. 4. CONSEQUENCES FOR MY CARE {14} 5. PRELIMINARY STEPS [Indicate whether you have already contacted the institution or a mediator, or whether this is your first step.] 6. REQUESTS I ask you: — to examine this report; — to take, where appropriate, the relevant administrative measures; — to inform me of the action taken on this report. I remain at your disposal for any further information. Yours faithfully, {15} Attachments: — CareWatch™ report summary (if applicable) — Copy of the internal complaint and of the institution's reply (if applicable) — [Other supporting documents]",
+  "{0} {1} {2} {3} {4} {5}, {6} Betreff: Meldung eines Missstands — wahrgenommene Diskriminierung in der Versorgung {7} Sehr geehrter Herr Kantonsarzt, sehr geehrte Frau Kantonsärztin, gemäss den Bestimmungen des kantonalen Gesundheitsgesetzes möchte ich Ihnen folgende Sachverhalte zur Kenntnis bringen. 1. BETROFFENE EINRICHTUNG {8} Abteilung: {9} Kanton: {10} 2. SACHVERHALT Am {11} habe ich folgende Situation erlebt: {12} 3. WAHRGENOMMENE GRÜNDE DER DISKRIMINIERUNG Ich habe den Eindruck, aus folgenden Gründen unterschiedlich behandelt worden zu sein: {13}. Dies entspricht meinem Empfinden. Ich erhebe keine Anschuldigung, melde aber eine Situation, die mir im Widerspruch zu den Patientenrechten zu stehen scheint, wie sie das kantonale Gesundheitsgesetz garantiert. 4. FOLGEN FÜR MEINE BEHANDLUNG {14} 5. BISHERIGE SCHRITTE [Geben Sie an, ob Sie sich bereits an die Einrichtung oder eine Mediationsstelle gewandt haben oder ob dies Ihr erster Schritt ist.] 6. FORDERUNGEN Ich bitte Sie: — diese Meldung zu prüfen; — gegebenenfalls die geeigneten aufsichtsrechtlichen Massnahmen zu ergreifen; — mich über die weitere Behandlung dieser Meldung zu informieren. Für weitere Auskünfte stehe ich Ihnen gerne zur Verfügung. Freundliche Grüsse {15} Beilagen: — CareWatch™-Meldungszusammenfassung (gegebenenfalls) — Kopie der internen Beschwerde und der Antwort der Einrichtung (gegebenenfalls) — [Weitere Belege]",
+  "{0} {1} {2} {3} {4} {5}, {6} Oggetto: Segnalazione di disfunzione — discriminazione percepita nelle cure {7} Gentile Medico cantonale, in conformità alle disposizioni della legge cantonale sulla sanità, desidero portare a Sua conoscenza i fatti seguenti. 1. STRUTTURA INTERESSATA {8} Reparto: {9} Cantone: {10} 2. FATTI Il {11} ho vissuto la situazione seguente: {12} 3. MOTIVI DI DISCRIMINAZIONE PERCEPITI Ritengo di essere stato/a trattato/a in modo differenziato a causa di: {13}. Si tratta della mia percezione. Non formulo accuse, ma segnalo una situazione che mi sembra contraria ai diritti dei pazienti garantiti dalla legge cantonale sulla sanità. 4. CONSEGUENZE SULLA MIA PRESA A CARICO {14} 5. PASSI PRELIMINARI [Indichi se ha già contattato la struttura o un mediatore, oppure se si tratta del suo primo passo.] 6. RICHIESTE Le chiedo: — di esaminare questa segnalazione; — di adottare, se del caso, le misure amministrative appropriate; — di informarmi del seguito dato a questa segnalazione. Resto a Sua disposizione per ogni ulteriore informazione. Distinti saluti. {15} Allegati: — Riepilogo della segnalazione CareWatch™ (se del caso) — Copia del reclamo interno e della risposta della struttura (se del caso) — [Altri documenti giustificativi]",
+  "{0} {1} {2} {3} {4} {5}, {6} Object: Annunzia d'in maldecurs — discriminaziun percepida en la tgira {7} Stimà medi chantunal, stimada media chantunala, tenor las disposiziuns da la lescha chantunala davart la sanadad less jau Vus render attents als suandants fatgs. 1. INSTITUZIUN PERTUTGADA {8} Partiziun: {9} Chantun: {10} 2. FATGS Ils {11} hai jau empruvà la suandanta situaziun: {12} 3. MOTIVS DA DISCRIMINAZIUN PERCEPIDS Jau hai l'impressiun d'esser vegnì/vegnida tractà/tractada differentamain a chaschun da: {13}. Quai è mia perceziun. Jau na fatsch naginas incolpaziuns, mabain annunzi ina situaziun che para a mai d'esser cuntraria als dretgs dals pazients garantids da la lescha chantunala davart la sanadad. 4. CONSEQUENZAS PER MIA TGIRA {14} 5. PASS PREPARATORIS [Inditgai sche Vus avais gia contactà l'instituziun u in mediatur/ina mediatura u sch'questa è Voss emprim pass.] 6. PETICIUNS Jau Vus dumond: — d'examinar questa annunzia; — da prender, sch'il è il cas, las mesiras administrativas adattadas; — da m'infurmar davart la suita che vegn dada a questa annunzia. Jau resta a Vossa disposiziun per mintga ulteriura infurmaziun. Cun salids amiaivels {15} Agiuntas: — Resumaziun da l'annunzia CareWatch™ (sche pertinent) — Copia da la reclamaziun interna e da la resposta da l'instituziun (sche pertinent) — [Auters documents giustificativs]"
+ ],
+ "3739": [
+  "{0} {1} {2} {3} {4} {5}, {6} Subject: Criminal complaint for [racial discrimination (art. 261bis of the Criminal Code, CP) / insult (art. 177 CP) / coercion (art. 181 CP) — adapt to your case] {7} Dear Public Prosecutor, I hereby file a criminal complaint against: — [Name of the professional, if known] and/or — Unknown person(s) at {8}, department {9} for the following offences: [specify the applicable articles]. 1. FACTS On {10}, in the department {11} of {12}: {13} 2. CRIMINAL CLASSIFICATION [Adapt to your situation:] — Art. 261bis CP (racial discrimination) if discriminatory words or acts based on race, ethnicity or religion, made in front of third parties — Art. 177 CP (insult) if contemptuous remarks — Art. 181 CP (coercion) if you were forced to accept or refuse an act against your will — Art. 312 CP (abuse of authority) if the perpetrator is a public official 3. EVIDENCE — CareWatch™ report{14} (healthcare equity monitoring platform) — [Witnesses: names and contact details] — [Medical documents] — [Photos, screenshots] — [Other] 4. JOINING AS PRIVATE PLAINTIFF I join the proceedings as a private plaintiff within the meaning of art. 118 of the Criminal Procedure Code (CPP) and ask to be informed of any decision relating to these proceedings. 5. CONSEQUENCES {15} I reserve the right to supplement this complaint with additional elements. Yours faithfully, {16} Attachments: — [List of documents]",
+  "{0} {1} {2} {3} {4} {5}, {6} Betreff: Strafanzeige wegen [Rassendiskriminierung (Art. 261bis StGB) / Beschimpfung (Art. 177 StGB) / Nötigung (Art. 181 StGB) — an Ihren Fall anpassen] {7} Sehr geehrter Herr Staatsanwalt, sehr geehrte Frau Staatsanwältin, hiermit erstatte ich Strafanzeige gegen: — [Name der Fachperson, falls bekannt] und/oder — Unbekannte innerhalb von {8}, Abteilung {9} wegen folgender Straftaten: [Geben Sie die anwendbaren Artikel an]. 1. SACHVERHALT Am {10}, in der Abteilung {11} von {12}: {13} 2. STRAFRECHTLICHE WÜRDIGUNG [Je nach Ihrer Situation anpassen:] — Art. 261bis StGB (Rassendiskriminierung), wenn diskriminierende Äusserungen oder Handlungen aufgrund der Rasse, Ethnie oder Religion vor Dritten erfolgten — Art. 177 StGB (Beschimpfung), bei herabwürdigenden Äusserungen — Art. 181 StGB (Nötigung), wenn Sie gezwungen wurden, eine Handlung gegen Ihren Willen zu akzeptieren oder abzulehnen — Art. 312 StGB (Amtsmissbrauch), wenn die Täterschaft Beamt:in ist 3. BEWEISE — CareWatch™-Meldung{14} (Plattform zur Beobachtung der Chancengerechtigkeit in der Gesundheitsversorgung) — [Zeug:innen: Namen und Kontaktdaten] — [Medizinische Unterlagen] — [Fotos, Screenshots] — [Weitere] 4. KONSTITUIERUNG ALS PRIVATKLÄGERSCHAFT Ich konstituiere mich als Privatklägerschaft im Sinne von Art. 118 StPO und bitte darum, über jeden Entscheid in diesem Verfahren informiert zu werden. 5. FOLGEN {15} Ich behalte mir vor, diese Anzeige durch weitere Angaben zu ergänzen. Freundliche Grüsse {16} Beilagen: — [Liste der Unterlagen]",
+  "{0} {1} {2} {3} {4} {5}, {6} Oggetto: Denuncia penale per [discriminazione razziale (art. 261bis CP) / ingiuria (art. 177 CP) / coazione (art. 181 CP) — adattare al proprio caso] {7} Egregio Signor Procuratore, Gentile Signora Procuratrice, con la presente sporgo denuncia penale contro: — [Nome del/della professionista, se noto/a] e/o — Ignoti all'interno di {8}, reparto {9} per i seguenti reati: [precisare gli articoli applicabili]. 1. FATTI Il {10}, nel reparto {11} di {12}: {13} 2. QUALIFICAZIONE PENALE [Adattare alla propria situazione:] — Art. 261bis CP (discriminazione razziale) in caso di parole o atti discriminatori fondati sull'appartenenza razziale, etnica o religiosa, pronunciati o compiuti davanti a terzi — Art. 177 CP (ingiuria) in caso di parole offensive — Art. 181 CP (coazione) se è stato/a costretto/a ad accettare o rifiutare un atto contro la sua volontà — Art. 312 CP (abuso di autorità) se l'autore è un funzionario pubblico 3. PROVE — Segnalazione CareWatch™{14} (piattaforma di monitoraggio dell'equità delle cure) — [Testimoni: nomi e recapiti] — [Documenti medici] — [Foto, schermate] — [Altro] 4. COSTITUZIONE DI PARTE ACCUSATRICE PRIVATA Mi costituisco quale accusatore o accusatrice privata ai sensi dell'art. 118 CPP e chiedo di essere informato/a di ogni decisione relativa a questo procedimento. 5. CONSEGUENZE {15} Mi riservo il diritto di completare questa denuncia con ulteriori elementi. Distinti saluti. {16} Allegati: — [Elenco dei documenti]",
+  "{0} {1} {2} {3} {4} {5}, {6} Object: Plainta penala per [discriminaziun raziala (art. 261bis CP) / ingiuria (art. 177 CP) / constrenschiun (art. 181 CP) — adattar tenor Voss cas] {7} Stimà procuratur public, stimada procuratura publica, cun la presenta inoltrescha jau ina plainta penala cunter: — [Num da la persuna spezialisada, sch'enconuschent] e/u — nunenconuschents entaifer {8}, partiziun {9} per las suandantas violaziuns: [numnar ils artitgels applitgabels]. 1. FATGS Ils {10}, en la partiziun {11} da {12}: {13} 2. QUALIFICAZIUN PENALA [Adattar tenor Vossa situaziun:] — Art. 261bis CP (discriminaziun raziala) en cas da pleds u acziuns discriminantas sin basa da l'appartenenza raziala, etnica u religiusa, fatgs avant terzas persunas — Art. 177 CP (ingiuria) en cas da pleds sprezzants — Art. 181 CP (constrenschiun) sche Vus essas vegnì constrenschì/constrenschida d'acceptar u da refusar ina acziun encunter Vossa voluntad — Art. 312 CP (abus d'autoritad) sch'il/la autur/autura è in funcziunari public 3. CUMPROVAS — Annunzia CareWatch™{14} (plattafurma da perscrutaziun da l'equitad en la tgira) — [Perditgas: nums e datas da contact] — [Documents medicals] — [Fotografias, screenshots] — [Auter] 4. CONSTITUZIUN SCO PARTIDA ACCUSADURA PRIVATA Jau ma constituescha sco partida accusadura privata tenor l'art. 118 CPP e dumond d'esser infurmà/infurmada davart mintga decisiun areguard questa procedura. 5. CONSEQUENZAS {15} Jau ma resalv il dretg da cumplettar questa plainta cun ulteriurs elements. Cun salids amiaivels {16} Agiuntas: — [Glista dals documents]"
+ ],
+ "3740": [
+  "{0} {1} {2} {3} {4} {5}, {6} Subject: Request for mediation {7} Dear Sir or Madam, I wish to use your mediation services following a situation I experienced on {8} at {9} (department {10}). 1. SUMMARY OF THE SITUATION {11} 2. WHAT I FELT I perceived differential treatment possibly linked to: {12}. 3. WHAT I EXPECT FROM MEDIATION — To be heard and to have my experience taken into account — To understand the facts from the institution's point of view — To find common ground and, if possible, guarantees for the continuation of my care I remain at your disposal for an initial meeting. Yours faithfully, {13}",
+  "{0} {1} {2} {3} {4} {5}, {6} Betreff: Anfrage für eine Mediation {7} Sehr geehrte Damen und Herren, ich möchte Ihre Mediationsdienste in Anspruch nehmen, im Anschluss an eine Situation, die ich am {8} bei {9} (Abteilung {10}) erlebt habe. 1. ZUSAMMENFASSUNG DER SITUATION {11} 2. WAS ICH EMPFUNDEN HABE Ich habe eine unterschiedliche Behandlung wahrgenommen, die möglicherweise zusammenhängt mit: {12}. 3. WAS ICH VON DER MEDIATION ERWARTE — Gehört zu werden und dass mein Erleben berücksichtigt wird — Die Sachverhalte aus Sicht der Institution zu verstehen — Eine Einigung und, wenn möglich, Zusicherungen für den weiteren Verlauf meiner Behandlung zu finden Für ein erstes Gespräch stehe ich Ihnen gerne zur Verfügung. Freundliche Grüsse {13}",
+  "{0} {1} {2} {3} {4} {5}, {6} Oggetto: Richiesta di mediazione {7} Gentili Signore e Signori, desidero ricorrere ai vostri servizi di mediazione in seguito a una situazione vissuta il {8} presso {9} (reparto {10}). 1. RIEPILOGO DELLA SITUAZIONE {11} 2. CIÒ CHE HO PROVATO Ho percepito un trattamento differenziato possibilmente legato a: {12}. 3. COSA MI ASPETTO DALLA MEDIAZIONE — Essere ascoltato/a e che il mio vissuto sia preso in considerazione — Comprendere i fatti dal punto di vista dell'istituzione — Trovare un'intesa e, se possibile, garanzie per il seguito della mia presa a carico Resto a vostra disposizione per un primo colloquio. Distinti saluti. {13}",
+  "{0} {1} {2} {3} {4} {5}, {6} Object: Dumonda da mediaziun {7} Stimada dama, stimà signur, jau less recurrer a Voss servetschs da mediaziun suenter ina situaziun che jau hai empruvà ils {8} tar {9} (partiziun {10}). 1. RESUMAZIUN DA LA SITUAZIUN {11} 2. QUAI CHE JAU HAI SENTÌ Jau hai percepi in tractament differenzià che po esser collià cun: {12}. 3. QUAI CHE JAU SPETG DA LA MEDIAZIUN — Dad esser udì/udida e che mia experientscha vegnia resguardada — Chapir ils fatgs or da la perspectiva da l'instituziun — Chattar in'encunter e, sch'i è pussaivel, garanzias per la cuntinuaziun da mia tgira Jau resta a Vossa disposiziun per ina emprima discussiun. Cun salids amiaivels {13}"
+ ]
+}

@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261209a';</script>
+    <script>window.CW_I18N_VERSION = '20261211a';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -513,7 +513,9 @@
         .cwp-lien-projet { border: 1px solid #0f3d3a; color: #0f3d3a; font-weight: 600; padding: 0.75rem 1.5rem; }
         footer.bg-gray-100 { background: #f7f3ea; border-color: #e6dfd0; }
         @media (min-width: 768px) { .cwp-grille-3.cwp-grille-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    </style>
+    
+@media print { .cw-sans-impression, aside, header, nav { display: none !important; } }
+</style>
 </head>
 <body>
     <div id="root"><div class="loading">Chargement de CareWatch™...</div></div>
@@ -687,6 +689,17 @@ const CW_QVT = [
     ['t2', 'Je dois souvent aller plus vite au détriment de la qualité des soins ou de la relation.'],
     ['t3', 'Des situations difficiles ou des tensions me pèsent sans que je puisse en parler.'],
   ] },
+];
+// Signaler sans crainte (personnel). e1 à e3 adaptées de l'échelle de sécurité psychologique d'Edmondson (1999, Administrative Science Quarterly 44(2):350-383), traduction de travail non validée ; e1 et e3 sont inversées.
+const CW_SECURITE = [
+  ['e1', 'Dans mon équipe, quand on fait une erreur, on vous le reproche souvent.'],
+  ['e2', 'Dans mon équipe, on peut parler des problèmes et des questions difficiles.'],
+  ['e3', 'Dans mon équipe, il est difficile de demander de l’aide.'],
+];
+const CW_SIGNALER = [
+  ['cadre', 'Encadrez-vous une équipe ?', [['true', 'Oui'], ['false', 'Non']]],
+  ['renonce_declarer', 'Au cours des douze derniers mois, avez-vous renoncé à déclarer une erreur, un incident ou une discrimination par peur des conséquences ?', [['oui', 'Oui'], ['non', 'Non'], ['sans_reponse', 'Je préfère ne pas répondre']]],
+  ['represailles', 'Après un signalement de votre part, avez-vous subi une mesure défavorable, par exemple un congé retiré, une formation refusée ou une mise à l’écart ?', [['oui', 'Oui'], ['non', 'Non'], ['sans_signalement', 'Je n’ai rien signalé']]],
 ];
 const CW_RESSOURCES = {
   patient: [
@@ -969,6 +982,7 @@ function useVeille() {
 } // notification par courriel, hébergée sur Infomaniak (remplace FormSubmit)
 const VUE_TITRES = {
   'rapports': 'Rapports', 'admin-annuaire': 'Annuaire', 'temoigner': 'Trois façons d’agir', 'evaluer': 'Questionnaire rapide',
+  'etab-home': 'Volet Établissements', 'etab-alertes': 'Alertes et plan d’action', 'etab-rh': 'Ressources humaines', 'etab-gouvernance': 'Rapport de gouvernance', 'referentiel': 'Référentiel des mesures',
   'barometre': 'Résultats du questionnaire', 'etat': 'État du projet', 'maturite': 'Maturité en équité', 'glossaire': 'Glossaire', 'feedback': 'Bug ou avis', 'questions': 'Poser une question', 'admin-questions': 'Questions', 'situations': 'Votre situation', 'aide': 'Trouver de l’aide',
   'patient-home': 'Accueil', 'professional-home': 'Accueil', 'new-report': 'Signaler une discrimination', 'positive-report': 'Retour positif',
   'my-reports': 'Mes témoignages', 'institutions': 'Établissements', 'access-care': 'Accès aux soins', 'directory': 'Annuaire',
@@ -1093,6 +1107,51 @@ function SuiviCheckboxes({ data, setData, positif, partie }) {
   );
 }
 
+// Suivi d'un témoignage par la personne : étapes datées, puis suite donnée aux alertes qui le concernent.
+function SuiviEtapes({ recit: r }) {
+  const d = v => v ? cwDateCourte(String(v).slice(0, 10)) : '';
+  const verifie = r.statut === 'verifie' || r.statut === 'publie';
+  const enquete = r.type === 'enquete';
+  const rep = r.reponse_etablissement && r.reponse_etablissement.texte;
+  const alertes = Array.isArray(r.alertes) ? r.alertes : [];
+  const etapes = [
+    { fait: true, titre: 'Reçu', detail: d(r.cree_le) },
+    r.statut === 'rejete' ? { fait: true, titre: 'Non retenu après lecture', detail: 'Le témoignage ne remplit pas les conditions de publication. Il ne compte pas dans les résultats.' }
+      : r.statut === 'retire' ? { fait: true, titre: 'Retiré', detail: '' }
+      : { fait: verifie, titre: 'Vérifié par l’équipe', detail: verifie ? d(r.verifie_le) : 'En cours de lecture.' },
+  ];
+  if (verifie && !enquete && r.etablissement_nom) {
+    etapes.push({ fait: true, titre: 'Visible par l’établissement', detail: 'Sans votre texte ni rien qui permette de vous reconnaître.' });
+    etapes.push({ fait: !!rep, titre: 'Réponse de l’établissement', detail: rep ? d(r.reponse_etablissement.cree_le) : 'L’établissement est invité à répondre dans les quatorze jours.' });
+    etapes.push({ fait: alertes.length > 0, titre: 'Alerte et mesures', detail: alertes.length ? '' : 'Une alerte s’ouvre quand trois témoignages vérifiés ou plus visent le même service pour le même motif. L’établissement doit alors décider d’une mesure.' });
+  }
+  if (verifie && enquete) etapes.push({ fait: true, titre: 'Compté dans les résultats', detail: 'Votre réponse entre dans les moyennes publiées, jamais seule.' });
+  return (
+    <div className="bg-gray-50 rounded-xl p-3">
+      <p className="text-sm text-gray-600 mb-2">Où en est votre témoignage</p>
+      <ol className="space-y-2">
+        {etapes.map((e, i) => (
+          <li key={i} className="flex gap-2">
+            <span aria-hidden="true" className={`mt-0.5 w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center text-xs ${e.fait ? 'bg-teal-600 text-white' : 'bg-white border border-gray-300 text-gray-400'}`}>{e.fait ? '✓' : i + 1}</span>
+            <div><p className={`text-sm font-medium ${e.fait ? 'text-gray-900' : 'text-gray-500'}`}>{e.titre}<span className="sr-only">{e.fait ? ', fait' : ', à venir'}</span></p>{e.detail && <p className="text-xs text-gray-600">{e.detail}</p>}</div>
+          </li>
+        ))}
+      </ol>
+      {alertes.length > 0 && (
+        <div className="mt-3 space-y-2">
+          {alertes.map((a, i) => { const [etat, cls] = CW_ALERTE_ETATS[a.etat] || [a.etat, 'bg-gray-100 text-gray-700']; return (
+            <div key={i} className="bg-white border border-gray-200 rounded-lg p-2.5 text-sm">
+              <p className="flex flex-wrap items-center gap-2"><span className="font-medium">Alerte ouverte le {d(a.ouverte_le)}</span><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></p>
+              {a.decision ? <p className="text-gray-700 mt-1"><strong>Décision</strong> {a.decision}{a.echeance ? ` Échéance prévue le ${d(a.echeance)}.` : ''}</p> : <p className="text-gray-600 mt-1">L’établissement n’a pas encore inscrit de décision.</p>}
+              {a.cloture_note && <p className="text-gray-700 mt-1"><strong>Résultat</strong> {a.cloture_note}</p>}
+            </div>
+          ); })}
+        </div>
+      )}
+    </div>
+  );
+}
+
 function GererSignalement() {
   const ctx = useContext(AppContext);
   const prefill = (ctx && ctx.gererPrefill) || null;
@@ -1158,7 +1217,7 @@ function GererSignalement() {
       {recit && (
         <div className="mt-5 space-y-4">
           <div className="grid grid-cols-2 gap-3">
-            <div className="bg-gray-50 rounded-xl p-3"><p className="text-sm text-gray-600">Statut</p><p className="font-medium capitalize">{recit.statut.replace('_', ' ')}</p></div>
+            <div style={{ gridColumn: '1 / -1' }}><SuiviEtapes recit={recit} /></div>
             <div className="bg-gray-50 rounded-xl p-3"><p className="text-sm text-gray-600">Établissement</p><p className="font-medium">{recit.etablissement_nom || 'Non précisé'}</p></div>
             {recit.reponse_etablissement && recit.reponse_etablissement.texte && <div className="bg-teal-50 border border-teal-200 rounded-xl p-3" style={{ gridColumn: '1 / -1' }}><p className="text-sm text-teal-900 font-semibold">Réponse de l’établissement{recit.reponse_etablissement.cree_le ? ' · ' + cwDateCourte(String(recit.reponse_etablissement.cree_le).slice(0, 10)) : ''}</p><p className="text-sm text-gray-800 mt-1">{recit.reponse_etablissement.texte}</p></div>}
             {recit.verification_pro && <div className="bg-gray-50 rounded-xl p-3"><p className="text-sm text-gray-600">Adresse professionnelle</p><p className="font-medium">vérifiée · {recit.verification_pro.split(':')[1]}</p></div>}
@@ -3127,6 +3186,9 @@ function Landing() {
             <button onClick={() => { setLoginType('professional'); setShowLogin(true); }} className="cwp-hero-btn cwp-hero-btn-contour">
               <Stethoscope className="w-5 h-5" /> Je suis professionnel·le
             </button>
+            <button onClick={() => { setUserType('institution'); setView('etab-home'); }} className="cwp-hero-btn cwp-hero-btn-contour">
+              <Building className="w-5 h-5" /> Établissement ou autorité
+            </button>
           </div>
           <div className="cwp-hero-aide"><AideImmediate court /></div>
           <p className="cwp-hero-liens"><button onClick={() => setView('pour-institutions')}>Pour les institutions</button><span aria-hidden="true">·</span><button onClick={() => setView('vos-donnees')}>Vos données</button></p>
@@ -3349,7 +3411,7 @@ function Landing() {
             </div>
           </div>
           <div className="border-t border-gray-300 pt-5 text-sm text-gray-500 text-center">
-            © 2026 CareWatch™ · Version de test {CW_VERSION} · Hébergé en Suisse · Données CC BY-NC-SA 4.0
+            © 2026 CareWatch™ · Version de test {CW_VERSION} · Hébergé en Suisse · Données CC BY 4.0
             {' · '}
             <button onClick={() => setView('privacy-public')} className="underline hover:text-teal-700">Confidentialité et mentions légales</button>
           </div>
@@ -3864,7 +3926,6 @@ function AppShell() {
       { icon: ClipboardList, label: 'Mes témoignages', v: 'my-reports' },
       { icon: Users, label: 'Pair-aidance', v: 'peer-support' },
       { icon: GraduationCap, label: 'Formations', v: 'formations' },
-      { icon: TrendingUp, label: 'Maturité en équité', v: 'maturite' },
       { icon: BarChart3, label: 'Résultats du questionnaire', v: 'barometre' },
       { icon: BarChart3, label: 'Rapports', v: 'rapports' },
       { icon: Building, label: 'Établissements', v: 'institutions' },
@@ -3875,6 +3936,17 @@ function AppShell() {
       { icon: BookOpen, label: 'Actualités', v: 'news' },
       { icon: MapPin, label: 'Trouver de l’aide', v: 'aide' },
       { icon: HelpCircle, label: 'Aide', v: 'help' },
+      { icon: MessageCircle, label: 'Bug ou avis', v: 'feedback' },
+    ],
+    institution: [
+      { icon: Home, label: 'Accueil du volet', v: 'etab-home' },
+      { icon: BarChart3, label: 'Indicateurs', v: 'rapports' },
+      { icon: AlertTriangle, label: 'Alertes et plan d’action', v: 'etab-alertes' },
+      { icon: Users, label: 'Ressources humaines', v: 'etab-rh' },
+      { icon: TrendingUp, label: 'Maturité en équité', v: 'maturite' },
+      { icon: BookOpen, label: 'Référentiel des mesures', v: 'referentiel' },
+      { icon: FileText, label: 'Rapport de gouvernance', v: 'etab-gouvernance' },
+      { icon: Building, label: 'Établissements', v: 'institutions' },
       { icon: MessageCircle, label: 'Bug ou avis', v: 'feedback' },
     ],
     admin: [
@@ -3943,6 +4015,11 @@ function AppShell() {
       case 'rapports': return <RapportsPage />;
       case 'etat': return <EtatProjetPage />;
       case 'maturite': return <MaturitePage />;
+      case 'etab-home': return <EtabAccueil />;
+      case 'etab-alertes': return <EtabAlertesPage />;
+      case 'etab-rh': return <EtabRhPage />;
+      case 'etab-gouvernance': return <EtabGouvernancePage />;
+      case 'referentiel': return <ReferentielPage />;
       case 'questions': return <QuestionsPage />;
       case 'situations': return <SituationsPage />;
       case 'aide': return <TrouverAidePage />;
@@ -4027,7 +4104,7 @@ function AppShell() {
                 </div>
               </div>
               <div className="border-t border-gray-300 mt-5 pt-4 text-xs text-gray-600 text-center">
-                © 2026 CareWatch™ · Hébergé en Suisse · Données CC BY-NC-SA 4.0
+                © 2026 CareWatch™ · Hébergé en Suisse · Données CC BY 4.0
               </div>
             </div>
           </footer>
@@ -4080,7 +4157,7 @@ function AppShell() {
 
       {/* Institution modal, accessible from any view */}
       {selectedInstitution && <InstitutionModal institution={selectedInstitution} onClose={() => setSelectedInstitution(null)} />}
-      {userType !== 'admin' && <BoutonsFlottants temoigner={() => setView('new-report')} libelle="Signaler une discrimination" />}
+      {userType !== 'admin' && userType !== 'institution' && <BoutonsFlottants temoigner={() => setView('new-report')} libelle="Signaler une discrimination" />}
     </div>
   );
 }
@@ -6175,6 +6252,354 @@ function NewReport() {
 
 // Espace établissement : indicateurs de son établissement (sans texte libre) et droit de réponse.
 const CW_RENONCEMENT = { oui: 'Oui', non: 'Non', ne_sait_pas: 'Ne sait pas' };
+// ============================================================================
+// VOLET ÉTABLISSEMENTS : rôles, alertes publiques, ressources humaines, référentiel des mesures, rapport de gouvernance
+// Architecture : docs/Architecture_volet_Etablissements.md
+// ============================================================================
+const CW_ROLES_ETAB = [
+  { id: 'direction', label: 'Direction d’établissement', interet: 'Savoir où sont les problèmes, décider des mesures et suivre leur avancement.',
+    indicateurs: ['Discrimination vécue, par service et par motif', 'Alertes ouvertes et échéances', 'Réponses données dans les quatorze jours', 'Stade de maturité en équité'],
+    outils: [['etab-alertes', 'Alertes et plan d’action'], ['referentiel', 'Référentiel des mesures'], ['maturite', 'Maturité en équité'], ['rapports', 'Indicateurs et comparaisons']] },
+  { id: 'qualite', label: 'Direction des soins, qualité et sécurité', interet: 'Améliorer la qualité et la sécurité des soins reçus par chaque patient·e.',
+    indicateurs: ['Discrimination vécue par les patient·e·s', 'Renoncement aux soins après une expérience', 'Partenariat de soins, vu par les patient·e·s et par le personnel', 'Personnel qui renonce à déclarer une erreur'],
+    outils: [['etab-alertes', 'Alertes et plan d’action'], ['referentiel', 'Référentiel des mesures'], ['barometre', 'Résultats du questionnaire']] },
+  { id: 'rh', label: 'Ressources humaines, diversité et inclusion', interet: 'Protéger le personnel, prévenir l’épuisement et les représailles, recruter et promouvoir sur des critères écrits.',
+    indicateurs: ['Épuisement et leadership vécu', 'Qualité de vie au travail', 'Sécurité pour parler, cadres et équipes séparés', 'Mesures défavorables après un signalement'],
+    outils: [['etab-rh', 'Ressources humaines'], ['referentiel', 'Référentiel des mesures'], ['maturite', 'Maturité en équité']] },
+  { id: 'equipe', label: 'Cadres de service et représentation du personnel', interet: 'Suivre la situation de son service et les engagements pris.',
+    indicateurs: ['Indicateurs du service', 'Alertes du service et décisions prises', 'Sécurité pour parler dans les équipes'],
+    outils: [['etab-alertes', 'Alertes et plan d’action'], ['etab-rh', 'Ressources humaines'], ['referentiel', 'Référentiel des mesures']] },
+  { id: 'conseil', label: 'Conseil d’administration', interet: 'Vérifier que les décisions sont prises, écrites et tenues, et que la culture de l’établissement protège patient·e·s et personnel.',
+    indicateurs: ['Alertes sans décision écrite depuis plus de trois mois', 'Échéances dépassées et alertes rouvertes', 'Stade de maturité déclaré'],
+    outils: [['etab-gouvernance', 'Rapport de gouvernance'], ['etab-alertes', 'Alertes par établissement'], ['referentiel', 'Référentiel des mesures']] },
+  { id: 'canton', label: 'Autorités cantonales', court: 'Office et département de la santé, cohésion sociale, Conseil d’État', interet: 'Comparer les établissements du canton, suivre leurs engagements et réduire les inégalités.',
+    indicateurs: ['Position de chaque établissement par rapport à la médiane du canton', 'Alertes sans suite, par établissement', 'Stades de maturité déclarés'],
+    outils: [['rapports', 'Indicateurs et comparaisons'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['opendata', 'Données ouvertes']] },
+  { id: 'federal', label: 'Autorités fédérales', court: 'CFQ, OFSP', interet: 'Disposer d’une mesure systématique et comparable de l’équité des soins, reliée à la qualité des prestations.',
+    indicateurs: ['Indicateurs comparables entre cantons', 'Couverture de la mesure', 'Lien avec les indicateurs de qualité publiés'],
+    outils: [['rapports', 'Indicateurs et comparaisons'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
+];
+
+let cwRefPromesse = null;
+function useReferentiel() {
+  const [r, setR] = useState(null);
+  useEffect(() => {
+    if (!cwRefPromesse) cwRefPromesse = fetch('referentiel/referentiel.json', { cache: 'no-cache' }).then(x => x.ok ? x.json() : null).catch(() => null);
+    cwRefPromesse.then(d => setR(d && Array.isArray(d.fiches) ? d : { fiches: [] }));
+  }, []);
+  return r;
+}
+const CW_NIVEAUX = { 'Efficace': 'bg-emerald-100 text-emerald-800', 'Probablement efficace': 'bg-teal-100 text-teal-800', 'Preuves mitigées': 'bg-amber-100 text-amber-800', 'Preuves faibles': 'bg-orange-100 text-orange-800', 'Pratique recommandée sans évaluation': 'bg-gray-100 text-gray-700' };
+const CW_THEMES_REF = { patients: 'Soins aux patient·e·s', formation: 'Formation', climat: 'Climat et sécurité pour parler', gouvernance: 'Gouvernance', rh: 'Ressources humaines', autorites: 'Autorités' };
+
+function FicheMesure({ f, ouverte }) {
+  const [o, setO] = useState(!!ouverte);
+  return (
+    <div className="border border-gray-200 rounded-xl p-3 bg-white">
+      <button className="w-full text-left" aria-expanded={o} onClick={() => setO(!o)}>
+        <p className="flex flex-wrap items-center gap-2"><span className="font-semibold text-gray-900">{f.titre}</span><span className={`px-2 py-0.5 rounded text-xs ${CW_NIVEAUX[f.niveau] || 'bg-gray-100 text-gray-700'}`}>{f.niveau}</span></p>
+        <p className="text-sm text-gray-600 mt-1">{f.probleme}</p>
+      </button>
+      {o && (
+        <div className="mt-3 space-y-2 text-sm text-gray-700">
+          <p><strong>En pratique</strong> {f.en_pratique}</p>
+          <p><strong>Pourquoi ce niveau</strong> {f.pourquoi}</p>
+          {f.limites && <p><strong>Limites</strong> {f.limites}</p>}
+          {Array.isArray(f.references) && f.references.length > 0 && <ul className="text-xs text-gray-600 list-disc pl-4">{f.references.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r.texte}</a> : r.texte}</li>)}</ul>}
+          {f.revise_le && <p className="text-xs text-gray-500">Revu le {cwDateCourte(f.revise_le)}</p>}
+        </div>
+      )}
+    </div>
+  );
+}
+
+// Mesures proposées automatiquement selon les déclencheurs (motif, indicateur, état d'alerte)
+function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures proposées' }) {
+  const ref = useReferentiel();
+  if (!ref || !ref.fiches.length) return null;
+  const rang = { 'Efficace': 0, 'Probablement efficace': 1, 'Preuves mitigées': 2, 'Pratique recommandée sans évaluation': 3, 'Preuves faibles': 4 };
+  const l = ref.fiches.filter(f => Array.isArray(f.declencheurs) && f.declencheurs.some(x => declencheurs.includes(x)))
+    .sort((a, b) => (rang[a.niveau] ?? 5) - (rang[b.niveau] ?? 5)).slice(0, max);
+  if (!l.length) return null;
+  return (
+    <div className="mt-3">
+      <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-2">{titre}</p>
+      <div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div>
+    </div>
+  );
+}
+
+function ReferentielPage() {
+  const ref = useReferentiel();
+  const [role, setRole] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
+  const [theme, setTheme] = useState('');
+  const [q, setQ] = useState('');
+  const fiches = ref ? ref.fiches : [];
+  const n = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const l = fiches.filter(f => (!role || (f.pour_qui || []).includes(role)) && (!theme || f.theme === theme) && (!q || n(f.titre + ' ' + f.probleme + ' ' + f.en_pratique).includes(n(q))));
+  return (
+    <div className="p-4 md:p-8 max-w-3xl mx-auto">
+      <h2 className="text-xl font-bold mb-1">Référentiel des mesures</h2>
+      <p className="text-gray-600 mb-2">Bonnes pratiques et mesures correctives pour l’équité des soins et le climat de travail. Chaque fiche dit comment faire, ce que montrent les études et leurs limites.</p>
+      <p className="text-sm text-gray-600 mb-5">Les fiches sont proposées automatiquement dans les alertes et les tableaux de bord. Une veille les revoit chaque mois.{ref && ref.revise_le ? ` Dernière révision le ${cwDateCourte(ref.revise_le)}.` : ''}</p>
+      {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
+      {ref && fiches.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Le référentiel est en préparation. Les premières fiches sont en cours de vérification.</p></Card>}
+      {fiches.length > 0 && (<>
+        <div className="grid sm:grid-cols-3 gap-3 mb-4">
+          <Select label="Rôle" value={role} onChange={setRole} options={[{ value: '', label: 'Tous les rôles' }, ...CW_ROLES_ETAB.map(r => ({ value: r.id, label: r.label }))]} />
+          <Select label="Thème" value={theme} onChange={setTheme} options={[{ value: '', label: 'Tous les thèmes' }, ...Object.entries(CW_THEMES_REF).map(([v, l]) => ({ value: v, label: l }))]} />
+          <Input label="Rechercher" value={q} onChange={setQ} placeholder="interprète, recrutement…" />
+        </div>
+        <p className="text-sm text-gray-600 mb-3">{l.length} fiche{l.length > 1 ? 's' : ''}.</p>
+        <div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div>
+        <Card className="p-4 mt-5 bg-gray-50"><p className="text-xs text-gray-600">Niveaux de preuve. <strong>Efficace</strong> : plusieurs études solides concordent. <strong>Probablement efficace</strong> : études favorables, moins nombreuses. <strong>Preuves mitigées</strong> : résultats contradictoires. <strong>Preuves faibles</strong> : peu d’effet démontré. <strong>Pratique recommandée sans évaluation</strong> : recommandée par des organismes reconnus, sans étude d’effet.</p></Card>
+      </>)}
+    </div>
+  );
+}
+
+function EtabAccueil() {
+  const { setView } = useApp();
+  const [role, setRoleEtat] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
+  const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} };
+  const r = CW_ROLES_ETAB.find(x => x.id === role);
+  return (
+    <div className="p-4 md:p-8 max-w-3xl mx-auto">
+      <h2 className="text-xl font-bold mb-1">Volet Établissements</h2>
+      <p className="text-gray-600 mb-5">Pour les établissements de soins et les autorités. Vous y lisez les résultats utiles à votre rôle et vous trouvez les outils pour agir. Aucun témoignage individuel n’y figure.</p>
+      <h3 className="font-semibold mb-2">Votre rôle</h3>
+      <div role="radiogroup" aria-label="Votre rôle" className="grid sm:grid-cols-2 gap-2 mb-6">
+        {CW_ROLES_ETAB.map(x => (
+          <button key={x.id} role="radio" aria-checked={role === x.id} onClick={() => setRole(x.id)} className={`text-left p-3 rounded-xl border-2 transition-colors ${role === x.id ? 'border-teal-600 bg-teal-50' : 'border-gray-200 bg-white hover:border-teal-300'}`}>
+            <span className="block font-semibold text-gray-900 text-sm">{x.label}</span>
+            {x.court && <span className="block text-xs text-gray-500">{x.court}</span>}
+          </button>
+        ))}
+      </div>
+      {r && (
+        <Card className="p-5 mb-5">
+          <h3 className="font-semibold text-gray-900 mb-1">{r.label}</h3>
+          <p className="text-sm text-gray-700 mb-4">{r.interet}</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-2">Vos indicateurs</p>
+          <ul className="list-disc pl-5 text-sm text-gray-700 mb-4 space-y-0.5">{r.indicateurs.map(i => <li key={i}>{i}</li>)}</ul>
+          <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-2">Vos outils</p>
+          <div className="flex flex-wrap gap-2">{r.outils.map(([v, l]) => <Button key={v} size="sm" variant="outline" onClick={() => setView(v)}>{l}</Button>)}</div>
+        </Card>
+      )}
+      <Card className="p-5 bg-gray-50">
+        <h3 className="font-semibold text-gray-900 mb-1">Les données de votre établissement</h3>
+        <p className="text-sm text-gray-700 mb-3">Avec un compte établissement, vous voyez votre tableau de bord par service, vos alertes et le droit de réponse. Pour l’obtenir, écrivez à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a>.</p>
+        <Button size="sm" onClick={() => setView('moderation')}>Se connecter</Button>
+      </Card>
+    </div>
+  );
+}
+
+function useAlertesPubliques() {
+  const [d, setD] = useState(null);
+  useEffect(() => { (async () => { try { const { data, error } = await window.cwDb.rpc('alertes_publiques'); setD(error ? { absent: true } : { liste: data || {} }); } catch (e) { setD({ absent: true }); } })(); }, []);
+  return d;
+}
+
+function EtabAlertesPage() {
+  const { DB, setView } = useApp();
+  const d = useAlertesPubliques();
+  const nom = id => { const i = DB.institutions.find(x => x.id === id); return i ? i.fullName : id; };
+  const lignes = d && d.liste ? Object.entries(d.liste).sort((a, b) => (b[1].sans_decision_90j - a[1].sans_decision_90j) || (b[1].ouvertes - a[1].ouvertes)) : [];
+  return (
+    <div className="p-4 md:p-8 max-w-3xl mx-auto">
+      <h2 className="text-xl font-bold mb-1">Alertes et plan d’action</h2>
+      <p className="text-gray-600 mb-4">Une alerte s’ouvre quand trois témoignages vérifiés ou plus visent le même service pour le même motif, sur douze mois. L’établissement inscrit alors une décision, la fonction responsable et une échéance. Il ferme l’alerte par écrit, avec le résultat obtenu.</p>
+      <ol className="grid sm:grid-cols-4 gap-2 mb-5 text-sm">{['Trois témoignages convergent', 'Décision écrite', 'Responsable et échéance', 'Clôture avec résultat'].map((t, i) => <li key={t} className="p-3 rounded-xl bg-gray-50 border border-gray-200"><span className="block text-xs text-teal-700 font-semibold">Étape {i + 1}</span>{t}</li>)}</ol>
+      <Card className="p-4 mb-4">
+        <h3 className="font-semibold mb-1">Alertes par établissement</h3>
+        <p className="text-xs text-gray-500 mb-3">Ni service ni motif ne sont publiés. Seuls les nombres le sont.</p>
+        {!d && <p className="text-sm text-gray-500">Chargement…</p>}
+        {d && d.absent && <p className="text-sm text-gray-600">Ces chiffres seront publiés après la prochaine mise à jour de la base.</p>}
+        {d && d.liste && lignes.length === 0 && <p className="text-sm text-gray-600">Aucune alerte ouverte pour le moment.</p>}
+        {lignes.length > 0 && (
+          <div className="overflow-x-auto"><table className="cw-tableau w-full text-sm">
+            <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Établissement</th><th className="py-1 pr-3">Ouvertes</th><th className="py-1 pr-3">Sans décision depuis plus de trois mois</th><th className="py-1 pr-3">Clôturées</th></tr></thead>
+            <tbody>{lignes.map(([id, x]) => <tr key={id} className="border-b border-gray-100"><td data-label="Établissement" className="py-1.5 pr-3">{nom(id)}</td><td data-label="Ouvertes" className="py-1.5 pr-3">{x.ouvertes}</td><td data-label="Sans décision" className={`py-1.5 pr-3 ${x.sans_decision_90j ? 'text-rose-700 font-semibold' : ''}`}>{x.sans_decision_90j}</td><td data-label="Clôturées" className="py-1.5 pr-3">{x.cloturees}</td></tr>)}</tbody>
+          </table></div>
+        )}
+      </Card>
+      <Card className="p-4 mb-4">
+        <h3 className="font-semibold mb-1">Ce que voit chacun</h3>
+        <ul className="list-disc pl-5 text-sm text-gray-700 space-y-1">
+          <li>L’établissement voit le service, le motif, le nombre de témoignages et inscrit le suivi.</li>
+          <li>Les personnes qui ont témoigné voient la décision, l’échéance et le résultat.</li>
+          <li>Le public voit les nombres de ce tableau.</li>
+        </ul>
+        <Button size="sm" className="mt-3" onClick={() => setView('moderation')}>Se connecter avec un compte établissement</Button>
+      </Card>
+      <MesuresProposees declencheurs={['alerte:sans_decision', 'alerte:en_retard', 'alerte:rouverte']} titre="Mesures pour que les alertes reçoivent une suite" />
+    </div>
+  );
+}
+
+function EtabRhPage() {
+  return (
+    <div>
+      <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-2xl mx-auto">
+        <h2 className="text-xl font-bold mb-1">Ressources humaines</h2>
+        <p className="text-gray-600 mb-3">Le climat de travail compte pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</p>
+        <Card className="p-4 mb-2">
+          <p className="text-sm text-gray-700">Le questionnaire rapide du personnel mesure l’épuisement, le leadership vécu, la qualité de vie au travail, la sécurité pour parler, le renoncement à déclarer et les mesures défavorables après un signalement. Les cadres et les équipes sont comptés à part. Un groupe de moins de cinq réponses reste masqué.</p>
+          <MesuresProposees declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} />
+        </Card>
+      </div>
+      <BarometreExperience mode="resultats" lectureInit="personnel" />
+    </div>
+  );
+}
+
+const CW_QUESTIONS_CONSEIL = [
+  'Pour chaque alerte ouverte, quelle décision a été prise, par quelle fonction, avec quelle échéance ?',
+  'Qui tranche un désaccord entre responsables, et où cette règle est-elle écrite ?',
+  'Les personnes qui signalent reçoivent-elles une réponse, et dans quel délai ?',
+  'Le personnel se sent-il en sécurité pour déclarer une erreur ? Que montrent les réponses des cadres et des équipes ?',
+  'Sur quels critères écrits les recrutements, les mutations et les responsabilités supplémentaires sont-ils décidés ?',
+  'Quelles mesures prises en période de crise sont maintenues, et qui en répond ?',
+];
+function EtabGouvernancePage() {
+  const { DB } = useApp();
+  const d = useAlertesPubliques();
+  const [mat, setMat] = useState([]);
+  const [etab, setEtab] = useState('');
+  useEffect(() => { (async () => { try { const { data } = await window.cwDb.rpc('maturite_publiques'); if (Array.isArray(data)) setMat(data); } catch (e) {} })(); }, []);
+  const inst = DB.institutions.find(i => i.id === etab);
+  const a = d && d.liste && etab ? (d.liste[etab] || { ouvertes: 0, sans_decision_90j: 0, cloturees: 0 }) : null;
+  const m = mat.find(x => x.etablissement_id === etab);
+  const v = x => (x == null ? '-' : x);
+  return (
+    <div className="p-4 md:p-8 max-w-3xl mx-auto">
+      <h2 className="text-xl font-bold mb-1">Rapport de gouvernance</h2>
+      <p className="text-gray-600 mb-4">Pour le conseil d’administration et les autorités. Le rapport montre si les alertes reçoivent une décision écrite et tenue, et donne les questions à poser à la direction.</p>
+      <div className="mb-4 cw-sans-impression"><Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>
+      {inst && (
+        <Card className="p-5 mb-4">
+          <p className="text-xs text-gray-500 mb-1">CareWatch · rapport du {cwDateCourte(new Date().toISOString().slice(0, 10))}</p>
+          <h3 className="font-semibold text-gray-900 mb-3">{inst.fullName}</h3>
+          {d && d.absent && <p className="text-sm text-gray-600 mb-3">Les chiffres des alertes seront disponibles après la prochaine mise à jour de la base.</p>}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
+            {[[a ? a.ouvertes : null, 'Alertes ouvertes'], [a ? a.sans_decision_90j : null, 'Sans décision depuis plus de trois mois'], [a ? a.cloturees : null, 'Alertes clôturées'], [m ? m.stade_declare : null, 'Stade de maturité déclaré, sur 6']].map(([x, l]) => <div key={l} className="text-center p-3 rounded-xl bg-gray-50 border border-gray-200"><p className="text-2xl font-extrabold text-gray-800">{v(x)}</p><p className="text-xs text-gray-600">{l}</p></div>)}
+          </div>
+          <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-2">Questions à poser à la direction</p>
+          <ol className="list-decimal pl-5 text-sm text-gray-700 space-y-1 mb-4">{CW_QUESTIONS_CONSEIL.map(x => <li key={x}>{x}</li>)}</ol>
+          <Button size="sm" variant="outline" className="cw-sans-impression" onClick={() => window.print()}>Imprimer le rapport</Button>
+        </Card>
+      )}
+      <MesuresProposees declencheurs={['maturite:gouvernance', 'alerte:sans_decision']} titre="Mesures de gouvernance" />
+    </div>
+  );
+}
+
+// Alertes de convergence : trois témoignages vérifiés ou plus, même service, même motif, sur douze mois.
+// L'établissement inscrit une décision, une fonction responsable, une échéance, puis la clôture écrite.
+const CW_ALERTE_ETATS = { a_traiter: ['À traiter', 'bg-rose-100 text-rose-800'], en_cours: ['En cours', 'bg-sky-100 text-sky-800'], en_retard: ['Échéance dépassée', 'bg-amber-100 text-amber-800'], cloturee: ['Clôturée', 'bg-emerald-100 text-emerald-800'], rouverte: ['Rouverte après de nouveaux témoignages', 'bg-rose-100 text-rose-800'] };
+function AlertesEtablissement({ motifLibelle }) {
+  const [liste, setListe] = useState(null);
+  const [erreur, setErreur] = useState('');
+  const [form, setForm] = useState({});
+  const [busy, setBusy] = useState('');
+  const [msg, setMsg] = useState('');
+  const cle = a => a.service + '|' + a.motif;
+  const charger = async () => {
+    const { data, error } = await window.cwDb.rpc('etab_alertes');
+    if (error) { setErreur(/schema cache|does not exist/i.test(error.message || '') ? 'Le suivi des alertes sera ouvert après la prochaine mise à jour de la base.' : (error.message || 'Les alertes n’ont pas pu être lues.')); return; }
+    setListe(data || []);
+    setForm(Object.fromEntries((data || []).map(a => [cle(a), { decision: a.decision || '', responsable: a.responsable || '', echeance: a.echeance || '', cloturer: false, cloture_note: a.cloture_note || '' }])));
+  };
+  useEffect(() => { charger(); }, []);
+  const maj = (k, champ, v) => setForm(p => ({ ...p, [k]: { ...p[k], [champ]: v } }));
+  const enregistrer = async (a) => {
+    const k = cle(a); setBusy(k); setMsg('');
+    const { data, error } = await window.cwDb.rpc('etab_alerte_suivre', { p: { service: a.service, motif: a.motif, ...form[k] } });
+    setBusy('');
+    if (error || !data || !data.ok) { setMsg(((error && error.message) || 'L’enregistrement a échoué.') + ''); return; }
+    setMsg('Suivi enregistré.'); charger();
+  };
+  if (erreur) return <Card className="p-5"><p className="text-sm text-gray-600">{erreur}</p></Card>;
+  if (!liste) return <p className="text-sm text-gray-500">Chargement…</p>;
+  const ouvertes = liste.filter(a => a.etat !== 'cloturee');
+  return (
+    <div>
+      <Card className="p-4 mb-4 bg-gray-50">
+        <p className="text-sm text-gray-700">Une alerte s’ouvre quand trois témoignages vérifiés ou plus visent le même service pour le même motif, sur douze mois. Pour chaque alerte, inscrivez une décision, la fonction responsable et une échéance. Fermez-la ensuite par écrit, avec le résultat obtenu.</p>
+        <p className="text-sm text-gray-700 mt-2">Les personnes concernées voient la suite donnée. Le public voit seulement le nombre d’alertes restées sans décision écrite plus de trois mois.</p>
+      </Card>
+      {msg && <p role="status" className="text-sm text-teal-800 mb-3">{msg}</p>}
+      {liste.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Aucune alerte pour le moment.</p></Card>}
+      <p className="text-sm text-gray-600 mb-3">{ouvertes.length} alerte{ouvertes.length > 1 ? 's' : ''} ouverte{ouvertes.length > 1 ? 's' : ''} sur {liste.length}.</p>
+      <div className="space-y-3">
+        {liste.map(a => { const k = cle(a); const f = form[k] || {}; const [etat, cls] = CW_ALERTE_ETATS[a.etat] || [a.etat, 'bg-gray-100 text-gray-700']; return (
+          <Card key={k} className="p-4">
+            <div className="flex flex-wrap items-center gap-2 mb-1"><h3 className="font-semibold">{a.service} · {motifLibelle(a.motif)}</h3><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></div>
+            <p className="text-xs text-gray-500 mb-3">{a.n} témoignages vérifiés · alerte ouverte le {cwDateCourte(String(a.ouverte_le).slice(0, 10))}{a.maj_le ? ' · mise à jour le ' + cwDateCourte(String(a.maj_le).slice(0, 10)) : ''}</p>
+            {a.etat === 'cloturee' ? (
+              <div className="text-sm text-gray-700 space-y-1"><p><strong>Décision</strong> {a.decision}</p><p><strong>Responsable</strong> {a.responsable}</p><p><strong>Résultat</strong> {a.cloture_note}</p></div>
+            ) : (<>
+              <label className="block text-sm font-semibold text-gray-800 mb-1" htmlFor={'dec-' + k}>Décision</label>
+              <textarea id={'dec-' + k} value={f.decision || ''} onChange={e => maj(k, 'decision', e.target.value)} maxLength={1500} rows={3} placeholder="Ce que l’établissement décide de faire." className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm mb-3" />
+              <div className="grid sm:grid-cols-2 gap-3 mb-3">
+                <Input label="Fonction responsable" value={f.responsable || ''} onChange={v => maj(k, 'responsable', v)} placeholder="Par exemple direction des soins" />
+                <Input label="Échéance" type="date" value={f.echeance || ''} onChange={v => maj(k, 'echeance', v)} />
+              </div>
+              <CwSwitch id={'clore-' + k} checked={!!f.cloturer} onChange={v => maj(k, 'cloturer', v)} titre="Clore cette alerte" detail="Décrivez le résultat obtenu." />
+              {f.cloturer && <textarea value={f.cloture_note || ''} onChange={e => maj(k, 'cloture_note', e.target.value)} maxLength={1500} rows={3} aria-label="Résultat obtenu" placeholder="Résultat obtenu et mesures maintenues." className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm mt-2" />}
+              <Button size="sm" className="mt-3" onClick={() => enregistrer(a)} disabled={busy === k}>{busy === k ? 'Enregistrement…' : 'Enregistrer le suivi'}</Button>
+              <MesuresProposees declencheurs={['motif:' + a.motif, 'alerte:' + (a.etat === 'a_traiter' && new Date(a.ouverte_le) < new Date(Date.now() - 90 * 864e5) ? 'sans_decision' : a.etat)]} max={2} />
+            </>)}
+          </Card>
+        ); })}
+      </div>
+    </div>
+  );
+}
+
+// Signaler sans crainte : moyennes du personnel, cadres et équipes séparés, groupes de moins de 5 réponses masqués.
+function SecuriteSignaler() {
+  const [d, setD] = useState(null);
+  const [absent, setAbsent] = useState(false);
+  useEffect(() => { (async () => { const { data, error } = await window.cwDb.rpc('etab_securite'); if (error) { setAbsent(true); return; } setD(data); })(); }, []);
+  if (absent || !d) return null;
+  const lignes = [['Ensemble', d.ensemble], ['Cadres', d.cadres], ['Équipes', d.equipes]];
+  const f = (v, suf) => v != null ? v + suf : '-';
+  return (
+    <Card className="p-4 mb-4">
+      <h3 className="font-semibold mb-1">Signaler sans crainte</h3>
+      <p className="text-xs text-gray-500 mb-3">Réponses du personnel au questionnaire rapide. Une personne qui n’ose plus déclarer une erreur met aussi les patient·e·s en danger.</p>
+      <div className="overflow-x-auto">
+        <table className="cw-tableau w-full text-sm">
+          <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Groupe</th><th className="py-1 pr-3">Réponses</th><th className="py-1 pr-3">Sécurité pour parler</th><th className="py-1 pr-3">A renoncé à déclarer</th><th className="py-1 pr-3">Mesure défavorable après un signalement</th></tr></thead>
+          <tbody>{lignes.map(([l, g]) => g && <tr key={l} className="border-b border-gray-100"><td data-label="Groupe" className="py-1.5 pr-3">{l}</td><td data-label="Réponses" className="py-1.5 pr-3">{g.n < 5 ? 'moins de 5' : g.n}</td><td data-label="Sécurité pour parler" className="py-1.5 pr-3">{f(g.securite, ' / 10')}</td><td data-label="A renoncé à déclarer" className="py-1.5 pr-3">{f(g.renonce_pct, ' %')}</td><td data-label="Mesure défavorable" className="py-1.5 pr-3">{f(g.represailles_pct, ' %')}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p className="text-xs text-gray-500 mt-2">Sécurité pour parler, de 0 à 10 : plus c’est haut, mieux c’est. Trois questions adaptées d’Edmondson (1999).</p>
+    </Card>
+  );
+}
+
+// Mesures proposées à partir des résultats de l'établissement : motifs signalés et indicateurs au-dessus des repères
+function MesuresEtablissement({ tb }) {
+  const t = tb.total || {};
+  const d = [];
+  (tb.par_motif || []).forEach(x => { if (!x.masque) d.push('motif:' + x.motif); });
+  if (t.ressenti != null && t.ressenti >= 0.25) d.push('indicateur:discrimination_vecue');
+  if (t.renoncement_oui > 0) d.push('indicateur:renoncement');
+  if (t.partenariat_patients != null && t.partenariat_patients < 6) d.push('indicateur:partenariat');
+  if (t.epuisement != null && t.epuisement >= 6) d.push('indicateur:epuisement');
+  if (t.leadership != null && t.leadership < 6) d.push('indicateur:leadership');
+  if (t.en_retard) d.push('alerte:en_retard');
+  return (
+    <div>
+      <Card className="p-4 mb-4 bg-gray-50"><p className="text-sm text-gray-700">Ces fiches sont choisies automatiquement selon les motifs signalés dans votre établissement et les indicateurs qui demandent attention. Elles viennent du référentiel des mesures, revu chaque mois.</p></Card>
+      {d.length === 0 ? <p className="text-sm text-gray-600">Aucun résultat ne demande de mesure particulière pour le moment.</p> : <MesuresProposees declencheurs={d} max={8} titre="Pour votre établissement" />}
+    </div>
+  );
+}
+
 function EspaceEtablissement() {
   const { DB, user } = useApp();
   const [tb, setTb] = useState(null);
@@ -6222,7 +6647,26 @@ function EspaceEtablissement() {
       <div className="flex items-center gap-2 mb-1"><h2 className="text-xl font-bold">{tb.etablissement_nom || tb.etablissement_id}</h2><span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">alpha</span></div>
       <p className="text-gray-600 mb-5">Résultats vérifiés de votre établissement, par service, motif et mois.</p>
       <GlossaireIndicateurs />
-      <Onglets valeur={ongletEtab} onChange={setOngletEtab} options={[['tableau', 'Tableau de bord'], ['maturite', 'Maturité en équité']]} />
+      <Onglets valeur={ongletEtab} onChange={setOngletEtab} options={[['tableau', 'Tableau de bord'], ['alertes', 'Alertes à suivre'], ['rh', 'Ressources humaines'], ['maturite', 'Maturité en équité'], ['mesures', 'Mesures proposées']]} />
+      {ongletEtab === 'alertes' && <AlertesEtablissement motifLibelle={motifLibelle} />}
+      {ongletEtab === 'rh' && (<>
+      <Card className="p-4 mb-4">
+        <h3 className="font-semibold mb-3">Qualité de vie au travail et sens de cohérence</h3>
+        <div className="overflow-x-auto">
+          <table className="cw-tableau w-full text-sm">
+            <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Service</th><th className="py-1 pr-3">Cohérence au travail</th><th className="py-1 pr-3">Ressources</th><th className="py-1 pr-3">Stresseurs</th><th className="py-1 pr-3">Cohérence des patient·e·s</th></tr></thead>
+            <tbody>
+              <tr className="border-b border-gray-200 font-semibold"><td data-label="Service" className="py-1.5 pr-3">Ensemble</td>{[t.qvt_soc, t.qvt_ress, t.qvt_stress, t.sc_patients].map((v, i) => <td key={i} data-label={['Cohérence au travail', 'Ressources', 'Stresseurs', 'Cohérence des patient·e·s'][i]} className="py-1.5 pr-3">{v != null ? v + ' / 10' : '-'}</td>)}</tr>
+              {tb.par_service.map(x => <tr key={x.service} className="border-b border-gray-100"><td data-label="Service" className="py-1.5 pr-3">{x.service}</td>{[x.qvt_soc, x.qvt_ress, x.qvt_stress, x.sc_pat].map((v, i) => <td key={i} data-label={['Cohérence au travail', 'Ressources', 'Stresseurs', 'Cohérence des patient·e·s'][i]} className="py-1.5 pr-3">{v != null ? v + ' / 10' : '-'}</td>)}</tr>)}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-gray-500 mt-2">Moyennes de 0 à 10. Moins de stresseurs, c’est mieux.</p>
+      </Card>
+      <SecuriteSignaler />
+      <MesuresProposees declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} />
+      </>)}
+      {ongletEtab === 'mesures' && <MesuresEtablissement tb={tb} />}
       {ongletEtab === 'maturite' && <MaturitePage mode="etablissement" etabFixe={tb.etablissement_id} />}
       {ongletEtab === 'tableau' && (<>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
@@ -6253,19 +6697,6 @@ function EspaceEtablissement() {
             <tbody>{tb.par_service.map(x => <tr key={x.service} className="border-b border-gray-100"><td data-label="Service" className="py-1.5 pr-3">{x.service}</td><td data-label="Patient·e·s" className="py-1.5 pr-3">{x.partenariat != null ? x.partenariat + ' / 10' : '-'}</td><td data-label="Personnel" className="py-1.5 pr-3">{x.partenariat_personnel != null ? x.partenariat_personnel + ' / 10' : '-'}</td></tr>)}</tbody>
           </table>
         </div>
-      </Card>
-      <Card className="p-4 mb-4">
-        <h3 className="font-semibold mb-3">Qualité de vie au travail et sens de cohérence</h3>
-        <div className="overflow-x-auto">
-          <table className="cw-tableau w-full text-sm">
-            <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Service</th><th className="py-1 pr-3">Cohérence au travail</th><th className="py-1 pr-3">Ressources</th><th className="py-1 pr-3">Stresseurs</th><th className="py-1 pr-3">Cohérence des patient·e·s</th></tr></thead>
-            <tbody>
-              <tr className="border-b border-gray-200 font-semibold"><td data-label="Service" className="py-1.5 pr-3">Ensemble</td>{[t.qvt_soc, t.qvt_ress, t.qvt_stress, t.sc_patients].map((v, i) => <td key={i} data-label={['Cohérence au travail', 'Ressources', 'Stresseurs', 'Cohérence des patient·e·s'][i]} className="py-1.5 pr-3">{v != null ? v + ' / 10' : '-'}</td>)}</tr>
-              {tb.par_service.map(x => <tr key={x.service} className="border-b border-gray-100"><td data-label="Service" className="py-1.5 pr-3">{x.service}</td>{[x.qvt_soc, x.qvt_ress, x.qvt_stress, x.sc_pat].map((v, i) => <td key={i} data-label={['Cohérence au travail', 'Ressources', 'Stresseurs', 'Cohérence des patient·e·s'][i]} className="py-1.5 pr-3">{v != null ? v + ' / 10' : '-'}</td>)}</tr>)}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-gray-500 mt-2">Moyennes de 0 à 10. Moins de stresseurs, c’est mieux.</p>
       </Card>
       <div className="grid sm:grid-cols-2 gap-4 mb-4">
         <Card className="p-4">
@@ -6841,13 +7272,13 @@ function BoutonsFlottants({ temoigner, libelle }) {
 }
 
 // Questionnaire rapide : mesure systématique de l'expérience de traitement, avec ou sans incident, sans récit.
-function BarometreExperience({ mode }) {
+function BarometreExperience({ mode, lectureInit }) {
   const { DB, setView, ref, showDemo, userType } = useApp();
   const [etape, setEtape] = useState(0);
   useScrollOnChange(etape);
   const onglet = mode === 'repondre' ? 'repondre' : 'resultats';
-  const [lecture, setLecture] = useState(userType === 'professional' ? 'personnel' : 'patients');
-  const [d, setD] = useState({ canton: '', institution: '', service: '', periode: '', role: userType === 'professional' ? 'professionnel' : 'patient', vecu: false, dms: {}, motifs: [], renoncement: '', confiance: 0, epuisement: null, leadership: null, part: {}, qvt: {}, res: {} });
+  const [lecture, setLecture] = useState(lectureInit || (userType === 'professional' ? 'personnel' : 'patients'));
+  const [d, setD] = useState({ canton: '', institution: '', service: '', periode: '', role: userType === 'professional' ? 'professionnel' : 'patient', vecu: false, dms: {}, motifs: [], renoncement: '', confiance: 0, epuisement: null, leadership: null, part: {}, qvt: {}, res: {}, securite: {}, signaler: {} });
   const pro = d.role === 'professionnel';
   const questions = pro ? CW_DMS_PRO : d.role === 'proche' ? CW_DMS_PROCHE : CW_DMS_PATIENT;
   const [busy, setBusy] = useState(false);
@@ -6874,6 +7305,7 @@ function BarometreExperience({ mode }) {
       epuisement: pro ? d.epuisement : null, leadership: pro ? d.leadership : null,
       part_comprendre: d.part.comprendre ?? null, part_ecoute: d.part.ecoute ?? null, part_decision: d.part.decision ?? null,
       qvt: pro ? d.qvt : null, ressources: pro ? null : d.res,
+      ...(pro && (Object.keys(d.securite).length || Object.keys(d.signaler).length) ? { securite: d.securite, cadre: d.signaler.cadre ?? null, renonce_declarer: d.signaler.renonce_declarer ?? null, represailles: d.signaler.represailles ?? null } : {}),
     } })); } catch (ex) { error = ex; }
     setBusy(false);
     if (error || !data || !data.numero) { const m = (error && error.message) || ''; setErreur(/schema cache/i.test(m) ? 'Le questionnaire rapide sera ouvert après la prochaine mise à jour de la base.' : error ? cwTraduireErreur(error) : 'Votre réponse n’a pas pu être envoyée. Réessayez dans un instant.'); return; }
@@ -7018,6 +7450,21 @@ function BarometreExperience({ mode }) {
               <div className="flex flex-wrap gap-2">{[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(v => <button key={v} onClick={() => setD(prev => ({ ...prev, [k]: v }))} className={`w-10 h-10 rounded-full text-sm font-semibold border ${d[k] === v ? 'bg-teal-500 text-white border-teal-500' : 'bg-white text-gray-700 border-gray-200'}`}>{v}</button>)}</div>
             </div>
           ))}
+          {pro && (
+            <div className="mt-6 pt-5 border-t border-gray-100">
+              <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Signaler sans crainte</p>
+              <p className="text-xs text-gray-500 mb-3">Facultatif. Vos réponses restent anonymes. L’établissement ne voit que des moyennes, à partir de cinq réponses.</p>
+              <div className="space-y-3 mb-4">
+                {CW_SECURITE.map(([k, q]) => <LigneEchelle5 key={k} q={q} val={d.securite[k]} onPick={v => setD(prev => ({ ...prev, securite: { ...prev.securite, [k]: prev.securite[k] === v ? null : v } }))} />)}
+              </div>
+              {CW_SIGNALER.map(([k, q, opts]) => (
+                <div key={k} className="mt-4">
+                  <p className="text-sm text-gray-700 font-medium mb-2">{q}</p>
+                  <div role="radiogroup" aria-label={q} className="flex flex-wrap gap-2">{opts.map(([v, l]) => <button key={v} role="radio" aria-checked={d.signaler[k] === v} onClick={() => setD(prev => ({ ...prev, signaler: { ...prev.signaler, [k]: prev.signaler[k] === v ? undefined : v } }))} className={`px-3 py-1.5 rounded-full text-xs border ${d.signaler[k] === v ? 'bg-teal-500 text-white border-teal-500' : 'bg-white text-gray-700 border-gray-200'}`}>{l}</button>)}</div>
+                </div>
+              ))}
+            </div>
+          )}
           {!pro && <div className="mt-5">
             <p className="text-sm text-gray-700 font-medium mb-2">{d.role === 'proche' ? 'Après cette expérience, la personne a-t-elle renoncé à des soins ou repoussé une consultation ?' : 'Après cette expérience, avez-vous renoncé à des soins ou repoussé une consultation ?'}</p>
             <div className="flex flex-wrap gap-2">{Object.entries(CW_RENONCEMENT).map(([v, l]) => <button key={v} onClick={() => setD(prev => ({ ...prev, renoncement: v }))} className={`px-3 py-1.5 rounded-full text-xs border ${d.renoncement === v ? 'bg-teal-500 text-white border-teal-500' : 'bg-white text-gray-700 border-gray-200'}`}>{l}</button>)}</div>
@@ -7513,7 +7960,7 @@ function RapportsPage() {
           <li>La discrimination vécue est la moyenne des sept questions du questionnaire, de 0 % (jamais vécue) à 100 % (toujours vécue).</li>
           <li>Note d’équité = 70 × (1 − discrimination vécue) + 30 × part des retours positifs, sur témoignages vérifiés.</li>
           <li>Les totaux par établissement comptent tous les témoignages vérifiés ; le détail par service et par période repose sur les fiches publiées avec accord.</li>
-          <li>Les exports CSV reprennent les tableaux affichés, séparés par des points-virgules, sous licence CC BY-NC-SA 4.0.</li>
+          <li>Les exports CSV reprennent les tableaux affichés, séparés par des points-virgules, sous licence CC BY 4.0.</li>
         </ul>
         <div className="flex flex-wrap gap-2 mt-4">
           <Button variant="outline" size="sm" onClick={() => setView('institutions')}>Établissements</Button>
@@ -12803,7 +13250,7 @@ function AboutPage() {
               'Site hébergé chez Infomaniak à Genève · Base des signalements chez Supabase, à Zurich (Suisse, centre de données AWS eu-central-2)',
               'Traitement conforme à la nLPD, détaillé dans la politique de confidentialité (pied de page)',
               'Numéro et code personnel : vous pouvez retirer votre signalement ou modifier vos autorisations à tout moment',
-              'Licence données : CC BY-NC-SA 4.0',
+              'Licence données : CC BY 4.0',
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-teal-500 flex-shrink-0" />
@@ -12817,15 +13264,15 @@ function AboutPage() {
   );
 }
 // Grille de maturité en équité des soins : six dimensions, six stades, plus le stade 0. Publiée sous licence CC BY 4.0.
-const CW_MATURITE_VERSION = '0.2';
+const CW_MATURITE_VERSION = '0.3';
 const CW_MATURITE_STADES = ['Non démarré', 'Sensibilisé', 'Engagé', 'Organisé', 'Mesuré', 'Apprenant', 'Exemplaire'];
 const CW_MATURITE = [
   { id: 'gouvernance', court: 'Gouvernance', titre: 'Gouvernance et responsabilité', stades: [
     'La direction a pris position par écrit sur l’équité des soins (charte, message interne ou public).',
     'La direction et chaque cadre prennent un engagement personnel écrit (charte signée, pratiques précises à changer) et reçoivent un retour sur leurs propres comportements.',
-    'Une personne ou une fonction est responsable de l’équité des soins, avec un mandat écrit et du temps dédié.',
+    'Une personne ou une fonction est responsable de l’équité des soins, avec un mandat écrit et du temps dédié. Une règle écrite dit qui tranche un désaccord entre responsables. Les recrutements, mutations et responsabilités supplémentaires suivent des critères écrits et sont consignés.',
     'Des objectifs d’équité chiffrés figurent dans le plan qualité annuel de l’établissement.',
-    'La direction revoit les résultats d’équité au moins deux fois par an. Les décisions sont consignées.',
+    'La direction revoit les résultats d’équité au moins deux fois par an. Les décisions sont consignées. Les mesures prises en période de crise sont maintenues par écrit, avec un responsable, après le départ des renforts.',
     'L’équité est un critère d’évaluation des cadres et des services. Les résultats sont publiés chaque année.',
   ]},
   { id: 'donnees', court: 'Données', titre: 'Données et suivi', stades: [
@@ -12855,7 +13302,7 @@ const CW_MATURITE = [
   { id: 'signalement', court: 'Signalement', titre: 'Signalement et culture juste', stades: [
     'Un canal interne de plainte existe et les patient·e·s en sont informé·e·s.',
     'Les équipes s’engagent à signaler et à soutenir les personnes qui signalent. Chaque cadre s’engage à répondre sans représailles et en reçoit un retour.',
-    'Le canal interne permet d’indiquer un motif de discrimination. Un accusé de réception est envoyé sous dix jours. Une protection écrite contre les représailles existe.',
+    'Le canal interne permet d’indiquer un motif de discrimination. Un accusé de réception est envoyé sous dix jours. Une protection écrite contre les représailles existe, y compris pour les personnes qui signalent de façon anonyme.',
     'Un canal externe indépendant est reconnu. L’établissement répond aux témoignages vérifiés.',
     'Chaque signalement convergent fait l’objet d’une analyse des causes. Les personnes reçoivent un retour d’information. Les délais sont suivis en interne.',
     'Personnel et patient·e·s déclarent leur confiance dans le dispositif (enquête annuelle). Le taux de réponse et les actions sont publiés.',
@@ -12864,7 +13311,7 @@ const CW_MATURITE = [
     'Les situations sont traitées au cas par cas.',
     'Chaque équipe s’engage sur au moins une pratique à corriger, fixée avec elle, et reçoit un retour régulier sur ses progrès.',
     'Un plan d’action écrit découle des plaintes et incidents, avec responsable et échéance.',
-    'Des actions correctives sont décidées à partir des indicateurs mesurés et revues à six mois.',
+    'Des actions correctives sont décidées à partir des indicateurs mesurés et revues à six mois. Chaque alerte CareWatch reçoit une décision écrite, une fonction responsable et une échéance.',
     'L’effet des actions est mesuré (ressenti, retours positifs) et les actions sont ajustées.',
     'Les résultats d’équité s’améliorent deux années de suite et sont partagés avec d’autres établissements.',
   ]},
@@ -13149,7 +13596,7 @@ const CW_GLOSSAIRE_TERMES = [
   ['ANQ', 'Association nationale pour le développement de la qualité dans les hôpitaux et les cliniques. Elle organise des enquêtes nationales auprès des patient·e·s.'],
   ['API (interface de programmation)', 'Un moyen pour un programme informatique de lire les données ouvertes de CareWatch.'],
   ['Autoévaluation', 'Un établissement se situe lui-même sur la grille de maturité. Son résultat est confronté aux données mesurées.'],
-  ['CC BY, CC BY-NC-SA', 'Licences libres. Elles permettent de réutiliser un contenu en citant la source. La seconde interdit l’usage commercial et demande de partager dans les mêmes conditions.'],
+  ['CC BY, AGPL', 'Licences libres. CC BY permet de réutiliser des données en citant la source. AGPL oblige à publier le code modifié sous la même licence.'],
   ['CER-VD', 'Commission cantonale d’éthique de la recherche sur l’être humain du canton de Vaud.'],
   ['CIRS', 'Système interne de déclaration des incidents de sécurité, géré par chaque établissement.'],
   ['Culture juste', 'Une organisation où l’on peut signaler un problème sans craindre de sanction injuste, et où l’on cherche les causes plutôt que des coupables.'],
@@ -13282,7 +13729,7 @@ function EtatProjetPage() {
           <li>Hébergement en Suisse (base à Zurich, site à Genève), données limitées au nécessaire, signalements anonymes.</li>
           <li>Relecture humaine des témoignages ; les textes libres restent dans la base et ne sont jamais transmis aux établissements.</li>
           <li>Publication en chiffres d’ensemble, ou en fiche résumée sans données personnelles avec l’accord de la personne.</li>
-          <li>Code source publié sous licence AGPL-3.0, données ouvertes sous licence CC BY-NC-SA 4.0, sans dépendance à un fournisseur.</li>
+          <li>Code source publié sous licence AGPL-3.0, données ouvertes sous licence CC BY 4.0, sans dépendance à un fournisseur.</li>
         </ul>
         <p className="text-sm text-gray-700 mt-2"><button onClick={() => setView('privacy-public')} className="text-teal-700 underline">Confidentialité</button> · <a href="https://github.com/bumpyman/carewatch" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">Dépôt GitHub</a></p>
       </Card>
@@ -13395,14 +13842,14 @@ function FAQPage() {
     { q: 'Peut-on aussi partager un retour positif ?', a: 'Oui, absolument ! Les retours positifs permettent de valoriser les équipes qui font bien les choses, et contribuent à leur score d\'équité. Utilisez le bouton « Partager un retour positif » depuis votre espace. Comme pour les signalements négatifs, vous restez anonyme. Votre identité n\'est pas demandée et vous ne la partagez que si vous le choisissez, par exemple en laissant votre adresse e-mail.' },
     { q: 'Mes données sont-elles anonymes ?', a: 'Oui. CareWatch™ ne vous demande pas votre identité : l\'accès se fait par un code d\'invitation anonyme. Votre adresse IP n\'est pas conservée avec votre témoignage ; une empreinte non réversible limite les abus pendant 24 heures. Votre code postal est vérifié dans votre navigateur puis effacé. L\'établissement ne reçoit que des chiffres d’ensemble. Si votre témoignage décrit une situation trop précise (petit service, date précise), les détails sont généralisés avant publication (voir question suivante).' },
     { q: 'Comment empêchez-vous qu\'on me reconnaisse à travers mon témoignage ?', a: 'Même sans votre nom, une combinaison de détails précis (date, petit service, motif rare) pourrait théoriquement permettre de deviner qui a témoigné. Pour éviter cela, avant toute publication, l\'équipe de modération généralise les détails trop précis (une vérification automatique de k-anonymat, au moins 5 personnes par combinaison, est en préparation) : certains détails sont généralisés, par exemple, « 3 février » devient « février 2026 », ou « Unité 4B de médecine interne » devient « Médecine interne ». Votre témoignage complet est conservé pour l\'analyse statistique, mais les données rendues publiques sont toujours généralisées. Cela réduit considérablement le risque qu\'on puisse vous identifier, même si aucun système au monde ne peut garantir un anonymat absolu à 100%.' },
-    { q: 'Comment sont stockées les données ?', a: 'Le site est hébergé chez Infomaniak à Genève (certifié ISO 27001). Les signalements sont enregistrés dans une base de données Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos par l\'hébergeur. La base contient : votre récit et son impact, le canton, l\'établissement et le service, le type d\'incident, les motifs perçus, le score de ressenti, le résultat de cohérence géographique, vos choix de suivi, ainsi que le numéro du signalement et l\'empreinte (hachage) de votre code personnel. Votre adresse e-mail et votre adresse IP n\'y sont pas conservées ; une empreinte non réversible de l\'IP sert uniquement à limiter les abus, 24 heures au plus. La notification à l\'équipe part depuis l\'hébergement suisse du site. Les données regroupées sont publiées en open data (licence CC BY-NC-SA 4.0). Le détail figure dans la politique de confidentialité, conforme à la nLPD.' },
+    { q: 'Comment sont stockées les données ?', a: 'Le site est hébergé chez Infomaniak à Genève (certifié ISO 27001). Les signalements sont enregistrés dans une base de données Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos par l\'hébergeur. La base contient : votre récit et son impact, le canton, l\'établissement et le service, le type d\'incident, les motifs perçus, le score de ressenti, le résultat de cohérence géographique, vos choix de suivi, ainsi que le numéro du signalement et l\'empreinte (hachage) de votre code personnel. Votre adresse e-mail et votre adresse IP n\'y sont pas conservées ; une empreinte non réversible de l\'IP sert uniquement à limiter les abus, 24 heures au plus. La notification à l\'équipe part depuis l\'hébergement suisse du site. Les données regroupées sont publiées en open data (licence CC BY 4.0). Le détail figure dans la politique de confidentialité, conforme à la nLPD.' },
     { q: 'Quels mécanismes de sécurité sont en place ?', a: 'Chiffrement : toutes les communications sont chiffrées en transit (HTTPS) et la base de données est chiffrée au repos par l\'hébergeur. Anonymat : votre identité n\'est pas demandée, l\'anonymat fait partie de la conception. Code personnel haché : votre code n\'est jamais stocké en clair, seule son empreinte l\'est, et il est indispensable pour lire, modifier ou retirer un signalement. Accès cloisonné : la base n\'est pas accessible directement depuis le navigateur, seules des fonctions contrôlées le sont, et seule l\'équipe de modération, tenue au secret par contrat, lit les récits. Journal : chaque opération (envoi, modification, retrait) est journalisée avec le numéro du signalement, sans information sur la personne. Vérification locale : le code postal est traité uniquement dans votre navigateur et n\'est jamais envoyé. Protection contre les abus : limites de fréquence côté base. Le détail figure dans la politique de confidentialité.' },
           { q: 'Je suis professionnel·le, risque de représailles ?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication. Le CO art. 328 et 336 protègent les lanceurs d\'alerte : un licenciement faisant suite à un signalement de bonne foi est juridiquement abusif.' },
     { q: 'Comment fonctionne la vérification ?', a: 'Le code postal est vérifié localement dans votre navigateur pour s\'assurer de la cohérence géographique avec l\'établissement signalé. Il n\'est jamais transmis ni stocké, seul le résultat (cohérent ou incohérent) est envoyé. Un signalement géographiquement incohérent sera flaggé pour vérification manuelle.' },
     { q: 'Combien de temps prend la modération ?', a: 'Chaque signalement peut être lu dans les 72 heures par notre équipe indépendante. L\'établissement peut ensuite apporter son point de vue avant toute publication des données regroupées.' },
     { q: 'L\'établissement peut-il contester ?', a: 'Oui, chaque établissement peut contester un signalement avec des éléments factuels. L\'objectif est constructif : accompagner l\'amélioration, pas punir. La contestation se fait sur la base de données strictement anonymisées, l\'établissement ne sait jamais qui a témoigné et ne peut pas vous identifier.' },
     { q: 'Comment un établissement est-il évalué ?', a: 'Par un indice d\'équité de 0 à 100, calculé automatiquement à partir des seuls témoignages vérifiés par la modération, et seulement dès 5 témoignages vérifiés : 70 % pour le ressenti moyen de discrimination (questionnaire DMS, inversé) et 30 % pour la part de retours positifs. Il n\'y a pas de « score de fiabilité » ni de pondération cachée : la formule est publique, sur la page Méthodologie.' },
-    { q: 'Qui peut accéder aux données ?', a: 'Les données regroupées sont en open data (licence CC BY-NC-SA 4.0) : chercheurs, journalistes, associations, citoyens. Les signalements individuels restent strictement anonymes et ne sont jamais publiés tels quels.' },
+    { q: 'Qui peut accéder aux données ?', a: 'Les données regroupées sont en open data (licence CC BY 4.0) : chercheurs, journalistes, associations, citoyens. Les signalements individuels restent strictement anonymes et ne sont jamais publiés tels quels.' },
     { q: 'Professionnel·le de santé, suis-je exposé·e à des représailles ?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication, et votre employeur ne voit que des indicateurs globaux. De plus, le droit suisse protège les lanceurs et lanceuses d\'alerte : le CO art. 328 impose à l\'employeur de protéger votre personnalité, et le CO art. 336 qualifie d\'abusif tout licenciement faisant suite à un signalement de bonne foi. CareWatch™ vous fournit les bases légales et peut vous orienter vers un·e délégué·e pour vous accompagner.' },
     { q: "Le module « Accès aux soins », c’est quoi ?", a: "En plus de documenter comment les patient·e·s sont traité·e·s, CareWatch™ cartographie l'accès aux soins spécialisés : équipements (pose de voie veineuse écho-guidée, aphérèse...), consultations maladies rares (drépanocytose, thalassémie...), programmes pour populations vulnérables (migrants, sans-papiers...) et services d'interprétariat. L'objectif : savoir non seulement si on est bien traité, mais aussi si les soins dont on a besoin existent là où on vit." },
     { q: 'D\'où proviennent les données d\'accès aux soins ?', a: 'Les informations proviennent des sites institutionnels des établissements, des réseaux européens de référence (ERN EuroBloodNet), d\'ORPHANET Suisse et de nos partenaires. Elles sont vérifiées régulièrement et mises à jour par notre équipe indépendante. Consulter ces données ne laisse aucune trace, votre navigation est anonyme.' },
@@ -14420,7 +14867,7 @@ function OpenDataPage({ integre }) {
           <div className="text-center mb-8">
             <div className="flex justify-center mb-4"><Logo size="xl" /></div>
             <h1 className="text-3xl font-bold text-gray-900 mb-2">Données ouvertes</h1>
-            <p className="text-gray-600">Les données publiées ici sortent directement de la base de la plateforme, en lecture seule, sous licence CC BY-NC-SA 4.0. Jamais de récit individuel.</p>
+            <p className="text-gray-600">Les données publiées ici sortent directement de la base de la plateforme, en lecture seule, sous licence CC BY 4.0. Jamais de récit individuel.</p>
           </div>
         ) : (
           <p className="text-sm text-gray-600 mb-6">Contenu vu et téléchargé par le public. Les fiches n’apparaissent qu’avec le consentement de la personne, après décision « Publier ».</p>
@@ -14488,7 +14935,7 @@ function OpenDataPage({ integre }) {
         </Bloc>
 
         <Bloc titre="5. Licence et bonnes pratiques">
-          <p className="text-sm text-gray-600 mb-2"><strong>Licence Creative Commons BY-NC-SA 4.0</strong> : réutilisation autorisée avec attribution « CareWatch™, carewat.ch », sans usage commercial, et partage aux mêmes conditions.</p>
+          <p className="text-sm text-gray-600 mb-2"><strong>Licence Creative Commons BY 4.0</strong> : réutilisation libre, y compris commerciale, avec attribution « CareWatch™, carewat.ch ».</p>
           <p className="text-sm text-gray-600">N’essayez pas de réidentifier des personnes à partir de ces données : c’est contraire à la licence, à la loi sur la protection des données et à l’esprit de la plateforme. Les seuils de publication existent pour cela.</p>
         </Bloc>
       </div>
@@ -14580,7 +15027,7 @@ const LEGAL_SECTIONS = [
   { title: 'Hébergement', body: ['Site : Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève. Base de données : Supabase (voir la section 7 de la politique de confidentialité).'] },
   { title: 'Nature du service', body: ['CareWatch™ recueille des témoignages d’expérience de soins et publie des chiffres d’ensemble. Il ne constitue ni un service d’urgence, ni un conseil médical ou juridique, ni une autorité de plainte. En cas d’urgence, composez le 144 (urgences médicales) ou le 117 (police). Pour une écoute, le 143 (La Main Tendue) ; pour toute violence subie, le 142 (ligne nationale d’aide aux victimes, gratuite et confidentielle, 24h/24).'] },
   { title: 'Modération et droit de réponse', body: ['Chaque témoignage peut être lu par l’équipe dans les 72 heures. Les éléments permettant d’identifier une personne tierce sont retirés ou généralisés avant toute agrégation. L’établissement concerné peut apporter son point de vue sur des éléments dépersonnalisés. Un signalement délibérément faux peut engager la responsabilité de son auteur·e (art. 173 ss CP).'] },
-  { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY-NC-SA 4.0 : réutilisation autorisée avec attribution, sans usage commercial, et partage aux mêmes conditions.'] },
+  { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY 4.0 : réutilisation libre, y compris commerciale, avec attribution.'] },
   { title: 'Responsabilité', body: ['Les témoignages reflètent le vécu de leurs auteur·e·s. CareWatch™ n’en garantit pas l’exactitude factuelle et n’en tire aucune accusation individuelle. Les évaluations d’établissement affichées pendant la phase alpha sont des données de démonstration.'] },
   { title: 'Droit applicable et for', body: ['Droit suisse. For : [siège de l’entité].'] },
 ];
@@ -14700,6 +15147,7 @@ function VosDonneesPage() {
   const blocs = [
     { t: 'Enregistré avec votre signalement', l: ['Votre récit et l’impact que vous décrivez.', 'Le canton, l’établissement, le service et le type de situation.', 'Vos réponses aux questions sur votre vécu et vos choix d’autorisation.'] },
     { t: 'Jamais enregistré', l: ['Votre nom, qui n’est jamais demandé.', 'Votre code postal, utilisé seulement dans votre navigateur.', 'Votre adresse IP, qui n’est pas conservée avec votre signalement.'] },
+    { t: 'Comment votre anonymat est protégé', l: ['Il n’y a pas de compte. Votre code personnel est enregistré sous une forme illisible, même pour l’équipe.', 'Votre adresse IP sert seulement à bloquer les abus. Elle est rendue illisible avant usage et n’est jamais rattachée à votre signalement.', 'Le code du site est public. Chacun peut vérifier ces règles.'] },
     { t: 'Votre adresse e-mail', l: ['Elle n’est demandée que si vous souhaitez être recontacté·e.', 'Dans ce cas, elle est transmise à l’équipe par courriel, pour vous répondre.', 'Sans cette demande, vous restez anonyme.'] },
     { t: 'Qui lit votre signalement', l: ['Seule l’équipe de modération de CareWatch le lit, tenue au secret par contrat.', 'L’établissement concerné ne reçoit jamais votre signalement.', 'Il voit seulement des indicateurs d’ensemble, calculés à partir de cinq témoignages vérifiés au minimum.'] },
     { t: 'Où sont vos données', l: ['Vos données sont hébergées en Suisse.', 'Nous ne les vendons ni ne les louons.'] },
@@ -15236,7 +15684,7 @@ function PublicPageContenu() {
           { q: 'Mes données sont-elles anonymes ?', a: 'Oui. CareWatch™ ne vous demande pas votre identité. L\'accès se fait par code d\'invitation, et votre adresse IP n\'est pas conservée avec votre témoignage. Le code postal est vérifié dans votre navigateur, sans être transmis. Votre récit, lui, est enregistré pour être lu par l\'équipe ; vous pouvez le retirer à tout moment avec votre numéro et votre code personnel. Avant publication, l\'équipe de modération généralise les détails trop spécifiques : par exemple, « 3 février » devient « février 2026 », ou « Unité 4B » devient « Médecine interne ». Un témoignage ne peut ainsi pas être relié à une seule personne.' },
           { q: 'Comment sont stockées et sécurisées les données ?', a: 'Site hébergé chez Infomaniak à Genève (ISO 27001) ; base des signalements chez Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos. Communications chiffrées (HTTPS). Anonymat intégré dès la conception. Code personnel stocké uniquement sous forme d\'empreinte. Base inaccessible directement depuis le navigateur. Journal des opérations sans donnée personnelle. Politique de confidentialité conforme à la nLPD en pied de page.' },
           { q: 'Qui a accès aux signalements ?', a: 'Uniquement l\'équipe de modération CareWatch™, sous strict accord de confidentialité. Les données publiques sont toujours des chiffres d’ensemble anonymes. Aucun signalement individuel n\'est jamais publié ni transmis à l\'établissement. Même l\'équipe de modération ne peut pas vous identifier.' },
-          { q: 'Comment sont utilisées les données ?', a: 'Pour calculer les évaluations des établissements, alimenter la recherche sur l\'équité des soins, et informer les politiques publiques. Toutes les données publiées sont des chiffres d’ensemble anonymes. Les détails sont généralisés, jamais publiés individuellement. Licence CC BY-NC-SA 4.0.' },
+          { q: 'Comment sont utilisées les données ?', a: 'Pour calculer les évaluations des établissements, alimenter la recherche sur l\'équité des soins, et informer les politiques publiques. Toutes les données publiées sont des chiffres d’ensemble anonymes. Les détails sont généralisés, jamais publiés individuellement. Licence CC BY 4.0.' },
         ]
       },
       {
@@ -15361,4 +15809,4 @@ function PublicPageContenu() {
         root.render(React.createElement(CareWatchRoot));
     </script>
 </body>
-</html>
+</html>

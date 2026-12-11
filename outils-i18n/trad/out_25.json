@@ -1,0 +1,726 @@
+{
+ "5199": [
+  "Entry points by situation",
+  "Einstiege nach Situation",
+  "Accessi per situazione",
+  "Entradas tenor situaziun"
+ ],
+ "5200": [
+  "Eight situations: rights, steps to take, resources",
+  "Acht Situationen: Rechte, Vorgehen, Anlaufstellen",
+  "Otto situazioni: diritti, come procedere, risorse",
+  "Otg situaziuns: dretgs, proceder, resursas"
+ ],
+ "5201": [
+  "Organisations by canton, situation and type of support, LAVI (Victims Assistance Act) centres and mediation services from the directory",
+  "Organisationen nach Kanton, Situation und Art der Hilfe, Beratungsstellen nach OHG (LAVI) und Schlichtungsstellen aus dem Verzeichnis",
+  "Organizzazioni per cantone, situazione e tipo di aiuto, centri LAVI e mediazioni del repertorio",
+  "Organisaziuns tenor chantun, situaziun e tip d’agid, centers LAVI e mediaziuns dal register"
+ ],
+ "5202": [
+  "Map by institution, directory maintained by the team",
+  "Übersicht nach Einrichtung, vom Team gepflegtes Verzeichnis",
+  "Mappa per struttura, repertorio gestito dal team",
+  "Cartografia tenor instituziun, register manegià da l’equipa"
+ ],
+ "5203": [
+  "Legal guidance and letters",
+  "Rechtliche Orientierung und Briefe",
+  "Orientamento giuridico e lettere",
+  "Orientaziun giuridica e brevs"
+ ],
+ "5204": [
+  "Document generators, legal review under way, warning banner",
+  "Dokumentgeneratoren, juristische Prüfung läuft, Warnhinweis",
+  "Generatori di documenti, revisione giuridica in corso, banner di avvertenza",
+  "Generaturs da documents, revisiun giuridica en cuors, bandera d’avertiment"
+ ],
+ "5205": [
+  "PLAFA (placement for care purposes) support",
+  "Begleitung bei FU (fürsorgerische Unterbringung)",
+  "Accompagnamento CSA (collocamento a scopo di assistenza)",
+  "Accumpagnament PLAFA"
+ ],
+ "5206": [
+  "Notes kept on the device, without certified timestamp",
+  "Auf dem Gerät gespeicherte Notizen, ohne beglaubigten Zeitstempel",
+  "Note conservate sul dispositivo, senza marca temporale certificata",
+  "Notizias memorisadas sin l’apparat, senza marca temporala certifitgada"
+ ],
+ "5207": [
+  "Demonstration",
+  "Demonstration",
+  "Dimostrazione",
+  "Demonstraziun"
+ ],
+ "5208": [
+  "No automated processing active",
+  "Keine automatische Verarbeitung aktiv",
+  "Nessun trattamento automatico attivo",
+  "Nagin tractament automatic activ"
+ ],
+ "5209": [
+  "Fictitious profiles, appointment booking closed",
+  "Fiktive Profile, Terminbuchung geschlossen",
+  "Profili fittizi, prenotazione di appuntamenti chiusa",
+  "Profils fictivs, reservaziun da termins serrada"
+ ],
+ "5210": [
+  "Fictitious catalogue",
+  "Fiktiver Katalog",
+  "Catalogo fittizio",
+  "Catalog fictiv"
+ ],
+ "5211": [
+  "Directory of health professionals",
+  "Verzeichnis von Fachpersonen",
+  "Elenco di professionisti e professioniste",
+  "Register da persunal spezialisà"
+ ],
+ "5212": [
+  "Fictitious entries",
+  "Fiktive Einträge",
+  "Voci fittizie",
+  "Endrattas fictivas"
+ ],
+ "5213": null,
+ "5214": null,
+ "5215": null,
+ "5216": null,
+ "5217": [
+  "Scope and status of the project",
+  "Umfang und Stand des Projekts",
+  "Ambito e stato del progetto",
+  "Champ d’applicaziun e stadi dal project"
+ ],
+ "5218": [
+  "Version",
+  "Version",
+  "Versione",
+  "Versiun"
+ ],
+ "5219": [
+  ", closed alpha. Working, in trial, example, to be built.",
+  ", geschlossene Alpha-Phase. Funktionsfähig, in Erprobung, Beispiel, im Aufbau.",
+  ", alfa chiusa. Funzionante, in prova, esempio, da costruire.",
+  ", alfa serrada. Funcziunal, en test, exempel, da construir."
+ ],
+ "5220": [
+  "Purpose",
+  "Zweck",
+  "Obiettivo",
+  "Intent"
+ ],
+ "5221": [
+  "CareWatch measures whether everyone is treated with the same courtesy, respect and quality of service, whatever their origin, language, insurance, disability or social situation. The results feed the quality work of institutions and cantons (Art. 58 LAMal, the Swiss health insurance act).",
+  "CareWatch misst, ob alle mit der gleichen Höflichkeit, dem gleichen Respekt und der gleichen Servicequalität behandelt werden, unabhängig von Herkunft, Sprache, Versicherung, Behinderung oder sozialer Situation. Die Ergebnisse fliessen in die Qualitätsarbeit der Einrichtungen und Kantone ein (Art. 58 KVG (LAMal)).",
+  "CareWatch misura se ogni persona è trattata con la stessa cortesia, lo stesso rispetto e la stessa qualità del servizio, indipendentemente da origine, lingua, assicurazione, disabilità o situazione sociale. I risultati alimentano i processi di qualità delle strutture e dei cantoni (art. 58 LAMal).",
+  "CareWatch mesira, sch’ina persuna vegn tractada cun la medema curtaschia, il medem respect e la medema qualitad da servetsch, independentamain da l’origin, da la lingua, da l’assicuranza, dal handicap u da la situaziun sociala. Ils resultats nutrian ils process da qualitad da las instituziuns e dals chantuns (art. 58 LAMal)."
+ ],
+ "5222": [
+  "Two strands, one tool: the quality of care (LAMal), and support for people (reports by care staff, legal guidance, peer support, access to care), delivered with partner associations and funded differently. Same base, same moderation, same safeguards.",
+  "Zwei Bereiche, ein Werkzeug: die Qualität der Versorgung (KVG (LAMal)) und die Begleitung von Menschen (Meldungen durch Pflegende, rechtliche Orientierung, Peer-Begleitung, Zugang zur Versorgung), gemeinsam mit Partnerorganisationen getragen und anders finanziert. Gleiche Grundlage, gleiche Moderation, gleiche Garantien.",
+  "Due ambiti, un solo strumento: la qualità delle cure (LAMal) e l’accompagnamento delle persone (segnalazioni da parte del personale curante, orientamento giuridico, pari di supporto, accesso alle cure), portato avanti con le associazioni partner e finanziato diversamente. Stessa base, stessa moderazione, stesse garanzie.",
+  "Duas parts, ina suletta ferramenta: la qualitad da la tgira (LAMal) e l’accumpagnament da persunas (annunzias da las persunas curantas, orientaziun giuridica, cumpogns d’agid, access a la tgira), purtà cun las associaziuns partnaras e finanzià auter. Medema basa, medema moderaziun, medemas garanzias."
+ ],
+ "5223": [
+  "Core: quality of care as experienced by patients",
+  "Kern: von Patient:innen erlebte Versorgungsqualität",
+  "Nucleo: qualità delle cure vissuta dai pazienti",
+  "Nucleus: qualitad da la tgira tenor l’experientscha da pazients e pazientas"
+ ],
+ "5224": [
+  "People support",
+  "Begleitung von Menschen",
+  "Accompagnamento delle persone",
+  "Accumpagnament da persunas"
+ ],
+ "5225": [
+  "Operational: works with real data. Alpha: being tested with invited people. Demonstration: fictitious content, flagged at the top of the page. Planned: to be built.",
+  "Betriebsbereit: funktioniert mit echten Daten. Alpha: wird mit eingeladenen Personen getestet. Demonstration: fiktiver Inhalt, oben auf der Seite gekennzeichnet. Geplant: noch zu entwickeln.",
+  "Operativo: funziona con dati reali. Alfa: in test con le persone invitate. Dimostrazione: contenuto fittizio, segnalato in cima alla pagina. Previsto: da costruire.",
+  "Operativ: funcziuna cun datas reals. Alfa: en test cun las persunas envidadas. Demonstraziun: cuntegn fictiv, segnalà sisum la pagina. Planisà: da construir."
+ ],
+ "5226": null,
+ "5227": [
+  "Systematic measurement",
+  "Systematische Messung",
+  "Misurazione sistematica",
+  "Mesira sistematica"
+ ],
+ "5228": [
+  "The equity index per institution combines perceived discrimination (70%) and the share of positive feedback (30%), based on verified accounts.",
+  "Der Gerechtigkeitsindex pro Einrichtung verbindet die wahrgenommene Diskriminierung (70 %) und den Anteil positiver Rückmeldungen (30 %), basierend auf geprüften Erfahrungsberichten.",
+  "L’indice di equità per struttura combina la discriminazione percepita (70 %) e la quota di riscontri positivi (30 %), sulla base di testimonianze verificate.",
+  "L’index d’equitad per instituziun cumbinescha la discriminaziun percepida (70 %) e la part da respostas positivas (30 %), sin basa da perditgas verifitgadas."
+ ],
+ "5229": [
+  "For institutions, a maturity grid with six dimensions and six stages links their organisation to the measured results.",
+  "Für die Einrichtungen verknüpft ein Reifegradraster mit sechs Dimensionen und sechs Stufen ihre Organisation mit den gemessenen Ergebnissen.",
+  "Per le strutture, una griglia di maturità in sei dimensioni e sei stadi collega la loro organizzazione ai risultati misurati.",
+  "Per las instituziuns collia ina grillia da maturitad en sis dimensiuns e sis stadis lur organisaziun cun ils resultats mesurads."
+ ],
+ "5230": [
+  "Grid and self-assessment",
+  "Raster und Selbstbewertung",
+  "Griglia e autovalutazione",
+  "Grillia ed autovalitaziun"
+ ],
+ "5231": [
+  "Improvement loop with institutions",
+  "Verbesserungskreislauf mit den Einrichtungen",
+  "Ciclo di miglioramento con le strutture",
+  "Ciclus da meglierament cun las instituziuns"
+ ],
+ "5232": null,
+ "5233": [
+  "Measure: accounts and quick questionnaire, verified by the team.",
+  "Messen: Erfahrungsberichte und Kurzfragebogen, vom Team geprüft.",
+  "Misurare: testimonianze e questionario rapido, verificati dal team.",
+  "Mesirar: perditgas e questiunari curt, verifitgads da l’equipa."
+ ],
+ "5234": [
+  "Report back: index, levels and indicators by department and by reason, sent to the institution with a 14-day right of reply.",
+  "Rückmelden: Index, Stufen und Kennzahlen pro Abteilung und Grund, der Einrichtung übermittelt, mit 14 Tagen Recht auf Gegendarstellung.",
+  "Restituire: indice, livelli e indicatori per reparto e per motivo, trasmessi alla struttura con diritto di replica di 14 giorni.",
+  "Restituir: index, nivels ed indicaturs tenor partiziun e tenor motiv, transmess a l’instituziun cun dretg da replica da 14 dis."
+ ],
+ "5235": [
+  "Act: corrective actions decided and documented by the institution in its quality plan.",
+  "Handeln: Korrekturmassnahmen, die die Einrichtung beschliesst und in ihrem Qualitätsplan dokumentiert.",
+  "Agire: azioni correttive decise e documentate dalla struttura nel proprio piano qualità.",
+  "Agir: acziuns correctivas decididas e documentadas da l’instituziun en ses plan da qualitad."
+ ],
+ "5236": [
+  "Re-evaluate: change in the index and indicators at six and twelve months.",
+  "Neu bewerten: Entwicklung von Index und Kennzahlen nach sechs und zwölf Monaten.",
+  "Rivalutare: evoluzione dell’indice e degli indicatori a sei e dodici mesi.",
+  "Reevaluar: svilup da l’index e dals indicaturs suenter sis e dudesch mais."
+ ],
+ "5237": [
+  "The effects tracked: perceived discrimination by institution and by department, positive feedback, response time and content of institutions’ replies, corrective actions, forgoing care, trust in the channel, exhaustion, experienced leadership, sense of coherence at work and care partnership. The targets and the before-and-after method are set out in the",
+  "Die verfolgten Wirkungen: wahrgenommene Diskriminierung pro Einrichtung und Abteilung, positive Rückmeldungen, Frist und Inhalt der Antworten der Einrichtungen, Korrekturmassnahmen, Verzicht auf Behandlung, Vertrauen in den Meldekanal, Erschöpfung, erlebte Führung, Kohärenzgefühl bei der Arbeit und Behandlungspartnerschaft. Die Zielwerte und die Vorher-nachher-Methode stehen im",
+  "Gli effetti monitorati: discriminazione percepita per struttura e per reparto, riscontri positivi, tempi e contenuto delle risposte delle strutture, azioni correttive, rinuncia alle cure, fiducia nel canale, esaurimento, leadership vissuta, senso di coerenza sul lavoro e partenariato di cura. Gli obiettivi e il metodo prima-dopo figurano nel",
+  "Ils effects observads: discriminaziun percepida tenor instituziun e tenor partiziun, respostas positivas, termin e cuntegn da las respostas da las instituziuns, acziuns correctivas, desistenza da la tgira, confidenza en il canal, exhaustiun, direcziun vivida, senn da coerenza al plaz da lavur e partenadi da tgira. Las finamiras e la metoda avant-suenter èn menziunadas en il"
+ ],
+ "5238": [
+  ", point 6b. A steering committee brings together partner institutions, invited cantonal authorities and associations; its membership will be published.",
+  ", Punkt 6b. Ein Begleitgremium vereint Partnereinrichtungen, eingeladene kantonale Behörden und Verbände; seine Zusammensetzung wird veröffentlicht.",
+  ", punto 6b. Un comitato di monitoraggio riunisce strutture partner, autorità cantonali invitate e associazioni; la sua composizione sarà pubblicata.",
+  ", punct 6b. In cumitè d’accumpagnament unescha instituziuns partnaras, autoritads chantunalas envidadas ed associaziuns; sia cumposiziun vegn publitgada."
+ ],
+ "5239": [
+  "Complementarity with existing schemes",
+  "Ergänzung zu bestehenden Systemen",
+  "Complementarità con i dispositivi esistenti",
+  "Cumplementaritad cun ils sistems existents"
+ ],
+ "5240": null,
+ "5241": [
+  "CIRS",
+  "CIRS",
+  "CIRS",
+  "CIRS"
+ ],
+ "5242": [
+  ": internal reporting of clinical safety incidents, managed by each institution. CareWatch is external to institutions and concerns equity of treatment.",
+  ": interne Meldung von Zwischenfällen der klinischen Sicherheit, von jeder Einrichtung selbst geführt. CareWatch ist von den Einrichtungen unabhängig und befasst sich mit der Gleichbehandlung.",
+  ": segnalazione interna di incidenti di sicurezza clinica, gestita da ciascuna struttura. CareWatch è esterno alle strutture e riguarda l’equità di trattamento.",
+  ": annunzia interna d’incidents da segirezza clinica, manegiada da mintga instituziun. CareWatch è extern a las instituziuns e s’occupa da l’equitad da tractament."
+ ],
+ "5243": [
+  "PatBox.ch",
+  "PatBox.ch",
+  "PatBox.ch",
+  "PatBox.ch"
+ ],
+ "5244": [
+  ": national reporting of individual incidents, from the patient’s point of view. CareWatch adds a standardised measure, an index per institution and open data, designed to be taken up by these schemes.",
+  ": nationale Meldung einzelner Zwischenfälle aus Sicht der Patientin oder des Patienten. CareWatch ergänzt eine standardisierte Messung, einen Index pro Einrichtung und offene Daten, die so angelegt sind, dass diese Systeme sie übernehmen können.",
+  ": segnalazione nazionale di incidenti individuali, dal punto di vista del paziente. CareWatch aggiunge una misura standardizzata, un indice per struttura e dati aperti, pensati per essere ripresi da questi dispositivi.",
+  ": annunzia naziunala d’incidents individuals, dal punct da vista dal pazient. CareWatch agiunscha ina mesira standardisada, in index per instituziun e datas averts, concepids per vegnir surpigliads da quests sistems."
+ ],
+ "5245": [
+  "ANQ PREMs",
+  "PREMs des ANQ",
+  "PREMs dell’ANQ",
+  "PREMs da l’ANQ"
+ ],
+ "5246": [
+  ": national satisfaction surveys. CareWatch offers a compatible equity dimension, with the aim of integrating it into existing surveys.",
+  ": nationale Zufriedenheitsbefragungen. CareWatch schlägt eine kompatible Dimension Chancengerechtigkeit vor, mit dem Ziel, sie in die bestehenden Befragungen zu integrieren.",
+  ": indagini nazionali sulla soddisfazione. CareWatch propone una dimensione di equità compatibile, con l’obiettivo di integrarla nelle indagini esistenti.",
+  ": enquistas naziunalas davart la satisfacziun. CareWatch propona ina dimensiun d’equitad cumpatibla, cun l’object da l’integrar en las enquistas existentas."
+ ],
+ "5247": [
+  "Hosting in Switzerland (database in Zurich, website in Geneva), data limited to what is necessary, anonymous reports.",
+  "Hosting in der Schweiz (Datenbank in Zürich, Website in Genf), Daten auf das Nötige beschränkt, anonyme Meldungen.",
+  "Hosting in Svizzera (database a Zurigo, sito a Ginevra), dati limitati allo stretto necessario, segnalazioni anonime.",
+  "Hosting en Svizra (banca da datas a Turitg, website a Genevra), datas limitadas al necessari, annunzias anonimas."
+ ],
+ "5248": [
+  "Human review of accounts; free-text entries stay in the database and are never passed on to institutions.",
+  "Menschliche Prüfung der Erfahrungsberichte; Freitexte bleiben in der Datenbank und werden nie an die Einrichtungen weitergegeben.",
+  "Rilettura umana delle testimonianze; i testi liberi restano nella banca dati e non vengono mai trasmessi alle strutture.",
+  "Revisiun umana da las perditgas; ils texts liberi restan en la banca da datas e na vegnan mai transmess a las instituziuns."
+ ],
+ "5249": [
+  "Published as overall figures, or as a summary sheet without personal data with the person’s consent.",
+  "Veröffentlichung in Gesamtzahlen oder als Kurzfassung ohne personenbezogene Daten, mit dem Einverständnis der Person.",
+  "Pubblicazione in cifre complessive, o in una scheda riassuntiva senza dati personali con il consenso della persona.",
+  "Publicaziun en cifras totalas u en in fegl resumà senza datas persunalas cun l’accord da la persuna."
+ ],
+ "5250": [
+  "Source code published under the AGPL-3.0 licence, open data under the CC BY 4.0 licence, with no dependence on a single supplier.",
+  "Quellcode unter der Lizenz AGPL-3.0 veröffentlicht, offene Daten unter der Lizenz CC BY 4.0, ohne Abhängigkeit von einem Anbieter.",
+  "Codice sorgente pubblicato con licenza AGPL-3.0, dati aperti con licenza CC BY 4.0, senza dipendenza da un fornitore.",
+  "Code da funtauna publitgà sut la licenza AGPL-3.0, datas averts sut la licenza CC BY 4.0, senza dependenza d’in furnitur."
+ ],
+ "5251": [
+  "GitHub repository",
+  "GitHub-Repository",
+  "Repository GitHub",
+  "Repository GitHub"
+ ],
+ "5252": null,
+ "5253": [
+  "Public, reproducible method; anonymised individual data.",
+  "Öffentliche, reproduzierbare Methode; anonymisierte Einzeldaten.",
+  "Metodo pubblico e riproducibile; dati individuali anonimizzati.",
+  "Metoda publica e reproducibla; datas individualas anonimisadas."
+ ],
+ "5254": [
+  "1. DMS scale",
+  "1. DMS-Skala",
+  "1. Scala DMS",
+  "1. Scala DMS"
+ ],
+ "5255": [
+  "The DMS scale (Discrimination in Medical Settings) measures, in 7 questions, the experience of discrimination in care.",
+  "Die DMS-Skala (Discrimination in Medical Settings) misst mit 7 Fragen die Erfahrung von Diskriminierung in der Gesundheitsversorgung.",
+  "La scala DMS (Discrimination in Medical Settings) misura, con 7 domande, l’esperienza di discriminazione nelle cure.",
+  "La scala DMS (Discrimination in Medical Settings) mesira cun 7 dumondas l’experientscha da discriminaziun en la tgira."
+ ],
+ "5256": [
+  "It is asked in reports and in the quick questionnaire, open to anyone who has received care. Questionnaire answers count towards the institution’s perceived discrimination, like verified reports.",
+  "Sie wird in den Meldungen und im Kurzfragebogen gestellt, der allen behandelten Personen offensteht. Die Antworten im Fragebogen zählen wie die geprüften Meldungen zur wahrgenommenen Diskriminierung der Einrichtung.",
+  "Viene posta nelle segnalazioni e nel questionario rapido, aperto a chiunque abbia ricevuto delle cure. Le risposte al questionario contano nella discriminazione percepita della struttura, come le segnalazioni verificate.",
+  "Ella vegn applitgada en las annunzias e en il questiunari curt, avert a mintga persuna tgirada. Las respostas dal questiunari cuntan en la discriminaziun percepida da l’instituziun, sco las annunzias verifitgadas."
+ ],
+ "5257": [
+  "2. Equity index per institution",
+  "2. Gerechtigkeitsindex pro Einrichtung",
+  "2. Indice di equità per struttura",
+  "2. Index d’equitad per instituziun"
+ ],
+ "5258": [
+  "Calculated automatically, solely from accounts",
+  "Automatisch berechnet, ausschliesslich auf Grundlage von Erfahrungsberichten",
+  "Calcolato automaticamente, esclusivamente a partire dalle testimonianze",
+  "Calculà automaticamain, mo sin basa da perditgas"
+ ],
+ "5259": [
+  "verified",
+  "geprüften",
+  "verificate",
+  "verifitgadas"
+ ],
+ "5260": [
+  "by moderation, and only from",
+  "von der Moderation, und erst ab",
+  "dalla moderazione, e solo a partire da",
+  "da la moderaziun, e mo a partir da"
+ ],
+ "5261": [
+  "5 verified accounts",
+  "5 geprüften Erfahrungsberichten",
+  "5 testimonianze verificate",
+  "5 perditgas verifitgadas"
+ ],
+ "5262": [
+  "for an institution. Below that, the institution shows “No evaluation yet”.",
+  "pro Einrichtung. Darunter zeigt die Einrichtung «Noch keine Bewertung» an.",
+  "per una struttura. Al di sotto, la struttura mostra «Ancora nessuna valutazione».",
+  "per ina instituziun. Sut quai mussa l’instituziun «Anc nagina valitaziun»."
+ ],
+ "5263": [
+  "Index (0 to 100) = 70 × (1 − perceived discrimination) + 30 × share of positive feedback.",
+  "Index (0 bis 100) = 70 × (1 − wahrgenommene Diskriminierung) + 30 × Anteil positiver Rückmeldungen.",
+  "Indice (da 0 a 100) = 70 × (1 − discriminazione percepita) + 30 × quota di riscontri positivi.",
+  "Index (da 0 fin 100) = 70 × (1 − discriminaziun percepida) + 30 × part da respostas positivas."
+ ],
+ "5264": [
+  "Perceived discrimination is the average of the answers on the DMS scale (0 = never, 1 = always) across verified reports; the share of positive feedback is the number of verified positive feedback items divided by the total number of verified accounts.",
+  "Die wahrgenommene Diskriminierung ist der Mittelwert der Antworten auf der DMS-Skala (0 = nie, 1 = immer) über die geprüften Meldungen; der Anteil positiver Rückmeldungen ist die Zahl der geprüften positiven Rückmeldungen geteilt durch die Gesamtzahl der geprüften Erfahrungsberichte.",
+  "La discriminazione percepita è la media delle risposte alla scala DMS (0 = mai, 1 = sempre) sulle segnalazioni verificate; la quota di riscontri positivi è il numero di riscontri positivi verificati diviso per il totale delle testimonianze verificate.",
+  "La discriminaziun percepida è la media da las respostas a la scala DMS (0 = mai, 1 = adina) tar las annunzias verifitgadas; la part da respostas positivas è il dumber da respostas positivas verifitgadas divisà tras il total da las perditgas verifitgadas."
+ ],
+ "5265": [
+  "Levels: 75 and above, Exemplary · 50 to 74, Satisfactory · 25 to 49, Needs improvement · under 25, Insufficient. The formula is applied in the database itself, identical for the website and the open data, with no other weighting.",
+  "Stufen: 75 und mehr, Vorbildlich · 50 bis 74, Befriedigend · 25 bis 49, Verbesserungsbedürftig · unter 25, Ungenügend. Die Formel wird in der Datenbank selbst angewendet, für die Website und die offenen Daten identisch, ohne weitere Gewichtung.",
+  "Livelli: 75 e oltre, Esemplare · da 50 a 74, Soddisfacente · da 25 a 49, Da migliorare · meno di 25, Insufficiente. La formula è applicata nella banca dati stessa, identica per il sito e per i dati aperti, senza altre ponderazioni.",
+  "Nivels: 75 e dapli, Exemplaric · 50 fin 74, Satisfacent · 25 fin 49, Da meglierar · main che 25, Insuffizient. La formula vegn applitgada en la banca da datas sezza, identica per la website e per las datas averts, senza ulteriura ponderaziun."
+ ],
+ "5266": [
+  "3. The 4 levels",
+  "3. Die 4 Stufen",
+  "3. I 4 livelli",
+  "3. Ils 4 nivels"
+ ],
+ "5267": null,
+ "5268": [
+  "4. Protection against misuse",
+  "4. Schutz vor Missbrauch",
+  "4. Protezione contro gli abusi",
+  "4. Protecziun cunter l’abus"
+ ],
+ "5269": null,
+ "5270": [
+  "Postcode check",
+  "Überprüfung der Postleitzahl",
+  "Verifica del codice postale",
+  "Controlla dal code postal"
+ ],
+ "5271": [
+  "Moderation within 48h",
+  "Moderation innert 48h",
+  "Moderazione entro 48h",
+  "Moderaziun entaifer 48h"
+ ],
+ "5272": [
+  "Right to contest (14 days)",
+  "Einspracherecht (14 Tage)",
+  "Diritto di contestazione (14 giorni)",
+  "Dretg da contestaziun (14 dis)"
+ ],
+ "5273": [
+  "Equity index per institution (from 5 verified accounts)",
+  "Gerechtigkeitsindex pro Einrichtung (ab 5 geprüften Erfahrungsberichten)",
+  "Indice di equità per struttura (da 5 testimonianze verificate)",
+  "Index d’equitad per instituziun (a partir da 5 perditgas verifitgadas)"
+ ],
+ "5274": null,
+ "5275": [
+  "5. Mapping access to care",
+  "5. Übersicht über den Zugang zur Versorgung",
+  "5. Mappa dell’accesso alle cure",
+  "5. Cartografia da l’access a la tgira"
+ ],
+ "5276": null,
+ "5277": [
+  "Beyond equity of treatment, CareWatch™ documents equity of access along four axes:",
+  "Über die Gleichbehandlung hinaus dokumentiert CareWatch™ die Chancengerechtigkeit beim Zugang entlang von vier Achsen:",
+  "Oltre all’equità di trattamento, CareWatch™ documenta l’equità di accesso lungo quattro assi:",
+  "Ultra l’equitad da tractament documentescha CareWatch™ l’equitad d’access tenor quatter axas:"
+ ],
+ "5278": null,
+ "5279": null,
+ "5280": [
+  "— Availability of advanced technical facilities (ultrasound-guided vascular access, apheresis, high-resolution imaging)",
+  "— Verfügbarkeit fortgeschrittener technischer Ausstattung (ultraschallgesteuerter Gefässzugang, Apherese, hochauflösende Bildgebung)",
+  "— Disponibilità di piattaforme tecniche avanzate (accesso vascolare ecoguidato, aferesi, imaging ad alta risoluzione)",
+  "— Disponibilitad da plattafurmas tecnicas avanzadas (access vascular guidà per ultraschal, afereza, imaginaziun d’autra resoluziun)"
+ ],
+ "5281": [
+  "Rare and neglected diseases",
+  "Seltene und vernachlässigte Krankheiten",
+  "Malattie rare e trascurate",
+  "Malsognas raras e negligidas"
+ ],
+ "5282": [
+  "— Specialist consultations for blood diseases (sickle cell disease, thalassaemia), connective tissue diseases (Ehlers-Danlos, Marfan), neurodevelopmental conditions (ASD, ADHD, dys disorders), autoimmune diseases (lupus, rheumatoid arthritis), neglected chronic conditions (long COVID, endometriosis, fibromyalgia, chronic fatigue syndrome), listed via ERN EuroBloodNet, ORPHANET and kosek",
+  "— Spezialsprechstunden für Blutkrankheiten (Sichelzellkrankheit, Thalassämie), Bindegewebserkrankungen (Ehlers-Danlos, Marfan), Neuroentwicklungsstörungen (ASS, ADHS, Dys-Störungen), Autoimmunerkrankungen (Lupus, rheumatoide Arthritis), vernachlässigte chronische Erkrankungen (Long COVID, Endometriose, Fibromyalgie, chronisches Erschöpfungssyndrom), erfasst über ERN EuroBloodNet, ORPHANET und kosek",
+  "— Consulti specialistici per le malattie del sangue (drepanocitosi, talassemia), le malattie del tessuto connettivo (Ehlers-Danlos, Marfan), i disturbi del neurosviluppo (ASD, ADHD, disturbi dell’apprendimento «dys»), le malattie autoimmuni (lupus, artrite reumatoide), le condizioni croniche trascurate (long COVID, endometriosi, fibromialgia, sindrome da stanchezza cronica), indicati tramite ERN EuroBloodNet, ORPHANET e kosek",
+  "— Consultaziuns spezialisadas per malsognas dal sang (drepanocitosa, talassemia), malsognas dal teissi connectiv (Ehlers-Danlos, Marfan), disturbis dal svilup neuronal (ASD, ADHD, disturbis dys), malsognas autoimmunas (lupus, artrit reumatoida), cundiziuns cronicas negligidas (COVID lung, endometriosa, fibromialgia, sindrom da stanchezza cronica), renviadas via ERN EuroBloodNet, ORPHANET e kosek"
+ ],
+ "5283": [
+  "— Care dedicated to migrants, undocumented people, people in precarious situations, or people with specific needs",
+  "— Versorgung für Menschen mit Migrationserfahrung, ohne Aufenthaltsstatus, in prekären Lebenslagen oder mit besonderen Bedürfnissen",
+  "— Cure dedicate alle persone migranti, senza documenti, in situazione di precarietà o con bisogni specifici",
+  "— Tgira dedicada a persunas migrantas, senza palpiers, en situaziun precara u cun basegns spezifics"
+ ],
+ "5284": [
+  "Interpreting and mediation",
+  "Dolmetschen und Vermittlung",
+  "Interpretariato e mediazione",
+  "Interpretariat e mediaziun"
+ ],
+ "5285": [
+  "— Community interpreting services (Appartenances, Interpret) and integrated intercultural mediation",
+  "— Dienste für interkulturelles Dolmetschen (Appartenances, Interpret) und integrierte interkulturelle Vermittlung",
+  "— Servizi di interpretariato comunitario (Appartenances, Interpret) e mediazione interculturale integrata",
+  "— Servetschs d’interpretariat communitar (Appartenances, Interpret) e mediaziun interculturala integrada"
+ ],
+ "5286": [
+  "Sources: institutional websites, ERN EuroBloodNet, ORPHANET Switzerland, CareWatch™ partners. Data verified quarterly.",
+  "Quellen: Websites der Einrichtungen, ERN EuroBloodNet, ORPHANET Schweiz, Partner von CareWatch™. Daten vierteljährlich geprüft.",
+  "Fonti: siti istituzionali, ERN EuroBloodNet, ORPHANET Svizzera, partner di CareWatch™. Dati verificati trimestralmente.",
+  "Funtaunas: websites instituziunalas, ERN EuroBloodNet, ORPHANET Svizra, partners da CareWatch™. Datas verifitgadas mintga quartal."
+ ],
+ "5287": null,
+ "5288": [
+  "6. Improvement loop with institutions",
+  "6. Verbesserungskreislauf mit den Einrichtungen",
+  "6. Ciclo di miglioramento con le strutture",
+  "6. Ciclus da meglierament cun las instituziuns"
+ ],
+ "5289": [
+  "Measure, report back, act, re-evaluate. The institution receives its indicators by department and by reason, with a 14-day right of reply, documents its corrective actions in its quality plan, and follows the change at six and twelve months.",
+  "Messen, rückmelden, handeln, neu bewerten. Die Einrichtung erhält ihre Kennzahlen pro Abteilung und Grund, mit 14 Tagen Recht auf Gegendarstellung, dokumentiert ihre Korrekturmassnahmen in ihrem Qualitätsplan und verfolgt die Entwicklung nach sechs und zwölf Monaten.",
+  "Misurare, restituire, agire, rivalutare. La struttura riceve i propri indicatori per reparto e per motivo, con un diritto di replica di 14 giorni, documenta le proprie azioni correttive nel piano qualità e segue l’evoluzione a sei e dodici mesi.",
+  "Mesirar, restituir, agir, reevaluar. L’instituziun survegn ses indicaturs tenor partiziun e tenor motiv, cun in dretg da replica da 14 dis, documentescha sias acziuns correctivas en ses plan da qualitad e suonda il svilup suenter sis e dudesch mais."
+ ],
+ "5290": null,
+ "5291": [
+  "The effects tracked: perceived discrimination by institution and by department, positive feedback, response time and content, corrective actions, forgoing care, exhaustion, experienced leadership, sense of coherence at work and care partnership.",
+  "Die verfolgten Wirkungen: wahrgenommene Diskriminierung pro Einrichtung und Abteilung, positive Rückmeldungen, Frist und Inhalt der Antworten, Korrekturmassnahmen, Verzicht auf Behandlung, Erschöpfung, erlebte Führung, Kohärenzgefühl bei der Arbeit und Behandlungspartnerschaft.",
+  "Gli effetti monitorati: discriminazione percepita per struttura e per reparto, riscontri positivi, tempi e contenuto delle risposte, azioni correttive, rinuncia alle cure, esaurimento, leadership vissuta, senso di coerenza sul lavoro e partenariato di cura.",
+  "Ils effects observads: discriminaziun percepida tenor instituziun e tenor partiziun, respostas positivas, termin e cuntegn da las respostas, acziuns correctivas, desistenza da la tgira, exhaustiun, direcziun vivida, senn da coerenza al plaz da lavur e partenadi da tgira."
+ ],
+ "5292": [
+  "6b. Expected effects on services: targets and method",
+  "6b. Erwartete Wirkungen auf die Leistungen: Zielwerte und Methode",
+  "6b. Effetti attesi sulle prestazioni: obiettivi e metodo",
+  "6b. Effects spetgads sin las prestaziuns: finamiras e metoda"
+ ],
+ "5293": [
+  "Proposed target values for a 24-month pilot in the participating departments, to be reviewed with the institutions and the steering committee before launch.",
+  "Vorgeschlagene Zielwerte für ein 24-monatiges Pilotprojekt in den teilnehmenden Abteilungen, vor dem Start mit den Einrichtungen und dem Begleitgremium zu überprüfen.",
+  "Valori obiettivo proposti per un progetto pilota di 24 mesi nei reparti partecipanti, da rivedere con le strutture e il comitato di monitoraggio prima dell’avvio.",
+  "Valurs finamiras proponidas per in project pilot da 24 mais en las partiziuns participantas, da revider cun las instituziuns e cun il cumitè d’accumpagnament avant il lantschament."
+ ],
+ "5294": null,
+ "5295": [
+  "Indicator",
+  "Kennzahl",
+  "Indicatore",
+  "Indicatur"
+ ],
+ "5296": [
+  "Measurement",
+  "Messung",
+  "Misura",
+  "Mesira"
+ ],
+ "5297": [
+  "Target at 24 months",
+  "Zielwert nach 24 Monaten",
+  "Obiettivo a 24 mesi",
+  "Finamira suenter 24 mais"
+ ],
+ "5298": [
+  "Perceived discrimination (DMS)",
+  "Wahrgenommene Diskriminierung (DMS)",
+  "Discriminazione percepita (DMS)",
+  "Discriminaziun percepida (DMS)"
+ ],
+ "5299": [
+  "Average by department, quick questionnaire and verified reports",
+  "Mittelwert pro Abteilung, Kurzfragebogen und geprüfte Meldungen",
+  "Media per reparto, questionario rapido e segnalazioni verificate",
+  "Media tenor partiziun, questiunari curt ed annunzias verifitgadas"
+ ],
+ "5300": [
+  "20% decrease between the baseline period and month 24",
+  "Rückgang um 20 % zwischen Referenzperiode und Monat 24",
+  "Calo del 20 % tra il periodo di riferimento e il mese 24",
+  "Calar per 20 % tranter il temp da referenza e il mais 24"
+ ],
+ "5301": [
+  "Share of verified accounts that are positive, by institution",
+  "Anteil der geprüften Erfahrungsberichte positiver Art, pro Einrichtung",
+  "Quota di testimonianze verificate di tipo positivo, per struttura",
+  "Part da las perditgas verifitgadas da tip positiv, per instituziun"
+ ],
+ "5302": [
+  "At least 30% in the participating departments",
+  "Mindestens 30 % in den teilnehmenden Abteilungen",
+  "Almeno il 30 % nei reparti partecipanti",
+  "Almain 30 % en las partiziuns participantas"
+ ],
+ "5303": [
+  "Institutions’ response",
+  "Antwort der Einrichtungen",
+  "Risposta delle strutture",
+  "Resposta da las instituziuns"
+ ],
+ "5304": [
+  "Share of verified accounts that received a reply within 14 days",
+  "Anteil der geprüften Erfahrungsberichte, die innert 14 Tagen eine Antwort erhalten haben",
+  "Quota di testimonianze verificate che hanno ricevuto una risposta entro 14 giorni",
+  "Part da las perditgas verifitgadas che han survegnì ina resposta entaifer 14 dis"
+ ],
+ "5305": [
+  "100% in the partner institutions",
+  "100 % in den Partnereinrichtungen",
+  "100 % nelle strutture partner",
+  "100 % en las instituziuns partnaras"
+ ],
+ "5306": [
+  "Corrective actions",
+  "Korrekturmassnahmen",
+  "Azioni correttive",
+  "Acziuns correctivas"
+ ],
+ "5307": [
+  "Actions documented in the quality plan, by department and by half-year",
+  "Im Qualitätsplan dokumentierte Massnahmen, pro Abteilung und Semester",
+  "Azioni documentate nel piano qualità, per reparto e per semestre",
+  "Acziuns documentadas en il plan da qualitad, tenor partiziun e tenor mez onn"
+ ],
+ "5308": [
+  "At least one action per participating department per half-year",
+  "Mindestens eine Massnahme pro teilnehmende Abteilung und Semester",
+  "Almeno un’azione per reparto partecipante e per semestre",
+  "Almain ina acziun per partiziun participanta e per mez onn"
+ ],
+ "5309": [
+  "Answer to the question “did you forgo care after this experience?”",
+  "Antwort auf die Frage «Haben Sie nach diesem Erlebnis auf Behandlung verzichtet?»",
+  "Risposta alla domanda «Dopo questa esperienza ha rinunciato a delle cure?»",
+  "Resposta a la dumonda «Avais Vus desistì da la tgira suenter questa experientscha?»"
+ ],
+ "5310": [
+  "25% decrease between baseline and month 24",
+  "Rückgang um 25 % zwischen Referenz und Monat 24",
+  "Calo del 25 % tra riferimento e mese 24",
+  "Calar per 25 % tranter referenza e mais 24"
+ ],
+ "5311": [
+  "Trust in the channel",
+  "Vertrauen in den Meldekanal",
+  "Fiducia nel canale",
+  "Confidenza en il canal"
+ ],
+ "5312": [
+  "Annual survey of patients and staff in the participating departments",
+  "Jährliche Befragung der Patient:innen und des Personals der teilnehmenden Abteilungen",
+  "Indagine annuale presso i pazienti e il personale dei reparti partecipanti",
+  "Enquista annuala tar ils pazients e las pazientas e tar il persunal da las partiziuns participantas"
+ ],
+ "5313": [
+  "At least 60% reported trust at month 24",
+  "Mindestens 60 % angegebenes Vertrauen im Monat 24",
+  "Almeno il 60 % di fiducia dichiarata al mese 24",
+  "Almain 60 % da confidenza declerada tar il mais 24"
+ ],
+ "5314": [
+  "Dedicated question in the staff barometer: exhaustion felt because of work over the last four weeks, 0 to 10, by department",
+  "Eigene Frage des Personalbarometers: durch die Arbeit empfundene Erschöpfung in den letzten vier Wochen, 0 bis 10, pro Abteilung",
+  "Domanda dedicata del barometro del personale: esaurimento percepito a causa del lavoro nelle ultime quattro settimane, da 0 a 10, per reparto",
+  "Dumonda dedicada dal barometer dal persunal: exhaustiun sentida tras la lavur durant las ultimas quatter emnas, 0 fin 10, tenor partiziun"
+ ],
+ "5315": [
+  "20% decrease between baseline and month 24; share of answers at 8 or more halved",
+  "Rückgang um 20 % zwischen Referenz und Monat 24; Anteil der Antworten ab 8 halbiert",
+  "Calo del 20 % tra riferimento e mese 24; quota di risposte pari a 8 o più dimezzata",
+  "Calar per 20 % tranter referenza e mais 24; part da las respostas da 8 u dapli dimezzada"
+ ],
+ "5316": [
+  "Dedicated question: “my manager puts themselves at the service of the team”, agreement 0 to 10, by department",
+  "Eigene Frage: «Meine Vorgesetzte oder mein Vorgesetzter stellt sich in den Dienst des Teams», Zustimmung 0 bis 10, pro Abteilung",
+  "Domanda dedicata: «la mia o il mio responsabile si mette al servizio del team», grado di accordo da 0 a 10, per reparto",
+  "Dumonda dedicada: «mia manadra u mes manader sa metta al servetsch da l’equipa», consentiment 0 fin 10, tenor partiziun"
+ ],
+ "5317": [
+  "At least 70% of answers at 7 or more at month 24; departments below 5 flagged to management",
+  "Mindestens 70 % der Antworten bei 7 oder mehr im Monat 24; Abteilungen unter 5 werden der Leitung gemeldet",
+  "Almeno il 70 % di risposte pari a 7 o più al mese 24; reparti sotto 5 segnalati alla direzione",
+  "Almain 70 % da respostas da 7 u dapli tar il mais 24; partiziuns sut 5 segnalads a la direcziun"
+ ],
+ "5318": [
+  "Six questions from the staff barometer: understanding, managing, finding meaning, rescaled to 0 to 10, by department; resources and stressors tracked separately. Original wording, inspired by Antonovsky, Work-SoC and SALSA",
+  "Sechs Fragen des Personalbarometers: verstehen, bewältigen, Sinn finden, auf 0 bis 10 umgerechnet, pro Abteilung; Ressourcen und Stressoren separat erfasst. Eigene Formulierungen, angelehnt an Antonovsky, Work-SoC und SALSA",
+  "Sei domande del barometro del personale: comprendere, gestire, dare senso, riportate su una scala da 0 a 10, per reparto; risorse e fattori di stress monitorati a parte. Formulazioni originali, ispirate ad Antonovsky, Work-SoC e SALSA",
+  "Sis dumondas dal barometer dal persunal: chapir, surmonar, dar senn, rapportadas sin 0 fin 10, tenor partiziun; resursas e stressurs observads separadamain. Formulaziuns originalas, inspiradas da Antonovsky, Work-SoC e SALSA"
+ ],
+ "5319": [
+  "Increase of one point between baseline and month 24; resources higher than stressors",
+  "Anstieg um einen Punkt zwischen Referenz und Monat 24; Ressourcen grösser als Stressoren",
+  "Aumento di un punto tra riferimento e mese 24; risorse superiori ai fattori di stress",
+  "Cresctiva d’in punct tranter referenza e mais 24; resursas pli grondas che ils stressurs"
+ ],
+ "5320": [
+  "Three questions from the barometer, seen by patients and by staff: understanding, being listened to, deciding together, 0 to 10, by department. Inspired by CollaboRATE (Elwyn et al., 2013) and the Montreal model (Pomey et al., 2015), wording adapted",
+  "Drei Fragen des Barometers, aus Sicht der Patient:innen und des Personals: verstehen, gehört werden, gemeinsam entscheiden, 0 bis 10, pro Abteilung. Angelehnt an CollaboRATE (Elwyn et al., 2013) und das Montreal-Modell (Pomey et al., 2015), Formulierung angepasst",
+  "Tre domande del barometro, viste dai pazienti e dal personale: comprendere, essere ascoltati, decidere insieme, da 0 a 10, per reparto. Ispirate a CollaboRATE (Elwyn et al., 2013) e al modello di Montréal (Pomey et al., 2015), formulazione adattata",
+  "Trais dumondas dal barometer, vesidas dals pazients e da las pazientas e dal persunal: chapir, esser dudì, decider ensemen, 0 fin 10, tenor partiziun. Inspiradas da CollaboRATE (Elwyn et al., 2013) e dal model da Montréal (Pomey et al., 2015), formulaziun adattada"
+ ],
+ "5321": [
+  "Increase of one point between baseline and month 24; gap between patients and staff under one point",
+  "Anstieg um einen Punkt zwischen Referenz und Monat 24; Abstand zwischen Patient:innen und Personal unter einem Punkt",
+  "Aumento di un punto tra riferimento e mese 24; scarto tra pazienti e personale inferiore a un punto",
+  "Cresctiva d’in punct tranter referenza e mais 24; differenza tranter pazients e persunal main ch’in punct"
+ ],
+ "5322": null,
+ "5323": null,
+ "5324": null,
+ "5325": [
+  "Method.",
+  "Methode.",
+  "Metodo.",
+  "Metoda."
+ ],
+ "5326": [
+  "Three baseline months per department before any report-back, then continuous measurement, compared at months 12 and 24. At least 30 answers per quarter and per department are needed to interpret a change. Departments that do not yet take part serve as a comparison. Results by department and by reason, without free text, published as open data at institution level.",
+  "Drei Referenzmonate pro Abteilung vor jeder Rückmeldung, danach laufende Messung, verglichen mit den Monaten 12 und 24. Es braucht mindestens 30 Antworten pro Quartal und Abteilung, um eine Veränderung zu deuten. Abteilungen, die noch nicht teilnehmen, dienen als Vergleich. Ergebnisse pro Abteilung und Grund, ohne Freitext, als offene Daten auf Ebene der Einrichtung veröffentlicht.",
+  "Tre mesi di riferimento per reparto prima di ogni restituzione, poi misurazione continua, confrontata con i mesi 12 e 24. Servono almeno 30 risposte per trimestre e per reparto per interpretare una variazione. I reparti che non partecipano ancora servono da confronto. Risultati per reparto e per motivo, senza testo libero, pubblicati come dati aperti a livello di struttura.",
+  "Trais mais da referenza per partiziun avant mintga restituziun, lura mesira cuntinuanta, cumparada cun ils mais 12 e 24. I vegnan necessarias almain 30 respostas per quartal e per partiziun per interpretar ina midada. Las partiziuns che na participeschan anc betg servan da cumparegliaziun. Resultats tenor partiziun e tenor motiv, senza text liber, publitgads sco datas averts a nivel da l’instituziun."
+ ],
+ "5327": null,
+ "5328": null,
+ "5329": [
+  "7. Protection against re-identification",
+  "7. Schutz vor Re-Identifizierung",
+  "7. Protezione contro la reidentificazione",
+  "7. Protecziun cunter la reidentificaziun"
+ ],
+ "5330": [
+  "Free-text entries stay in the database, read by the team, and are never passed on to institutions.",
+  "Die Freitexte bleiben in der Datenbank, werden vom Team gelesen und nie an die Einrichtungen weitergegeben.",
+  "I testi liberi restano nella banca dati, riletti dal team, e non vengono mai trasmessi alle strutture.",
+  "Ils texts liberi restan en la banca da datas, vegnan legids da l’equipa e na vegnan mai transmess a las instituziuns."
+ ],
+ "5331": [
+  "Indicators are published per institution from five verified accounts, never below that.",
+  "Die Kennzahlen werden pro Einrichtung ab fünf geprüften Erfahrungsberichten veröffentlicht, nie darunter.",
+  "Gli indicatori sono pubblicati per struttura a partire da cinque testimonianze verificate, mai al di sotto.",
+  "Ils indicaturs vegnan publitgads per instituziun a partir da tschintg perditgas verifitgadas, mai sut quai."
+ ],
+ "5332": [
+  "A summary sheet is only published with the person’s consent, after details have been generalised (dates, precise department names, rare circumstances).",
+  "Eine Kurzfassung wird nur mit dem Einverständnis der Person veröffentlicht, nachdem die Details verallgemeinert wurden (Daten, genaue Abteilungsnamen, seltene Umstände).",
+  "Una scheda riassuntiva viene pubblicata solo con il consenso della persona, dopo aver generalizzato i dettagli (date, nomi precisi dei reparti, circostanze rare).",
+  "In fegl resumà vegn publitgà mo cun l’accord da la persuna, suenter ch’ils detagls èn vegnids generalisads (datas, nums precis da partiziuns, circumstanzas raras)."
+ ],
+ "5333": [
+  "The open data contain the summary sheet, the DMS score and the institution, with no exact date, no precise age, no narrative.",
+  "Die offenen Daten enthalten die Kurzfassung, den DMS-Wert und die Einrichtung, ohne genaues Datum, ohne genaues Alter, ohne Schilderung.",
+  "I dati aperti contengono la scheda riassuntiva, il punteggio DMS e la struttura, senza data esatta, senza età precisa, senza racconto.",
+  "Las datas averts cuntegnan il fegl resumà, il score DMS e l’instituziun, senza data exacta, senza vegliadetgna precisa, senza raquint."
+ ],
+ "5334": [
+  "8. Existing schemes",
+  "8. Bestehende Systeme",
+  "8. Dispositivi esistenti",
+  "8. Sistems existents"
+ ],
+ "5335": [
+  "CIRS: internal reporting of clinical safety incidents. PatBox.ch: national reporting of individual incidents from the patient’s point of view. ANQ PREMs: national satisfaction surveys.",
+  "CIRS: interne Meldung von Zwischenfällen der klinischen Sicherheit. PatBox.ch: nationale Meldung einzelner Zwischenfälle aus Sicht der Patientin oder des Patienten. PREMs des ANQ: nationale Zufriedenheitsbefragungen.",
+  "CIRS: segnalazione interna di incidenti di sicurezza clinica. PatBox.ch: segnalazione nazionale di incidenti individuali dal punto di vista del paziente. PREMs dell’ANQ: indagini nazionali sulla soddisfazione.",
+  "CIRS: annunzia interna d’incidents da segirezza clinica. PatBox.ch: annunzia naziunala d’incidents individuals dal punct da vista dal pazient. PREMs da l’ANQ: enquistas naziunalas davart la satisfacziun."
+ ],
+ "5336": [
+  "CareWatch adds a standardised measure of equity of treatment, independent of institutions, comparable between them and published as open data. Its indicators are designed to be taken up by these schemes; the team also proposes an equity dimension for existing surveys.",
+  "CareWatch ergänzt eine standardisierte Messung der Gleichbehandlung, unabhängig von den Einrichtungen, zwischen ihnen vergleichbar und als offene Daten veröffentlicht. Die Kennzahlen sind so angelegt, dass diese Systeme sie übernehmen können; das Team schlägt zudem eine Dimension Chancengerechtigkeit für die bestehenden Befragungen vor.",
+  "CareWatch aggiunge una misura standardizzata dell’equità di trattamento, indipendente dalle strutture, confrontabile tra loro e pubblicata come dati aperti. I suoi indicatori sono pensati per essere ripresi da questi dispositivi; il team propone inoltre una dimensione di equità per le indagini esistenti.",
+  "CareWatch agiunscha ina mesira standardisada da l’equitad da tractament, independenta da las instituziuns, cumparegliabla tranter ellas e publitgada sco datas averts. Ses indicaturs èn concepids per vegnir surpigliads da quests sistems; l’equipa propona er ina dimensiun d’equitad per las enquistas existentas."
+ ],
+ "5337": [
+  "What do you do with the data collected?",
+  "Was machen Sie mit den erhobenen Daten?",
+  "Che cosa fate con i dati raccolti?",
+  "Tge fais Vus cun las datas rimnadas?"
+ ]
+}

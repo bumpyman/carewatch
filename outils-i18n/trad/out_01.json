@@ -1,0 +1,592 @@
+{
+ "0": null,
+ "1": null,
+ "2": null,
+ "3": null,
+ "4": null,
+ "5": null,
+ "6": null,
+ "7": null,
+ "8": null,
+ "9": null,
+ "10": null,
+ "11": null,
+ "12": null,
+ "13": null,
+ "14": null,
+ "15": null,
+ "16": null,
+ "17": null,
+ "18": null,
+ "19": null,
+ "20": null,
+ "21": null,
+ "22": null,
+ "23": null,
+ "24": null,
+ "25": null,
+ "26": null,
+ "27": null,
+ "28": null,
+ "29": null,
+ "30": null,
+ "31": null,
+ "32": null,
+ "33": null,
+ "34": null,
+ "35": null,
+ "36": null,
+ "37": null,
+ "38": null,
+ "39": null,
+ "40": null,
+ "41": null,
+ "42": null,
+ "43": null,
+ "44": null,
+ "45": null,
+ "46": null,
+ "47": null,
+ "48": null,
+ "49": null,
+ "50": null,
+ "51": null,
+ "52": null,
+ "53": null,
+ "54": null,
+ "55": null,
+ "56": null,
+ "57": null,
+ "58": [
+  "Too many recent submissions from your connection. Please try again in an hour.",
+  "Von Ihrer Verbindung aus wurde in letzter Zeit zu oft gesendet. Bitte versuchen Sie es in einer Stunde erneut.",
+  "Troppi invii recenti dalla Sua connessione. Riprovi tra un’ora.",
+  "Memia blers trametts dapi Vossa colliaziun. Empruvai danovamain en ina ura."
+ ],
+ "59": [
+  "The description is too short.",
+  "Die Beschreibung ist zu kurz.",
+  "La descrizione è troppo breve.",
+  "La descripziun è memia curta."
+ ],
+ "60": [
+  "The text is too long.",
+  "Der Text ist zu lang.",
+  "Il testo è troppo lungo.",
+  "Il text è memia lung."
+ ],
+ "61": [
+  "A field was not accepted (",
+  "Ein Feld wurde nicht akzeptiert (",
+  "Un campo non è stato accettato (",
+  "In champ n’è betg vegnì acceptà ("
+ ],
+ "62": [
+  "Unable to connect. Please try again in a moment.",
+  "Verbindung nicht möglich. Bitte versuchen Sie es gleich noch einmal.",
+  "Connessione impossibile. Riprovi tra un istante.",
+  "Colliaziun betg pussaivla. Empruvai danovamain en in mument."
+ ],
+ "63": [
+  "Positive experience",
+  "Positive Erfahrung",
+  "Esperienza positiva",
+  "Experientscha positiva"
+ ],
+ "64": [
+  "Experience barometer",
+  "Erfahrungsbarometer",
+  "Barometro dell’esperienza",
+  "Barometer da l’experientscha"
+ ],
+ "65": [
+  "Report",
+  "Meldung",
+  "Segnalazione",
+  "Annunzia"
+ ],
+ "66": [
+  "You are treated with less courtesy than other people.",
+  "Man behandelt Sie weniger höflich als andere Personen.",
+  "Si viene trattati con meno cortesia delle altre persone.",
+  "Ins Vus tracta cun main curtaschia che las autras personas."
+ ],
+ "67": [
+  "You are treated with less respect than other people.",
+  "Man behandelt Sie mit weniger Respekt als andere Personen.",
+  "Si viene trattati con meno rispetto di quanto avvenga per le altre persone.",
+  "Ins Vus tracta cun main respect che las autras personas."
+ ],
+ "68": [
+  "You receive a lower quality of service than others.",
+  "Sie erhalten eine schlechtere Leistung als andere.",
+  "Il servizio che si riceve è di qualità inferiore rispetto agli altri.",
+  "Vus survegnis in servetsch da main buna qualitad che las autras personas."
+ ],
+ "69": [
+  "A doctor or nurse acts as if they thought you were not intelligent.",
+  "Ärzt:innen oder Pflegefachpersonen verhalten sich, als hielten sie Sie für nicht intelligent.",
+  "Un medico o un’infermiera si comporta come se La ritenesse poco intelligente.",
+  "In medi u ina flegiadra sa cumporta sco sch’el/ella pensass che Vus n’essas betg intelligent(a)."
+ ],
+ "70": [
+  "A doctor or nurse acts as if they were afraid of you.",
+  "Ärzt:innen oder Pflegefachpersonen verhalten sich, als hätten sie Angst vor Ihnen.",
+  "Un medico o un’infermiera si comporta come se avesse paura di Lei.",
+  "In medi u ina flegiadra sa cumporta sco sch’el/ella avess tema da Vus."
+ ],
+ "71": [
+  "A doctor or nurse acts as if they were superior to you.",
+  "Ärzt:innen oder Pflegefachpersonen verhalten sich, als wären sie Ihnen überlegen.",
+  "Un medico o un’infermiera si comporta come se fosse superiore a Lei.",
+  "In medi u ina flegiadra sa cumporta sco sch’el/ella fiss superiur(a) a Vus."
+ ],
+ "72": [
+  "You feel that a doctor or nurse is not listening to you.",
+  "Sie haben den Eindruck, dass Ärzt:innen oder Pflegefachpersonen Ihnen nicht zuhören.",
+  "Ha l’impressione che un medico o un’infermiera non La ascolti.",
+  "Vus avais l’impressiun ch’in medi u ina flegiadra na Vus tadlia betg."
+ ],
+ "73": [
+  "You are treated with less courtesy than your colleagues.",
+  "Man behandelt Sie weniger höflich als Ihre Kolleg:innen.",
+  "Si viene trattati con meno cortesia dei colleghi e delle colleghe.",
+  "Ins Vus tracta cun main curtaschia che Vossas collegas e Vos collegas."
+ ],
+ "74": [
+  "You are treated with less respect than your colleagues.",
+  "Man behandelt Sie mit weniger Respekt als Ihre Kolleg:innen.",
+  "Si viene trattati con meno rispetto di quanto avvenga per i colleghi e le colleghe.",
+  "Ins Vus tracta cun main respect che Vossas collegas e Vos collegas."
+ ],
+ "75": [
+  "You are given the tasks or schedules that others do not want.",
+  "Man überträgt Ihnen die Aufgaben oder Arbeitszeiten, die andere nicht wollen.",
+  "Le vengono affidati i compiti o gli orari che gli altri non vogliono.",
+  "Ins Vus surdat las incumbensas u ils urars che las autras personas na vulan betg."
+ ],
+ "76": [
+  "A colleague or manager acts as if they thought you were not competent.",
+  "Kolleg:innen oder Vorgesetzte verhalten sich, als hielten sie Sie für nicht kompetent.",
+  "Un collega o un superiore si comporta come se La ritenesse poco competente.",
+  "In/ina collega u manader/manadra sa cumporta sco sch’el/ella pensass che Vus n’essas betg cumpetent(a)."
+ ],
+ "77": [
+  "A colleague or manager acts as if they were afraid of you.",
+  "Kolleg:innen oder Vorgesetzte verhalten sich, als hätten sie Angst vor Ihnen.",
+  "Un collega o un superiore si comporta come se avesse paura di Lei.",
+  "In/ina collega u manader/manadra sa cumporta sco sch’el/ella avess tema da Vus."
+ ],
+ "78": [
+  "A colleague or manager acts as if they were superior to you.",
+  "Kolleg:innen oder Vorgesetzte verhalten sich, als wären sie Ihnen überlegen.",
+  "Un collega o un superiore si comporta come se fosse superiore a Lei.",
+  "In/ina collega u manader/manadra sa cumporta sco sch’el/ella fiss superiur(a) a Vus."
+ ],
+ "79": [
+  "You feel that a colleague or manager is not listening to you.",
+  "Sie haben den Eindruck, dass Kolleg:innen oder Vorgesetzte Ihnen nicht zuhören.",
+  "Ha l’impressione che un collega o un superiore non La ascolti.",
+  "Vus avais l’impressiun ch’in/ina collega u manader/manadra na Vus tadlia betg."
+ ],
+ "80": [
+  "Over the last four weeks, how exhausted have you felt because of your work? (0 not at all, 10 completely)",
+  "Wie erschöpft haben Sie sich in den letzten vier Wochen durch Ihre Arbeit gefühlt? (0 überhaupt nicht, 10 völlig)",
+  "Nelle ultime quattro settimane, quanto Le ha tolto energie il suo lavoro? (0 per niente, 10 completamente)",
+  "Durant las ultimas quatter emnas, fin tge mesira essas Vus stà/stada extenuà/extenuada da Voss lavur? (0 per nagut, 10 cumplettamain)"
+ ],
+ "81": [
+  "My manager serves the team: listening, support, protection. (0 strongly disagree, 10 strongly agree)",
+  "Meine Führungsperson stellt sich in den Dienst des Teams: zuhören, unterstützen, schützen. (0 stimme überhaupt nicht zu, 10 stimme voll und ganz zu)",
+  "Chi mi dirige si mette al servizio del team: ascolto, sostegno, protezione. (0 per niente d’accordo, 10 del tutto d’accordo)",
+  "Mia manadra u miu manader sa metta al servetsch da l’equipa: tadlar, sustegn, protecziun. (0 deltut betg d’accord, 10 deltut d’accord)"
+ ],
+ "82": [
+  "The care team made an effort to explain my health situation in a way I could understand.",
+  "Das Behandlungsteam hat sich bemüht, mir meine gesundheitliche Situation verständlich zu erklären.",
+  "Il personale sanitario si è impegnato a spiegarmi la mia situazione di salute in modo comprensibile.",
+  "Il persunal da tgira ha fatg stenta da declerar a mai mia situaziun da sanadad en moda chapaivla."
+ ],
+ "83": [
+  "The care team listened to my priorities.",
+  "Das Behandlungsteam hat auf meine Prioritäten gehört.",
+  "Il personale sanitario ha ascoltato le mie priorità.",
+  "Il persunal da tgira ha tadlà mias prioritads."
+ ],
+ "84": [
+  "My priorities were taken into account when deciding on the next steps in my care.",
+  "Meine Prioritäten wurden bei der Entscheidung über die weitere Behandlung berücksichtigt.",
+  "Le mie priorità sono state prese in considerazione per decidere come proseguire le cure.",
+  "Mias prioritads èn vegnidas resguardadas cur ch’i è vegnì decidì co cuntinuar la tgira."
+ ],
+ "85": [
+  "The care team explained the health situation in an understandable way, to the person and to me.",
+  "Das Behandlungsteam hat die gesundheitliche Situation der Person und mir verständlich erklärt.",
+  "Il personale sanitario ha spiegato la situazione di salute in modo comprensibile, alla persona e a me.",
+  "Il persunal da tgira ha declerà la situaziun da sanadad en moda chapaivla a la persuna ed a mai."
+ ],
+ "86": [
+  "The care team listened to the priorities of the person I support.",
+  "Das Behandlungsteam hat auf die Prioritäten der Person gehört, die ich begleite.",
+  "Il personale sanitario ha ascoltato le priorità della persona che accompagno.",
+  "Il persunal da tgira ha tadlà las prioritads da la persuna ch’jau accumpogn."
+ ],
+ "87": [
+  "Their priorities were taken into account when deciding on the next steps in their care.",
+  "Ihre Prioritäten wurden bei der Entscheidung über die weitere Behandlung berücksichtigt.",
+  "Le sue priorità sono state prese in considerazione per decidere come proseguire le cure.",
+  "Ses prioritads èn vegnidas resguardadas cur ch’i è vegnì decidì co cuntinuar la tgira."
+ ],
+ "88": [
+  "In my department, we make an effort to explain patients’ health situation to them in an understandable way.",
+  "In meiner Abteilung bemüht man sich, Patient:innen ihre gesundheitliche Situation verständlich zu erklären.",
+  "Nel mio reparto ci si impegna a spiegare ai pazienti la loro situazione di salute in modo comprensibile.",
+  "En mia partiziun fa ins stenta da declerar als pazients e a las pazientas lur situaziun da sanadad en moda chapaivla."
+ ],
+ "89": [
+  "In my department, we listen to the priorities of patients and their families.",
+  "In meiner Abteilung hört man auf die Prioritäten der Patient:innen und ihrer Angehörigen.",
+  "Nel mio reparto si ascoltano le priorità dei pazienti e dei loro familiari.",
+  "En mia partiziun tadla ins las prioritads dals pazients e da las pazientas e da lur confamigliars."
+ ],
+ "90": [
+  "In my department, patients are involved in decisions that concern them.",
+  "In meiner Abteilung werden Patient:innen in die Entscheidungen einbezogen, die sie betreffen.",
+  "Nel mio reparto i pazienti sono coinvolti nelle decisioni che li riguardano.",
+  "En mia partiziun vegnan ils pazients e las pazientas integrads en las decisiuns che als pertutgan."
+ ],
+ "91": [
+  "Not at all",
+  "Überhaupt nicht",
+  "Per niente",
+  "Per nagut"
+ ],
+ "92": [
+  "Completely",
+  "Voll und ganz",
+  "Del tutto",
+  "Deltut"
+ ],
+ "93": [
+  "Somewhat",
+  "Mittelmässig",
+  "Moderatamente",
+  "Per part"
+ ],
+ "94": [
+  "Rather",
+  "Eher",
+  "Piuttosto",
+  "Plitost"
+ ],
+ "95": [
+  "Sense of coherence at work",
+  "Kohärenzgefühl bei der Arbeit",
+  "Senso di coerenza sul lavoro",
+  "Senn da coerenza al plaz da lavur"
+ ],
+ "96": [
+  "I understand my role and why it matters.",
+  "Ich verstehe meine Rolle und deren Nutzen.",
+  "Capisco il mio ruolo e la sua utilità.",
+  "Jau chapesch mia rolla e sia utilitad."
+ ],
+ "97": [
+  "Decisions that affect my work are clear and predictable to me.",
+  "Entscheidungen, die meine Arbeit betreffen, sind für mich klar und vorhersehbar.",
+  "Le decisioni che riguardano il mio lavoro sono per me chiare e prevedibili.",
+  "Las decisiuns che pertutgan mia lavur èn per mai claras e previsiblas."
+ ],
+ "98": [
+  "I have the means I need (time, staff, equipment, skills) to meet the demands of my work.",
+  "Ich habe die nötigen Mittel (Zeit, Personal, Material, Kompetenzen), um den Anforderungen meiner Arbeit gerecht zu werden.",
+  "Ho i mezzi necessari (tempo, personale, materiale, competenze) per far fronte alle esigenze del mio lavoro.",
+  "Jau hai ils meds necessaris (temp, persunal, material, cumpetenzas) per far frunt a las pretensiuns da mia lavur."
+ ],
+ "99": [
+  "When a situation gets complicated, I know who to turn to and I can count on my team.",
+  "Wenn eine Situation schwierig wird, weiss ich, an wen ich mich wenden kann, und kann mich auf mein Team verlassen.",
+  "Quando una situazione si complica, so a chi rivolgermi e posso contare sulla mia squadra.",
+  "Cur che ina situaziun daventa cumplitgada, sai jau tar tgi che jau poss sa drizzar e poss jau sa fidar da mia equipa."
+ ],
+ "100": [
+  "My work seems useful to me.",
+  "Meine Arbeit erscheint mir nützlich.",
+  "Il mio lavoro mi sembra utile.",
+  "Mia lavur para a mai utila."
+ ],
+ "101": [
+  "My role lets me invest myself in my priorities.",
+  "Meine Rolle erlaubt es mir, mich für meine Prioritäten einzusetzen.",
+  "Il mio ruolo mi permette di impegnarmi per le mie priorità.",
+  "Mia rolla ma lubescha da m’engaschar per mias prioritads."
+ ],
+ "102": [
+  "Resources",
+  "Ressourcen",
+  "Risorse",
+  "Resursas"
+ ],
+ "103": [
+  "My team and my management recognise my work.",
+  "Mein Team und meine Vorgesetzten anerkennen meine Arbeit.",
+  "La mia squadra e i miei superiori riconoscono il mio lavoro.",
+  "Mia equipa e mia direcziun renconuschan mia lavur."
+ ],
+ "104": [
+  "I can influence how I organise my work.",
+  "Ich kann beeinflussen, wie ich meine Arbeit organisiere.",
+  "Posso influire su come organizzo il mio lavoro.",
+  "Jau poss influenzar co che jau organisesch mia lavur."
+ ],
+ "105": [
+  "I feel safe reporting a mistake or voicing disagreement.",
+  "Ich fühle mich sicher, einen Fehler zu melden oder eine andere Meinung zu äussern.",
+  "Mi sento al sicuro nel segnalare un errore o nell’esprimere un disaccordo.",
+  "Jau ma sent en segirezza da rapportar in sbagl u d’exprimer in’autra opiniun."
+ ],
+ "106": [
+  "I find time to look after myself and my colleagues.",
+  "Ich finde Zeit, um für mich und meine Kolleg:innen zu sorgen.",
+  "Trovo il tempo per prendermi cura di me e dei miei colleghi e delle mie colleghe.",
+  "Jau chat temp per ma tgirar da mai e da mias collegas e da mes collegas."
+ ],
+ "107": [
+  "Stressors",
+  "Stressfaktoren",
+  "Fattori di stress",
+  "Factuors da stress"
+ ],
+ "108": [
+  "My workload regularly stops me from doing my job well.",
+  "Meine Arbeitsbelastung hindert mich regelmässig daran, meine Arbeit gut zu machen.",
+  "Il mio carico di lavoro mi impedisce regolarmente di svolgere bene il mio lavoro.",
+  "Mia chargia da lavur ma impedescha regularmain da far bain mia lavur."
+ ],
+ "109": [
+  "I often have to go faster at the expense of quality of care or the relationship.",
+  "Ich muss oft schneller arbeiten, auf Kosten der Pflegequalität oder der Beziehung.",
+  "Devo spesso andare più veloce, a scapito della qualità delle cure o della relazione.",
+  "Jau stoss savens ir pli svelt a donn da la qualitad da la tgira u da la relaziun."
+ ],
+ "110": [
+  "Difficult situations or tensions weigh on me without my being able to talk about them.",
+  "Schwierige Situationen oder Spannungen belasten mich, ohne dass ich darüber sprechen kann.",
+  "Situazioni difficili o tensioni mi pesano senza che io possa parlarne.",
+  "Situaziuns difficilas u tensiuns ma grevgeschan, senza che jau possia discurrer da quai."
+ ],
+ "111": [
+  "I understand my situation and my role in my care.",
+  "Ich verstehe meine Situation und meine Rolle in meiner Behandlung.",
+  "Capisco la mia situazione e il mio ruolo nelle mie cure.",
+  "Jau chapesch mia situaziun e mia rolla en mia tgira."
+ ],
+ "112": [
+  "I feel able to cope with my health situation day to day, with the help I need.",
+  "Ich fühle mich fähig, meine gesundheitliche Situation im Alltag zu bewältigen, mit der Hilfe, die ich brauche.",
+  "Mi sento in grado di far fronte ogni giorno alla mia situazione di salute, con l’aiuto di cui ho bisogno.",
+  "Jau ma sent abel da maestrar mintgadi mia situaziun da sanadad, cun l’agid che jau dovr."
+ ],
+ "113": [
+  "My efforts for my health make sense to me.",
+  "Meine Bemühungen um meine Gesundheit ergeben für mich Sinn.",
+  "I miei sforzi per la mia salute hanno senso per me.",
+  "Mias stentas per mia sanadad han senn per mai."
+ ],
+ "114": [
+  "I know where to find help if my situation gets complicated.",
+  "Ich weiss, wo ich Hilfe finde, wenn meine Situation schwieriger wird.",
+  "So dove trovare aiuto se la mia situazione si complica.",
+  "Jau sai nua che jau chat agid sche mia situaziun daventa cumplitgada."
+ ],
+ "115": [
+  "I was shown the possible options, with their advantages and disadvantages.",
+  "Mir wurden die möglichen Optionen mit ihren Vor- und Nachteilen aufgezeigt.",
+  "Mi sono state presentate le opzioni possibili, con i loro vantaggi e svantaggi.",
+  "Ins m’ha preschentà las opziuns pussiblas, cun lur avantatgs e dischavantatgs."
+ ],
+ "116": [
+  "I was able to ask my questions and say what I prefer.",
+  "Ich konnte meine Fragen stellen und meine Wünsche äussern.",
+  "Ho potuto fare le mie domande ed esprimere le mie preferenze.",
+  "Jau hai pudì far mias dumondas e dir mias preferenzas."
+ ],
+ "117": [
+  "My relatives or my trusted person could be involved as I wished.",
+  "Meine Angehörigen oder meine Vertrauensperson konnten wie gewünscht einbezogen werden.",
+  "I miei familiari o la mia persona di fiducia hanno potuto essere coinvolti come desideravo.",
+  "Mias confamigliaras e mes confamigliars u mia persuna da confidenza han pudì vegnir integrads sco che jau less."
+ ],
+ "118": [
+  "I understand the situation of the person I support and our role.",
+  "Ich verstehe die Situation der Person, die ich begleite, und unsere Rolle.",
+  "Capisco la situazione della persona che accompagno e il nostro ruolo.",
+  "Jau chapesch la situaziun da la persuna ch’jau accumpogn e nossa rolla."
+ ],
+ "119": [
+  "I feel able to cope with the situation, with the help we need.",
+  "Ich fühle mich fähig, die Situation zu bewältigen, mit der Hilfe, die wir brauchen.",
+  "Mi sento in grado di far fronte alla situazione, con l’aiuto di cui abbiamo bisogno.",
+  "Jau ma sent abel da maestrar la situaziun, cun l’agid che nus dovrain."
+ ],
+ "120": [
+  "Our efforts for their health make sense to me.",
+  "Unsere Bemühungen um ihre Gesundheit ergeben für mich Sinn.",
+  "I nostri sforzi per la sua salute hanno senso per me.",
+  "Nossas stentas per sia sanadad han senn per mai."
+ ],
+ "121": [
+  "I know where to find help if the situation gets complicated.",
+  "Ich weiss, wo ich Hilfe finde, wenn die Situation schwieriger wird.",
+  "So dove trovare aiuto se la situazione si complica.",
+  "Jau sai nua che jau chat agid sche la situaziun daventa cumplitgada."
+ ],
+ "122": [
+  "We were shown the possible options, with their advantages and disadvantages.",
+  "Uns wurden die möglichen Optionen mit ihren Vor- und Nachteilen aufgezeigt.",
+  "Ci sono state presentate le opzioni possibili, con i loro vantaggi e svantaggi.",
+  "Ins ha preschentà a nus las opziuns pussiblas, cun lur avantatgs e dischavantatgs."
+ ],
+ "123": [
+  "We were able to ask our questions and say what we prefer.",
+  "Wir konnten unsere Fragen stellen und unsere Wünsche äussern.",
+  "Abbiamo potuto fare le nostre domande ed esprimere le nostre preferenze.",
+  "Nus avain pudì far nossas dumondas e dir nossas preferenzas."
+ ],
+ "124": [
+  "I was able to be involved in my care as I wished.",
+  "Ich konnte wie gewünscht in die Behandlung einbezogen werden.",
+  "Ho potuto partecipare alle cure come desideravo.",
+  "Jau hai pudì participar a la tgira sco che jau less."
+ ],
+ "125": null,
+ "126": null,
+ "127": null,
+ "128": null,
+ "129": null,
+ "130": null,
+ "131": [
+  "The person is treated with less courtesy than other people.",
+  "Die Person wird weniger höflich behandelt als andere Personen.",
+  "La persona viene trattata con meno cortesia delle altre.",
+  "La persuna vegn tractada cun main curtaschia che las autras personas."
+ ],
+ "132": [
+  "They are treated with less respect than other people.",
+  "Sie wird mit weniger Respekt behandelt als andere Personen.",
+  "Viene trattata con meno rispetto di quanto avvenga per le altre persone.",
+  "Ella vegn tractada cun main respect che las autras personas."
+ ],
+ "133": [
+  "They receive a lower quality of service than others.",
+  "Sie erhält eine schlechtere Leistung als andere.",
+  "Riceve un servizio di qualità inferiore rispetto agli altri.",
+  "Ella survegn in servetsch da main buna qualitad che las autras personas."
+ ],
+ "134": [
+  "A doctor or nurse acts as if they thought the person was not intelligent.",
+  "Ärzt:innen oder Pflegefachpersonen verhalten sich, als hielten sie die Person für nicht intelligent.",
+  "Un medico o un’infermiera si comporta come se ritenesse la persona poco intelligente.",
+  "In medi u ina flegiadra sa cumporta sco sch’el/ella pensass che la persuna n’saja betg intelligenta."
+ ],
+ "135": [
+  "A doctor or nurse acts as if they were afraid of the person.",
+  "Ärzt:innen oder Pflegefachpersonen verhalten sich, als hätten sie Angst vor der Person.",
+  "Un medico o un’infermiera si comporta come se avesse paura della persona.",
+  "In medi u ina flegiadra sa cumporta sco sch’el/ella avess tema da la persuna."
+ ],
+ "136": [
+  "A doctor or nurse acts as if they were superior to the person.",
+  "Ärzt:innen oder Pflegefachpersonen verhalten sich, als wären sie der Person überlegen.",
+  "Un medico o un’infermiera si comporta come se fosse superiore alla persona.",
+  "In medi u ina flegiadra sa cumporta sco sch’el/ella fiss superiur(a) a la persuna."
+ ],
+ "137": [
+  "You feel that a doctor or nurse is not listening to them.",
+  "Sie haben den Eindruck, dass Ärzt:innen oder Pflegefachpersonen der Person nicht zuhören.",
+  "Ha l’impressione che un medico o un’infermiera non la ascolti.",
+  "Vus avais l’impressiun ch’in medi u ina flegiadra na la tadlia betg."
+ ],
+ "138": [
+  "Langue · Sprache · Lingua · Linguatg · Language",
+  "Langue · Sprache · Lingua · Linguatg · Language",
+  "Langue · Sprache · Lingua · Linguatg · Language",
+  "Langue · Sprache · Lingua · Linguatg · Language"
+ ],
+ "139": null,
+ "140": null,
+ "141": null,
+ "142": null,
+ "143": [
+  "Perceived discrimination",
+  "Wahrgenommene Diskriminierung",
+  "Discriminazione percepita",
+  "Discriminaziun percepida"
+ ],
+ "144": [
+  "Share of situations in which you were treated worse than others (courtesy, respect, quality received), from 0 % (never) to 100 % (always). The lower, the better.",
+  "Anteil der Situationen, in denen man schlechter behandelt wurde als andere (Höflichkeit, Respekt, erhaltene Qualität), von 0 % (nie) bis 100 % (immer). Je tiefer, desto besser.",
+  "Quota di situazioni in cui si è stati trattati peggio degli altri (cortesia, rispetto, qualità ricevuta), da 0 % (mai) a 100 % (sempre). Più è basso, meglio è.",
+  "Part da las situaziuns nua che ins è vegnì tractà pli mal che las autras personas (curtaschia, respect, qualitad survegnida), da 0 % (mai) fin 100 % (adina). Pli bass, pli bun."
+ ],
+ "145": [
+  "Partnership as seen by patients",
+  "Partnerschaft aus Sicht der Patient:innen",
+  "Partenariato visto dai pazienti",
+  "Partenadi sco ch’ils pazients e las pazientas il vesan"
+ ],
+ "146": [
+  "How well patients and their families understood their situation, felt listened to and took part in decisions. Average of three questions, from 0 to 10. The higher, the better.",
+  "Wie gut Patient:innen und ihre Angehörigen ihre Situation verstanden haben, gehört wurden und an Entscheidungen beteiligt waren. Mittelwert aus drei Fragen, von 0 bis 10. Je höher, desto besser.",
+  "In che misura i pazienti e i loro familiari hanno capito la propria situazione, si sono sentiti ascoltati e hanno partecipato alle decisioni. Media di tre domande, da 0 a 10. Più è alto, meglio è.",
+  "Fin tge mesira che ils pazients e las pazientas e lur confamigliars han chapì lur situaziun, èn vegnids tadlads e han participà a las decisiuns. Media da trais dumondas, da 0 fin 10. Pli aut, pli bun."
+ ],
+ "147": [
+  "Partnership as seen by staff",
+  "Partnerschaft aus Sicht des Personals",
+  "Partenariato visto dal personale",
+  "Partenadi sco ch’il persunal il vesa"
+ ],
+ "148": [
+  "The same thing, as seen by the care staff of their department, from 0 to 10. The higher, the better.",
+  "Dasselbe, aus Sicht der Pflegenden ihrer Abteilung, von 0 bis 10. Je höher, desto besser.",
+  "La stessa cosa, vista dal personale sanitario del loro reparto, da 0 a 10. Più è alto, meglio è.",
+  "Il medem, vesì dal persunal da tgira da lur partiziun, da 0 fin 10. Pli aut, pli bun."
+ ],
+ "149": [
+  "Patients’ sense of coherence",
+  "Kohärenzgefühl der Patient:innen",
+  "Senso di coerenza dei pazienti",
+  "Senn da coerenza dals pazients e da las pazientas"
+ ],
+ "150": [
+  "Understanding one’s health situation, feeling able to cope with it, finding meaning in it, from 0 to 10. The higher, the better.",
+  "Die eigene gesundheitliche Situation verstehen, sich fähig fühlen, damit umzugehen, ihr einen Sinn geben, von 0 bis 10. Je höher, desto besser.",
+  "Capire la propria situazione di salute, sentirsi in grado di affrontarla, trovarle un senso, da 0 a 10. Più è alto, meglio è.",
+  "Chapir sia atgna situaziun da sanadad, sa sentir abel da la maestrar, chattar in senn en ella, da 0 fin 10. Pli aut, pli bun."
+ ],
+ "151": [
+  "Quality of working life",
+  "Lebensqualität bei der Arbeit",
+  "Qualità della vita lavorativa",
+  "Qualitad da la vita al plaz da lavur"
+ ],
+ "152": [
+  "Staff’s experience at work: sense of coherence, resources and stressors (salutogenic approach).",
+  "Das Erleben des Personals bei der Arbeit: Kohärenzgefühl, Ressourcen und Stressfaktoren (salutogenetischer Ansatz).",
+  "Il vissuto del personale sul lavoro: senso di coerenza, risorse e fattori di stress (approccio salutogenico).",
+  "Il vivì dal persunal en la lavur: senn da coerenza, resursas e factuors da stress (empraisa salutogena)."
+ ],
+ "153": [
+  "Sense of coherence (at work)",
+  "Kohärenzgefühl (bei der Arbeit)",
+  "Senso di coerenza (sul lavoro)",
+  "Senn da coerenza (al plaz da lavur)"
+ ],
+ "154": [
+  "Understanding one’s work, having the means to cope with it, finding meaning in it, from 0 to 10. The higher, the better.",
+  "Die eigene Arbeit verstehen, die Mittel haben, damit umzugehen, ihr einen Sinn geben, von 0 bis 10. Je höher, desto besser.",
+  "Capire il proprio lavoro, avere i mezzi per farvi fronte, trovarvi un senso, da 0 a 10. Più è alto, meglio è.",
+  "Chapir sia atgna lavur, avair ils meds per far frunt, chattar in senn en ella, da 0 fin 10. Pli aut, pli bun."
+ ]
+}
