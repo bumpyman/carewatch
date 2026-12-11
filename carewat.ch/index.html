@@ -7887,32 +7887,40 @@ function BarometreExperience({ mode, lectureInit }) {
         </Card>
       )}
       {onglet === 'resultats' && showDemo && lecture === 'personnel' && (
-        <Card className="p-4 mb-4 bg-amber-50 border-amber-100">
-          <p className="text-sm font-semibold text-gray-900 mb-3">Personnel, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></p>
+        <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100" open>
+          <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Personnel, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
+          <div className="mt-3">
           <Grille colonnes="minmax(110px, 1.2fr) 1fr 1fr 52px" lignes={[['Maternité', 96, 4.1, 7.8], ['Pédiatrie', 74, 4.4, 7.5], ['Consultation externe', 121, 5.0, 6.8], ['Oncologie', 58, 5.2, 7.1], ['Chirurgie', 88, 5.9, 6.2], ['Médecine interne', 102, 6.1, 6.0], ['Psychiatrie', 47, 6.6, 5.7], ['Accueil et admissions', 63, 6.9, 5.1], ['Urgences adultes', 139, 7.4, 4.8]]}
             rendu={{ entetes: ['Service', 'Épuisement', 'Leadership', 'Réponses'], ligne: ([svc, nb, ep, ld]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><BarreEpuisement v={ep} lib="Épuisement" /><Barre v={ld} max={10} bon lib="Leadership" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
-        </Card>
+          </div>
+        </details>
       )}
       {onglet === 'resultats' && showDemo && lecture === 'patients' && (
-        <Card className="p-4 mb-4 bg-amber-50 border-amber-100">
-          <p className="text-sm font-semibold text-gray-900 mb-3">Patient·e·s et proches, par service <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></p>
+        <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100" open>
+          <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Patient·e·s et proches, par service <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
+          <div className="mt-3">
           <Grille colonnes="minmax(110px, 1.2fr) 2fr 52px" lignes={[['Maternité', 412, 0.09], ['Pédiatrie', 268, 0.11], ['Oncologie', 187, 0.13], ['Chirurgie', 305, 0.17], ['Consultation externe', 640, 0.19], ['Médecine interne', 351, 0.24], ['Psychiatrie', 142, 0.27], ['Urgences adultes', 1024, 0.31], ['Accueil et admissions', 288, 0.34]]}
             rendu={{ entetes: ['Service', 'Discrimination vécue', 'Réponses'], ligne: ([svc, nb, r]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><Barre v={r} max={1} lib="Discrimination" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
-        </Card>
+          </div>
+        </details>
       )}
       {onglet === 'resultats' && showDemo && lecture === 'patients' && (
-        <Card className="p-4 mb-4 bg-amber-50 border-amber-100">
-          <p className="text-sm font-semibold text-gray-900 mb-3">Partenariat de soins et sens de cohérence, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></p>
+        <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100">
+          <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Partenariat de soins et sens de cohérence, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
+          <div className="mt-3">
           <Grille colonnes="minmax(100px, 1.1fr) 1fr 1fr 1fr 52px" lignes={[['Maternité', 412, 7.9, 8.2, 7.1], ['Pédiatrie', 268, 7.7, 8.0, 6.9], ['Oncologie', 187, 7.4, 7.9, 6.6], ['Consultation externe', 640, 6.8, 7.4, 6.4], ['Chirurgie', 305, 6.4, 7.2, 6.0], ['Médecine interne', 351, 6.1, 7.0, 5.8], ['Psychiatrie', 142, 5.8, 6.9, 5.4], ['Accueil et admissions', 288, 5.4, 6.6, 5.2], ['Urgences adultes', 1024, 5.0, 6.8, 4.9]]}
             rendu={{ entetes: ['Service', 'Partenariat vu par les patient·e·s', 'Partenariat vu par le personnel', 'Sens de cohérence des patient·e·s', 'Réponses'], ligne: ([svc, nb, pa, pe, sc]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><Barre v={pa} max={10} bon lib="Patient·e·s" /><Barre v={pe} max={10} bon lib="Personnel" /><Barre v={sc} max={10} bon lib="Cohérence" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
-        </Card>
+          </div>
+        </details>
       )}
       {onglet === 'resultats' && showDemo && lecture === 'personnel' && (
-        <Card className="p-4 mb-4 bg-amber-50 border-amber-100">
-          <p className="text-sm font-semibold text-gray-900 mb-3">Qualité de vie au travail, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></p>
+        <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100">
+          <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Qualité de vie au travail, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
+          <div className="mt-3">
           <Grille colonnes="minmax(100px, 1.1fr) 1fr 1fr 1fr 52px" lignes={[['Maternité', 96, 7.6, 7.4, 3.8], ['Pédiatrie', 74, 7.4, 7.2, 4.2], ['Consultation externe', 121, 6.9, 6.8, 4.9], ['Oncologie', 58, 7.0, 6.9, 5.3], ['Chirurgie', 88, 6.2, 6.0, 5.8], ['Médecine interne', 102, 5.9, 5.8, 6.2], ['Psychiatrie', 47, 5.5, 5.6, 6.7], ['Accueil et admissions', 63, 5.0, 5.1, 7.0], ['Urgences adultes', 139, 4.6, 4.8, 7.7]]}
             rendu={{ entetes: ['Service', 'Sens de cohérence', 'Ressources', 'Stresseurs', 'Réponses'], ligne: ([svc, nb, so, re, st]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><Barre v={so} max={10} bon lib="Cohérence" /><Barre v={re} max={10} bon lib="Ressources" /><BarreEpuisement v={st} lib="Stresseurs" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
-        </Card>
+          </div>
+        </details>
       )}
       {onglet === 'repondre' && etape < 6 && <p className="text-xs text-gray-500 mb-4">Étape {etape + 1} sur 6 · {['Contexte', 'Traitement', 'Motif', 'Partenariat', pro ? 'Qualité de vie au travail' : d.role === 'proche' ? 'Situation de la personne' : 'Votre situation de santé', 'Pour finir'][etape]}</p>}
       {onglet === 'repondre' && etape === 0 && (
