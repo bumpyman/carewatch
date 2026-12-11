@@ -12442,5 +12442,245 @@
   "Anteil des Personals, das nach der Meldung eines Problems eine Sanktion der Einrichtung erlebt hat, zum Beispiel gestrichene Ferien, eine verweigerte Weiterbildung oder Ausgrenzung. Je tiefer, desto besser.",
   "Quota del personale che, dopo aver segnalato un problema, ha subito una sanzione della struttura, per esempio un congedo revocato, una formazione rifiutata o un’emarginazione. Più è basso, meglio è.",
   "Part dal persunal che ha, suenter avair annunzià in problem, subì ina sancziun da l’instituziun, per exempel in congedi retratg, ina furmaziun refusada u in’exclusiun. Pli bass, pli bun."
+ ],
+ "Liberté de signaler une erreur sans crainte": [
+  "Freedom to report an error without fear",
+  "Freiheit, einen Fehler ohne Angst zu melden",
+  "Libertà di segnalare un errore senza timore",
+  "Libertad d’annunziar in sbagl senza tema"
+ ],
+ "Part des patient·e·s qui disent avoir été moins bien traité·e·s, par service et par motif": [
+  "Share of patients who say they were treated worse, by department and by ground",
+  "Anteil der Patient:innen, die sagen, schlechter behandelt worden zu sein, nach Dienst und Grund",
+  "Quota di pazienti che dicono di essere stati trattati peggio, per reparto e per motivo",
+  "Part da las pazientas e dals pazients che din d’esser vegnids tractads mender, tenor servetsch e motiv"
+ ],
+ "Alertes en cours et date prévue pour chaque mesure": [
+  "Open alerts and planned date for each measure",
+  "Laufende Warnungen und geplantes Datum jeder Massnahme",
+  "Allerte in corso e data prevista per ogni misura",
+  "Alertas en curs e data planisada per mintga mesira"
+ ],
+ "Part des signalements qui ont reçu une réponse dans les quatorze jours": [
+  "Share of reports answered within fourteen days",
+  "Anteil der Meldungen, die innert vierzehn Tagen beantwortet wurden",
+  "Quota di segnalazioni che hanno ricevuto una risposta entro quattordici giorni",
+  "Part dals rapports che han survegnì ina resposta entaifer quattordesch dis"
+ ],
+ "Stade atteint dans la grille de maturité en équité, de 0 à 6": [
+  "Stage reached on the equity maturity grid, from 0 to 6",
+  "Erreichte Stufe im Reifegradraster für Chancengerechtigkeit, von 0 bis 6",
+  "Stadio raggiunto nella griglia di maturità in equità, da 0 a 6",
+  "Stadi cuntanschì en la grilla da maturitad en equitad, da 0 fin 6"
+ ],
+ "Part des patient·e·s qui disent avoir été moins bien traité·e·s": [
+  "Share of patients who say they were treated worse",
+  "Anteil der Patient:innen, die sagen, schlechter behandelt worden zu sein",
+  "Quota di pazienti che dicono di essere stati trattati peggio",
+  "Part da las pazientas e dals pazients che din d’esser vegnids tractads mender"
+ ],
+ "Part des patient·e·s qui ont renoncé à des soins après une mauvaise expérience": [
+  "Share of patients who gave up care after a bad experience",
+  "Anteil der Patient:innen, die nach einer schlechten Erfahrung auf Behandlung verzichtet haben",
+  "Quota di pazienti che hanno rinunciato a cure dopo una brutta esperienza",
+  "Part da las pazientas e dals pazients ch’han renunzià a tgira suenter ina mala experientscha"
+ ],
+ "Qualité de la relation de soins, jugée par les patient·e·s et par le personnel": [
+  "Quality of the care relationship, as judged by patients and by staff",
+  "Qualität der Behandlungsbeziehung, beurteilt von Patient:innen und Personal",
+  "Qualità della relazione di cura, giudicata dai pazienti e dal personale",
+  "Qualitad da la relaziun da tgira, giuditgada da las pazientas, dals pazients e dal persunal"
+ ],
+ "Part du personnel qui a renoncé à déclarer une erreur par peur des conséquences": [
+  "Share of staff who chose not to report an error for fear of the consequences",
+  "Anteil des Personals, das aus Angst vor den Folgen auf die Meldung eines Fehlers verzichtet hat",
+  "Quota del personale che ha rinunciato a segnalare un errore per paura delle conseguenze",
+  "Part dal persunal ch’ha renunzià d’annunziar in sbagl per tema da las consequenzas"
+ ],
+ "Niveau d’épuisement du personnel et soutien reçu de la hiérarchie": [
+  "Staff burnout level and support received from management",
+  "Erschöpfung des Personals und Unterstützung durch die Vorgesetzten",
+  "Livello di esaurimento del personale e sostegno ricevuto dai superiori",
+  "Nivel d’exaurimament dal persunal e sustegn retschavì da la hierarchia"
+ ],
+ "Qualité de vie au travail, selon le personnel": [
+  "Quality of working life, according to staff",
+  "Lebensqualität am Arbeitsplatz, aus Sicht des Personals",
+  "Qualità della vita lavorativa, secondo il personale",
+  "Qualitad da vita a la lavur, tenor il persunal"
+ ],
+ "Liberté de signaler une erreur sans crainte, mesurée séparément chez les cadres et dans les équipes": [
+  "Freedom to report an error without fear, measured separately for managers and for teams",
+  "Freiheit, einen Fehler ohne Angst zu melden, getrennt gemessen bei Kaderpersonen und in den Teams",
+  "Libertà di segnalare un errore senza timore, misurata separatamente tra i quadri e nelle équipe",
+  "Libertad d’annunziar in sbagl senza tema, mesirada separadamain tar ils manaders e en las equipas"
+ ],
+ "Part du personnel qui a subi une mesure défavorable (sanction, mise à l’écart) après avoir signalé un problème": [
+  "Share of staff who faced an adverse measure (sanction, being sidelined) after reporting a problem",
+  "Anteil des Personals, das nach der Meldung eines Problems eine nachteilige Massnahme erlebt hat (Sanktion, Ausgrenzung)",
+  "Quota del personale che ha subito una misura sfavorevole (sanzione, emarginazione) dopo aver segnalato un problema",
+  "Part dal persunal che ha subì ina mesira disfavuraivla (sancziun, exclusiun) suenter avair annunzià in problem"
+ ],
+ "Résultats du service comparés à ceux de l’établissement": [
+  "Department results compared with those of the institution",
+  "Ergebnisse des Dienstes im Vergleich zur Einrichtung",
+  "Risultati del reparto confrontati con quelli della struttura",
+  "Resultats dal servetsch cumparads cun quels da l’instituziun"
+ ],
+ "Alertes concernant le service et mesures décidées": [
+  "Alerts concerning the department and measures decided",
+  "Warnungen zum Dienst und beschlossene Massnahmen",
+  "Allerte riguardanti il reparto e misure decise",
+  "Alertas che concernan il servetsch e mesiras decididas"
+ ],
+ "Liberté de signaler une erreur sans crainte, dans chaque équipe du service": [
+  "Freedom to report an error without fear, in each team of the department",
+  "Freiheit, einen Fehler ohne Angst zu melden, in jedem Team des Dienstes",
+  "Libertà di segnalare un errore senza timore, in ogni équipe del reparto",
+  "Libertad d’annunziar in sbagl senza tema, en mintga equipa dal servetsch"
+ ],
+ "Alertes restées sans décision écrite depuis plus de trois mois": [
+  "Alerts without a written decision for more than three months",
+  "Warnungen ohne schriftlichen Entscheid seit mehr als drei Monaten",
+  "Allerte rimaste senza decisione scritta da oltre tre mesi",
+  "Alertas senza decisiun en scrit dapi passa trais mais"
+ ],
+ "Mesures dont la date prévue est dépassée, et alertes rouvertes faute de résultat": [
+  "Measures past their planned date, and alerts reopened for lack of results",
+  "Massnahmen mit überschrittenem Termin und mangels Ergebnis wieder eröffnete Warnungen",
+  "Misure con data prevista superata e allerte riaperte per mancanza di risultati",
+  "Mesiras cun data planisada surpassada ed alertas reavertas per manca da resultat"
+ ],
+ "Stade de maturité en équité déclaré par l’établissement, de 0 à 6": [
+  "Equity maturity stage declared by the institution, from 0 to 6",
+  "Von der Einrichtung angegebene Reifegradstufe für Chancengerechtigkeit, von 0 bis 6",
+  "Stadio di maturità in equità dichiarato dalla struttura, da 0 a 6",
+  "Stadi da maturitad en equitad declerà da l’instituziun, da 0 fin 6"
+ ],
+ "Résultats de chaque établissement comparés à la moyenne du canton": [
+  "Results of each institution compared with the cantonal average",
+  "Ergebnisse jeder Einrichtung im Vergleich zum kantonalen Durchschnitt",
+  "Risultati di ogni struttura confrontati con la media cantonale",
+  "Resultats da mintga instituziun cumparads cun la media dal chantun"
+ ],
+ "Nombre d’alertes restées sans suite dans chaque établissement": [
+  "Number of alerts left without follow-up in each institution",
+  "Anzahl Warnungen ohne Folge in jeder Einrichtung",
+  "Numero di allerte rimaste senza seguito in ogni struttura",
+  "Dumber d’alertas senza suonda en mintga instituziun"
+ ],
+ "Stade de maturité en équité déclaré par chaque établissement": [
+  "Equity maturity stage declared by each institution",
+  "Von jeder Einrichtung angegebene Reifegradstufe für Chancengerechtigkeit",
+  "Stadio di maturità in equità dichiarato da ogni struttura",
+  "Stadi da maturitad en equitad declerà da mintga instituziun"
+ ],
+ "Alertes restées sans décision après 90 jours": [
+  "Alerts still without a decision after 90 days",
+  "Warnungen ohne Entscheid nach 90 Tagen",
+  "Allerte rimaste senza decisione dopo 90 giorni",
+  "Alertas senza decisiun suenter 90 dis"
+ ],
+ "Motifs de discrimination les plus souvent signalés dans chaque établissement": [
+  "Most frequently reported grounds of discrimination in each institution",
+  "Am häufigsten gemeldete Diskriminierungsgründe in jeder Einrichtung",
+  "Motivi di discriminazione segnalati più spesso in ogni struttura",
+  "Motivs da discriminaziun il pli savens annunziads en mintga instituziun"
+ ],
+ "Part du personnel qui renonce à déclarer une erreur, et part qui a subi une mesure défavorable après un signalement": [
+  "Share of staff who do not report errors, and share who faced an adverse measure after a report",
+  "Anteil des Personals, das auf die Meldung eines Fehlers verzichtet, und Anteil, der nach einer Meldung eine nachteilige Massnahme erlebt hat",
+  "Quota del personale che rinuncia a segnalare un errore e quota che ha subito una misura sfavorevole dopo una segnalazione",
+  "Part dal persunal che renunzia d’annunziar in sbagl, e part che ha subì ina mesira disfavuraivla suenter in rapport"
+ ],
+ "Note d’équité de l’établissement sur 100 et motifs signalés ces 12 derniers mois": [
+  "Institution equity score out of 100 and grounds reported in the last 12 months",
+  "Gerechtigkeitsnote der Einrichtung von 100 und gemeldete Gründe der letzten 12 Monate",
+  "Punteggio di equità della struttura su 100 e motivi segnalati negli ultimi 12 mesi",
+  "Nota d’equitad da l’instituziun sin 100 e motivs annunziads ils ultims 12 mais"
+ ],
+ "Alertes avec la mesure décidée, sa date prévue et son bilan": [
+  "Alerts with the measure decided, its planned date and its review",
+  "Warnungen mit beschlossener Massnahme, geplantem Datum und Bilanz",
+  "Allerte con la misura decisa, la data prevista e il bilancio",
+  "Alertas cun la mesira decidida, sia data planisada e ses bilanz"
+ ],
+ "Écart entre le stade de maturité déclaré par l’établissement et les résultats mesurés": [
+  "Gap between the maturity stage declared by the institution and the measured results",
+  "Abweichung zwischen der von der Einrichtung angegebenen Reifegradstufe und den gemessenen Ergebnissen",
+  "Scarto tra lo stadio di maturità dichiarato dalla struttura e i risultati misurati",
+  "Differenza tranter il stadi da maturitad declerà da l’instituziun ed ils resultats mesirads"
+ ],
+ "Alertes publiées pour chaque établissement et suites données": [
+  "Alerts published for each institution and follow-up given",
+  "Veröffentlichte Warnungen je Einrichtung und deren Folgen",
+  "Allerte pubblicate per ogni struttura e seguito dato",
+  "Alertas publitgadas per mintga instituziun e suonda dada"
+ ],
+ "Note d’équité de l’établissement sur 100 et motifs signalés": [
+  "Institution equity score out of 100 and grounds reported",
+  "Gerechtigkeitsnote der Einrichtung von 100 und gemeldete Gründe",
+  "Punteggio di equità della struttura su 100 e motivi segnalati",
+  "Nota d’equitad da l’instituziun sin 100 e motivs annunziads"
+ ],
+ "Résultats des établissements de la région, y compris les EMS": [
+  "Results of institutions in the region, including nursing homes",
+  "Ergebnisse der Einrichtungen der Region, einschliesslich Pflegeheime",
+  "Risultati delle strutture della regione, comprese le case di cura",
+  "Resultats da las instituziuns da la regiun, inclusiv las chasas da tgira"
+ ],
+ "Observations faites sur place par des citoyen·ne·s dans les établissements proches": [
+  "On-site observations by citizens in nearby institutions",
+  "Beobachtungen von Bürger:innen vor Ort in nahen Einrichtungen",
+  "Osservazioni fatte sul posto da cittadine e cittadini nelle strutture vicine",
+  "Observaziuns fatgas sin plaz da burgaisas e burgais en instituziuns vischinas"
+ ],
+ "Indicateurs mesurés de la même façon dans tous les cantons": [
+  "Indicators measured the same way in all cantons",
+  "In allen Kantonen gleich gemessene Indikatoren",
+  "Indicatori misurati allo stesso modo in tutti i cantoni",
+  "Indicaturs mesirads en la medema maniera en tut ils chantuns"
+ ],
+ "Part des établissements et des patient·e·s couverts par la mesure": [
+  "Share of institutions and patients covered by the measurement",
+  "Anteil der von der Messung erfassten Einrichtungen und Patient:innen",
+  "Quota di strutture e pazienti coperti dalla misurazione",
+  "Part da las instituziuns e da las pazientas e dals pazients cuvrids da la mesiraziun"
+ ],
+ "Lien avec les indicateurs de qualité déjà publiés (ANQ, OFSP)": [
+  "Link with quality indicators already published (ANQ, FOPH)",
+  "Bezug zu bereits veröffentlichten Qualitätsindikatoren (ANQ, BAG)",
+  "Collegamento con gli indicatori di qualità già pubblicati (ANQ, UFSP)",
+  "Colliaziun cun ils indicaturs da qualitad gia publitgads (ANQ, UFSP)"
+ ],
+ "Climat de travail et liberté de signaler": [
+  "Work climate and freedom to report",
+  "Arbeitsklima und Freiheit zu melden",
+  "Clima di lavoro e libertà di segnalare",
+  "Clima da lavur e libertad d’annunziar"
+ ],
+ "Liberté de signaler une erreur sans crainte (0 à 10)": [
+  "Freedom to report an error without fear (0 to 10)",
+  "Freiheit, einen Fehler ohne Angst zu melden (0 bis 10)",
+  "Libertà di segnalare un errore senza timore (da 0 a 10)",
+  "Libertad d’annunziar in sbagl senza tema (0 fin 10)"
+ ],
+ "A renoncé à déclarer une erreur": [
+  "Chose not to report an error",
+  "Hat auf die Meldung eines Fehlers verzichtet",
+  "Ha rinunciato a segnalare un errore",
+  "Ha renunzià d’annunziar in sbagl"
+ ],
+ "A subi une mesure défavorable après un signalement": [
+  "Faced an adverse measure after a report",
+  "Hat nach einer Meldung eine nachteilige Massnahme erlebt",
+  "Ha subito una misura sfavorevole dopo una segnalazione",
+  "Ha subì ina mesira disfavuraivla suenter in rapport"
+ ],
+ "Liberté de signaler une erreur sans crainte, notée de 0 à 10. Plus la note est haute, mieux c’est. Mesure tirée de trois questions adaptées d’Edmondson (1999).": [
+  "Freedom to report an error without fear, scored from 0 to 10. Higher is better. Measured with three questions adapted from Edmondson (1999).",
+  "Freiheit, einen Fehler ohne Angst zu melden, bewertet von 0 bis 10. Je höher, desto besser. Gemessen mit drei Fragen nach Edmondson (1999).",
+  "Libertà di segnalare un errore senza timore, valutata da 0 a 10. Più il punteggio è alto, meglio è. Misurata con tre domande adattate da Edmondson (1999).",
+  "Libertad d’annunziar in sbagl senza tema, valitada da 0 fin 10. Pli auta la nota, pli bun. Mesirada cun trais dumondas adattadas tenor Edmondson (1999)."
  ]
 }
