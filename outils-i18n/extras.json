@@ -12112,5 +12112,107 @@
   "Ist die Massnahme umgesetzt, verfasst die Einrichtung eine Bilanz und schliesst die Warnung.",
   "Attuata la misura, la struttura redige un bilancio e chiude l’allerta.",
   "Cur che la mesira è realisada, scriva l’instituziun in bilanz e serra l’alarm."
+ ],
+ "Quelques mesures à mettre en place pour favoriser le suivi d’un signalement": [
+  "Measures to help follow up a report",
+  "Einige Massnahmen, um die Nachverfolgung einer Meldung zu fördern",
+  "Alcune misure da attuare per favorire il seguito di una segnalazione",
+  "Intginas mesiras per promover la suandanza d’in annunzi"
+ ],
+ "Chaque fiche donne la marche à suivre et l’état des preuves.": [
+  "Each sheet gives the steps to follow and the state of the evidence.",
+  "Jeder Eintrag beschreibt das Vorgehen und den Stand der Evidenz.",
+  "Ogni scheda indica come procedere e lo stato delle prove.",
+  "Mintga fatschada inditgescha il proceder ed il stadi da las cumprovas."
+ ],
+ "Toutes les mesures du référentiel": [
+  "All measures in the catalogue",
+  "Alle Massnahmen des Katalogs",
+  "Tutte le misure del repertorio",
+  "Tut las mesiras dal register"
+ ],
+ "Le détail d’une alerte reste réservé. Chaque personne voit seulement ce dont elle a besoin pour agir.": [
+  "The details of an alert stay restricted. Each person sees only what they need to act.",
+  "Die Einzelheiten einer Warnung bleiben vertraulich. Jede Person sieht nur, was sie zum Handeln braucht.",
+  "Il dettaglio di un’allerta resta riservato. Ogni persona vede solo ciò che le serve per agire.",
+  "Ils detagls d’in alarm restan reservads. Mintga persuna vesa mo quai ch’ella dovra per agir."
+ ],
+ "Qui": [
+  "Who",
+  "Wer",
+  "Chi",
+  "Tgi"
+ ],
+ "Voit": [
+  "Sees",
+  "Sieht",
+  "Vede",
+  "Vesa"
+ ],
+ "À partir de": [
+  "From",
+  "Ab",
+  "A partire da",
+  "A partir da"
+ ],
+ "Chaque alerte": [
+  "Every alert",
+  "Jede Warnung",
+  "Ogni allerta",
+  "Mintga alarm"
+ ],
+ "3 témoignages": [
+  "3 accounts",
+  "3 Erfahrungsberichte",
+  "3 testimonianze",
+  "3 testimonianzas"
+ ],
+ "5 témoignages": [
+  "5 accounts",
+  "5 Erfahrungsberichte",
+  "5 testimonianze",
+  "5 testimonianzas"
+ ],
+ "Le service, le motif et le nombre de témoignages. Il inscrit la décision et le suivi.": [
+  "The department, the reason and the number of accounts. It records the decision and the follow-up.",
+  "Den Dienst, den Grund und die Zahl der Erfahrungsberichte. Sie trägt den Entscheid und die Nachverfolgung ein.",
+  "Il reparto, il motivo e il numero di testimonianze. Registra la decisione e il seguito.",
+  "Il servetsch, il motiv ed il dumber da testimonianzas. Ella registrescha la decisiun e la suandanza."
+ ],
+ "Personnes qui ont témoigné": [
+  "People who gave an account",
+  "Personen, die berichtet haben",
+  "Persone che hanno testimoniato",
+  "Persunas che han testimonià"
+ ],
+ "La décision, la date prévue et le bilan": [
+  "The decision, the planned date and the review",
+  "Den Entscheid, das geplante Datum und die Bilanz",
+  "La decisione, la data prevista e il bilancio",
+  "La decisiun, la data prevesida ed il bilanz"
+ ],
+ "La décision": [
+  "The decision",
+  "Der Entscheid",
+  "La decisione",
+  "La decisiun"
+ ],
+ "Public": [
+  "Public",
+  "Öffentlichkeit",
+  "Pubblico",
+  "Public"
+ ],
+ "Les totaux de ce tableau (alertes ouvertes, sans décision, clôturées)": [
+  "The totals in this table (open, undecided, closed alerts)",
+  "Die Summen dieser Tabelle (offene, unentschiedene, abgeschlossene Warnungen)",
+  "I totali di questa tabella (allerte aperte, senza decisione, chiuse)",
+  "Ils totals da questa tabella (alarms averts, senza decisiun, serrads)"
+ ],
+ "Toujours": [
+  "Always",
+  "Immer",
+  "Sempre",
+  "Adina"
  ]
 }
