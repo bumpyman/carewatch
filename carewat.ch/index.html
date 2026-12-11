@@ -3928,6 +3928,8 @@ function AppShell() {
     return () => { _mainScrollEl = null; };
   }, []);
 
+  const [grpBascule, setGrpBascule] = useState({});
+  useEffect(() => { setGrpBascule({}); }, [view]);
   const menus = {
     patient: [
       { icon: Home, label: 'Accueil', v: 'patient-home' },
@@ -4078,13 +4080,27 @@ function AppShell() {
         </button>
         {sidebarOpen && <p className="cw-menu-espace px-5 pb-2 text-xs font-semibold uppercase tracking-wide">{userType === 'institution' ? 'Espace des responsables' : userType === 'professional' ? 'Espace professionnel' : userType === 'patient' ? 'Espace patient·e·s et proches' : 'Administration'}</p>}
         <nav aria-label="Navigation principale" className="flex-1 p-2 space-y-0.5 overflow-y-auto">
-          {items.map(i => (<React.Fragment key={i.v}>
-            {i.g && sidebarOpen && <p className="cw-menu-groupe px-3 pt-3 pb-1 text-xs font-semibold uppercase tracking-wide">{i.g}</p>}
-            <button aria-current={view === i.v ? 'page' : undefined} aria-label={i.label} onClick={() => setView(i.v)} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-colors ${view === i.v ? 'cw-menu-actif' : ''}`}>
-              <i.icon className="w-5 h-5 flex-shrink-0" />
-              {sidebarOpen && <span className="text-sm text-left leading-snug">{i.label}</span>}
-            </button>
-          </React.Fragment>))}
+          {(() => {
+            const groupes = []; items.forEach(i => { if (i.g || !groupes.length) groupes.push({ g: i.g || null, l: [] }); groupes[groupes.length - 1].l.push(i); });
+            const bouton = i => (
+              <button key={i.v} aria-current={view === i.v ? 'page' : undefined} aria-label={i.label} onClick={() => setView(i.v)} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-colors ${view === i.v ? 'cw-menu-actif' : ''}`}>
+                <i.icon className="w-5 h-5 flex-shrink-0" />
+                {sidebarOpen && <span className="text-sm text-left leading-snug">{i.label}</span>}
+              </button>);
+            return groupes.map(gr => {
+              if (!gr.g || !sidebarOpen) return <React.Fragment key={gr.g || 'debut'}>{gr.l.map(bouton)}</React.Fragment>;
+              const actif = gr.l.some(i => i.v === view);
+              const aucunActif = !groupes.some(x => x.g && x.l.some(i => i.v === view));
+              const ouvert = grpBascule[gr.g] !== undefined ? grpBascule[gr.g] : (actif || (aucunActif && gr === groupes.find(x => x.g)));
+              return (
+                <div key={gr.g}>
+                  <button aria-expanded={ouvert} onClick={() => setGrpBascule(b => ({ ...b, [gr.g]: !ouvert }))} className="cw-menu-groupe w-full flex items-center gap-2 px-3 pt-3 pb-1.5 text-xs font-semibold uppercase tracking-wide text-left">
+                    <span className="flex-1">{gr.g}</span><ChevronDown className={`w-4 h-4 transition-transform ${ouvert ? 'rotate-180' : ''}`} />
+                  </button>
+                  {ouvert && <div className="space-y-0.5">{gr.l.map(bouton)}</div>}
+                </div>);
+            });
+          })()}
         </nav>
         <div className="cw-menu-pied p-2 space-y-1 flex-shrink-0">
           <button onClick={handleLogout} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl ${adminReel ? 'text-rose-300' : ''}`} title={adminReel ? 'Se déconnecter' : 'Changer d’espace : patient·e ou professionnel·le'}>
