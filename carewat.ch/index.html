@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211b';</script>
+    <script>window.CW_I18N_VERSION = '20261211c';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6275,10 +6275,13 @@ const CW_ROLES_ETAB = [
   { id: 'canton', label: 'Autorités cantonales', court: 'Office et département de la santé, cohésion sociale, Conseil d’État', interet: 'Comparer les établissements du canton, suivre leurs engagements et réduire les inégalités.',
     indicateurs: ['Position de chaque établissement par rapport à la médiane du canton', 'Alertes sans suite, par établissement', 'Stades de maturité déclarés'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['opendata', 'Données ouvertes']] },
+  { id: 'surveillance', ref: 'canton', label: 'Commissions de surveillance', court: 'Professions de la santé et droits des patient·e·s', interet: 'Repérer tôt les établissements et les services où les problèmes se répètent, et vérifier qu’ils y répondent.',
+    indicateurs: ['Alertes sans décision après 90 jours', 'Motifs les plus souvent signalés, par établissement', 'Renoncement à déclarer et mesures défavorables après un signalement'],
+    outils: [['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures']] },
   { id: 'commune', ref: 'canton', label: 'Communes', interet: 'Faciliter l’accès aux soins de la population et soutenir les associations locales.',
     indicateurs: ['Résultats du canton et de la région', 'Renoncement aux soins après une expérience', 'Motifs les plus souvent signalés'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures'], ['opendata', 'Données ouvertes']] },
-  { id: 'federal', label: 'Autorités fédérales', court: 'CFQ, OFSP', interet: 'Disposer d’une mesure systématique et comparable de l’équité des soins, reliée à la qualité des prestations.',
+  { id: 'federal', label: 'Autorités et commissions fédérales', court: 'CFQ, CFR, OFSP', interet: 'Disposer d’une mesure systématique et comparable de l’équité des soins, reliée à la qualité des prestations, et suivre les discriminations dans les soins, dont le racisme.',
     indicateurs: ['Indicateurs comparables entre cantons', 'Couverture de la mesure', 'Lien avec les indicateurs de qualité publiés'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
 ];

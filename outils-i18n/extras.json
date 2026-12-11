@@ -3712,5 +3712,53 @@
   "Partnerhochschule",
   "Scuola universitaria partner",
   "Scola auta partenaria"
+ ],
+ "Commissions de surveillance": [
+  "Supervisory commissions",
+  "Aufsichtskommissionen",
+  "Commissioni di vigilanza",
+  "Cumissiuns da surveglianza"
+ ],
+ "Professions de la santé et droits des patient·e·s": [
+  "Health professions and patients’ rights",
+  "Gesundheitsberufe und Patientenrechte",
+  "Professioni sanitarie e diritti dei pazienti",
+  "Professiuns da sanadad e dretgs da las pazientas e dals pazients"
+ ],
+ "Repérer tôt les établissements et les services où les problèmes se répètent, et vérifier qu’ils y répondent.": [
+  "Spot early the institutions and departments where problems recur, and check that they respond.",
+  "Frühzeitig Einrichtungen und Abteilungen erkennen, in denen sich Probleme wiederholen, und prüfen, ob sie reagieren.",
+  "Individuare presto gli istituti e i servizi dove i problemi si ripetono, e verificare che vi rispondano.",
+  "Identifitgar baud las instituziuns ed ils servetschs nua che problems sa repetan, e controllar ch’els reageschan."
+ ],
+ "Alertes sans décision après 90 jours": [
+  "Alerts without a decision after 90 days",
+  "Warnungen ohne Entscheid nach 90 Tagen",
+  "Allerte senza decisione dopo 90 giorni",
+  "Alarms senza decisiun suenter 90 dis"
+ ],
+ "Motifs les plus souvent signalés, par établissement": [
+  "Most frequently reported grounds, by institution",
+  "Am häufigsten gemeldete Gründe, nach Einrichtung",
+  "Motivi segnalati più spesso, per istituto",
+  "Motivs annunziads il pli savens, per instituziun"
+ ],
+ "Renoncement à déclarer et mesures défavorables après un signalement": [
+  "Not reporting out of fear, and adverse measures after a report",
+  "Verzicht auf Meldung und nachteilige Massnahmen nach einer Meldung",
+  "Rinuncia a dichiarare e misure sfavorevoli dopo una segnalazione",
+  "Renunzia d’annunziar e mesiras disfavuraivlas suenter in annunzi"
+ ],
+ "Autorités et commissions fédérales": [
+  "Federal authorities and commissions",
+  "Bundesbehörden und eidgenössische Kommissionen",
+  "Autorità e commissioni federali",
+  "Autoritads e cumissiuns federalas"
+ ],
+ "Disposer d’une mesure systématique et comparable de l’équité des soins, reliée à la qualité des prestations, et suivre les discriminations dans les soins, dont le racisme.": [
+  "Have a systematic, comparable measure of equity in care, linked to the quality of services, and monitor discrimination in care, including racism.",
+  "Über eine systematische und vergleichbare Messung der Chancengerechtigkeit in der Versorgung verfügen, verknüpft mit der Qualität der Leistungen, und Diskriminierung in der Versorgung verfolgen, einschliesslich Rassismus.",
+  "Disporre di una misura sistematica e comparabile dell’equità delle cure, legata alla qualità delle prestazioni, e seguire le discriminazioni nelle cure, compreso il razzismo.",
+  "Avair ina mesira sistematica e cumparabla da l’equitad da la tgira, colliada cun la qualitad da las prestaziuns, e suandar las discriminaziuns en la tgira, inclus il rassissem."
  ]
 }

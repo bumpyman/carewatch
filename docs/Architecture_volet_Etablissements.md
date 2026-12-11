@@ -29,7 +29,7 @@ Les personnes qui signalent ou répondent n'entrent jamais dans le volet Établi
 
 ## 3. Rôles, intérêts, indicateurs et outils
 
-| Rôle | Ce qui l'intéresse | Indicateurs | Outils | Accès |
+| Rôle | Intérêts | Indicateurs | Outils | Accès |
 |---|---|---|---|---|
 | Direction d'établissement | Où sont les problèmes, que faire, où en sont les mesures | Discrimination vécue par service et motif, alertes ouvertes, réponses dans les 14 jours, stade de maturité | Alertes et plan d'action, droit de réponse, autoévaluation, référentiel, export | Compte établissement |
 | Direction des soins, qualité et sécurité des patient·e·s | Qualité et sécurité des soins reçus | Discrimination vécue, renoncement aux soins, partenariat de soins, renoncement à déclarer une erreur | Alertes, référentiel (volet patients et climat) | Compte établissement |
@@ -38,7 +38,8 @@ Les personnes qui signalent ou répondent n'entrent jamais dans le volet Établi
 | Représentation du personnel | Protection des collègues, suivi des engagements | Sécurité pour parler, mesures défavorables, alertes sans décision | Lecture des synthèses E6 | Compte en lecture (à construire) |
 | Conseil d'administration | Supervision : les décisions sont-elles prises, écrites, tenues ? | Alertes sans décision depuis plus de 90 jours, échéances dépassées, alertes rouvertes, stade de maturité, tendance | Rapport de gouvernance trimestriel, questions à poser à la direction | Synthèse E6, sans compte établissement |
 | Autorités cantonales : office de la santé, département de la santé, département de la cohésion sociale, Conseil d'État | Comparer les établissements du canton, suivre les engagements, inégalités | Position de chaque établissement par rapport à la médiane cantonale, alertes sans suite par établissement, stades de maturité, inégalités (O3) | Résumé périodique, export des données ouvertes, référentiel (autorités) | Compte canton (à construire) ; données publiques en attendant |
-| Autorités fédérales : CFQ, OFSP | Mesure systématique et comparable, effet sur la qualité | Indicateurs nationaux comparables, lien avec les indicateurs ANQ et OFSP (O4), couverture de la mesure | Données ouvertes et interface, méthode publiée | Données publiques |
+| Commissions cantonales de surveillance des professions de la santé et des droits des patient·e·s | Repérer tôt les problèmes qui se répètent et vérifier la réponse des établissements | Alertes sans décision après 90 jours, motifs fréquents par établissement, renoncement à déclarer, mesures défavorables après un signalement | Alertes et rapport par établissement, référentiel des mesures | Synthèses publiques et E6, jamais de témoignage individuel |
+| Autorités et commissions fédérales : CFQ, CFR, OFSP | Mesure systématique et comparable, effet sur la qualité, suivi des discriminations dont le racisme | Indicateurs nationaux comparables, lien avec les indicateurs ANQ et OFSP (O4), couverture de la mesure | Données ouvertes et interface, méthode publiée | Données publiques |
 
 ## 4. Règles communes
 
