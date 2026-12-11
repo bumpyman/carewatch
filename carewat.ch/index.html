@@ -39,7 +39,7 @@
       .items-baseline{align-items:baseline}.list-decimal{list-style-type:decimal}.max-h-\[92vh\]{max-height:92vh}
       .bg-amber-700{background-color:#b45309}
       .bg-teal-700{background-color:#0f766e}.bg-white\/20{background-color:rgba(255,255,255,.2)}.h-9{height:2.25rem}.w-9{width:2.25rem}.leading-snug{line-height:1.375}
-      .top-3{top:.75rem}.w-11{width:2.75rem}.h-11{height:2.75rem}.opacity-80{opacity:.8}.no-underline{text-decoration:none}.w-60{width:15rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      .top-3{top:.75rem}.border-teal-700{border-color:#0f766e}.-mb-px{margin-bottom:-1px}[role=tab][aria-selected=true]{font-weight:600}.border-b-2{border-bottom-width:2px}.w-11{width:2.75rem}.h-11{height:2.75rem}.opacity-80{opacity:.8}.no-underline{text-decoration:none}.w-60{width:15rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
       /* Identité visuelle de l'espace connecté, alignée sur l'accueil public */
       .cw-menu{background:linear-gradient(180deg,#0a2523 0%,#0e3633 100%);color:#e8efe9}
       .cw-menu-logo{color:#f6f1e7;border-bottom:1px solid rgba(239,226,189,.15)}
@@ -56,6 +56,10 @@
       main#contenu.flex-1 :focus-visible{outline:3px solid #0d9488;outline-offset:2px}
       main#contenu.flex-1 button,main#contenu.flex-1 [role=radio]{min-height:36px}
       main#contenu.flex-1 p,main#contenu.flex-1 li,main#contenu.flex-1 dd{text-wrap:pretty}
+      .cw-accordeon > summary{list-style:none}.cw-accordeon > summary::-webkit-details-marker{display:none}
+      .cw-accordeon[open] .cw-accordeon-fleche{transform:rotate(180deg)}
+      .cw-impression-seule{display:none}
+      @media print{.cw-impression-seule{display:block}}
       /* Contraste de l'espace connecté : fond teinté, cartes blanches mieux détachées, textes secondaires plus foncés */
       main#contenu.flex-1 .shadow-sm{box-shadow:0 1px 3px rgba(16,42,38,.10),0 1px 2px rgba(16,42,38,.06)}
       main#contenu.flex-1 .text-gray-500{color:#58606b}
@@ -848,16 +852,6 @@ function SelecteurLangue({ className = '' }) {
 }
 
 // Onglets à fort contraste : actif plein (vert foncé, texte blanc), inactif cerné ; une ligne les sépare du contenu.
-function Onglets({ valeur, onChange, options }) {
-  return (
-    <div role="tablist" className="flex flex-wrap gap-2 mb-5 pb-4 border-b border-gray-300">
-      {options.map(([k, l]) => { const on = valeur === k; return (
-        <button key={k} role="tab" aria-selected={on} onClick={() => onChange(k)} className="px-4 py-2.5 rounded-lg font-semibold text-base"
-          style={on ? { background: '#115e59', color: '#ffffff', border: '2px solid #115e59' } : { background: '#ffffff', color: '#1f2937', border: '2px solid #9ca3af' }}>{l}</button>
-      ); })}
-    </div>
-  );
-}
 // Légende des indicateurs : une seule, repliable, partagée par le questionnaire rapide et l'espace établissement.
 const CW_GLOSSAIRE = [
   ['Discrimination vécue', 'Part des situations où l’on a été moins bien traité·e que les autres (courtoisie, respect, qualité reçue), de 0 % (jamais) à 100 % (toujours). Plus c’est bas, mieux c’est.'],
@@ -6490,6 +6484,21 @@ const CW_GROUPES_ROLES = [
   ['Autorités et surveillance', ['canton', 'surveillance', 'audit', 'commune', 'federal']],
   ['Société civile', ['citoyen']],
 ];
+// Onglets accessibles : un sujet par onglet pour alléger les pages.
+function Onglets({ onglets: o1, options, valeur, onChange }) {
+  const onglets = o1 || options;
+  const refs = useRef({});
+  const clavier = (e, i) => { const n = onglets.length; const j = e.key === 'ArrowRight' ? (i + 1) % n : e.key === 'ArrowLeft' ? (i - 1 + n) % n : null; if (j === null) return; e.preventDefault(); onChange(onglets[j][0]); const el = refs.current[onglets[j][0]]; if (el) el.focus(); };
+  return (
+    <div role="tablist" className="flex gap-1 overflow-x-auto mb-5 border-b border-gray-200 cw-sans-impression">
+      {onglets.map(([v, l, I], i) => (
+        <button key={v} ref={el => { refs.current[v] = el; }} role="tab" aria-selected={valeur === v} tabIndex={valeur === v ? 0 : -1} onKeyDown={e => clavier(e, i)} onClick={() => onChange(v)} className={`flex items-center gap-2 px-4 py-2.5 text-sm font-medium whitespace-nowrap border-b-2 -mb-px ${valeur === v ? 'border-teal-700 text-teal-800' : 'border-transparent text-gray-600 hover:text-gray-900'}`}>
+          {I && <I className="w-4 h-4" />}{l}
+        </button>))}
+    </div>
+  );
+}
+
 // En-tête commun des pages : surtitre, titre, phrase courte, icône.
 function EnteteVolet({ surtitre, titre, icone: I, children }) {
   return (
@@ -6860,6 +6869,7 @@ function EtabGouvernancePage() {
   const a = d && d.liste && etab ? (d.liste[etab] || { ouvertes: 0, sans_decision_90j: 0, cloturees: 0 }) : null;
   const m = mat.find(x => x.etablissement_id === etab);
   const v = x => (x == null ? '-' : x);
+  const [onglet, setOnglet] = useState('rapport');
   const telechargerGrille = () => {
               const lignes = [['Établissement', (inst ? inst.fullName : '')], ['Date', new Date().toISOString().slice(0, 10)], ['Alertes ouvertes', a ? a.ouvertes : ''], ['Sans décision depuis plus de trois mois', a ? a.sans_decision_90j : ''], ['Alertes clôturées', a ? a.cloturees : ''], ['Stade de maturité déclaré, sur 6', m ? m.stade_declare : ''], [], ['Domaine', 'Question', 'Où trouver les preuves', 'Réponse de la direction et constat', 'Preuve consultée']];
               CW_QUESTIONS_CONTROLE.forEach(g => g.q.forEach(x => lignes.push([g.titre, x, g.ou, '', ''])));
@@ -6868,81 +6878,71 @@ function EtabGouvernancePage() {
               const el = document.createElement('a'); el.href = u; el.download = 'carewatch_controle_' + (inst ? inst.id : 'vierge') + '.csv'; el.click(); URL.revokeObjectURL(u);
               };
   return (
-    <div className="p-4 md:p-8 max-w-3xl mx-auto">
+    <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <EnteteVolet titre="Rapport de gouvernance" icone={FileText}>Ces rapports sont à destination des conseils d’administration, des autorités de surveillance, des auditeurs et des auditrices. Ils montrent comment sont suivies les alertes et met à disposition les questions de contrôle à poser à la direction.</EnteteVolet>
+      <Onglets valeur={onglet} onChange={setOnglet} onglets={[['rapport', 'Rapport d’un établissement', FileText], ['questions', 'Questions de contrôle', ClipboardList], ['audit', 'Mener un audit', Search], ['exemple', 'Exemple anglais', BookOpen]]} />
+      {onglet === 'rapport' && (<>
       <div className="mb-4 cw-sans-impression"><Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>
-      {inst && (
-        <Card className="p-5 mb-4">
-          <p className="text-xs text-gray-500 mb-1">CareWatch · rapport du {cwDateCourte(new Date().toISOString().slice(0, 10))}</p>
-          <h3 className="font-semibold text-gray-900 mb-3">{inst.fullName}</h3>
-          {d && d.absent && <p className="text-sm text-gray-600 mb-3">Les chiffres des alertes seront disponibles après la prochaine mise à jour de la base.</p>}
+        {!inst && <p className="text-sm text-gray-600">Choisissez un établissement pour afficher son rapport.</p>}
+        {inst && (
+          <Card className="p-5 mb-4">
+            <p className="text-xs text-gray-500 mb-1">CareWatch · rapport du {cwDateCourte(new Date().toISOString().slice(0, 10))}</p>
+            <h3 className="font-semibold text-gray-900 mb-3">{inst.fullName}</h3>
+            {d && d.absent && <p className="text-sm text-gray-600 mb-3">Les chiffres des alertes seront disponibles après la prochaine mise à jour de la base.</p>}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
             {[[a ? a.ouvertes : null, 'Alertes ouvertes'], [a ? a.sans_decision_90j : null, 'Sans décision depuis plus de trois mois'], [a ? a.cloturees : null, 'Alertes clôturées'], [m ? m.stade_declare : null, 'Stade de maturité déclaré, sur 6']].map(([x, l]) => <div key={l} className="text-center p-3 rounded-xl bg-gray-50 border border-gray-200"><p className="text-2xl font-extrabold text-gray-800">{v(x)}</p><p className="text-xs text-gray-600">{l}</p></div>)}
           </div>
-          <h4 className="font-semibold text-gray-900 mb-1">Questions de contrôle</h4>
-          <p className="text-sm text-gray-600 mb-3">Le conseil d’administration ou l’autorité les pose à la direction. Chaque groupe indique où trouver les preuves.</p>
-          <div className="space-y-3 mb-5">{CW_QUESTIONS_CONTROLE.map(g => (
-            <div key={g.titre} className="rounded-xl border border-gray-200 p-3" style={{ breakInside: 'avoid' }}>
-              <p className="font-semibold text-teal-800">{g.titre}</p>
-              <ul className="list-disc pl-5 text-sm text-gray-800 space-y-1 mt-1">{g.q.map(x => <li key={x}>{x}</li>)}</ul>
-              <p className="text-xs text-gray-500 mt-2"><strong>Où trouver les preuves</strong> {g.ou}</p>
-            </div>))}</div>
-          <div className="flex flex-wrap gap-2 cw-sans-impression">
-            <Button size="sm" onClick={() => window.print()}>Télécharger le rapport (PDF)</Button>
-            <Button size="sm" variant="outline" onClick={() => telechargerGrille()}>Grille de contrôle (Excel)</Button>
-          </div>
-        </Card>
-      )}
-      <Card className="p-5 mb-5 cw-sans-impression">
-        <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Audit et inspection</p>
-        <h3 className="font-semibold text-gray-900 mb-1">Préparer, mener et suivre un audit avec CareWatch</h3>
-        <p className="text-sm text-gray-700 mb-4">Un audit ou une inspection observe un établissement pendant quelques jours. Les témoignages, les alertes et les observations de CareWatch couvrent toute l’année. Les services d’audit interne, la Cour des comptes, les inspections cantonales et les commissions de surveillance peuvent s’en servir à trois moments.</p>
-        <ol className="space-y-3">
-          <li className="rounded-xl bg-gray-50 border border-gray-200 p-4">
-            <p className="flex items-center gap-2 font-semibold text-gray-900"><Calendar className="w-5 h-5 text-teal-700" />1. Avant la visite : choisir où regarder</p>
-            <ul className="list-disc pl-5 text-sm text-gray-700 mt-1 space-y-0.5">
-              <li>Listez les alertes de l’établissement : nombre d’alertes ouvertes, alertes sans décision depuis plus de 3 mois, alertes clôturées.</li>
-              <li>Comparez sa note d’équité et les motifs les plus signalés avec ceux d’établissements semblables.</li>
-              <li>Téléchargez les données ouvertes pour votre propre analyse.</li>
-            </ul>
-            <div className="flex flex-wrap gap-2 mt-2"><Button size="sm" variant="outline" onClick={() => setView('etab-alertes')}>Alertes par établissement</Button><Button size="sm" variant="outline" onClick={() => setView('rapports')}>Indicateurs et comparaisons</Button><Button size="sm" variant="outline" onClick={() => setView('opendata')}>Données ouvertes</Button></div>
-          </li>
-          <li className="rounded-xl bg-gray-50 border border-gray-200 p-4">
-            <p className="flex items-center gap-2 font-semibold text-gray-900"><Search className="w-5 h-5 text-teal-700" />2. Pendant la visite : poser les bonnes questions et vérifier les preuves</p>
-            <ul className="list-disc pl-5 text-sm text-gray-700 mt-1 space-y-0.5">
-              <li>La grille de contrôle contient {CW_QUESTIONS_CONTROLE.reduce((n, g) => n + g.q.length, 0)} questions en {CW_QUESTIONS_CONTROLE.length} domaines : {CW_QUESTIONS_CONTROLE.map(g => g.titre.toLowerCase()).join(', ')}.</li>
-              <li>Pour chaque domaine, elle indique les documents à demander : registre des plaintes, procès-verbaux, statistiques du personnel, plan de formation.</li>
-              <li>Le fichier Excel a une colonne pour vos constats et une pour la preuve consultée.</li>
-              <li>Pour les lieux, utilisez la grille d’observation : accueil, langue, accessibilité, confidentialité, droits.</li>
-            </ul>
-            <div className="flex flex-wrap gap-2 mt-2"><Button size="sm" variant="outline" onClick={() => telechargerGrille()}>Télécharger la grille de contrôle (Excel)</Button><Button size="sm" variant="outline" onClick={() => setView('observation')}>Grille d’observation</Button></div>
-          </li>
-          <li className="rounded-xl bg-gray-50 border border-gray-200 p-4">
-            <p className="flex items-center gap-2 font-semibold text-gray-900"><TrendingUp className="w-5 h-5 text-teal-700" />3. Après la visite : vérifier que les mesures tiennent</p>
-            <ul className="list-disc pl-5 text-sm text-gray-700 mt-1 space-y-0.5">
-              <li>Chaque recommandation devient une mesure, avec une fonction responsable et une date prévue.</li>
-              <li>Le rapport de gouvernance de l’établissement montre ensuite chaque mois les alertes ouvertes, closes et leur bilan.</li>
-              <li>Le référentiel des mesures propose, pour chaque problème, des mesures documentées avec leurs étapes.</li>
-            </ul>
-            <div className="flex flex-wrap gap-2 mt-2"><Button size="sm" variant="outline" onClick={() => setView('referentiel')}>Référentiel des mesures</Button></div>
-          </li>
+            <div className="flex flex-wrap gap-2 cw-sans-impression">
+              <Button size="sm" icon={Download} onClick={() => window.print()}>Rapport (PDF)</Button>
+              <Button size="sm" variant="outline" icon={Download} onClick={() => telechargerGrille()}>Grille de contrôle (Excel)</Button>
+            </div>
+            <div className="cw-impression-seule">{CW_QUESTIONS_CONTROLE.map(g => <div key={g.titre} style={{ breakInside: 'avoid' }} className="mt-3"><p className="font-semibold">{g.titre}</p><ul className="list-disc pl-5 text-sm">{g.q.map(x => <li key={x}>{x}</li>)}</ul><p className="text-xs">Preuves : {g.ou}</p></div>)}</div>
+          </Card>
+        )}
+        <MesuresProposees declencheurs={['maturite:gouvernance', 'alerte:sans_decision']} titre="Mesures de gouvernance" />
+      </>)}
+      {onglet === 'questions' && (<>
+        <div className="flex flex-col sm:flex-row sm:items-center gap-3 mb-4">
+          <p className="flex-1 text-sm text-gray-700"><strong className="text-gray-900">{CW_QUESTIONS_CONTROLE.reduce((n, g) => n + g.q.length, 0)} questions</strong> à poser à la direction, en {CW_QUESTIONS_CONTROLE.length} domaines. Chaque domaine indique les preuves à demander.</p>
+          <Button size="sm" icon={Download} onClick={() => telechargerGrille()}>Grille (Excel)</Button>
+        </div>
+        <div className="space-y-2">{CW_QUESTIONS_CONTROLE.map((g, i) => (
+          <details key={g.titre} className="cw-accordeon rounded-xl border border-gray-200 bg-white" open={i === 0}>
+            <summary className="flex items-center gap-3 p-4 cursor-pointer"><span className="w-7 h-7 rounded-full bg-teal-50 text-teal-800 text-xs font-bold flex items-center justify-center flex-shrink-0">{i + 1}</span><span className="flex-1 font-semibold text-gray-900">{g.titre}</span><span className="text-xs text-gray-500">{g.q.length} questions</span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
+            <div className="px-4 pb-4">
+              <ol className="list-decimal pl-5 text-sm text-gray-800 space-y-1.5">{g.q.map(x => <li key={x}>{x}</li>)}</ol>
+              <p className="text-sm text-gray-700 mt-3 rounded-lg bg-gray-50 p-2.5"><strong>Preuves à demander</strong> {g.ou}</p>
+            </div>
+          </details>))}</div>
+      </>)}
+      {onglet === 'audit' && (
+        <ol className="grid md:grid-cols-3 gap-3">
+          {[[Calendar, 'Avant la visite', 'Repérer les services et les motifs les plus signalés, et les alertes sans décision.', [['etab-alertes', 'Alertes'], ['rapports', 'Comparaisons']]],
+            [Search, 'Pendant la visite', 'Poser les questions de contrôle et vérifier les preuves. Observer les lieux avec la grille d’observation.', [['__grille', 'Grille de contrôle'], ['observation', 'Grille d’observation']]],
+            [TrendingUp, 'Après la visite', 'Transformer chaque recommandation en mesure, avec une fonction responsable et une date. Suivre son bilan.', [['referentiel', 'Référentiel des mesures']]]].map(([I, t, d2, liens], i) => (
+            <li key={t} className="rounded-2xl border border-gray-200 bg-white p-4 flex flex-col">
+              <span className="flex items-center gap-2 mb-2"><span className="w-8 h-8 rounded-full bg-teal-700 text-white text-sm font-bold flex items-center justify-center">{i + 1}</span><I className="w-5 h-5 text-teal-700" /></span>
+              <p className="font-semibold text-gray-900">{t}</p>
+              <p className="text-sm text-gray-700 mt-1 flex-1">{d2}</p>
+              <div className="flex flex-wrap gap-2 mt-3">{liens.map(([v, l]) => <Button key={v} size="sm" variant="outline" onClick={() => v === '__grille' ? telechargerGrille() : setView(v)}>{l}</Button>)}</div>
+            </li>))}
         </ol>
-      </Card>
-      <Card className="p-5 mb-5 cw-sans-impression">
-        <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Exemple en Angleterre</p>
-        <h3 className="font-semibold text-gray-900 mb-3">« No One’s Listening » : quand les témoignages changent les soins</h3>
-        <ol className="space-y-3 border-l-2 border-teal-200 pl-4">
+      )}
+      {onglet === 'exemple' && (
+        <Card className="p-5">
+          <h3 className="font-semibold text-gray-900 mb-3">« No One’s Listening » : quand les témoignages changent les soins</h3>
+          <ol className="space-y-3 border-l-2 border-teal-200 pl-4">
           {[
             ['2019', 'Evan Nathan Smith, 21 ans, vivant avec une drépanocytose, meurt au North Middlesex University Hospital, à Londres. Selon le coroner, une transfusion donnée plus tôt aurait pu le sauver.'],
             ['2021', 'Un groupe parlementaire et la Sickle Cell Society publient « No One’s Listening » (personne n’écoute). Le rapport s’appuie sur les témoignages de patient·e·s et relève des soins inadaptés et des attitudes négatives.'],
             ['2022', 'La Care Quality Commission, autorité de surveillance des soins, inspecte l’hôpital et exige des améliorations.'],
             ['2022', 'NHS England lance la campagne nationale « Can you tell it’s sickle cell? » pour que les urgences reconnaissent une crise drépanocytaire.'],
           ].map(([an, t]) => <li key={an}><p className="text-sm font-semibold text-teal-800">{an}</p><p className="text-sm text-gray-700">{t}</p></li>)}
-        </ol>
+          </ol>
         <p className="text-sm text-gray-800 mt-4">Des témoignages, une association, un parlement et une autorité ont fait bouger les choses. CareWatch fournit les mêmes leviers en Suisse : témoignages vérifiés, alertes suivies, données pour les autorités.</p>
         <p className="text-xs text-gray-500 mt-2">Sources <a className="underline" href="https://www.sicklecellsociety.org/influencing-change/" target="_blank" rel="noopener noreferrer">rapport No One’s Listening (2021)</a> · <a className="underline" href="https://www.leighday.co.uk/news/news/2021-news/inquest-finds-failure-to-appreciate-sickle-cell-crisis-symptoms-in-the-death-of-21-year-old-evan-nathan-smith" target="_blank" rel="noopener noreferrer">conclusions de l’enquête du coroner (2021)</a> · <a className="underline" href="https://enfielddispatch.co.uk/inspector-slams-unacceptable-treatment-of-sickle-cell-patients-at-north-mid/" target="_blank" rel="noopener noreferrer">inspection de la CQC (2022)</a> · <a className="underline" href="https://www.england.nhs.uk/2022/06/nhs-launches-lifesaving-sickle-cell-campaign/" target="_blank" rel="noopener noreferrer">campagne de NHS England (2022)</a></p>
-      </Card>
-      <MesuresProposees declencheurs={['maturite:gouvernance', 'alerte:sans_decision']} titre="Mesures de gouvernance" />
+        </Card>
+      )}
     </div>
   );
 }
