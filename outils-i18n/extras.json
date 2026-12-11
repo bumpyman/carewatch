@@ -19378,5 +19378,95 @@
   "Namen eines Dienstes eingeben",
   "Digitate il nome di un reparto",
   "Tippai il num d’in servetsch"
+ ],
+ "Grille d’observation des établissements": [
+  "Observation checklist for institutions",
+  "Beobachtungsliste für Einrichtungen",
+  "Griglia di osservazione delle strutture",
+  "Grilla d’observaziun da las instituziuns"
+ ],
+ "Résultats des observations sur place": [
+  "Results of on-site observations",
+  "Ergebnisse der Beobachtungen vor Ort",
+  "Risultati delle osservazioni sul posto",
+  "Resultats da las observaziuns sin plaz"
+ ],
+ "Aucune observation validée ces 12 derniers mois. Les résultats d’un lieu sont publiés dès 3 observations validées.": [
+  "No validated observation in the last 12 months. Results for a location are published once 3 observations are validated.",
+  "Keine validierte Beobachtung in den letzten 12 Monaten. Die Ergebnisse eines Ortes werden ab 3 validierten Beobachtungen veröffentlicht.",
+  "Nessuna osservazione convalidata negli ultimi 12 mesi. I risultati di un luogo sono pubblicati a partire da 3 osservazioni convalidate.",
+  "Nagina observaziun validada ils ultims 12 mais. Ils resultats d’in lieu vegnan publitgads a partir da 3 observaziuns validadas."
+ ],
+ "Les résultats seront publiés dès 3.": [
+  "Results will be published from 3 onwards.",
+  "Die Ergebnisse werden ab 3 veröffentlicht.",
+  "I risultati saranno pubblicati a partire da 3.",
+  "Ils resultats vegnan publitgads a partir da 3."
+ ],
+ "% des points observés sont conformes": [
+  "% of observed points comply",
+  "% der beobachteten Punkte sind erfüllt",
+  "% dei punti osservati sono conformi",
+  "% dals puncts observads èn conforms"
+ ],
+ "observations validées sur les 12 derniers mois.": [
+  "validated observations over the last 12 months.",
+  "validierte Beobachtungen in den letzten 12 Monaten.",
+  "osservazioni convalidate negli ultimi 12 mesi.",
+  "observaziuns validadas ils ultims 12 mais."
+ ],
+ "Points le plus souvent manqués": [
+  "Points most often missed",
+  "Am häufigsten nicht erfüllte Punkte",
+  "Punti mancati più spesso",
+  "Puncts mancads il pli savens"
+ ],
+ "% de « Oui »": [
+  "% “Yes”",
+  "% «Ja»",
+  "% di «Sì»",
+  "% «Gea»"
+ ],
+ "Un point est conforme quand la personne a répondu « Oui ». Les réponses « Pas observé » ne comptent pas.": [
+  "A point complies when the person answered “Yes”. “Not observed” answers are not counted.",
+  "Ein Punkt ist erfüllt, wenn die Person «Ja» geantwortet hat. Antworten «Nicht beobachtet» zählen nicht.",
+  "Un punto è conforme quando la persona ha risposto «Sì». Le risposte «Non osservato» non contano.",
+  "In punct è conform, sche la persuna ha respundì «Gea». Las respostas «Betg observà» na quintan betg."
+ ],
+ "L’équipe CareWatch vérifie chaque observation. Dès 3 observations validées d’un même lieu, les résultats sont publiés sur la fiche de l’établissement. Si 3 observations répondent « Non » au même point, une alerte s’ouvre.": [
+  "The CareWatch team checks each observation. Once 3 observations of the same location are validated, the results are published on the institution’s page. If 3 observations answer “No” to the same point, an alert is opened.",
+  "Das CareWatch-Team prüft jede Beobachtung. Ab 3 validierten Beobachtungen desselben Ortes werden die Ergebnisse auf der Seite der Einrichtung veröffentlicht. Antworten 3 Beobachtungen beim selben Punkt «Nein», wird eine Warnung eröffnet.",
+  "Il team CareWatch verifica ogni osservazione. A partire da 3 osservazioni convalidate dello stesso luogo, i risultati sono pubblicati sulla scheda della struttura. Se 3 osservazioni rispondono «No» allo stesso punto, si apre un’allerta.",
+  "Il team da CareWatch controllescha mintga observaziun. A partir da 3 observaziuns validadas dal medem lieu vegnan ils resultats publitgads sin la pagina da l’instituziun. Sche 3 observaziuns respundan «Na» al medem punct, vegn averta in’allarma."
+ ],
+ "Observé:": [
+  "Observed:",
+  "Beobachtet:",
+  "Osservato:",
+  "Observà:"
+ ],
+ "% conforme": [
+  "% compliant",
+  "% erfüllt",
+  "% conforme",
+  "% conform"
+ ],
+ "Part des points conformes lors des observations sur place": [
+  "Share of compliant points in on-site observations",
+  "Anteil erfüllter Punkte bei den Beobachtungen vor Ort",
+  "Quota di punti conformi nelle osservazioni sul posto",
+  "Part dals puncts conforms tar las observaziuns sin plaz"
+ ],
+ " (observation sur place)": [
+  " (on-site observation)",
+  " (Beobachtung vor Ort)",
+  " (osservazione sul posto)",
+  " (observaziun sin plaz)"
+ ],
+ "« Non » au point: ": [
+  "“No” on the point: ",
+  "«Nein» beim Punkt: ",
+  "«No» al punto: ",
+  "«Na» al punct: "
  ]
 }

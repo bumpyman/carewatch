@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212u';</script>
+    <script>window.CW_I18N_VERSION = '20261212v';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3705,6 +3705,7 @@ function InstitutionModal({ institution: inst, onClose }) {
           </div>
         </div>
 
+        {!showDemo && <ResultatsObservation etab={inst.id} />}
         {/* Stats */}
         {!showDemo && (
           <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
@@ -6341,10 +6342,10 @@ const CW_ROLES_ETAB = [
     outils: [['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures']] },
   { id: 'audit', ref: 'canton', label: 'Audit et inspection', court: 'Audit interne et externe, Cour des comptes, inspection cantonale, patient·e·s auditeur·rice·s', interet: 'Préparer une visite avec des données suivies dans le temps et vérifiées, puis contrôler sur place.',
     indicateurs: ['Note d’équité de l’établissement, sur 100, et motifs de discrimination signalés ces 12 derniers mois', 'Alertes, avec pour chacune la mesure décidée, sa date prévue et son bilan', 'Écart entre le stade de maturité en équité déclaré par l’établissement et ses résultats mesurés par CareWatch'],
-    outils: [['etab-gouvernance', 'Rapport de gouvernance et questions de contrôle'], ['observation', 'Grille d’observation'], ['etab-alertes', 'Alertes par établissement'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
+    outils: [['etab-gouvernance', 'Rapport de gouvernance et questions de contrôle'], ['observation', 'Grille d’observation des établissements'], ['etab-alertes', 'Alertes par établissement'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
   { id: 'citoyen', ref: 'canton', label: 'Patient·e·s, proches, citoyen·ne·s et associations', court: 'Toute personne ou association qui veut vérifier les engagements d’un établissement', interet: 'Quelques outils pour observer sur place et vérifier les engagements d’un établissement. Cette pratique de sous-veillance est courante dans le système de soins de santé anglais (NHS), et est menée en partie par des patient·e·s.', enSavoirPlus: true,
     indicateurs: ['Alertes publiées pour chaque établissement et suites données par la direction', 'Note d’équité de l’établissement, sur 100, et motifs de discrimination signalés', 'Stade de maturité en équité déclaré par l’établissement, de 0 à 6'],
-    outils: [['observation', 'Grille d’observation'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Questions à poser'], ['opendata', 'Données ouvertes']] },
+    outils: [['observation', 'Grille d’observation des établissements'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Questions à poser'], ['opendata', 'Données ouvertes']] },
   { id: 'commune', ref: 'canton', label: 'Communes', court: 'Exécutif communal, action sociale, intégration, EMS et soins à domicile', interet: 'Selon le canton, les communes gèrent ou financent des EMS, l’aide et les soins à domicile, l’action sociale et l’intégration. CareWatch les aide à repérer les obstacles aux soins de leurs habitant·e·s et à agir avec les associations locales.',
     indicateurs: ['Résultats des établissements de la région, y compris les EMS', 'Part des patient·e·s qui ont renoncé à des soins après une mauvaise expérience', 'Motifs de discrimination les plus souvent signalés', 'Observations faites sur place par des citoyen·ne·s dans les établissements proches'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['observation', 'Organiser des observations avec les habitant·e·s'], ['referentiel', 'Référentiel des mesures'], ['opendata', 'Données ouvertes']] },
@@ -6843,6 +6844,40 @@ const CW_OBS_SOINS = CW_GRILLE_OBSERVATION.map(([d], i) => ['Pendant vos soins',
 const CW_LIEUX_OBS = [['accueil_principal', 'Accueil principal'], ['urgences', 'Urgences'], ['admission', 'Bureau des admissions'], ['maternite', 'Maternité et salle d’accouchement'], ['pediatrie', 'Pédiatrie'], ['consultation', 'Consultation ambulatoire'], ['hospitalisation', 'Unité d’hospitalisation'], ['soins_intensifs', 'Soins intensifs'], ['psychiatrie', 'Psychiatrie'], ['geriatrie', 'Gériatrie ou réadaptation'], ['ems', 'EMS ou long séjour'], ['imagerie', 'Imagerie ou laboratoire'], ['bloc', 'Chirurgie ambulatoire'], ['cafeteria', 'Cafétéria, boutique, espaces communs'], ['autre', 'Autre lieu']];
 const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le'], ['responsable', 'Responsable'], ['auditeur', 'Auditeur·rice ou inspecteur·rice'], ['citoyen', 'Citoyen·ne']];
 const cwObsCle = (d, q) => 'd' + d + 'q' + q;
+// Libellés lisibles pour les alertes issues des observations (service « lieu:… », motif « obs:dXqY »).
+const cwObsPoint = (cle) => { const m = /^d(\d+)q(\d+)$/.exec(cle || ''); if (!m) return null; const g = CW_GRILLE_OBSERVATION[+m[1]]; return g && g[1][+m[2]] ? g[1][+m[2]] : null; };
+const cwAlerteService = (s) => typeof s === 'string' && s.startsWith('lieu:') ? (CW_LIEUX_OBS.find(x => x[0] === s.slice(5)) || ['', s.slice(5)])[1] + ' (observation sur place)' : s;
+const cwAlerteMotifObs = (m) => typeof m === 'string' && m.startsWith('obs:') ? '« Non » au point: ' + (cwObsPoint(m.slice(4)) || m.slice(4)) : null;
+// Résultats publics des observations sur place d’un établissement, par lieu et par partie de la grille.
+function ResultatsObservation({ etab, titre = true }) {
+  const [pub, setPub] = useState(null);
+  useEffect(() => { setPub(null); if (!etab || !window.cwDb) return; window.cwDb.rpc('observations_publiques', { p_etab: etab }).then(({ data, error }) => setPub(error ? { absent: true } : data)).catch(() => setPub({ absent: true })); }, [etab]);
+  if (!pub || pub.absent) return null;
+  const lieux = Object.entries(pub.lieux || {});
+  const pc = (o, n) => (o + n) ? Math.round(100 * o / (o + n)) : null;
+  return (
+    <div className="rounded-2xl border border-teal-200 bg-teal-50 p-4 text-sm">
+      {titre && <p className="font-bold text-teal-900 mb-1 flex items-center gap-2"><Eye className="w-4 h-4 flex-shrink-0" />Résultats des observations sur place</p>}
+      {!pub.n ? <p className="text-teal-900">Aucune observation validée ces 12 derniers mois. Les résultats d’un lieu sont publiés dès 3 observations validées.</p> : lieux.map(([lx, v]) => {
+        const nomLieu = (CW_LIEUX_OBS.find(x => x[0] === lx) || ['', lx])[1];
+        if (v.n < 3) return <p key={lx} className="mt-2 text-teal-900"><span className="font-medium">{nomLieu}</span>: {v.n} observation{v.n > 1 ? 's' : ''} validée{v.n > 1 ? 's' : ''}. Les résultats seront publiés dès 3.</p>;
+        const pts = v.points || {};
+        let to = 0, tn = 0;
+        const parties = CW_GRILLE_OBSERVATION.map(([d, l], i) => { let o = 0, n = 0; l.forEach((x, j) => { const w = pts[cwObsCle(i, j)]; if (w) { o += w.oui; n += w.non; } }); to += o; tn += n; return [d, o, n, i]; }).filter(x => x[1] + x[2] > 0);
+        const faibles = CW_GRILLE_OBSERVATION.flatMap(([, l], i) => l.map((x, j) => { const w = pts[cwObsCle(i, j)]; return w && (w.oui + w.non) >= 3 ? [x, pc(w.oui, w.non)] : null; })).filter(x => x && x[1] < 50).sort((a, b) => a[1] - b[1]).slice(0, 3);
+        return (
+          <div key={lx} className="mt-3 rounded-xl bg-white border border-teal-100 p-3">
+            <p className="font-semibold text-gray-900">{nomLieu}: {pc(to, tn)} % des points observés sont conformes</p>
+            <p className="text-xs text-gray-600 mb-2">{v.n} observations validées sur les 12 derniers mois.</p>
+            <ul className="space-y-1">{parties.map(([d, o, n]) => { const p = pc(o, n); return (
+              <li key={d} className="flex items-center gap-2"><span className="flex-1 min-w-0 text-gray-800">{d}</span><span className="w-20 h-2 rounded bg-gray-100 overflow-hidden flex-shrink-0"><span className={`block h-full ${p < 50 ? 'bg-rose-500' : 'bg-teal-600'}`} style={{ width: p + '%' }} /></span><span className={`w-10 text-right font-semibold flex-shrink-0 ${p < 50 ? 'text-rose-700' : 'text-teal-900'}`}>{p} %</span></li>); })}</ul>
+            {faibles.length > 0 && <div className="mt-2"><p className="text-xs font-semibold text-rose-800">Points le plus souvent manqués</p><ul className="list-disc pl-5 text-xs text-gray-800">{faibles.map(([x, p]) => <li key={x}>{x} ({p} % de « Oui »)</li>)}</ul></div>}
+          </div>);
+      })}
+      {pub.n > 0 && <p className="text-xs text-teal-800 mt-2">Un point est conforme quand la personne a répondu « Oui ». Les réponses « Pas observé » ne comptent pas.</p>}
+    </div>
+  );
+}
 function ObservationCitoyenne() {
   const { DB, setView, ref: refDonnees } = useApp();
   const [sourcesOuvertes] = useState(() => { try { const v = sessionStorage.getItem('cw_obs_sources') === '1'; sessionStorage.removeItem('cw_obs_sources'); return v; } catch (e) { return false; } });
@@ -6863,7 +6898,6 @@ function ObservationCitoyenne() {
   const [rep, setRep] = useState({});
   const [notes, setNotes] = useState('');
   const [etat, setEtat] = useState('');
-  const [pub, setPub] = useState(null);
   const inst = DB.institutions.find(i => i.id === etab);
   const choix = [['oui', 'Oui'], ['non', 'Non'], ['pasvu', 'Pas observé']];
   const soins = profil === 'patient' || profil === 'proche';
@@ -6871,7 +6905,6 @@ function ObservationCitoyenne() {
   const total = grille.reduce((n, [[, l]]) => n + l.length, 0);
   const horsSoins = k => !CW_OBS_SOINS.includes(+k.slice(1, k.indexOf('q')));
   const faits = Object.keys(rep).filter(k => soins || horsSoins(k)).length;
-  useEffect(() => { setPub(null); if (!etab || !window.cwDb) return; window.cwDb.rpc('observations_publiques', { p_etab: etab }).then(({ data, error }) => setPub(error ? { absent: true } : data)); }, [etab]);
   const envoyer = async () => {
     setEtat('envoi');
     const r = Object.fromEntries(Object.entries(rep).filter(([k]) => soins || horsSoins(k)));
@@ -6892,7 +6925,7 @@ function ObservationCitoyenne() {
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun·e peut vérifier sur place les engagements d’un établissement. CareWatch propose pour cela une grille d’observation, plus bas sur cette page. Une observation complète prend environ une heure. Vous pouvez aussi remplir seulement certaines parties de la grille.</EnteteVolet>
       <h2 className="text-lg font-bold text-gray-900 mb-2">Marche à suivre</h2>
-      <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Où observer: dans les espaces ouverts au public. En chambre ou en consultation seulement si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Cochez point par point Oui, Non ou Pas observé.'], [ShieldCheck, 'Envoyez', 'L’équipe CareWatch vérifie chaque observation. Les résultats d’un lieu sont publiés dès 3 observations validées.']].map(([I, t, d], i) => (
+      <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Où observer: dans les espaces ouverts au public. En chambre ou en consultation seulement si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Cochez point par point Oui, Non ou Pas observé.'], [ShieldCheck, 'Envoyez', 'L’équipe CareWatch vérifie chaque observation. Dès 3 observations validées d’un même lieu, les résultats sont publiés sur la fiche de l’établissement. Si 3 observations répondent « Non » au même point, une alerte s’ouvre.']].map(([I, t, d], i) => (
         <li key={t} className="cw-etape-obs rounded-2xl border border-gray-200 bg-white p-3 sm:p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0"><I className="w-5 h-5" /></span><span className="block"><span className="block font-semibold text-gray-900 text-sm">{i + 1}. {t}</span><span className="block text-sm text-gray-600 mt-0.5">{d}</span></span></li>))}</ol>
       <section className="rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 mb-5">
         <h3 className="flex items-center gap-2 font-bold text-amber-900"><AlertTriangle className="w-5 h-5 flex-shrink-0" />Conduite à tenir pendant l’observation</h3>
@@ -6946,19 +6979,7 @@ function ObservationCitoyenne() {
         <SearchableSelect label="Quel service de l’établissement? (facultatif)" value={lieuPrecis} onChange={setLieuPrecis} groups={groupesServices} placeholder="Tapez le nom d’un service" />
       </div>
       <p className="text-xs text-gray-500 -mt-3 mb-5">Remplissez une grille par lieu visité, par exemple une pour l’accueil des urgences et une pour l’accueil de la maternité. Deux accueils d’un même hôpital peuvent fonctionner très différemment.</p>
-      {etab && pub && !pub.absent && (
-        <div className="rounded-2xl border border-teal-200 bg-teal-50 p-4 mb-5 text-sm">
-          <p className="font-semibold text-teal-900 mb-1">Déjà observé dans cet établissement</p>
-          {!pub.n ? <p className="text-teal-900">Aucune observation validée pour ce lieu ces 12 derniers mois. Les résultats d’un lieu sont publiés dès 3 observations validées.</p> : Object.entries(pub.lieux || {}).map(([lx, v]) => (
-            <div key={lx} className="mt-2">
-              <p className="font-medium text-teal-900">{(CW_LIEUX_OBS.find(x => x[0] === lx) || ['', lx])[1]} · {v.n} observation{v.n > 1 ? 's' : ''}</p>
-              {v.n < 3 ? <p className="text-teal-800 text-xs">Résultats publiés dès 3 observations validées.</p> : (
-                <ul className="space-y-0.5 mt-1">{CW_GRILLE_OBSERVATION.flatMap(([, l], i) => l.map((x, j) => { const w = (v.points || {})[cwObsCle(i, j)]; if (!w || !(w.oui + w.non)) return null; const pc = Math.round(100 * w.oui / (w.oui + w.non)); return (
-                  <li key={x} className="flex items-center gap-3"><span className={`w-12 text-right font-semibold ${pc < 50 ? 'text-rose-700' : 'text-teal-900'}`}>{pc} %</span><span className="flex-1 text-gray-800">{x}</span></li>); })).filter(Boolean)}</ul>)}
-            </div>))}
-          {pub.n > 0 && <p className="text-xs text-teal-800 mt-2">Pour chaque point: part des réponses « Oui » parmi les réponses Oui et Non, sur les 12 derniers mois.</p>}
-        </div>
-      )}
+      {etab && <div className="mb-5"><ResultatsObservation etab={etab} /></div>}
       <div id="cw-obs-parties" style={{ scrollMarginTop: 16 }} className="cw-pastilles flex gap-1.5 mb-3" role="tablist" aria-label="Parties de la grille d’observation">
         {grille.map(([[d, l], i]) => { const n = l.filter((x, j) => rep[cwObsCle(i, j)]).length; const actif = ouvertG === i; return (
           <button key={d} role="tab" aria-selected={actif} onClick={() => setOuvert(i)} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm border ${actif ? 'cw-menu-actif border-transparent' : n === l.length ? 'bg-teal-50 border-teal-200 text-teal-900' : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>
@@ -7077,7 +7098,7 @@ function EtabGouvernancePage() {
       {onglet === 'audit' && (
         <ol className="grid md:grid-cols-3 gap-3">
           {[[Calendar, 'Avant la visite', 'Repérer les services et les motifs les plus souvent signalés, ainsi que les alertes restées sans décision.', [['etab-alertes', 'Alertes'], ['rapports', 'Comparaisons']]],
-            [Search, 'Pendant la visite', 'Poser les questions de contrôle et vérifier les preuves fournies. Observer les lieux ouverts au public avec la grille d’observation de CareWatch.', [['__grille', 'Télécharger les questions de contrôle'], ['observation', 'Grille d’observation']]],
+            [Search, 'Pendant la visite', 'Poser les questions de contrôle et vérifier les preuves fournies. Observer les lieux ouverts au public avec la grille d’observation de CareWatch.', [['__grille', 'Télécharger les questions de contrôle'], ['observation', 'Grille d’observation des établissements']]],
             [TrendingUp, 'Après la visite', 'Transformer chaque recommandation en mesure, avec une fonction responsable et une date prévue. Suivre ensuite le bilan de chaque mesure.', [['referentiel', 'Référentiel des mesures']]]].map(([I, t, d2, liens], i) => (
             <li key={t} className="rounded-2xl border border-gray-200 bg-white p-4 flex flex-col">
               <span className="flex items-center gap-2 mb-2"><span className="w-8 h-8 rounded-full bg-teal-700 text-white text-sm font-bold flex items-center justify-center">{i + 1}</span><I className="w-5 h-5 text-teal-700" /></span>
@@ -7146,7 +7167,7 @@ function AlertesEtablissement({ motifLibelle }) {
       <div className="space-y-3">
         {liste.map(a => { const k = cle(a); const f = form[k] || {}; const [etat, cls] = CW_ALERTE_ETATS[a.etat] || [a.etat, 'bg-gray-100 text-gray-700']; return (
           <Card key={k} className="p-4">
-            <div className="flex flex-wrap items-center gap-2 mb-1"><h3 className="font-semibold">{a.service} · {motifLibelle(a.motif)}</h3><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></div>
+            <div className="flex flex-wrap items-center gap-2 mb-1"><h3 className="font-semibold">{cwAlerteService(a.service)} · {motifLibelle(a.motif)}</h3><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></div>
             <p className="text-xs text-gray-500 mb-3">{a.n} témoignages vérifiés · alerte ouverte le {cwDateCourte(String(a.ouverte_le).slice(0, 10))}{a.maj_le ? ' · mise à jour le ' + cwDateCourte(String(a.maj_le).slice(0, 10)) : ''}</p>
             {a.etat === 'cloturee' ? (
               <div className="text-sm text-gray-700 space-y-1"><p><strong>Décision</strong> {a.decision}</p><p><strong>Responsable</strong> {a.responsable}</p><p><strong>Bilan de la mesure</strong> {a.cloture_note}</p></div>
@@ -7245,7 +7266,7 @@ function EspaceEtablissement() {
     tb.par_mois.forEach(x => l.push(['mois', x.mois, x.n, x.ressenti ?? '', '', '', '', '', '', '', '', '', '']));
     cwTelecharger(`carewatch_${tb.etablissement_id}_${new Date().toISOString().slice(0, 10)}.csv`, l.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(';')).join('\n'));
   };
-  const motifLibelle = (id) => { const g = (typeof discriminationGrounds !== 'undefined' ? discriminationGrounds : []).find(x => x.id === id); return g ? g.label : id; };
+  const motifLibelle = (id) => { const o = cwAlerteMotifObs(id); if (o) return o; const g = (typeof discriminationGrounds !== 'undefined' ? discriminationGrounds : []).find(x => x.id === id); return g ? g.label : id; };
   const Tuile = ({ v, l, c }) => <div className="text-center p-4 rounded-2xl bg-gray-50 border border-gray-200"><p className="text-3xl font-extrabold text-gray-800 mb-1">{v}</p><p className="text-sm font-semibold text-gray-800">{l}</p>{c && <p className="text-xs text-gray-500 cw-legende">{c}</p>}</div>;
   if (erreur) return <div className="p-4 md:p-8 max-w-3xl mx-auto"><Card className="p-5"><p className="text-sm text-rose-700">{erreur}</p></Card></div>;
   if (!tb) return <div className="p-4 md:p-8 max-w-3xl mx-auto"><p className="text-sm text-gray-500">Chargement…</p></div>;
@@ -7699,7 +7720,7 @@ function ComiteAlertes({ signaler }) {
       {l.length === 0 ? <p className="text-sm text-gray-600">Aucune alerte.</p> : (
         <table className="w-full text-sm"><thead><tr className="text-left text-gray-500"><th className="py-1 pr-3">Établissement</th><th className="py-1 pr-3">Service</th><th className="py-1 pr-3">Motif</th><th className="py-1 pr-3">Témoignages</th><th className="py-1 pr-3">Ouverte le</th><th className="py-1">État</th></tr></thead>
           <tbody>{l.map((a, i) => { const [etat, cls] = CW_ALERTE_ETATS[a.etat] || [a.etat, 'bg-gray-100 text-gray-700']; return (
-            <tr key={i} className="border-t border-gray-100"><td data-label="Établissement" className="py-1 pr-3">{nomEtab(a.etablissement_id)}</td><td data-label="Service" className="py-1 pr-3">{a.service}</td><td data-label="Motif" className="py-1 pr-3">{a.motif}</td><td data-label="Témoignages" className="py-1 pr-3">{a.n}</td><td data-label="Ouverte le" className="py-1 pr-3">{d(a.ouverte_le)}</td><td data-label="État" className="py-1"><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></td></tr>
+            <tr key={i} className="border-t border-gray-100"><td data-label="Établissement" className="py-1 pr-3">{nomEtab(a.etablissement_id)}</td><td data-label="Service" className="py-1 pr-3">{cwAlerteService(a.service)}</td><td data-label="Motif" className="py-1 pr-3">{cwAlerteMotifObs(a.motif) || a.motif}</td><td data-label="Témoignages" className="py-1 pr-3">{a.n}</td><td data-label="Ouverte le" className="py-1 pr-3">{d(a.ouverte_le)}</td><td data-label="État" className="py-1"><span className={`px-2 py-0.5 rounded text-xs ${cls}`}>{etat}</span></td></tr>
           ); })}</tbody></table>
       )}
     </Card>
@@ -9614,6 +9635,8 @@ function InstitutionsView() {
   const [sortBy, setSortBy] = useState('rating');
   const [nAff, setNAff] = useState(15);
   useEffect(() => { setNAff(15); }, [searchQuery, selectedCanton, ratingFilter, sortBy]);
+  const [obsResume, setObsResume] = useState({});
+  useEffect(() => { if (!window.cwDb) return; window.cwDb.rpc('observations_resume').then(({ data, error }) => { if (!error && data) setObsResume(data); }).catch(() => {}); }, []);
 
   const filtered = DB.institutions.filter(i => {
     const matchSearch = norm(i.fullName).includes(norm(searchQuery)) || norm(i.city).includes(norm(searchQuery));
@@ -9658,6 +9681,7 @@ function InstitutionsView() {
               <p className="font-medium truncate">{i.fullName}</p>
               <p className="text-sm text-gray-600">{i.city} ({i.canton}) • {(i.reports || 0) + (i.positiveReports || 0) + (i.enquetes || 0)} témoignage{((i.reports || 0) + (i.positiveReports || 0) + (i.enquetes || 0)) === 1 ? '' : 's'}{showDemo ? ` • ${i.reliability}% fiabilité` : ` • ${i.verified} vérifié${i.verified === 1 ? '' : 's'}${i.positiveReports ? ` • ${i.positiveReports} positif${i.positiveReports === 1 ? '' : 's'}` : ''}${i.indice != null ? ` • note d’équité ${i.indice}/100` : ''}`}</p>
             </div>
+            {obsResume[i.id] && (obsResume[i.id].oui + obsResume[i.id].non) > 0 && <span className="inline-flex items-center gap-1 text-xs px-2 py-1 rounded-lg bg-teal-50 text-teal-900 flex-shrink-0" title="Part des points conformes lors des observations sur place"><Eye className="w-3.5 h-3.5" />Observé: {Math.round(100 * obsResume[i.id].oui / (obsResume[i.id].oui + obsResume[i.id].non))} % conforme</span>}
             <RatingBadge rating={i.rating} />
           </Card>
         ))}
