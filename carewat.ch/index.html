@@ -7455,7 +7455,8 @@ const CW_AIDE = [
   { nom: 'Ombudsman de l’assurance-maladie', canton: 'CH', types: ['social', 'mediation'], situations: ['precarite'], desc: 'Médiation gratuite entre assuré·e·s et assureurs.', url: 'https://www.om-kv.ch' },
   { nom: 'Organisation suisse des patients', canton: 'CH', types: ['juridique', 'ecoute'], situations: [], desc: 'Conseil aux patient·e·s sur leurs droits et les recours.', url: 'https://www.spo.ch' },
   { nom: 'Transgender Network Switzerland', canton: 'CH', types: ['juridique', 'pair'], situations: ['lgbtiqa'], desc: 'Conseil et soutien aux personnes trans et non binaires.', url: 'https://www.tgns.ch' },
-  { nom: 'Commission fédérale contre le racisme', canton: 'CH', types: ['juridique'], situations: ['langue'], desc: 'Information sur les droits et orientation vers les centres de conseil pour victimes de racisme.', url: 'https://www.ekr.admin.ch' },
+  { nom: 'Commission fédérale contre le racisme', canton: 'CH', types: ['juridique'], situations: ['langue'], desc: 'Information sur les droits. Ses conseils aux victimes sont suspendus: les demandes sont reprises par humanrights.ch.', url: 'https://www.ekr.admin.ch' },
+  { nom: 'Réseau de centres de conseil pour les victimes du racisme', canton: 'CH', types: ['juridique'], situations: ['langue'], desc: 'Liste des centres de conseil de toute la Suisse, projet commun de humanrights.ch et de la Commission fédérale contre le racisme.', url: 'http://www.network-racism.ch/fr/accueil.html' },
   { nom: 'Suisse Drépano', canton: 'CH', types: ['pair', 'ecoute'], situations: ['maladie', 'langue'], desc: 'Association de patient·e·s, expertise et accompagnement pour la drépanocytose.' },
   { nom: 'Checkpoint Genève', canton: 'GE', types: ['psy', 'pair'], situations: ['lgbtiqa'], desc: 'Centre de santé communautaire pour les hommes gays et bisexuels et les personnes trans.', url: 'https://www.checkpoint-ge.ch' },
   { nom: 'Dialogai', canton: 'GE', types: ['pair', 'ecoute'], situations: ['lgbtiqa'], desc: 'Association gaie genevoise, santé communautaire et soutien.', url: 'https://www.dialogai.org' },
@@ -12002,7 +12003,7 @@ function LegalGuide() {
               <h3 className="font-medium text-gray-700 mt-6 mb-3">Contacts nationaux</h3>
               {[
                 { name: 'Pro Mente Sana', desc: 'Conseils juridiques gratuits en santé mentale', phone: '0840 00 00 61' },
-                { name: 'Commission fédérale contre le racisme', desc: 'Signalement de discriminations raciales', phone: '+41 58 464 12 93', url: 'https://www.ekr.admin.ch' },
+                { name: 'humanrights.ch', desc: 'Conseil en cas de discrimination raciale (reprend les demandes adressées à la Commission fédérale contre le racisme)', url: 'https://www.humanrights.ch/fr/' },
                 { name: 'Bureau fédéral de l\'égalité', desc: 'Questions de discrimination', phone: '+41 58 462 68 48', url: 'https://www.ebg.admin.ch' },
                 { name: 'Organisation suisse des patients', desc: 'Défense des droits des patient·e·s', phone: '+41 44 252 54 22', url: 'https://www.spo.ch' },
               ].map(c => (
@@ -12013,7 +12014,7 @@ function LegalGuide() {
                       <p className="text-sm text-gray-600">{c.desc}</p>
                     </div>
                     <div className="text-right flex-shrink-0 ml-4">
-                      <a href={`tel:${c.phone.replace(/\s/g, '')}`} className="text-teal-600 font-medium text-sm">{c.phone}</a>
+                      {c.phone && <a href={`tel:${c.phone.replace(/\s/g, '')}`} className="text-teal-600 font-medium text-sm">{c.phone}</a>}
                       {c.url && <a href={c.url} target="_blank" rel="noopener noreferrer" className="text-gray-500 text-xs flex items-center gap-1 justify-end mt-0.5">Site <ExternalLink className="w-3 h-3" /></a>}
                     </div>
                   </div>
@@ -16281,6 +16282,32 @@ function PublicPageContenu() {
               ))}
             </div>
           </Card>
+
+          {/* Complémentarité avec l’ANQ et les commissions fédérales (vérifié aux sources le 11 déc. 2026) */}
+          <details className="rounded-2xl border-2 border-teal-200 bg-white p-5 mb-6">
+            <summary className="cursor-pointer list-none flex items-start gap-3">
+              <span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0"><Building className="w-5 h-5" /></span>
+              <span className="flex-1"><span className="block font-bold text-gray-900">Comment CareWatch complète-t-il l’ANQ et les commissions fédérales?</span><span className="block text-sm text-gray-600 mt-0.5">Cliquez pour lire ce que fait chaque organisme et ce que CareWatch y ajoute.</span></span>
+              <ChevronDown className="w-5 h-5 text-teal-700 flex-shrink-0 mt-2" />
+            </summary>
+            <p className="text-gray-700 mt-4 mb-3">Ces organismes mesurent la qualité des soins ou conseillent la Confédération. Aucun ne mesure la discrimination vécue par les patient·e·s, établissement par établissement et service par service. CareWatch couvre ce besoin et ne remplace aucun d’entre eux.</p>
+            <div className="space-y-3">
+              {[
+                ['ANQ, Association nationale pour le développement de la qualité dans les hôpitaux et les cliniques', 'Depuis 2009, elle réalise des mesures de la qualité obligatoires dans les soins aigus, la réadaptation et la psychiatrie. En soins aigus: expérience des patient·e·s et des parents, infections du site chirurgical, chutes et escarres, réadmissions non planifiées, mortalité, registres des implants. Les résultats sont publiés par hôpital.', 'CareWatch mesure la discrimination vécue avec sept questions validées (DMS), par service et par motif: langue, origine, handicap, etc. Il ajoute les observations de l’accueil et le suivi des alertes par l’établissement.', 'https://www.anq.ch/fr/'],
+                ['Commission fédérale pour la qualité (CFQ)', 'Commission extraparlementaire qui soutient le Conseil fédéral dans le développement de la qualité des prestations, dans le cadre de la LAMal. Elle publie des recommandations et confie des programmes et des études. En raison des économies budgétaires, elle n’accorde plus de nouvelles aides financières à partir de 2027.', 'CareWatch fournit des indicateurs d’équité ouverts (open data), par établissement, que la CFQ et les cantons peuvent utiliser pour fixer et suivre des objectifs de qualité.', 'https://www.bag.admin.ch/fr/commission-federale-pour-la-qualite-cfq'],
+                ['Commission fédérale contre le racisme (CFR)', 'Elle combat toute forme de discrimination raciale, directe ou indirecte, et met l’accent sur la prévention. En 2026, elle a consacré le numéro 50 de sa revue TANGRAM au racisme dans la santé. Ses conseils aux victimes sont suspendus: humanrights.ch reprend les demandes. Avec humanrights.ch, elle anime le Réseau de centres de conseil pour les victimes du racisme, qui publie chaque année les incidents recensés.', 'CareWatch recueille des témoignages sur le racisme dans les soins, par établissement et par service, et oriente les personnes vers les centres de conseil.', 'https://www.ekr.admin.ch'],
+                ['Commission fédérale des migrations (CFM)', 'Commission extraparlementaire de 30 expert·e·s nommé·e·s par le Conseil fédéral. Elle donne des conseils politiques, prend position et soutient des programmes.', 'CareWatch documente l’accès aux soins des personnes migrantes: interprétariat, renoncement aux soins, discrimination liée à la langue ou à l’origine.', 'https://www.ekm.admin.ch/fr'],
+                ['Cantons: médecins cantonaux, commissions de surveillance, médiation', 'Ils traitent les plaintes individuelles et surveillent les établissements.', 'CareWatch repère les problèmes qui se répètent, grâce aux alertes dès trois témoignages vérifiés, avant qu’une plainte n’arrive. Il oriente aussi chaque personne vers la bonne instance.', null],
+              ].map(([nom, fait, ajoute, url]) => (
+                <div key={nom} className="rounded-xl bg-gray-50 border border-gray-200 p-4">
+                  <p className="font-semibold text-gray-900">{url ? <a href={url} target="_blank" rel="noopener noreferrer" className="cw-lien underline">{nom}</a> : nom}</p>
+                  <p className="text-sm text-gray-700 mt-1"><span className="font-semibold">Ce qu’il fait: </span>{fait}</p>
+                  <p className="text-sm text-teal-900 mt-1"><span className="font-semibold">Ce que CareWatch ajoute: </span>{ajoute}</p>
+                </div>
+              ))}
+            </div>
+            <p className="text-xs text-gray-500 mt-3">Missions vérifiées sur les sites officiels le 11 décembre 2026.</p>
+          </details>
 
           {/* Protection anti-abus */}
           <Card className="p-6 md:p-8 mb-6 bg-rose-50 border-rose-200">
