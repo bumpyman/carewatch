@@ -2218,5 +2218,1499 @@
   "Erschöpfung, Führung, Kohärenzgefühl, Partnerschaft aus Sicht der Patientinnen und Patienten und des Personals.",
   "Esaurimento, leadership, senso di coerenza, partenariato visto dalle persone pazienti e dal personale.",
   "Stanchentscha, leadership, senn da coerenza, partenadi vis da las pazientas e pazients e dal persunal."
+ ],
+ "Dans mon équipe, quand on fait une erreur, on vous le reproche souvent.": [
+  "In my team, we are often blamed when we make a mistake.",
+  "In meinem Team wird man oft beschuldigt, wenn man einen Fehler macht.",
+  "Nel mio team, quando si commette un errore, spesso si viene rimproverati.",
+  "En mia equipa vegn ins savens reproschà, sch’ins fa in sbagl."
+ ],
+ "Dans mon équipe, on peut parler des problèmes et des questions difficiles.": [
+  "In my team, we can talk about problems and difficult questions.",
+  "In meinem Team kann man über Probleme und schwierige Fragen sprechen.",
+  "Nel mio team si può parlare dei problemi e delle questioni difficili.",
+  "En mia equipa san ins discurrer da problems e dad dumondas difficilas."
+ ],
+ "Dans mon équipe, il est difficile de demander de l’aide.": [
+  "In my team, it is hard to ask for help.",
+  "In meinem Team ist es schwierig, um Hilfe zu bitten.",
+  "Nel mio team è difficile chiedere aiuto.",
+  "En mia equipa è idl grev da dumandar agid."
+ ],
+ "Encadrez-vous une équipe ?": [
+  "Do you lead a team?",
+  "Leiten Sie ein Team?",
+  "Dirige un team?",
+  "Mainis Vus ina equipa?"
+ ],
+ "Au cours des douze derniers mois, avez-vous renoncé à déclarer une erreur, un incident ou une discrimination par peur des conséquences ?": [
+  "Over the past twelve months, have you refrained from reporting an error, an incident or discrimination for fear of the consequences?",
+  "Haben Sie in den letzten zwölf Monaten aus Angst vor den Folgen darauf verzichtet, einen Fehler, einen Vorfall oder eine Diskriminierung zu melden?",
+  "Negli ultimi dodici mesi ha rinunciato a segnalare un errore, un incidente o una discriminazione per paura delle conseguenze?",
+  "Dals ultims dudesch mais: Avais Vus renunzià ad annunziar in sbagl, in incident u ina discriminaziun per tema da las consequenzas?"
+ ],
+ "Je préfère ne pas répondre": [
+  "I prefer not to answer",
+  "Ich möchte nicht antworten",
+  "Preferisco non rispondere",
+  "Jau prefereschel da betg respunder"
+ ],
+ "Après un signalement de votre part, avez-vous subi une mesure défavorable, par exemple un congé retiré, une formation refusée ou une mise à l’écart ?": [
+  "After you made a report, did you suffer an unfavourable measure, for example leave withdrawn, training refused or being sidelined?",
+  "Mussten Sie nach einer Meldung von Ihnen eine nachteilige Massnahme hinnehmen, zum Beispiel entzogenen Urlaub, eine verweigerte Weiterbildung oder Ausgrenzung?",
+  "Dopo una Sua segnalazione, ha subito un provvedimento sfavorevole, ad esempio un congedo ritirato, una formazione negata o un’emarginazione?",
+  "Suenter ina annunzia da Vossa vart: Avais Vus suffert ina mesira nunfavuraivla, per exempel in cumgià retratg, ina scolaziun refusada u in’exclusiun?"
+ ],
+ "Je n’ai rien signalé": [
+  "I have not reported anything",
+  "Ich habe nichts gemeldet",
+  "Non ho segnalato nulla",
+  "Jau n’hai annunzià nagut"
+ ],
+ "Référentiel des mesures": [
+  "Measures reference",
+  "Referenz der Massnahmen",
+  "Repertorio dei provvedimenti",
+  "Referenza da las mesiras"
+ ],
+ "Alertes et plan d’action": [
+  "Alerts and action plan",
+  "Warnungen und Aktionsplan",
+  "Allerte e piano d’azione",
+  "Alarmas e plan d’acziun"
+ ],
+ "Ressources humaines": [
+  "Human resources",
+  "Personalwesen",
+  "Risorse umane",
+  "Resursas umanas"
+ ],
+ "Rapport de gouvernance": [
+  "Governance report",
+  "Governance-Bericht",
+  "Rapporto di governance",
+  "Rapport da governance"
+ ],
+ "Espace des responsables": [
+  "Managers’ area",
+  "Bereich für Verantwortliche",
+  "Area per i responsabili",
+  "Spazi per responsabels"
+ ],
+ "Vous les recevrez à la fin. Il n’y a pas de compte, pour protéger votre anonymat. Ce numéro et ce code vous permettent de retrouver, modifier ou retirer votre signalement.": [
+  "You will receive them at the end. There is no account, to protect your anonymity. This number and this code let you find, edit or withdraw your report.",
+  "Sie erhalten sie am Ende. Es gibt kein Konto, um Ihre Anonymität zu schützen. Mit dieser Nummer und diesem Code können Sie Ihre Meldung wiederfinden, ändern oder zurückziehen.",
+  "Li riceverà alla fine. Non c’è alcun account, per proteggere il Suo anonimato. Questo numero e questo codice Le permettono di ritrovare, modificare o ritirare la Sua segnalazione.",
+  "Vus als survegnis a la fin. I n’exista nagin conto, per proteger Vossa anonimitad. Cun quest numer e cun quest code pudais Vus puspè chattar, midar u retrair Vossa annunzia."
+ ],
+ "Témoignage reçu": [
+  "Account received",
+  "Erfahrungsbericht erhalten",
+  "Testimonianza ricevuta",
+  "Perditga retschavida"
+ ],
+ "Non retenu après lecture": [
+  "Not accepted after reading",
+  "Nach dem Lesen nicht übernommen",
+  "Non accolta dopo la lettura",
+  "Betg acceptada suenter la lectura"
+ ],
+ "Le témoignage ne remplit pas les conditions de publication. Il ne compte pas dans les résultats.": [
+  "The account does not meet the conditions for publication. It is not counted in the results.",
+  "Der Erfahrungsbericht erfüllt die Veröffentlichungsbedingungen nicht. Er zählt nicht in den Ergebnissen.",
+  "La testimonianza non soddisfa le condizioni di pubblicazione. Non viene conteggiata nei risultati.",
+  "La perditga na ademplescha betg las cundiziuns da publicaziun. Ella na vegn betg cuntada en ils resultats."
+ ],
+ "Lu et vérifié par l’équipe": [
+  "Read and checked by the team",
+  "Vom Team gelesen und geprüft",
+  "Letta e verificata dal team",
+  "Legida e controlada da l’equipa"
+ ],
+ "Lecture en cours.": [
+  "Being read.",
+  "Wird gerade gelesen.",
+  "Lettura in corso.",
+  "Ella vegn legida."
+ ],
+ "Compté dans les chiffres de l’établissement": [
+  "Counted in the institution’s figures",
+  "In den Zahlen der Einrichtung mitgezählt",
+  "Conteggiata nelle cifre della struttura",
+  "Cuntada en las cifras da l’instituziun"
+ ],
+ "L’établissement voit des totaux. Votre texte et votre identité restent cachés.": [
+  "The institution sees totals. Your text and your identity stay hidden.",
+  "Die Einrichtung sieht nur Gesamtzahlen. Ihr Text und Ihre Identität bleiben verborgen.",
+  "La struttura vede solo i totali. Il Suo testo e la Sua identità restano nascosti.",
+  "L’instituziun vesa be las summas. Voss text e Vossa identitad restan zuppads."
+ ],
+ "L’établissement a répondu": [
+  "The institution has replied",
+  "Die Einrichtung hat geantwortet",
+  "La struttura ha risposto",
+  "L’instituziun ha respundi"
+ ],
+ "Réponse de l’établissement attendue": [
+  "Reply from the institution awaited",
+  "Antwort der Einrichtung ausstehend",
+  "Risposta della struttura attesa",
+  "Resposta da l’instituziun spetgada"
+ ],
+ "Délai demandé, quatorze jours.": [
+  "Deadline requested: fourteen days.",
+  "Verlangte Frist: vierzehn Tage.",
+  "Termine richiesto: quattordici giorni.",
+  "Termin pretendì: quattordesch dis."
+ ],
+ "Alerte ouverte, mesure demandée": [
+  "Alert opened, measure requested",
+  "Warnung eröffnet, Massnahme verlangt",
+  "Allerta aperta, provvedimento richiesto",
+  "Alarma avrida, mesira pretendida"
+ ],
+ "Pas d’alerte pour l’instant": [
+  "No alert for now",
+  "Vorerst keine Warnung",
+  "Nessuna allerta per il momento",
+  "Anc nagina alarma"
+ ],
+ "Trois témoignages vérifiés sur le même service et le même motif ouvrent une alerte. L’établissement doit alors décider d’une mesure.": [
+  "Three verified accounts about the same department and the same reason open an alert. The institution must then decide on a measure.",
+  "Drei geprüfte Erfahrungsberichte zur gleichen Abteilung und zum gleichen Grund lösen eine Warnung aus. Die Einrichtung muss dann eine Massnahme beschliessen.",
+  "Tre testimonianze verificate sullo stesso reparto e per lo stesso motivo aprono un’allerta. La struttura deve allora decidere un provvedimento.",
+  "Trais perditgas controladas davart la medema partiziun e il medem motiv avran ina alarma. Lura sto l’instituziun decider ina mesira."
+ ],
+ "Compté dans les résultats": [
+  "Counted in the results",
+  "In den Ergebnissen mitgezählt",
+  "Conteggiata nei risultati",
+  "Cuntada en ils resultats"
+ ],
+ "Votre réponse entre dans les moyennes publiées, jamais seule.": [
+  "Your answer goes into the published averages, never on its own.",
+  "Ihre Antwort fliesst in die veröffentlichten Durchschnittswerte ein, nie allein.",
+  "La Sua risposta entra nelle medie pubblicate, mai da sola.",
+  "Vossa resposta vegn integrada en las mesadas publitgadas, mai persula."
+ ],
+ "Où en est votre témoignage": [
+  "Where your account stands",
+  "Wo Ihr Erfahrungsbericht steht",
+  "A che punto è la Sua testimonianza",
+  "Nua che Vossa perditga sa chatta"
+ ],
+ ", à venir": [
+  ", coming soon",
+  ", folgt demnächst",
+  ", in arrivo",
+  ", vegn bainprest"
+ ],
+ "Alerte ouverte le": [
+  "Alert opened on",
+  "Warnung eröffnet am",
+  "Allerta aperta il",
+  "Alarma avrida ils"
+ ],
+ "L’établissement n’a pas encore inscrit de décision.": [
+  "The institution has not yet recorded a decision.",
+  "Die Einrichtung hat noch keinen Beschluss eingetragen.",
+  "La struttura non ha ancora registrato una decisione.",
+  "L’instituziun n’ha anc betg inscrit ina decisiun."
+ ],
+ "Effet constaté": [
+  "Observed effect",
+  "Festgestellte Wirkung",
+  "Effetto constatato",
+  "Effect constatà"
+ ],
+ "Service de rhumatologie, diagnostic et suivi polyarthrite rhumatoïde. Accès biothérapies. Consultations spécialisées, avec des délais pouvant atteindre plusieurs mois.": [
+  "Rheumatology department, diagnosis and follow-up of rheumatoid arthritis. Access to biologic therapies. Specialist consultations, with waiting times of up to several months.",
+  "Rheumatologie-Abteilung, Diagnose und Nachsorge bei rheumatoider Arthritis. Zugang zu Biologika-Therapien. Fachsprechstunden mit Wartezeiten von bis zu mehreren Monaten.",
+  "Reparto di reumatologia, diagnosi e follow-up dell’artrite reumatoide. Accesso alle terapie biologiche. Visite specialistiche, con tempi d’attesa che possono arrivare a diversi mesi.",
+  "Partiziun da reumatologia, diagnosa e suitas da l’artrita reumatoida. Access a terapias biologicas. Consultaziuns spezialisadas, cun termins d’spetga fin ad intgins mais."
+ ],
+ "Je suis responsable dans une institution": [
+  "I am a manager in an institution",
+  "Ich bin verantwortlich in einer Einrichtung",
+  "Sono un responsabile in una struttura",
+  "Jau sun responsabel/responsabla en ina instituziun"
+ ],
+ "Raconter les faits": [
+  "Tell what happened",
+  "Schildern, was passiert ist",
+  "Raccontare i fatti",
+  "Quintar ils fatgs"
+ ],
+ "Votre code postal et votre adresse IP": [
+  "Your postcode and your IP address",
+  "Ihre Postleitzahl und Ihre IP-Adresse",
+  "Il Suo codice postale e il Suo indirizzo IP",
+  "Voss code postal e Vossa adressa IP"
+ ],
+ "ne sont pas enregistrés": [
+  "are not stored",
+  "werden nicht gespeichert",
+  "non vengono registrati",
+  "na vegnan betg memorisads"
+ ],
+ "motifs possibles. En pratique, les discriminations se vivent rarement pour une seule raison. Une personne peut être traitée différemment parce que plusieurs caractéristiques se combinent, par exemple sa couleur de peau et son âge. Elles créent ensemble une expérience particulière.": [
+  "possible reasons. In practice, discrimination is rarely experienced for a single reason. A person can be treated differently because several characteristics combine, for example skin colour and age. Together they create a particular experience.",
+  "mögliche Gründe. In der Praxis wird Diskriminierung selten aus einem einzigen Grund erlebt. Eine Person kann anders behandelt werden, weil sich mehrere Merkmale verbinden, zum Beispiel Hautfarbe und Alter. Zusammen ergeben sie eine besondere Erfahrung.",
+  "motivi possibili. In pratica, le discriminazioni si vivono raramente per una sola ragione. Una persona può essere trattata in modo diverso perché si combinano più caratteristiche, ad esempio il colore della pelle e l’età. Insieme creano un’esperienza particolare.",
+  "motivs pussaivels. En la pratica vegn la discriminaziun raramain scuntrada per mo ina raschun. Ina persuna po vegnir tractada differentamain, perquai che pliras caracteristicas sa cumbineschan, per exempel la colur da la pel e l’vegliadetgna. Ensemen creeschan ellas ina experientscha particulara."
+ ],
+ "L’équipe l’a reçu par courriel, sans votre numéro et sans code personnel.": [
+  "The team received it by email, without your number and without a personal code.",
+  "Das Team hat sie per E-Mail erhalten, ohne Ihre Nummer und ohne persönlichen Code.",
+  "Il team l’ha ricevuta per e-mail, senza il Suo numero e senza codice personale.",
+  "L’equipa ha retschavì ella per e-mail, senza Voss numer e senza code persunal."
+ ],
+ "Direction d’établissement": [
+  "Institution management",
+  "Leitung der Einrichtung",
+  "Direzione della struttura",
+  "Direcziun da l’instituziun"
+ ],
+ "Savoir où sont les problèmes, décider des mesures et suivre leur avancement.": [
+  "Know where the problems are, decide on measures and follow their progress.",
+  "Wissen, wo die Probleme liegen, Massnahmen beschliessen und ihren Fortschritt verfolgen.",
+  "Sapere dove sono i problemi, decidere i provvedimenti e seguirne l’avanzamento.",
+  "Savair nua che ils problems èn, decider mesiras e suandar lur progress."
+ ],
+ "Discrimination vécue, par service et par motif": [
+  "Discrimination experienced, by department and by reason",
+  "Erlebte Diskriminierung, nach Abteilung und Grund",
+  "Discriminazione vissuta, per reparto e per motivo",
+  "Discriminaziun vivida, per partiziun e per motiv"
+ ],
+ "Alertes ouvertes et échéances": [
+  "Open alerts and deadlines",
+  "Offene Warnungen und Fristen",
+  "Allerte aperte e scadenze",
+  "Alarmas avertas e terminins"
+ ],
+ "Réponses données dans les quatorze jours": [
+  "Replies given within fourteen days",
+  "Innerhalb von vierzehn Tagen gegebene Antworten",
+  "Risposte date entro quattordici giorni",
+  "Respostas dadas aint ils quattordesch dis"
+ ],
+ "Stade de maturité en équité": [
+  "Equity maturity stage",
+  "Reifegrad bei der Chancengerechtigkeit",
+  "Stadio di maturità in materia di equità",
+  "Stadi da maturitad en l’equitad"
+ ],
+ "Indicateurs et comparaisons": [
+  "Indicators and comparisons",
+  "Kennzahlen und Vergleiche",
+  "Indicatori e confronti",
+  "Indicaturs e cumparegliaziuns"
+ ],
+ "Direction des soins, qualité et sécurité": [
+  "Nursing management, quality and safety",
+  "Pflegedirektion, Qualität und Sicherheit",
+  "Direzione delle cure, qualità e sicurezza",
+  "Direcziun da la tgira, qualitad e segirezza"
+ ],
+ "Améliorer la qualité et la sécurité des soins reçus par chaque patient·e.": [
+  "Improve the quality and safety of the care each patient receives.",
+  "Die Qualität und Sicherheit der Pflege verbessern, die jede Patientin und jeder Patient erhält.",
+  "Migliorare la qualità e la sicurezza delle cure ricevute da ogni paziente.",
+  "Meglierar la qualitad e la segirezza da la tgira che mintga pazient e mintga pazienta retschaiva."
+ ],
+ "Discrimination vécue par les patient·e·s": [
+  "Discrimination experienced by patients",
+  "Von Patient:innen erlebte Diskriminierung",
+  "Discriminazione vissuta dai pazienti",
+  "Discriminaziun vivida dals pazients e da las pazientas"
+ ],
+ "Renoncement aux soins après une expérience": [
+  "Forgoing care after an experience",
+  "Verzicht auf Pflege nach einer Erfahrung",
+  "Rinuncia alle cure dopo un’esperienza",
+  "Renunzia a la tgira suenter ina experientscha"
+ ],
+ "Partenariat de soins, vu par les patient·e·s et par le personnel": [
+  "Care partnership, as seen by patients and by staff",
+  "Partnerschaft in der Pflege, aus Sicht der Patient:innen und des Personals",
+  "Partenariato di cura, visto dai pazienti e dal personale",
+  "Partenadi da tgira, vesì dals pazients e dal persunal"
+ ],
+ "Personnel qui renonce à déclarer une erreur": [
+  "Staff who refrain from reporting an error",
+  "Personal, das auf die Meldung eines Fehlers verzichtet",
+  "Personale che rinuncia a segnalare un errore",
+  "Persunal che renunzia ad annunziar in sbagl"
+ ],
+ "Ressources humaines, diversité et inclusion": [
+  "Human resources, diversity and inclusion",
+  "Personalwesen, Vielfalt und Inklusion",
+  "Risorse umane, diversità e inclusione",
+  "Resursas umanas, diversitad ed inclusiun"
+ ],
+ "Protéger le personnel, prévenir l’épuisement et les représailles, recruter et promouvoir sur des critères écrits.": [
+  "Protect staff, prevent exhaustion and retaliation, recruit and promote on written criteria.",
+  "Das Personal schützen, Erschöpfung und Repressalien vorbeugen, nach schriftlichen Kriterien einstellen und befördern.",
+  "Proteggere il personale, prevenire l’esaurimento e le ritorsioni, assumere e promuovere secondo criteri scritti.",
+  "Proteger il persunal, prevegnir l’epuisaziun e las represaglias, engaschar e promover tenor criteris scrits."
+ ],
+ "Épuisement et leadership vécu": [
+  "Exhaustion and experienced leadership",
+  "Erschöpfung und erlebte Führung",
+  "Esaurimento e leadership vissuta",
+  "Epuisaziun e manaschi vivì"
+ ],
+ "Sécurité pour parler, cadres et équipes séparés": [
+  "Safety to speak up, managers and teams counted separately",
+  "Sicherheit, sich zu äussern, Führungskräfte und Teams getrennt",
+  "Sicurezza nel parlare, quadri e team separati",
+  "Segirezza da s’exprimer, cadras ed equipas separadas"
+ ],
+ "Mesures défavorables après un signalement": [
+  "Unfavourable measures after a report",
+  "Nachteilige Massnahmen nach einer Meldung",
+  "Provvedimenti sfavorevoli dopo una segnalazione",
+  "Mesiras nunfavuraivlas suenter ina annunzia"
+ ],
+ "Cadres de service et représentation du personnel": [
+  "Department managers and staff representation",
+  "Abteilungsleitungen und Personalvertretung",
+  "Quadri di reparto e rappresentanza del personale",
+  "Cadras da partiziun e represchentanza dal persunal"
+ ],
+ "Suivre la situation de son service et les engagements pris.": [
+  "Follow your department’s situation and the commitments made.",
+  "Die Lage der eigenen Abteilung und die eingegangenen Verpflichtungen verfolgen.",
+  "Seguire la situazione del proprio reparto e gli impegni presi.",
+  "Suandar la situaziun da la atgna partiziun e las obligaziuns prendidas."
+ ],
+ "Indicateurs du service": [
+  "Department indicators",
+  "Kennzahlen der Abteilung",
+  "Indicatori del reparto",
+  "Indicaturs da la partiziun"
+ ],
+ "Alertes du service et décisions prises": [
+  "Department alerts and decisions taken",
+  "Warnungen der Abteilung und getroffene Beschlüsse",
+  "Allerte del reparto e decisioni prese",
+  "Alarmas da la partiziun e decisiuns prendidas"
+ ],
+ "Sécurité pour parler dans les équipes": [
+  "Safety to speak up in teams",
+  "Sicherheit, sich in den Teams zu äussern",
+  "Sicurezza nel parlare nei team",
+  "Segirezza da s’exprimer en las equipas"
+ ],
+ "Conseil d’administration": [
+  "Board of directors",
+  "Verwaltungsrat",
+  "Consiglio di amministrazione",
+  "Cussegl d’administraziun"
+ ],
+ "Vérifier que les décisions sont prises, écrites et tenues, et que la culture de l’établissement protège patient·e·s et personnel.": [
+  "Check that decisions are made, written down and kept, and that the institution’s culture protects patients and staff.",
+  "Prüfen, dass Beschlüsse gefasst, schriftlich festgehalten und eingehalten werden und dass die Kultur der Einrichtung Patient:innen und Personal schützt.",
+  "Verificare che le decisioni siano prese, scritte e rispettate, e che la cultura della struttura protegga pazienti e personale.",
+  "Controllar che las decisiuns vegnan prendidas, scrittas e mantegnidas e che la cultura da l’instituziun protegia pazients e persunal."
+ ],
+ "Alertes sans décision écrite depuis plus de trois mois": [
+  "Alerts without a written decision for more than three months",
+  "Warnungen ohne schriftlichen Beschluss seit mehr als drei Monaten",
+  "Allerte senza decisione scritta da più di tre mesi",
+  "Alarmas senza decisiun scritta dapi dapli che trais mais"
+ ],
+ "Échéances dépassées et alertes rouvertes": [
+  "Missed deadlines and reopened alerts",
+  "Verpasste Fristen und wieder eröffnete Warnungen",
+  "Scadenze superate e allerte riaperte",
+  "Terminins surpassads ed alarmas puspè avertas"
+ ],
+ "Stade de maturité déclaré": [
+  "Declared maturity stage",
+  "Angegebener Reifegrad",
+  "Stadio di maturità dichiarato",
+  "Stadi da maturitad decleran"
+ ],
+ "Alertes par établissement": [
+  "Alerts by institution",
+  "Warnungen nach Einrichtung",
+  "Allerte per struttura",
+  "Alarmas per instituziun"
+ ],
+ "Office et département de la santé, cohésion sociale, Conseil d’État": [
+  "Health office and department, social cohesion, Council of State",
+  "Gesundheitsamt und Gesundheitsdepartement, sozialer Zusammenhalt, Staatsrat",
+  "Ufficio e dipartimento della sanità, coesione sociale, Consiglio di Stato",
+  "Uffizi e departament da sanadad, cohesiun sociala, Cussegl da stadi"
+ ],
+ "Comparer les établissements du canton, suivre leurs engagements et réduire les inégalités.": [
+  "Compare the canton’s institutions, follow their commitments and reduce inequalities.",
+  "Die Einrichtungen des Kantons vergleichen, ihre Verpflichtungen verfolgen und Ungleichheiten abbauen.",
+  "Confrontare le strutture del cantone, seguirne gli impegni e ridurre le disuguaglianze.",
+  "Cumparegliar las instituziuns dal chantun, suandar lur obligaziuns e reducir las inegualitads."
+ ],
+ "Position de chaque établissement par rapport à la médiane du canton": [
+  "Position of each institution relative to the canton’s median",
+  "Position jeder Einrichtung im Verhältnis zum Median des Kantons",
+  "Posizione di ogni struttura rispetto alla mediana del cantone",
+  "Posiziun da mintga instituziun en connex cun la mediana dal chantun"
+ ],
+ "Alertes sans suite, par établissement": [
+  "Alerts without follow-up, by institution",
+  "Warnungen ohne Folgemassnahme, nach Einrichtung",
+  "Allerte senza seguito, per struttura",
+  "Alarmas senza suita, per instituziun"
+ ],
+ "Stades de maturité déclarés": [
+  "Declared maturity stages",
+  "Angegebene Reifegrade",
+  "Stadi di maturità dichiarati",
+  "Stadis da maturitad decleran"
+ ],
+ "Rapport par établissement": [
+  "Report by institution",
+  "Bericht nach Einrichtung",
+  "Rapporto per struttura",
+  "Rapport per instituziun"
+ ],
+ "Communes": [
+  "Municipalities",
+  "Gemeinden",
+  "Comuni",
+  "Vischnancas"
+ ],
+ "Faciliter l’accès aux soins de la population et soutenir les associations locales.": [
+  "Make it easier for the population to access care and support local associations.",
+  "Der Bevölkerung den Zugang zur Pflege erleichtern und lokale Vereine unterstützen.",
+  "Facilitare l’accesso alle cure della popolazione e sostenere le associazioni locali.",
+  "Facilitar l’access a la tgira per la populaziun e sustegnair las associaziuns localas."
+ ],
+ "Résultats du canton et de la région": [
+  "Results for the canton and the region",
+  "Ergebnisse für den Kanton und die Region",
+  "Risultati del cantone e della regione",
+  "Resultats dal chantun e da la regiun"
+ ],
+ "Motifs les plus souvent signalés": [
+  "Most frequently reported reasons",
+  "Am häufigsten gemeldete Gründe",
+  "Motivi segnalati più spesso",
+  "Motivs annunzias il pli savens"
+ ],
+ "Autorités fédérales": [
+  "Federal authorities",
+  "Bundesbehörden",
+  "Autorità federali",
+  "Autoritads federalas"
+ ],
+ "Disposer d’une mesure systématique et comparable de l’équité des soins, reliée à la qualité des prestations.": [
+  "Have a systematic, comparable measure of equity in care, linked to the quality of services.",
+  "Über eine systematische, vergleichbare Messung der Chancengerechtigkeit in der Gesundheitsversorgung verfügen, verbunden mit der Qualität der Leistungen.",
+  "Disporre di una misura sistematica e confrontabile dell’equità delle cure, collegata alla qualità delle prestazioni.",
+  "Avair ina mesira sistematica e cumparegliabla da l’equitad en la tgira, colliada cun la qualitad da las prestaziuns."
+ ],
+ "Indicateurs comparables entre cantons": [
+  "Indicators comparable between cantons",
+  "Zwischen den Kantonen vergleichbare Kennzahlen",
+  "Indicatori confrontabili tra cantoni",
+  "Indicaturs cumparegliabels tranter ils chantuns"
+ ],
+ "Couverture de la mesure": [
+  "Coverage of the measure",
+  "Abdeckung der Messung",
+  "Copertura della misura",
+  "Cuntegn da la mesira"
+ ],
+ "Lien avec les indicateurs de qualité publiés": [
+  "Link with published quality indicators",
+  "Verbindung zu den veröffentlichten Qualitätsindikatoren",
+  "Collegamento con gli indicatori di qualità pubblicati",
+  "Colliaziun cun ils indicaturs da qualitad publitgads"
+ ],
+ "Soins aux patient·e·s": [
+  "Patient care",
+  "Pflege der Patient:innen",
+  "Cure ai pazienti",
+  "Tgira dals pazients e da las pazientas"
+ ],
+ "Climat et sécurité pour parler": [
+  "Climate and safety to speak up",
+  "Klima und Sicherheit, sich zu äussern",
+  "Clima e sicurezza nel parlare",
+  "Clima e segirezza da s’exprimer"
+ ],
+ "Pourquoi ce niveau": [
+  "Why this level",
+  "Warum diese Stufe",
+  "Perché questo livello",
+  "Pertge quest nivel"
+ ],
+ "Va avec": [
+  "Goes with",
+  "Passt zu",
+  "Si abbina a",
+  "Cunvegna cun"
+ ],
+ "Revu le": [
+  "Reviewed on",
+  "Überprüft am",
+  "Rivisto il",
+  "Revesì ils"
+ ],
+ "Mesures proposées": [
+  "Proposed measures",
+  "Vorgeschlagene Massnahmen",
+  "Provvedimenti proposti",
+  "Mesiras proponidas"
+ ],
+ "Bonnes pratiques et mesures correctives pour l’équité des soins et le climat de travail. Chaque fiche dit comment faire, l’état des preuves et ses limites.": [
+  "Good practices and corrective measures for equity in care and the working climate. Each sheet says how to do it, the state of the evidence and its limits.",
+  "Bewährte Praktiken und Korrekturmassnahmen für Chancengerechtigkeit in der Gesundheitsversorgung und für das Arbeitsklima. Jedes Merkblatt sagt, wie vorzugehen ist, wie die Beweislage aussieht und wo ihre Grenzen liegen.",
+  "Buone pratiche e misure correttive per l’equità delle cure e il clima di lavoro. Ogni scheda dice come fare, lo stato delle prove e i suoi limiti.",
+  "Bunas praticas e mesiras correctivas per l’equitad en la tgira e per il clima da lavur. Mintga fegl di co far, l’stadi da las perditgas e lur cunfins."
+ ],
+ "Les fiches sont proposées automatiquement dans les alertes et les tableaux de bord. Une veille les revoit chaque mois.": [
+  "The sheets are suggested automatically in alerts and dashboards. A monitoring routine reviews them every month.",
+  "Die Merkblätter werden automatisch in Warnungen und Übersichten vorgeschlagen. Eine Beobachtung überprüft sie jeden Monat.",
+  "Le schede sono proposte automaticamente nelle allerte e nei cruscotti. Una veglia le rivede ogni mese.",
+  "Ils fegls vegnan proponids automaticamain en las alarmas e en ils tabels da bord. Ina survegliaza als revesescha mintga mais."
+ ],
+ "Le référentiel est en préparation. Les premières fiches sont en cours de vérification.": [
+  "The reference is being prepared. The first sheets are being verified.",
+  "Die Referenz ist in Vorbereitung. Die ersten Merkblätter werden gerade geprüft.",
+  "Il repertorio è in preparazione. Le prime schede sono in corso di verifica.",
+  "La referenza è en preparaziun. Ils emprims fegls vegnan controlls."
+ ],
+ "Tous les rôles": [
+  "All roles",
+  "Alle Rollen",
+  "Tutti i ruoli",
+  "Tut las rollas"
+ ],
+ "Tous les thèmes": [
+  "All topics",
+  "Alle Themen",
+  "Tutti i temi",
+  "Tut ils temas"
+ ],
+ "interprète, recrutement…": [
+  "interpreter, recruitment…",
+  "Dolmetscher:in, Rekrutierung…",
+  "interprete, assunzioni…",
+  "interpret/interpreta, engaschament…"
+ ],
+ "Comment le référentiel a été construit": [
+  "How the reference was built",
+  "Wie die Referenz aufgebaut wurde",
+  "Come è stato costruito il repertorio",
+  "Co che la referenza è vegnida construida"
+ ],
+ "Niveaux de preuve.": [
+  "Levels of evidence.",
+  "Beweisstufen.",
+  "Livelli di prova.",
+  "Nivels da perditga."
+ ],
+ "Efficace": [
+  "Effective",
+  "Wirksam",
+  "Efficace",
+  "Efficaz"
+ ],
+ ": plusieurs études solides concordent.": [
+  ": several solid studies agree.",
+  ": mehrere solide Studien stimmen überein.",
+  ": più studi solidi concordano.",
+  ": plirs studis sulids concordan."
+ ],
+ "Probablement efficace": [
+  "Probably effective",
+  "Wahrscheinlich wirksam",
+  "Probabilmente efficace",
+  "Probablamain efficaz"
+ ],
+ ": études favorables, moins nombreuses.": [
+  ": favourable studies, fewer in number.",
+  ": günstige Studien, weniger zahlreich.",
+  ": studi favorevoli, meno numerosi.",
+  ": studis favuraivels, main numerus."
+ ],
+ "Preuves mitigées": [
+  "Mixed evidence",
+  "Gemischte Beweislage",
+  "Prove contrastanti",
+  "Perditgas mistas"
+ ],
+ ": résultats contradictoires.": [
+  ": contradictory results.",
+  ": widersprüchliche Ergebnisse.",
+  ": risultati contraddittori.",
+  ": resultats cuntradictorics."
+ ],
+ "Preuves faibles": [
+  "Weak evidence",
+  "Schwache Beweislage",
+  "Prove deboli",
+  "Perditgas flaivlas"
+ ],
+ ": peu d’effet démontré.": [
+  ": little effect shown.",
+  ": kaum nachgewiesene Wirkung.",
+  ": poco effetto dimostrato.",
+  ": paucs effects cumprovads."
+ ],
+ "Pratique recommandée sans évaluation": [
+  "Recommended practice without evaluation",
+  "Empfohlene Praxis ohne Evaluation",
+  "Pratica raccomandata senza valutazione",
+  "Pratica recumandada senza valitaziun"
+ ],
+ ": recommandée par des organismes reconnus, sans étude d’effet.": [
+  ": recommended by recognised bodies, without an effect study.",
+  ": von anerkannten Stellen empfohlen, ohne Wirkungsstudie.",
+  ": raccomandata da organismi riconosciuti, senza studio di efficacia.",
+  ": recumandada d’organisaziuns renconuschidas, senza studi d’effect."
+ ],
+ "Choisissez votre rôle": [
+  "Choose your role",
+  "Wählen Sie Ihre Rolle",
+  "Scelga il Suo ruolo",
+  "Tscherni Vossa rolla"
+ ],
+ "Votre rôle": [
+  "Your role",
+  "Ihre Rolle",
+  "Il Suo ruolo",
+  "Vossa rolla"
+ ],
+ "Vos indicateurs": [
+  "Your indicators",
+  "Ihre Kennzahlen",
+  "I Suoi indicatori",
+  "Voss indicaturs"
+ ],
+ "Vos outils": [
+  "Your tools",
+  "Ihre Werkzeuge",
+  "I Suoi strumenti",
+  "Voss indrizs"
+ ],
+ "Les résultats de votre établissement": [
+  "Your institution’s results",
+  "Die Ergebnisse Ihrer Einrichtung",
+  "I risultati della Sua struttura",
+  "Ils resultats da Vossa instituziun"
+ ],
+ "Votre établissement peut voir ses propres résultats, service par service, et répondre aux témoignages. Demandez un accès à": [
+  "Your institution can see its own results, department by department, and reply to accounts. Request access at",
+  "Ihre Einrichtung kann ihre eigenen Ergebnisse Abteilung für Abteilung einsehen und auf Erfahrungsberichte antworten. Zugang anfragen unter",
+  "La Sua struttura può vedere i propri risultati, reparto per reparto, e rispondere alle testimonianze. Richieda un accesso a",
+  "Vossa instituziun po vesair ses atgens resultats, partiziun per partiziun, e respunder a perditgas. Dumandai in access a"
+ ],
+ "J’ai déjà un accès": [
+  "I already have access",
+  "Ich habe bereits Zugang",
+  "Ho già un accesso",
+  "Jau hai gia in access"
+ ],
+ "Trois témoignages vérifiés sur le même service et le même motif, en douze mois, ouvrent une alerte. L’établissement décide d’une mesure, nomme une fonction responsable et fixe une date. Une fois la mesure faite, il décrit son effet et ferme l’alerte.": [
+  "Three verified accounts about the same department and the same reason, within twelve months, open an alert. The institution decides on a measure, names a responsible function and sets a date. Once the measure is done, it describes its effect and closes the alert.",
+  "Drei geprüfte Erfahrungsberichte zur gleichen Abteilung und zum gleichen Grund innerhalb von zwölf Monaten lösen eine Warnung aus. Die Einrichtung beschliesst eine Massnahme, benennt eine verantwortliche Funktion und setzt ein Datum. Ist die Massnahme umgesetzt, beschreibt sie deren Wirkung und schliesst die Warnung.",
+  "Tre testimonianze verificate sullo stesso reparto e per lo stesso motivo, entro dodici mesi, aprono un’allerta. La struttura decide un provvedimento, nomina una funzione responsabile e fissa una data. Una volta attuato il provvedimento, ne descrive l’effetto e chiude l’allerta.",
+  "Trais perditgas controladas davart la medema partiziun e il medem motiv, aint ils dudesch mais, avran ina alarma. L’instituziun decida ina mesira, numna ina funcziun responsabla e fixescha ina data. Cur che la mesira è fatga, descriva ella l’effect e serra l’alarma."
+ ],
+ "Trois témoignages convergent": [
+  "Three accounts converge",
+  "Drei Erfahrungsberichte stimmen überein",
+  "Tre testimonianze convergono",
+  "Trais perditgas sa cunfurmeschan"
+ ],
+ "Décision écrite": [
+  "Written decision",
+  "Schriftlicher Beschluss",
+  "Decisione scritta",
+  "Decisiun scritta"
+ ],
+ "Responsable et échéance": [
+  "Person responsible and deadline",
+  "Verantwortliche Stelle und Frist",
+  "Responsabile e scadenza",
+  "Responsabel e termin"
+ ],
+ "Clôture avec résultat": [
+  "Closure with result",
+  "Abschluss mit Ergebnis",
+  "Chiusura con risultato",
+  "Serrada cun resultat"
+ ],
+ "La page publie des nombres, sans service et sans motif.": [
+  "The page publishes numbers, without department and without reason.",
+  "Die Seite veröffentlicht Zahlen, ohne Abteilung und ohne Grund.",
+  "La pagina pubblica numeri, senza reparto e senza motivo.",
+  "La pagina publitgescha numers, senza partiziun e senza motiv."
+ ],
+ "Ces chiffres seront publiés après la prochaine mise à jour de la base.": [
+  "These figures will be published after the next database update.",
+  "Diese Zahlen werden nach der nächsten Aktualisierung der Datenbank veröffentlicht.",
+  "Queste cifre saranno pubblicate dopo il prossimo aggiornamento della base di dati.",
+  "Questas cifras vegnan publitgadas suenter la proxima actualisaziun da la banca da datas."
+ ],
+ "Aucune alerte ouverte pour le moment.": [
+  "No open alert at the moment.",
+  "Im Moment keine offene Warnung.",
+  "Nessuna allerta aperta per il momento.",
+  "Pel mument nagina alarma averta."
+ ],
+ "Ouvertes": [
+  "Open",
+  "Offen",
+  "Aperte",
+  "Avertas"
+ ],
+ "Sans décision depuis plus de trois mois": [
+  "Without a decision for more than three months",
+  "Ohne Beschluss seit mehr als drei Monaten",
+  "Senza decisione da più di tre mesi",
+  "Senza decisiun dapi dapli che trais mais"
+ ],
+ "Clôturées": [
+  "Closed",
+  "Abgeschlossen",
+  "Chiuse",
+  "Serradas"
+ ],
+ "Sans décision": [
+  "Without a decision",
+  "Ohne Beschluss",
+  "Senza decisione",
+  "Senza decisiun"
+ ],
+ "Qui voit quoi": [
+  "Who sees what",
+  "Wer was sieht",
+  "Chi vede cosa",
+  "Tgi che vesa tge"
+ ],
+ "L’établissement voit le service, le motif, le nombre de témoignages et inscrit le suivi.": [
+  "The institution sees the department, the reason and the number of accounts, and records the follow-up.",
+  "Die Einrichtung sieht die Abteilung, den Grund und die Anzahl der Erfahrungsberichte und trägt die Folgemassnahmen ein.",
+  "La struttura vede il reparto, il motivo e il numero di testimonianze, e registra il seguito.",
+  "L’instituziun vesa la partiziun, il motiv e la quantitad da perditgas ed inscriva la suita."
+ ],
+ "Les personnes qui ont témoigné voient la décision, l’échéance et le résultat.": [
+  "The people who gave an account see the decision, the deadline and the result.",
+  "Die Personen, die berichtet haben, sehen den Beschluss, die Frist und das Ergebnis.",
+  "Le persone che hanno testimoniato vedono la decisione, la scadenza e il risultato.",
+  "Las personas che han dà ina perditga vesan la decisiun, il termin ed il resultat."
+ ],
+ "Le public voit les nombres de ce tableau.": [
+  "The public sees the numbers in this table.",
+  "Die Öffentlichkeit sieht die Zahlen in dieser Tabelle.",
+  "Il pubblico vede i numeri di questa tabella.",
+  "Il public vesa ils numers da questa tabella."
+ ],
+ "Se connecter avec un compte établissement": [
+  "Log in with an institution account",
+  "Mit einem Konto der Einrichtung anmelden",
+  "Accedere con un account della struttura",
+  "S’annunziar cun in conto da l’instituziun"
+ ],
+ "Mesures pour que les alertes reçoivent une suite": [
+  "Measures so that alerts are followed up",
+  "Massnahmen, damit Warnungen Folgen haben",
+  "Provvedimenti perché le allerte abbiano un seguito",
+  "Mesiras, per che las alarmas hajan ina suita"
+ ],
+ "Le climat de travail compte pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.": [
+  "The working climate matters for staff and for patients. A person who no longer dares to report an error also puts care at risk.",
+  "Das Arbeitsklima ist für das Personal und für die Patient:innen wichtig. Wer sich nicht mehr traut, einen Fehler zu melden, gefährdet auch die Pflege.",
+  "Il clima di lavoro conta per il personale e per i pazienti. Una persona che non osa più segnalare un errore mette in pericolo anche le cure.",
+  "Il clima da lavur ha impurtanza per il persunal e per ils pazients. Ina persuna che na tschenta pli dad annunziar in sbagl mette er la tgira en privel."
+ ],
+ "Notre questionnaire rapide à destination du personnel permet de mesurer l’épuisement, le vécu du leadership, la qualité de vie au travail, le sentiment de sécurité pour parler, le taux de renoncement à déclarer et le taux de mesures défavorables mises en place après un signalement. Les cadres et les équipes sont comptés à part. Un groupe de moins de cinq réponses reste masqué.": [
+  "Our quick questionnaire for staff measures exhaustion, experienced leadership, quality of working life, safety to speak up, the rate of refraining from reporting and the rate of unfavourable measures put in place after a report. Managers and teams are counted separately. A group of fewer than five answers stays hidden.",
+  "Unser Kurzfragebogen für das Personal misst Erschöpfung, erlebte Führung, Lebensqualität bei der Arbeit, Sicherheit, sich zu äussern, den Anteil derer, die auf eine Meldung verzichten, und den Anteil nachteiliger Massnahmen nach einer Meldung. Führungskräfte und Teams werden getrennt gezählt. Eine Gruppe mit weniger als fünf Antworten bleibt verborgen.",
+  "Il nostro questionario rapido per il personale misura l’esaurimento, la leadership vissuta, la qualità della vita lavorativa, la sicurezza nel parlare, il tasso di rinuncia a segnalare e il tasso di provvedimenti sfavorevoli adottati dopo una segnalazione. I quadri e i team sono contati a parte. Un gruppo con meno di cinque risposte resta nascosto.",
+  "Noss questiunari curt per il persunal mesira l’epuisaziun, il manaschi vivì, la qualitad da la vita al plaz da lavur, la segirezza da s’exprimer, la quota da renunzia ad annunziar e la quota da mesiras nunfavuraivlas prendidas suenter ina annunzia. Ils cadras e las equipas vegnan cuntads separadamain. In gruppa cun main che tschintg respostas resta zuppada."
+ ],
+ "Pour chaque alerte ouverte, quelle décision a été prise, par quelle fonction, avec quelle échéance ?": [
+  "For each open alert, what decision was made, by which function, with what deadline?",
+  "Welcher Beschluss wurde bei jeder offenen Warnung gefasst, von welcher Funktion, mit welcher Frist?",
+  "Per ogni allerta aperta, quale decisione è stata presa, da quale funzione, con quale scadenza?",
+  "Per mintga alarma averta: tge decisiun è vegnida prendida, da tge funcziun, cun tge termin?"
+ ],
+ "Qui tranche un désaccord entre responsables, et où cette règle est-elle écrite ?": [
+  "Who settles a disagreement between managers, and where is this rule written down?",
+  "Wer entscheidet bei Uneinigkeit zwischen Verantwortlichen, und wo ist diese Regel festgehalten?",
+  "Chi decide in caso di disaccordo tra responsabili, e dove è scritta questa regola?",
+  "Tgi che decida en cas da dissens tranter responsabels, ed nua è questa regla scritta?"
+ ],
+ "Les personnes qui signalent reçoivent-elles une réponse, et dans quel délai ?": [
+  "Do the people who report receive a reply, and within what time?",
+  "Erhalten die Personen, die etwas melden, eine Antwort, und innerhalb welcher Frist?",
+  "Chi segnala riceve una risposta, e in quanto tempo?",
+  "Survegnan las personas che annunzian ina resposta, ed aint il tge temp?"
+ ],
+ "Le personnel se sent-il en sécurité pour déclarer une erreur ? Que montrent les réponses des cadres et des équipes ?": [
+  "Do staff feel safe to report an error? What do the answers from managers and teams show?",
+  "Fühlt sich das Personal sicher, einen Fehler zu melden? Was zeigen die Antworten der Führungskräfte und der Teams?",
+  "Il personale si sente al sicuro nel segnalare un errore? Cosa mostrano le risposte dei quadri e dei team?",
+  "Sa sent il persunal segir dad annunziar in sbagl? Tge mussan las respostas dals cadras e da las equipas?"
+ ],
+ "Sur quels critères écrits les recrutements, les mutations et les responsabilités supplémentaires sont-ils décidés ?": [
+  "On what written criteria are recruitment, transfers and additional responsibilities decided?",
+  "Nach welchen schriftlichen Kriterien werden Einstellungen, Versetzungen und zusätzliche Verantwortlichkeiten entschieden?",
+  "In base a quali criteri scritti si decidono le assunzioni, i trasferimenti e le responsabilità aggiuntive?",
+  "Tenor tge criteris scrits vegnan decidids engaschaments, midadas e responsabilitads supplementaras?"
+ ],
+ "Quelles mesures prises en période de crise sont maintenues, et qui en répond ?": [
+  "Which measures taken during a crisis are kept in place, and who is accountable for them?",
+  "Welche in einer Krisenzeit getroffenen Massnahmen bleiben bestehen, und wer verantwortet sie?",
+  "Quali provvedimenti presi in periodo di crisi vengono mantenuti, e chi ne risponde?",
+  "Tgenas mesiras prendidas en temp da crisa vegnan mantegnidas, e tgi ch’è responsabel?"
+ ],
+ "Pour le conseil d’administration et les autorités. Le rapport montre si les alertes reçoivent une décision écrite et tenue, et donne les questions à poser à la direction.": [
+  "For the board of directors and the authorities. The report shows whether alerts receive a written decision that is kept, and gives the questions to ask management.",
+  "Für den Verwaltungsrat und die Behörden. Der Bericht zeigt, ob Warnungen einen schriftlichen, eingehaltenen Beschluss erhalten, und nennt die Fragen, die der Leitung zu stellen sind.",
+  "Per il consiglio di amministrazione e le autorità. Il rapporto mostra se le allerte ricevono una decisione scritta e rispettata, e indica le domande da porre alla direzione.",
+  "Per il cussegl d’administraziun e las autoritads. Il rapport mussa, sch’ils alarmas survegnan ina decisiun scritta e mantegnida, e dat las dumondas ch’ins sto far a la direcziun."
+ ],
+ "Choisissez un établissement": [
+  "Choose an institution",
+  "Wählen Sie eine Einrichtung",
+  "Scelga una struttura",
+  "Tscherni ina instituziun"
+ ],
+ "CareWatch · rapport du": [
+  "CareWatch · report of",
+  "CareWatch · Bericht vom",
+  "CareWatch · rapporto del",
+  "CareWatch · rapport dals"
+ ],
+ "Les chiffres des alertes seront disponibles après la prochaine mise à jour de la base.": [
+  "Alert figures will be available after the next database update.",
+  "Die Zahlen zu den Warnungen sind nach der nächsten Aktualisierung der Datenbank verfügbar.",
+  "Le cifre delle allerte saranno disponibili dopo il prossimo aggiornamento della base di dati.",
+  "Las cifras da las alarmas vegnan ad esser disponiblas suenter la proxima actualisaziun da la banca da datas."
+ ],
+ "Alertes ouvertes": [
+  "Open alerts",
+  "Offene Warnungen",
+  "Allerte aperte",
+  "Alarmas avertas"
+ ],
+ "Alertes clôturées": [
+  "Closed alerts",
+  "Abgeschlossene Warnungen",
+  "Allerte chiuse",
+  "Alarmas serradas"
+ ],
+ "Stade de maturité déclaré, sur 6": [
+  "Declared maturity stage, out of 6",
+  "Angegebener Reifegrad, von 6",
+  "Stadio di maturità dichiarato, su 6",
+  "Stadi da maturitad decleran, da 6"
+ ],
+ "Questions à poser à la direction": [
+  "Questions to ask management",
+  "Fragen an die Leitung",
+  "Domande da porre alla direzione",
+  "Dumondas a la direcziun"
+ ],
+ "Imprimer le rapport": [
+  "Print the report",
+  "Bericht drucken",
+  "Stampare il rapporto",
+  "Stampar il rapport"
+ ],
+ "Mesures de gouvernance": [
+  "Governance measures",
+  "Governance-Massnahmen",
+  "Misure di governance",
+  "Mesiras da governance"
+ ],
+ "À traiter": [
+  "To handle",
+  "Zu bearbeiten",
+  "Da trattare",
+  "Da tractar"
+ ],
+ "Échéance dépassée": [
+  "Deadline missed",
+  "Frist verpasst",
+  "Scadenza superata",
+  "Termin surpassà"
+ ],
+ "Clôturée": [
+  "Closed",
+  "Abgeschlossen",
+  "Chiusa",
+  "Serrada"
+ ],
+ "Rouverte après de nouveaux témoignages": [
+  "Reopened after new accounts",
+  "Nach neuen Erfahrungsberichten wieder eröffnet",
+  "Riaperta dopo nuove testimonianze",
+  "Puspè averta suenter novas perditgas"
+ ],
+ "Le suivi des alertes sera ouvert après la prochaine mise à jour de la base.": [
+  "Alert follow-up will open after the next database update.",
+  "Die Nachverfolgung der Warnungen wird nach der nächsten Aktualisierung der Datenbank geöffnet.",
+  "Il monitoraggio delle allerte sarà aperto dopo il prossimo aggiornamento della base di dati.",
+  "La suandanza da las alarmas vegn avrida suenter la proxima actualisaziun da la banca da datas."
+ ],
+ "Les alertes n’ont pas pu être lues.": [
+  "The alerts could not be read.",
+  "Die Warnungen konnten nicht gelesen werden.",
+  "Non è stato possibile leggere le allerte.",
+  "Las alarmas n’han betg pudì vegnir legidas."
+ ],
+ "L’enregistrement a échoué.": [
+  "Saving failed.",
+  "Das Speichern ist fehlgeschlagen.",
+  "Il salvataggio non è riuscito.",
+  "La memorisaziun n’è betg reussida."
+ ],
+ "Suivi enregistré.": [
+  "Follow-up saved.",
+  "Nachverfolgung gespeichert.",
+  "Seguito registrato.",
+  "Suita memorisada."
+ ],
+ "Trois témoignages vérifiés sur le même service et le même motif, en douze mois, ouvrent une alerte. Décidez d’une mesure, nommez une fonction responsable et fixez une date. Une fois la mesure faite, décrivez son effet pour fermer l’alerte.": [
+  "Three verified accounts about the same department and the same reason, within twelve months, open an alert. Decide on a measure, name a responsible function and set a date. Once the measure is done, describe its effect to close the alert.",
+  "Drei geprüfte Erfahrungsberichte zur gleichen Abteilung und zum gleichen Grund innerhalb von zwölf Monaten lösen eine Warnung aus. Beschliessen Sie eine Massnahme, benennen Sie eine verantwortliche Funktion und setzen Sie ein Datum. Ist die Massnahme umgesetzt, beschreiben Sie ihre Wirkung, um die Warnung zu schliessen.",
+  "Tre testimonianze verificate sullo stesso reparto e per lo stesso motivo, entro dodici mesi, aprono un’allerta. Decida un provvedimento, nomini una funzione responsabile e fissi una data. Una volta attuato il provvedimento, ne descriva l’effetto per chiudere l’allerta.",
+  "Trais perditgas controladas davart la medema partiziun e il medem motiv, aint ils dudesch mais, avran ina alarma. Decidai ina mesira, numnai ina funcziun responsabla e fixai ina data. Cur che la mesira è fatga, descrivai l’effect per serrar l’alarma."
+ ],
+ "Les personnes concernées voient la suite donnée. Le public voit seulement le nombre d’alertes restées sans décision écrite plus de trois mois.": [
+  "The people concerned see the follow-up. The public only sees the number of alerts left without a written decision for more than three months.",
+  "Die betroffenen Personen sehen die Folgemassnahmen. Die Öffentlichkeit sieht nur die Zahl der Warnungen, die seit mehr als drei Monaten ohne schriftlichen Beschluss geblieben sind.",
+  "Le persone interessate vedono il seguito dato. Il pubblico vede soltanto il numero di allerte rimaste senza decisione scritta per più di tre mesi.",
+  "Las personas pertutgadas vesan la suita. Il public vesa be la quantitad d’alarmas ch’èn restadas senza decisiun scritta dapi dapli che trais mais."
+ ],
+ "Aucune alerte pour le moment.": [
+  "No alert at the moment.",
+  "Im Moment keine Warnung.",
+  "Nessuna allerta per il momento.",
+  "Pel mument nagina alarma."
+ ],
+ "témoignages vérifiés · alerte ouverte le": [
+  "verified accounts · alert opened on",
+  "geprüfte Erfahrungsberichte · Warnung eröffnet am",
+  "testimonianze verificate · allerta aperta il",
+  "perditgas controladas · alarma avrida ils"
+ ],
+ "· mise à jour le": [
+  "· updated on",
+  "· aktualisiert am",
+  "· aggiornata il",
+  "· actualisada ils"
+ ],
+ "La décision de l’établissement.": [
+  "The institution’s decision.",
+  "Der Beschluss der Einrichtung.",
+  "La decisione della struttura.",
+  "La decisiun da l’instituziun."
+ ],
+ "Fonction responsable": [
+  "Responsible function",
+  "Verantwortliche Funktion",
+  "Funzione responsabile",
+  "Funcziun responsabla"
+ ],
+ "Par exemple direction des soins": [
+  "For example nursing management",
+  "Zum Beispiel Pflegedirektion",
+  "Ad esempio direzione delle cure",
+  "Per exempel direcziun da la tgira"
+ ],
+ "Échéance": [
+  "Deadline",
+  "Frist",
+  "Scadenza",
+  "Termin"
+ ],
+ "La mesure est faite": [
+  "The measure is done",
+  "Die Massnahme ist umgesetzt",
+  "Il provvedimento è attuato",
+  "La mesira è fatga"
+ ],
+ "Décrivez son effet pour fermer l’alerte.": [
+  "Describe its effect to close the alert.",
+  "Beschreiben Sie ihre Wirkung, um die Warnung zu schliessen.",
+  "Descriva l’effetto per chiudere l’allerta.",
+  "Descrivai l’effect per serrar l’alarma."
+ ],
+ "Effet constaté et mesures gardées.": [
+  "Observed effect and measures kept.",
+  "Festgestellte Wirkung und beibehaltene Massnahmen.",
+  "Effetto constatato e provvedimenti mantenuti.",
+  "Effect constatà e mesiras mantegnidas."
+ ],
+ "Enregistrer le suivi": [
+  "Save the follow-up",
+  "Nachverfolgung speichern",
+  "Registrare il seguito",
+  "Memorisar la suita"
+ ],
+ "Équipes": [
+  "Teams",
+  "Teams",
+  "Team",
+  "Equipas"
+ ],
+ "Signaler sans crainte": [
+  "Report without fear",
+  "Ohne Angst melden",
+  "Segnalare senza timore",
+  "Annunziar senza tema"
+ ],
+ "Réponses du personnel au questionnaire rapide. Une personne qui n’ose plus déclarer une erreur met aussi les patient·e·s en danger.": [
+  "Staff answers to the quick questionnaire. A person who no longer dares to report an error also puts patients at risk.",
+  "Antworten des Personals auf den Kurzfragebogen. Wer sich nicht mehr traut, einen Fehler zu melden, gefährdet auch die Patient:innen.",
+  "Risposte del personale al questionario rapido. Una persona che non osa più segnalare un errore mette in pericolo anche i pazienti.",
+  "Respostas dal persunal al questiunari curt. Ina persuna che na tschenta pli dad annunziar in sbagl mette er ils pazients e las pazientas en privel."
+ ],
+ "Sécurité pour parler": [
+  "Safety to speak up",
+  "Sicherheit, sich zu äussern",
+  "Sicurezza nel parlare",
+  "Segirezza da s’exprimer"
+ ],
+ "A renoncé à déclarer": [
+  "Has refrained from reporting",
+  "Hat auf eine Meldung verzichtet",
+  "Ha rinunciato a segnalare",
+  "Ha renunzià ad annunziar"
+ ],
+ "Mesure défavorable après un signalement": [
+  "Unfavourable measure after a report",
+  "Nachteilige Massnahme nach einer Meldung",
+  "Provvedimento sfavorevole dopo una segnalazione",
+  "Mesira nunfavuraivla suenter ina annunzia"
+ ],
+ "Mesure défavorable": [
+  "Unfavourable measure",
+  "Nachteilige Massnahme",
+  "Provvedimento sfavorevole",
+  "Mesira nunfavuraivla"
+ ],
+ "Sécurité pour parler, de 0 à 10 : plus c’est haut, mieux c’est. Trois questions adaptées d’Edmondson (1999).": [
+  "Safety to speak up, from 0 to 10: the higher, the better. Three questions adapted from Edmondson (1999).",
+  "Sicherheit, sich zu äussern, von 0 bis 10: je höher, desto besser. Drei Fragen, angepasst nach Edmondson (1999).",
+  "Sicurezza nel parlare, da 0 a 10: più è alto, meglio è. Tre domande adattate da Edmondson (1999).",
+  "Segirezza da s’exprimer, da 0 fin 10: pli aut, megl. Trais dumondas adattadas tenor Edmondson (1999)."
+ ],
+ "Ces fiches sont choisies automatiquement selon les motifs signalés dans votre établissement et les indicateurs qui demandent attention. Elles viennent du référentiel des mesures, revu chaque mois.": [
+  "These sheets are chosen automatically according to the reasons reported in your institution and the indicators that need attention. They come from the measures reference, reviewed every month.",
+  "Diese Merkblätter werden automatisch nach den in Ihrer Einrichtung gemeldeten Gründen und den Kennzahlen ausgewählt, die Aufmerksamkeit verlangen. Sie stammen aus der Referenz der Massnahmen, die jeden Monat überprüft wird.",
+  "Queste schede sono scelte automaticamente in base ai motivi segnalati nella Sua struttura e agli indicatori che richiedono attenzione. Provengono dal repertorio dei provvedimenti, rivisto ogni mese.",
+  "Quests fegls vegnan tschernids automaticamain tenor ils motivs annunzias en Vossa instituziun e tenor ils indicaturs che dumondan attenziun. Els derivan da la referenza da las mesiras, revesida mintga mais."
+ ],
+ "Aucun résultat ne demande de mesure particulière pour le moment.": [
+  "No result calls for a particular measure at the moment.",
+  "Im Moment verlangt kein Ergebnis eine besondere Massnahme.",
+  "Nessun risultato richiede un provvedimento particolare per il momento.",
+  "Pel mument na dumonda nagin resultat ina mesira spezifica."
+ ],
+ "Pour votre établissement": [
+  "For your institution",
+  "Für Ihre Einrichtung",
+  "Per la Sua struttura",
+  "Per Vossa instituziun"
+ ],
+ "Alertes à suivre": [
+  "Alerts to follow",
+  "Warnungen im Blick",
+  "Allerte da seguire",
+  "Alarmas da suandar"
+ ],
+ "). Le signalement garde le domaine, jamais l’adresse complète.": [
+  "). The report keeps the domain, never the full address.",
+  "). Die Meldung behält die Domain, nie die vollständige Adresse.",
+  "). La segnalazione conserva il dominio, mai l’indirizzo completo.",
+  "). L’annunzia mantegna il domain, mai l’adressa cumpletta."
+ ],
+ "Code envoyé par e-mail. Nous gardons le domaine, sans l’adresse.": [
+  "Code sent by email. We keep the domain, not the address.",
+  "Code per E-Mail gesendet. Wir behalten die Domain, nicht die Adresse.",
+  "Codice inviato per e-mail. Conserviamo il dominio, non l’indirizzo.",
+  "Code trames per e-mail. Nus mantegnin il domain, betg l’adressa."
+ ],
+ "Votre âge vous donne droit aux mêmes soins et à une information complète ; le consentement reste le vôtre tant que vous êtes capable de discernement.": [
+  "Your age entitles you to the same care and to full information; consent remains yours as long as you are capable of judgement.",
+  "Ihr Alter gibt Ihnen Anspruch auf dieselbe Pflege und auf vollständige Information; die Einwilligung bleibt Ihre, solange Sie urteilsfähig sind.",
+  "La Sua età Le dà diritto alle stesse cure e a un’informazione completa; il consenso resta Suo finché è capace di discernimento.",
+  "Vossa vegliadetgna Vus dat dretg a la medema tgira ed a infurmaziun cumpletta; il consentiment resta Voss, uschè ditg che Vus essas capabel da giudicar."
+ ],
+ "Les soins d’urgence sont dus à toute personne, quel que soit son statut. L’établissement peut demander une pièce d’identité pour la facturation, après la prise en charge. Notez la date, le service et les propos tenus ; vous pouvez le signaler ici et, si des soins ont été refusés, saisir le médecin cantonal ou le Centre LAVI de votre canton.": [
+  "Emergency care is owed to everyone, whatever their status. The institution may ask for ID for billing, after treatment. Note the date, the department and the words used; you can report it here and, if care was refused, contact the cantonal physician or the LAVI centre (Victims Assistance Act) in your canton.",
+  "Notfallbehandlung steht jeder Person zu, unabhängig von ihrem Status. Die Einrichtung darf nach der Behandlung für die Rechnungsstellung einen Ausweis verlangen. Notieren Sie Datum, Abteilung und das Gesagte; Sie können es hier melden und, falls Pflege verweigert wurde, die Kantonsärztin bzw. den Kantonsarzt oder die Opferhilfestelle (OHG) Ihres Kantons einschalten.",
+  "Le cure d’urgenza sono dovute a ogni persona, qualunque sia il suo statuto. La struttura può chiedere un documento d’identità per la fatturazione, dopo la presa in carico. Annoti la data, il reparto e le parole pronunciate; può segnalarlo qui e, se le cure sono state rifiutate, rivolgersi al medico cantonale o al Centro LAVI del suo cantone.",
+  "Tgira d’urgenza è dovida ad mintga persuna, indifferent da ses status. L’instituziun po dumandar in document d’identitad per la facturaziun, suenter la tgira. Notai la data, la partiziun e las pleds dits; Vus pudais annunziar quai qua e, sche la tgira è vegnida refusada, s’adressar al medi chantunal u al Center LAVI da Voss chantun."
+ ],
+ "Nous enregistrons le texte et le profil choisi, rien d’autre.": [
+  "We store the text and the chosen profile, nothing else.",
+  "Wir speichern den Text und das gewählte Profil, sonst nichts.",
+  "Registriamo il testo e il profilo scelto, nient’altro.",
+  "Nus memorisain il text ed il profil tschernì, nagut auter."
+ ],
+ "Réponses par service. Si vous souhaitez répondre au questionnaire rapide,": [
+  "Answers by department. If you wish to answer the quick questionnaire,",
+  "Antworten nach Abteilung. Wenn Sie den Kurzfragebogen beantworten möchten,",
+  "Risposte per reparto. Se desidera rispondere al questionario rapido,",
+  "Respostas per partiziun. Sche Vus vulais respunder al questiunari curt,"
+ ],
+ "Facultatif. Vos réponses restent anonymes. L’établissement ne voit que des moyennes, à partir de cinq réponses.": [
+  "Optional. Your answers stay anonymous. The institution sees only averages, from five answers.",
+  "Freiwillig. Ihre Antworten bleiben anonym. Die Einrichtung sieht nur Durchschnittswerte, ab fünf Antworten.",
+  "Facoltativo. Le Sue risposte restano anonime. La struttura vede solo medie, a partire da cinque risposte.",
+  "Facultativ. Vossas respostas restan anonimas. L’instituziun vesa be mesadas, a partir da tschintg respostas."
+ ],
+ ". L’équipe l’a reçu par courriel, sans votre numéro et sans code personnel.": [
+  ". The team received it by email, without your number and without a personal code.",
+  ". Das Team hat sie per E-Mail erhalten, ohne Ihre Nummer und ohne persönlichen Code.",
+  ". Il team l’ha ricevuta per e-mail, senza il Suo numero e senza codice personale.",
+  ". L’equipa ha retschavì ella per e-mail, senza Voss numer e senza code persunal."
+ ],
+ "Vos recommandations": [
+  "Your recommendations",
+  "Ihre Empfehlungen",
+  "Le Sue raccomandazioni",
+  "Vossas recumandaziuns"
+ ],
+ "Les critères décrivent l’accueil que vous avez reçu, de la prise de rendez-vous au suivi. Cochez les critères qui s’appliquent. Un critère suffit (": [
+  "The criteria describe the welcome you received, from making the appointment to follow-up. Tick the criteria that apply. One criterion is enough (",
+  "Die Kriterien beschreiben den Empfang, den Sie erlebt haben, von der Terminvereinbarung bis zur Nachsorge. Kreuzen Sie die zutreffenden Kriterien an. Ein Kriterium genügt (",
+  "I criteri descrivono l’accoglienza ricevuta, dalla presa dell’appuntamento al follow-up. Spunti i criteri che si applicano. Basta un criterio (",
+  "Ils criteris descrivan l’retschaviment che Vus avais retschavì, da la fixaziun dal termin fin a la suita. Marcai ils criteris che valan. In criteri basta ("
+ ],
+ "Vos documents vont directement à l'IA pour l'analyse, puis": [
+  "Your documents go directly to the AI for analysis, then",
+  "Ihre Dokumente gehen direkt zur Analyse an die KI und werden dann",
+  "I Suoi documenti vanno direttamente all’IA per l’analisi, poi",
+  "Vos documents van directamain a l’IA per l’analisa, lura"
+ ],
+ "sont effacés": [
+  "are deleted",
+  "gelöscht",
+  "vengono cancellati",
+  "vegnan stizzads"
+ ],
+ "n'a pas accès": [
+  "has no access",
+  "hat keinen Zugriff",
+  "non ha accesso",
+  "n’ha nagin access"
+ ],
+ "à vos documents et à leurs résultats. L'analyse se fait en temps réel, en mémoire uniquement, aucune donnée ne quitte votre navigateur sauf vers l'IA, qui ne conserve rien après la réponse.": [
+  "to your documents and their results. The analysis is done in real time, in memory only; no data leaves your browser except to the AI, which keeps nothing after the reply.",
+  "auf Ihre Dokumente und deren Ergebnisse. Die Analyse erfolgt in Echtzeit, nur im Arbeitsspeicher; keine Daten verlassen Ihren Browser, ausser zur KI, die nach der Antwort nichts aufbewahrt.",
+  "ai Suoi documenti e ai loro risultati. L’analisi avviene in tempo reale, solo in memoria; nessun dato lascia il Suo browser, se non verso l’IA, che non conserva nulla dopo la risposta.",
+  "a Vos documents ed a lur resultats. L’analisa vegn fatga en temp real, be en la memoria; nagins datas bandunan Voss navigatur, ordaifer ad l’IA, che na mantegna nagut suenter la resposta."
+ ],
+ "(facultatif, recommandé)": [
+  "(optional, recommended)",
+  "(freiwillig, empfohlen)",
+  "(facoltativo, consigliato)",
+  "(facultativ, recumandà)"
+ ],
+ "pas un avis juridique ou médical": [
+  "not legal or medical advice",
+  "keine Rechts- oder medizinische Beratung",
+  "non è una consulenza legale o medica",
+  "betg ina cussegliaziun giuridica u medicala"
+ ],
+ "Vos documents et cette analyse sont effacés à la fermeture. Aucune donnée n'a été transmise à CareWatch™.": [
+  "Your documents and this analysis are deleted when you close. No data was sent to CareWatch™.",
+  "Ihre Dokumente und diese Analyse werden beim Schliessen gelöscht. Es wurden keine Daten an CareWatch™ übermittelt.",
+  "I Suoi documenti e questa analisi vengono cancellati alla chiusura. Nessun dato è stato trasmesso a CareWatch™.",
+  "Vos documents e questa analisa vegnan stizzads cur che Vus serrais. Naginas datas n’èn vegnidas trametteas a CareWatch™."
+ ],
+ "Gardez vos preuves chez vous (dates, témoins, courriers). Ensemble, elles forment un": [
+  "Keep your evidence at home (dates, witnesses, letters). Together, they form a",
+  "Bewahren Sie Ihre Belege bei sich auf (Daten, Zeug:innen, Briefe). Zusammen bilden sie ein",
+  "Conservi le Sue prove a casa (date, testimoni, lettere). Insieme formano un",
+  "Mantegnai Vossas cumprovas tar Vus (datas, perditgas, brevs). Ensemen furman ellas in"
+ ],
+ ". Chaque élément est faible seul. Réunis, ils rendent la discrimination plausible.": [
+  ". Each element is weak on its own. Together, they make the discrimination plausible.",
+  ". Jedes Element ist allein schwach. Zusammen machen sie die Diskriminierung glaubhaft.",
+  ". Ogni elemento da solo è debole. Insieme rendono plausibile la discriminazione.",
+  ". Mintga element è flaivel persul. Ensemen render ellas la discriminaziun plausibla."
+ ],
+ "Demander à chaque personne ses priorités et faire appel à l’aumônerie au besoin": [
+  "Ask each person about their priorities and call on the chaplaincy where needed",
+  "Jede Person nach ihren Prioritäten fragen und bei Bedarf die Seelsorge beiziehen",
+  "Chiedere a ogni persona le sue priorità e ricorrere all’assistenza spirituale se necessario",
+  "Dumandar mintga persuna davart sias prioritads e far diever da la pastoraziun sch’i fa basegn"
+ ],
+ "Une personne ou une fonction est responsable de l’équité des soins, avec un mandat écrit et du temps dédié. Une règle écrite dit qui tranche un désaccord entre responsables. Les recrutements, mutations et responsabilités supplémentaires suivent des critères écrits et sont consignés.": [
+  "A person or a function is responsible for equity in care, with a written mandate and dedicated time. A written rule says who settles a disagreement between managers. Recruitment, transfers and additional responsibilities follow written criteria and are recorded.",
+  "Eine Person oder eine Funktion ist für die Chancengerechtigkeit in der Gesundheitsversorgung verantwortlich, mit schriftlichem Auftrag und eigens vorgesehener Zeit. Eine schriftliche Regel legt fest, wer bei Uneinigkeit zwischen Verantwortlichen entscheidet. Einstellungen, Versetzungen und zusätzliche Verantwortlichkeiten folgen schriftlichen Kriterien und werden festgehalten.",
+  "Una persona o una funzione è responsabile dell’equità delle cure, con un mandato scritto e tempo dedicato. Una regola scritta dice chi decide in caso di disaccordo tra responsabili. Le assunzioni, i trasferimenti e le responsabilità aggiuntive seguono criteri scritti e sono registrati.",
+  "Ina persuna u ina funcziun è responsabla da l’equitad en la tgira, cun in mandat scrit e temp dedicà. Ina regla scritta di tgi che decida en cas da dissens tranter responsabels. Engaschaments, midadas e responsabilitads supplementaras suondan criteris scrits e vegnan protocollads."
+ ],
+ "La direction revoit les résultats d’équité au moins deux fois par an. Les décisions sont consignées. Les mesures prises en période de crise sont maintenues par écrit, avec un responsable, après le départ des renforts.": [
+  "Management reviews equity results at least twice a year. Decisions are recorded. Measures taken during a crisis are kept in writing, with a person in charge, after reinforcements leave.",
+  "Die Leitung überprüft die Ergebnisse zur Chancengerechtigkeit mindestens zweimal im Jahr. Die Beschlüsse werden festgehalten. Massnahmen, die in einer Krisenzeit getroffen wurden, bleiben nach dem Abzug der Verstärkung schriftlich bestehen, mit einer verantwortlichen Person.",
+  "La direzione rivede i risultati sull’equità almeno due volte all’anno. Le decisioni sono registrate. I provvedimenti presi in periodo di crisi sono mantenuti per iscritto, con un responsabile, dopo la partenza dei rinforzi.",
+  "La direcziun revesescha ils resultats d’equitad almain duas giadas l’onn. Las decisiuns vegnan protocollas. Las mesiras prendidas en temp da crisa vegnan mantegnidas per scrit, cun in responsabel, suenter che las renfurzadas èn partidas."
+ ],
+ "Le canal interne permet d’indiquer un motif de discrimination. Un accusé de réception est envoyé sous dix jours. Une protection écrite contre les représailles existe, y compris pour les personnes qui signalent de façon anonyme.": [
+  "The internal channel makes it possible to state a reason for discrimination. An acknowledgement of receipt is sent within ten days. Written protection against retaliation exists, including for people who report anonymously.",
+  "Der interne Kanal erlaubt es, einen Diskriminierungsgrund anzugeben. Eine Empfangsbestätigung wird innerhalb von zehn Tagen verschickt. Ein schriftlicher Schutz vor Repressalien besteht, auch für Personen, die anonym melden.",
+  "Il canale interno permette di indicare un motivo di discriminazione. Un avviso di ricevimento è inviato entro dieci giorni. Esiste una protezione scritta contro le ritorsioni, anche per chi segnala in forma anonima.",
+  "Il canal intern permetta d’inditgar in motiv da discriminaziun. Ina conferma da retschavida vegn trametta aint ils desch dis. I exista ina protecziun scritta cunter represaglias, er per las personas che annunzian anonimamain."
+ ],
+ "Des actions correctives sont décidées à partir des indicateurs mesurés et revues à six mois. Chaque alerte CareWatch reçoit une décision écrite, une fonction responsable et une échéance.": [
+  "Corrective actions are decided from the measured indicators and reviewed at six months. Each CareWatch alert receives a written decision, a responsible function and a deadline.",
+  "Korrekturmassnahmen werden auf der Grundlage der gemessenen Kennzahlen beschlossen und nach sechs Monaten überprüft. Jede Warnung von CareWatch erhält einen schriftlichen Beschluss, eine verantwortliche Funktion und eine Frist.",
+  "Le azioni correttive sono decise a partire dagli indicatori misurati e rivedute dopo sei mesi. Ogni allerta CareWatch riceve una decisione scritta, una funzione responsabile e una scadenza.",
+  "Acziuns correctivas vegnan decididas a partir dals indicaturs mesurads e revesidas suenter sis mais. Mintga alarma da CareWatch survegn ina decisiun scritta, ina funcziun responsabla ed in termin."
+ ],
+ "Décrivez les faits observés ou votre proposition.": [
+  "Describe the facts observed or your proposal.",
+  "Beschreiben Sie die beobachteten Tatsachen oder Ihren Vorschlag.",
+  "Descriva i fatti osservati o la Sua proposta.",
+  "Descrivai ils fatgs observads u Vossa proposta."
+ ],
+ "Licences libres. CC BY permet de réutiliser des données en citant la source. AGPL oblige à publier le code modifié sous la même licence.": [
+  "Open licences. CC BY allows data to be reused as long as the source is cited. AGPL requires modified code to be published under the same licence.",
+  "Freie Lizenzen. CC BY erlaubt die Wiederverwendung von Daten unter Quellenangabe. AGPL verpflichtet dazu, geänderten Code unter derselben Lizenz zu veröffentlichen.",
+  "Licenze libere. CC BY permette di riutilizzare i dati citando la fonte. AGPL obbliga a pubblicare il codice modificato con la stessa licenza.",
+  "Licenzas liberas. CC BY permetta da reutilisar datas, sche la funtauna vegn menziunada. AGPL obligescha da publitgar il code midà sut la medema licenza."
+ ],
+ "Mesures de l’expérience rapportées par les patient·e·s : des questionnaires sur leur vécu.": [
+  "Patient-reported experience measures: questionnaires about their lived experience.",
+  "Von Patient:innen berichtete Erfahrungsmessungen: Fragebögen zu ihrem Erleben.",
+  "Misure dell’esperienza riportate dai pazienti: questionari sul loro vissuto.",
+  "Mesiras da l’experientscha rapportadas dals pazients e da las pazientas: questiunaris davart lur experientscha."
+ ],
+ "En plus de documenter comment les patient·e·s sont traité·e·s, CareWatch™ cartographie l'accès aux soins spécialisés : équipements (pose de voie veineuse écho-guidée, aphérèse...), consultations maladies rares (drépanocytose, thalassémie...), programmes pour populations vulnérables (migrants, sans-papiers...) et services d'interprétariat. L'objectif : savoir si on est bien traité et si les soins dont on a besoin existent là où on vit.": [
+  "As well as documenting how patients are treated, CareWatch™ maps access to specialised care: equipment (ultrasound-guided venous access, apheresis…), rare-disease consultations (sickle cell disease, thalassaemia…), programmes for vulnerable populations (migrants, undocumented people…) and interpreting services. The goal: to know whether people are treated well and whether the care they need exists where they live.",
+  "Neben der Dokumentation, wie Patient:innen behandelt werden, kartiert CareWatch™ den Zugang zu spezialisierter Pflege: Ausstattung (ultraschallgeführter Venenzugang, Apherese…), Sprechstunden für seltene Krankheiten (Sichelzellkrankheit, Thalassämie…), Programme für verletzliche Bevölkerungsgruppen (Migrant:innen, Sans-Papiers…) und Dolmetschdienste. Das Ziel: wissen, ob man gut behandelt wird und ob die benötigte Pflege dort existiert, wo man lebt.",
+  "Oltre a documentare come vengono trattati i pazienti, CareWatch™ mappa l’accesso alle cure specialistiche: attrezzature (accesso venoso ecoguidato, aferesi…), consultazioni per malattie rare (drepanocitosi, talassemia…), programmi per popolazioni vulnerabili (migranti, persone senza documenti…) e servizi di interpretariato. L’obiettivo: sapere se si è trattati bene e se le cure di cui si ha bisogno esistono dove si vive.",
+  "Ultra da documentar co che pazients e pazientas vegnan tractads, chartescha CareWatch™ l’access a la tgira spezialisada: equipaments (access venus guidà cun ultrasun, afereisa…), consultaziuns per malsognas raras (malsogna da las cellulas a furma da falc, talassemia…), programs per populaziuns vulnerablas (migrants, persunas senza permiss…) e servetschs d’interpretaziun. L’object: savair, sch’ins vegn tractà bain e sche la tgira ch’ins dovra exista là nua ch’ins viva."
+ ],
+ "créé. Le courriel n’est pas parti, transmettez-le vous-même à": [
+  "created. The email was not sent; please forward it yourself to",
+  "erstellt. Die E-Mail wurde nicht versandt, leiten Sie sie selbst weiter an",
+  "creato. L’e-mail non è partita, la inoltri Lei stesso/a a",
+  "creà. L’e-mail n’è betg ida via, trametti Vus sez ella a"
+ ],
+ "Nouveau code envoyé. Utilisez le dernier code reçu. Les précédents ne fonctionnent plus.": [
+  "New code sent. Use the latest code received. The previous ones no longer work.",
+  "Neuer Code gesendet. Verwenden Sie den zuletzt erhaltenen Code. Die früheren funktionieren nicht mehr.",
+  "Nuovo codice inviato. Usi l’ultimo codice ricevuto. I precedenti non funzionano più.",
+  "Nov code trames. Duvrai l’ultim code retschavì. Ils precedents na funcziunan betg pli."
+ ],
+ "Code incorrect ou expiré. Utilisez le dernier code reçu par e-mail ; s’il date de plus d’une heure, demandez-en un nouveau.": [
+  "Incorrect or expired code. Use the latest code received by email; if it is more than an hour old, ask for a new one.",
+  "Falscher oder abgelaufener Code. Verwenden Sie den zuletzt per E-Mail erhaltenen Code; ist er älter als eine Stunde, fordern Sie einen neuen an.",
+  "Codice errato o scaduto. Usi l’ultimo codice ricevuto per e-mail; se risale a più di un’ora fa, ne richieda uno nuovo.",
+  "Code nuncorrect u scadì. Duvrai l’ultim code retschavì per e-mail; sch’el è pli vegl che in’ura, dumandai in nov."
+ ],
+ "Rejeter ce témoignage ? Il ne sera plus compté dans les chiffres publics et restera consultable ici.": [
+  "Reject this account? It will no longer be counted in the public figures and will remain viewable here.",
+  "Diesen Erfahrungsbericht ablehnen? Er wird in den öffentlichen Zahlen nicht mehr mitgezählt und bleibt hier einsehbar.",
+  "Respingere questa testimonianza? Non sarà più conteggiata nelle cifre pubbliche e resterà consultabile qui.",
+  "Refusar questa perditga? Ella na vegn betg pli cuntada en las cifras publicas e resta consultabla qua."
+ ],
+ "Il peut mettre une à deux minutes à arriver ; regardez aussi les courriers indésirables. Si vous avez reçu plusieurs e-mails, utilisez le dernier.": [
+  "It may take one to two minutes to arrive; also check your spam folder. If you received several emails, use the latest one.",
+  "Es kann ein bis zwei Minuten dauern, bis er ankommt; schauen Sie auch im Spam-Ordner nach. Wenn Sie mehrere E-Mails erhalten haben, verwenden Sie die neueste.",
+  "Può impiegare da uno a due minuti ad arrivare; controlli anche la posta indesiderata. Se ha ricevuto più e-mail, usi l’ultima.",
+  "Il po prender in a dus minuts fin ch’el rivescha; controllai er ils e-mails nungietgs. Sche Vus avais retschavì pliras e-mails, duvrai l’ultim."
+ ],
+ "Les données publiées ici sortent directement de la base de la plateforme, en lecture seule, sous licence CC BY 4.0. Jamais de récit individuel.": [
+  "The data published here come directly from the platform’s database, read-only, under the CC BY 4.0 licence. Never an individual story.",
+  "Die hier veröffentlichten Daten stammen direkt aus der Datenbank der Plattform, nur lesend, unter der Lizenz CC BY 4.0. Nie eine einzelne Geschichte.",
+  "I dati pubblicati qui provengono direttamente dalla base di dati della piattaforma, in sola lettura, con licenza CC BY 4.0. Mai un racconto individuale.",
+  "Las datas publitgadas qua derivan directamain da la banca da datas da la plattafurma, be per leger, sut la licenza CC BY 4.0. Mai in quint individual."
+ ],
+ "Une fiche n’apparaît que si la personne a coché « Publier la fiche résumée » et si la modération a publié le témoignage. Elle contient : numéro, type, année, tranche d’âge, canton, établissement, service, type d’incident ou catégories, score de discrimination vécue. Sans récit et sans date précise.": [
+  "A summary sheet appears only if the person ticked “Publish the summary sheet” and moderation has published the account. It contains: number, type, year, age bracket, canton, institution, department, type of incident or categories, experienced-discrimination score. No story and no precise date.",
+  "Ein Datenblatt erscheint nur, wenn die Person «Zusammenfassendes Datenblatt veröffentlichen» angekreuzt hat und die Moderation den Erfahrungsbericht veröffentlicht hat. Es enthält: Nummer, Art, Jahr, Altersgruppe, Kanton, Einrichtung, Abteilung, Art des Vorfalls oder Kategorien, Score der erlebten Diskriminierung. Ohne Schilderung und ohne genaues Datum.",
+  "Una scheda compare solo se la persona ha spuntato «Pubblicare la scheda riassuntiva» e se la moderazione ha pubblicato la testimonianza. Contiene: numero, tipo, anno, fascia d’età, cantone, struttura, reparto, tipo di incidente o categorie, punteggio di discriminazione vissuta. Senza racconto e senza data precisa.",
+  "In fegl para be, sche la persuna ha marcà «Publitgar il fegl resumà» e sche la moderaziun ha publitgà la perditga. El cuntegna: numer, tip, onn, gruppa d’vegliadetgna, chantun, instituziun, partiziun, tip d’incident u categorias, score da discriminaziun vivida. Senza raquint e senza data exacta."
+ ],
+ "Licence Creative Commons BY 4.0": [
+  "Creative Commons BY 4.0 licence",
+  "Lizenz Creative Commons BY 4.0",
+  "Licenza Creative Commons BY 4.0",
+  "Licenza Creative Commons BY 4.0"
+ ],
+ ": réutilisation libre, y compris commerciale, avec attribution « CareWatch™, carewat.ch ».": [
+  ": free reuse, including commercial, with attribution “CareWatch™, carewat.ch”.",
+  ": freie Wiederverwendung, auch kommerziell, mit Namensnennung «CareWatch™, carewat.ch».",
+  ": riutilizzo libero, anche commerciale, con attribuzione «CareWatch™, carewat.ch».",
+  ": reutilisaziun libra, er commerziala, cun menziun «CareWatch™, carewat.ch»."
+ ],
+ "Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY 4.0 : réutilisation libre, y compris commerciale, avec attribution.": [
+  "The texts, the CareWatch™ brand and the site code are protected. The aggregated data published in the open data are made available under the Creative Commons BY 4.0 licence: free reuse, including commercial, with attribution.",
+  "Die Texte, die Marke CareWatch™ und der Code der Website sind geschützt. Die zusammengefassten Daten, die als offene Daten veröffentlicht werden, stehen unter der Lizenz Creative Commons BY 4.0 zur Verfügung: freie Wiederverwendung, auch kommerziell, mit Namensnennung.",
+  "I testi, il marchio CareWatch™ e il codice del sito sono protetti. I dati aggregati pubblicati nei dati aperti sono messi a disposizione con licenza Creative Commons BY 4.0: riutilizzo libero, anche commerciale, con attribuzione.",
+  "Ils texts, la marca CareWatch™ ed il code dal site èn protegids. Las datas aggregadas publitgadas sco datas averts vegnan mess a disposiziun sut la licenza Creative Commons BY 4.0: reutilisaziun libra, er commerziala, cun menziun."
+ ],
+ "Comment votre anonymat est protégé": [
+  "How your anonymity is protected",
+  "Wie Ihre Anonymität geschützt wird",
+  "Come è protetto il Suo anonimato",
+  "Co che Vossa anonimitad vegn protegida"
+ ],
+ "Il n’y a pas de compte. Votre code personnel est enregistré sous une forme illisible, même pour l’équipe.": [
+  "There is no account. Your personal code is stored in an unreadable form, even for the team.",
+  "Es gibt kein Konto. Ihr persönlicher Code wird in unlesbarer Form gespeichert, auch für das Team.",
+  "Non c’è alcun account. Il Suo codice personale è registrato in forma illeggibile, anche per il team.",
+  "I n’exista nagin conto. Voss code persunal vegn memorisà en ina furma illegibla, er per l’equipa."
+ ],
+ "Votre adresse IP sert seulement à bloquer les abus. Elle est rendue illisible avant usage et n’est jamais rattachée à votre signalement.": [
+  "Your IP address is used only to block abuse. It is made unreadable before use and is never linked to your report.",
+  "Ihre IP-Adresse dient nur dazu, Missbrauch zu blockieren. Sie wird vor der Verwendung unlesbar gemacht und nie mit Ihrer Meldung verknüpft.",
+  "Il Suo indirizzo IP serve solo a bloccare gli abusi. Viene reso illeggibile prima dell’uso e non è mai collegato alla Sua segnalazione.",
+  "Vossa adressa IP serva be per bloccar abus. Ella vegn fatga illegibla avant l’adopraziun e na vegn mai colliada cun Vossa annunzia."
+ ],
+ "Le code du site est public. Chacun peut vérifier ces règles.": [
+  "The site code is public. Anyone can check these rules.",
+  "Der Code der Website ist öffentlich. Alle können diese Regeln überprüfen.",
+  "Il codice del sito è pubblico. Chiunque può verificare queste regole.",
+  "Il code dal site è public. Mintgin po controllar questas reglas."
+ ],
+ "L’équipe de modération de CareWatch le lit. Elle est tenue au secret par contrat.": [
+  "CareWatch’s moderation team reads it. It is bound to secrecy by contract.",
+  "Das Moderationsteam von CareWatch liest ihn. Es ist vertraglich zur Verschwiegenheit verpflichtet.",
+  "Lo legge il team di moderazione di CareWatch. È tenuto al segreto per contratto.",
+  "L’equipa da moderaziun da CareWatch lai. Ella è obligada per contract al secret."
+ ],
+ "Elles ne sont jamais vendues ou louées.": [
+  "They are never sold or rented.",
+  "Sie werden nie verkauft oder vermietet.",
+  "Non vengono mai vendute né affittate.",
+  "Ellas na vegnan mai vendidas u dadas a fit."
+ ],
+ "L’affichage découle uniquement de cette formule, sans pondération et sans inspection. Le même calcul alimente le site et les données ouvertes.": [
+  "The display follows only from this formula, with no weighting and no inspection. The same calculation feeds the site and the open data.",
+  "Die Anzeige ergibt sich allein aus dieser Formel, ohne Gewichtung und ohne Kontrolle. Dieselbe Berechnung speist die Website und die offenen Daten.",
+  "La visualizzazione deriva unicamente da questa formula, senza ponderazione e senza ispezione. Lo stesso calcolo alimenta il sito e i dati aperti.",
+  "La visualisaziun deriva be da questa formula, senza ponderaziun e senza inspecziun. Il medem calcul alimentescha il site e las datas averts."
+ ],
+ "Le code postal est vérifié localement dans le navigateur puis immédiatement effacé. Nous gardons le résultat de cohérence, jamais le code postal.": [
+  "The postcode is checked locally in the browser, then immediately deleted. We keep the consistency result, never the postcode.",
+  "Die Postleitzahl wird lokal im Browser geprüft und sofort gelöscht. Wir behalten das Ergebnis der Plausibilitätsprüfung, nie die Postleitzahl.",
+  "Il codice postale viene verificato localmente nel browser e subito cancellato. Conserviamo il risultato di coerenza, mai il codice postale.",
+  "Il code postal vegn controllà localmain en il navigatur e lura stizzà directamain. Nus mantegnin il resultat da la coerenza, mai il code postal."
+ ],
+ "Non. L’égalité donne la même chose à tout le monde. L’équité donne à chacun·e selon ses besoins. Une personne qui ne parle pas français a besoin d’un·e interprète, une autre n’en a pas besoin. Soigner de façon équitable demande de s’adapter à chaque situation.": [
+  "No. Equality gives the same to everyone. Equity gives each person according to their needs. A person who does not speak French needs an interpreter, another does not. Caring fairly means adapting to each situation.",
+  "Nein. Gleichheit gibt allen dasselbe. Gerechtigkeit gibt jeder Person nach ihren Bedürfnissen. Eine Person, die kein Französisch spricht, braucht eine Dolmetscherin oder einen Dolmetscher, eine andere nicht. Gerecht zu pflegen heisst, sich auf jede Situation einzustellen.",
+  "No. L’uguaglianza dà la stessa cosa a tutti. L’equità dà a ciascuno secondo i suoi bisogni. Una persona che non parla francese ha bisogno di un interprete, un’altra no. Curare in modo equo richiede di adattarsi a ogni situazione.",
+  "Na. L’egualitad dat a tuts il medem. L’equitad dat a mintgin tenor ses basegns. Ina persuna che na discurra betg franzos ha basegn d’in interpret, ina autra na ha betg basegn. Tgirar en moda equitabla pretenda da s’adattar a mintga situaziun."
+ ],
+ "Accès sur invitation": [
+  "Access by invitation",
+  "Zugang auf Einladung",
+  "Accesso su invito",
+  "Access sin invitaziun"
+ ],
+ "Équipe CareWatch, établissements et autorités": [
+  "CareWatch team, institutions and authorities",
+  "CareWatch-Team, Einrichtungen und Behörden",
+  "Team CareWatch, istituti e autorità",
+  "Team da CareWatch, instituziuns ed autoritads"
+ ],
+ "Pas encore d’accès ? Écrivez à": [
+  "No access yet? Write to",
+  "Noch kein Zugang? Schreiben Sie an",
+  "Non ha ancora accesso? Scriva a",
+  "Anc nagin access? Scrivai a"
+ ],
+ "Réalisations": [
+  "Examples in practice",
+  "Umsetzungen",
+  "Realizzazioni",
+  "Realisaziuns"
+ ],
+ "Trois témoignages vérifiés visent le même service pour le même motif, en douze mois": [
+  "Three verified accounts concern the same department for the same ground, within twelve months",
+  "Drei geprüfte Erfahrungsberichte betreffen dieselbe Abteilung aus demselben Grund, innerhalb von zwölf Monaten",
+  "Tre testimonianze verificate riguardano lo stesso servizio per lo stesso motivo, in dodici mesi",
+  "Trais perditgas verifitgadas pertutgan il medem servetsch per il medem motiv, entaifer dudesch mais"
+ ],
+ "L’établissement décide d’une mesure": [
+  "The institution decides on a measure",
+  "Die Einrichtung beschliesst eine Massnahme",
+  "L’istituto decide una misura",
+  "L’instituziun decida ina mesira"
+ ],
+ "Une fonction en répond, avec une date": [
+  "A named role is accountable, with a date",
+  "Eine Funktion ist verantwortlich, mit einem Datum",
+  "Una funzione ne risponde, con una data",
+  "Ina funcziun è responsabla, cun ina data"
+ ],
+ "La mesure faite, l’établissement décrit son effet et ferme l’alerte": [
+  "Once the measure is done, the institution describes its effect and closes the alert",
+  "Nach Umsetzung der Massnahme beschreibt die Einrichtung deren Wirkung und schliesst die Warnung",
+  "Attuata la misura, l’istituto ne descrive l’effetto e chiude l’allerta",
+  "Suenter la mesira descriva l’instituziun ses effect e serra l’alarm"
+ ],
+ "Les personnes qui ont témoigné voient la décision, la date prévue et l’effet constaté.": [
+  "People who shared an account see the decision, the planned date and the observed effect.",
+  "Personen mit einem Erfahrungsbericht sehen den Entscheid, das geplante Datum und die festgestellte Wirkung.",
+  "Chi ha testimoniato vede la decisione, la data prevista e l’effetto constatato.",
+  "Las persunas che han dà ina perditga vesan la decisiun, la data planisada e l’effect constatà."
+ ],
+ "Valable 14 jours, usage unique. La personne saisit son e-mail et ce code dans la fenêtre « Accès sur invitation », puis choisit son mot de passe.": [
+  "Valid 14 days, single use. The person enters their email and this code in the “Access by invitation” window, then chooses a password.",
+  "14 Tage gültig, einmalig verwendbar. Die Person gibt ihre E-Mail und diesen Code im Fenster «Zugang auf Einladung» ein und wählt dann ihr Passwort.",
+  "Valido 14 giorni, uso unico. La persona inserisce la sua e-mail e questo codice nella finestra «Accesso su invito», poi sceglie la password.",
+  "Valaivel 14 dis, ina giada. La persuna endatescha ses e-mail e quest code en la fanestra «Access sin invitaziun» e tscherna lura ses pled-clav."
+ ],
+ "Discrimination vécue": [
+  "Experienced discrimination",
+  "Erlebte Diskriminierung",
+  "Discriminazione vissuta",
+  "Discriminaziun vivida"
+ ],
+ "Diversité religieuse et soins : pratiques, pudeur et fin de vie": [
+  "Religious diversity and care: practices, modesty and end of life",
+  "Religiöse Vielfalt und Pflege: Praktiken, Schamgefühl und Lebensende",
+  "Diversità religiosa e cure: pratiche, pudore e fine vita",
+  "Diversitad religiusa e tgira: praticas, turpetg e fin da la vita"
+ ],
+ "Diversité religieuse et soins": [
+  "Religious diversity and care",
+  "Religiöse Vielfalt und Pflege",
+  "Diversità religiosa e cure",
+  "Diversitad religiusa e tgira"
+ ],
+ "Prière, jeûne, alimentation, pudeur, port du voile, accompagnement spirituel : répondre aux attentes des patient·e·s dans le respect de leur consentement.": [
+  "Prayer, fasting, diet, modesty, wearing a veil, spiritual support: meeting patients’ expectations with their consent.",
+  "Gebet, Fasten, Ernährung, Schamgefühl, Kopftuch, spirituelle Begleitung: auf die Erwartungen der Patient:innen eingehen, mit ihrer Einwilligung.",
+  "Preghiera, digiuno, alimentazione, pudore, velo, accompagnamento spirituale: rispondere alle attese dei pazienti nel rispetto del loro consenso.",
+  "Oraziun, gediun, nutriziun, turpetg, vel, accumpagnament spiritual: respunder a las aspectativas da las pazientas e dals pazients cun lur consentiment."
+ ],
+ "Connaître les pratiques et attentes courantes liées aux principales religions et convictions": [
+  "Know common practices and expectations linked to the main religions and beliefs",
+  "Gängige Praktiken und Erwartungen der wichtigsten Religionen und Überzeugungen kennen",
+  "Conoscere pratiche e attese comuni legate alle principali religioni e convinzioni",
+  "Enconuscher las praticas ed aspectativas currentas da las religiuns e convicziuns principalas"
+ ],
+ "Proposer des aménagements respectueux de la pudeur, dont le port du voile, avec l’accord de la personne": [
+  "Offer arrangements that respect modesty, including wearing a veil, with the person’s agreement",
+  "Rücksichtsvolle Lösungen für das Schamgefühl anbieten, auch zum Kopftuch, mit Einverständnis der Person",
+  "Proporre adattamenti rispettosi del pudore, compreso il velo, con l’accordo della persona",
+  "Proponer adattaziuns che respectan il turpetg, inclus il vel, cun il consentiment da la persuna"
+ ],
+ "Haute école partenaire": [
+  "Partner university",
+  "Partnerhochschule",
+  "Scuola universitaria partner",
+  "Scola auta partenaria"
  ]
 }
