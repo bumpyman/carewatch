@@ -26,6 +26,7 @@ Les personnes qui signalent ou répondent n'entrent jamais dans le volet Établi
 | E4 | Maturité en équité | Autoévaluation en six dimensions, stades 0 à 6, plafonnée par la mesure des patient·e·s | grille 0.2 |
 | E5 | Référentiel des mesures | Bonnes pratiques et mesures correctives, avec niveau de preuve et sources, proposées automatiquement selon les alertes et les indicateurs. Revu chaque mois par une veille programmée. | nouveau |
 | E6 | Rapports de gouvernance | Synthèses datées pour le conseil d'administration, le canton et la Confédération | nouveau |
+| E7 | Observation sur place | Grille d'observation des établissements (13 parties, points d'équité étiquetés un par un), remplie lors d'une visite par une personne visiteuse, une patiente, un patient ou un proche. Résultats par lieu et par partie, part de points conformes, note « Équité de l'accueil ». Alerte au comité dès trois observations validées du même lieu répondant « Non » au même point sur douze mois. | nouveau, prototype du 11 décembre 2026 |
 
 ## 3. Rôles, intérêts, indicateurs et outils
 
@@ -84,4 +85,4 @@ Le prototype carewat.ch montre le volet dans une seule application, pour servir 
 
 ## 7. Lien avec les cahiers des charges étudiants
 
-Le Volet 1 (Observatoire de l'équité) couvre O1 et O5, détecte les alertes, publie les deux interfaces et montre aux personnes la suite donnée. Le volet Établissements couvre E1, E2, E4, E5 et E6. E3 reste réalisé par l'équipe du mandant sur mandat des HUG ; le volet Établissements en affiche les résultats.
+Le Volet 1 (Observatoire de l'équité) couvre O1 et O5, détecte les alertes, publie les deux interfaces et montre aux personnes la suite donnée. Le volet Établissements couvre E1, E2, E4, E5, E6 et E7. E3 reste réalisé par l'équipe du mandant sur mandat des HUG ; le volet Établissements en affiche les résultats.
