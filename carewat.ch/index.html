@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212k';</script>
+    <script>window.CW_I18N_VERSION = '20261212l';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6414,7 +6414,9 @@ const CW_NIVEAUX = { 'Efficace': 'bg-emerald-100 text-emerald-800', 'Probablemen
 const CW_THEMES_REF = { patients: 'Soins aux patient·e·s', formation: 'Formation', climat: 'Climat de travail et liberté de signaler', gouvernance: 'Gouvernance', rh: 'Ressources humaines', autorites: 'Autorités' };
 
 function FicheMesure({ f, ouverte }) {
-  const [o, setO] = useState(!!ouverte);
+  const [o, setO0] = useState(!!ouverte);
+  useEffect(() => { const h = e => { if (e.detail !== f.id) setO0(false); }; window.addEventListener('cw-fiche-ouverte', h); return () => window.removeEventListener('cw-fiche-ouverte', h); }, [f.id]);
+  const setO = v => { setO0(v); if (v) { window.dispatchEvent(new CustomEvent('cw-fiche-ouverte', { detail: f.id })); document.querySelectorAll('details[open]').forEach(d => { d.open = false; }); } };
   const [vue, setVue] = useState('etapes');
   const ref = useReferentiel();
   const liees = ref ? ref.fiches : null;
@@ -6582,6 +6584,17 @@ const CW_GROUPES_ROLES = [
   ['Société civile', ['citoyen']],
 ];
 // Groupe repliable : titre, compteur, contenu masqué par défaut.
+// Un seul bloc déplié à la fois sur tout le site : ouvrir un bloc referme les autres (sauf ceux qui le contiennent ou qu'il contient).
+if (typeof document !== 'undefined' && !window.__cwUnSeulBloc) {
+  window.__cwUnSeulBloc = true;
+  document.addEventListener('toggle', e => {
+    const d = e.target;
+    if (!d || d.tagName !== 'DETAILS' || !d.open || !d.isConnected || !window.__cwClicBloc) return;
+    window.__cwClicBloc = false;
+    document.querySelectorAll('details[open]').forEach(o => { if (o !== d && !o.contains(d) && !d.contains(o)) o.open = false; });
+  }, true);
+  document.addEventListener('click', e => { if (e.target.closest && e.target.closest('summary')) window.__cwClicBloc = true; }, true);
+}
 function GroupeRepliable({ titre, n, ouvert, children, sousTitre }) {
   return (
     <details className="cw-accordeon rounded-2xl border border-gray-200 bg-white mb-2" open={ouvert}>
@@ -6828,7 +6841,7 @@ function ObservationCitoyenne() {
   const [etat, setEtat] = useState('');
   const [pub, setPub] = useState(null);
   const inst = DB.institutions.find(i => i.id === etab);
-  const choix = [['oui', 'Oui'], ['non', 'Non'], ['pasvu', 'Pas vu']];
+  const choix = [['oui', 'Oui'], ['non', 'Non'], ['pasvu', 'Pas observé']];
   const soins = profil === 'patient' || profil === 'proche';
   const grille = CW_GRILLE_OBSERVATION.map((g, i) => [g, i]).filter(([, i]) => soins || !CW_OBS_SOINS.includes(i));
   const total = grille.reduce((n, [[, l]]) => n + l.length, 0);
@@ -6853,8 +6866,8 @@ function ObservationCitoyenne() {
   const ouvertG = grille.some(([, i]) => i === ouvert) ? ouvert : grille[0][1];
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Une observation complète nécessite environ une heure. Vous pouvez remplir une partie seulement.</EnteteVolet>
-      <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Les espaces ouverts au public. En chambre ou en consultation si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Oui, Non ou Pas vu, point par point.'], [ShieldCheck, 'Envoyez', 'L’équipe vérifie. Dès 3 observations validées, les résultats sont publiés.']].map(([I, t, d], i) => (
+      <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Pour cela, CareWatch propose une grille d’observation, plus bas sur cette page. Une observation complète prend environ une heure. Vous pouvez aussi remplir seulement certaines parties de la grille.</EnteteVolet>
+      <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Les espaces ouverts au public. En chambre ou en consultation si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Cochez point par point Oui, Non ou Pas observé.'], [ShieldCheck, 'Envoyez', 'L’équipe vérifie. Dès 3 observations validées, les résultats sont publiés.']].map(([I, t, d], i) => (
         <li key={t} className="cw-etape-obs rounded-2xl border border-gray-200 bg-white p-3 sm:p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0"><I className="w-5 h-5" /></span><span className="block"><span className="block font-semibold text-gray-900 text-sm">{i + 1}. {t}</span><span className="block text-sm text-gray-600 mt-0.5">{d}</span></span></li>))}</ol>
       <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
         <summary className="cursor-pointer font-semibold text-gray-900">L’accueil est le premier soin</summary>
@@ -6867,6 +6880,11 @@ function ObservationCitoyenne() {
           <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/38961015/" target="_blank" rel="noopener noreferrer">Journal of General Internal Medicine, 2024</a> : l’expérience téléphonique des patient·e·s qui ne parlent pas la langue locale.</li>
           <li><a className="underline" href="https://www.aphp.fr/patient-public/label-hospitalite/label-hospitalite-la-methodologie" target="_blank" rel="noopener noreferrer">Label Hospitalité de l’AP-HP</a> et <a className="underline" href="https://www.chuv.ch/fileadmin/sites/dso/documents/dso-congres-asi-accueillir-aux-urgences-poster.pdf" target="_blank" rel="noopener noreferrer">CHUV, accueillir aux urgences</a>.</li>
         </ul>
+      </details>
+      <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
+        <summary className="cursor-pointer font-semibold text-gray-900">D’où vient la grille d’observation?</summary>
+        <p className="text-sm text-gray-700 mt-2">La grille compte {CW_GRILLE_OBSERVATION.reduce((n, [, l]) => n + l.length, 0)} points répartis en {CW_GRILLE_OBSERVATION.length} parties, de l’arrivée sur le site jusqu’à la sortie. L’équipe CareWatch l’a construite en s’inspirant de trois démarches où des patient·e·s évaluent des lieux de soins : le « 15 Steps Challenge » du NHS, les évaluations PLACE des hôpitaux anglais et le Label Hospitalité de l’AP-HP. Leurs sources sont citées dans le bloc « Sources et cadre légal ».</p>
+        <p className="text-sm text-gray-700 mt-2">Chaque point décrit un fait que l’on peut voir sans interroger personne, par exemple « L’attente au guichet dure moins de 5 minutes ». La partie « Pendant vos soins » est réservée aux patient·e·s et à leurs proches. La grille n’a pas encore été validée par une étude scientifique.</p>
       </details>
       <details id="cw-obs-sources" ref={refSources} open={sourcesOuvertes} className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
         <summary className="cursor-pointer font-semibold text-gray-900">Sources et cadre légal</summary>
@@ -6963,7 +6981,7 @@ function AdminObservations({ signaler }) {
         <ul className="space-y-2">{l.map(o => { const r = o.reponses || {}; const n = k => Object.values(r).filter(v => v === k).length; const [t, c] = lib[o.statut] || [o.statut, '']; return (
           <li key={o.id} className="rounded-xl border border-gray-200 p-3 text-sm">
             <p className="flex flex-wrap items-center gap-2"><span className="font-medium">{nomEtab(o.etablissement_id)}</span><span className="text-gray-500">{cwDateCourte(o.date_visite)} · {(CW_PROFILS_OBS.find(x => x[0] === o.profil) || ['', o.profil])[1]}</span><span className={`px-2 py-0.5 rounded text-xs ${c}`}>{t}</span></p>
-            <p className="text-gray-600 mt-1">Oui {n('oui')} · Non {n('non')} · Pas vu {n('pasvu')}</p>
+            <p className="text-gray-600 mt-1">Oui {n('oui')} · Non {n('non')} · Pas observé {n('pasvu')}</p>
             {o.notes && <p className="text-gray-800 mt-1 whitespace-pre-wrap">{o.notes}</p>}
             <div className="flex gap-2 mt-2">{o.statut !== 'valide' && <Button size="sm" onClick={() => statuer(o.id, 'valide')}>Valider</Button>}{o.statut !== 'rejete' && <Button size="sm" variant="secondary" onClick={() => statuer(o.id, 'rejete')}>Rejeter</Button>}</div>
           </li>); })}</ul>)}

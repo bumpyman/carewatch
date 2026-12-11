@@ -12766,5 +12766,53 @@
   "Governance-Bericht und Kontrollfragen",
   "Rapporto di governance e domande di controllo",
   "Rapport da governanza e dumondas da controlla"
+ ],
+ "Cochez point par point Oui, Non ou Pas observé.": [
+  "Tick Yes, No or Not observed for each point.",
+  "Kreuzen Sie Punkt für Punkt Ja, Nein oder Nicht beobachtet an.",
+  "Spuntate punto per punto Sì, No o Non osservato.",
+  "Marcai punct per punct Gea, Na u Betg observà."
+ ],
+ "Pas observé": [
+  "Not observed",
+  "Nicht beobachtet",
+  "Non osservato",
+  "Betg observà"
+ ],
+ "Pour cela, CareWatch propose une grille d’observation, plus bas sur cette page. Une observation complète prend environ une heure. Vous pouvez aussi remplir seulement certaines parties de la grille.": [
+  "For this, CareWatch offers an observation checklist further down this page. A full observation takes about an hour. You can also fill in only some parts of the checklist.",
+  "Dazu bietet CareWatch weiter unten auf dieser Seite eine Beobachtungsliste an. Eine vollständige Beobachtung dauert etwa eine Stunde. Sie können auch nur einzelne Teile der Liste ausfüllen.",
+  "Per questo CareWatch propone una griglia di osservazione più in basso in questa pagina. Un’osservazione completa richiede circa un’ora. Potete anche compilare solo alcune parti della griglia.",
+  "Per quai porscha CareWatch ina grilla d’observaziun pli giu sin questa pagina. In’observaziun cumpletta dura var in’ura. Vus pudais er emplenir mo tschertas parts da la grilla."
+ ],
+ "D’où vient la grille d’observation?": [
+  "Where does the observation checklist come from?",
+  "Woher stammt die Beobachtungsliste?",
+  "Da dove viene la griglia di osservazione?",
+  "Danunder vegn la grilla d’observaziun?"
+ ],
+ "La grille compte ": [
+  "The checklist has ",
+  "Die Liste umfasst ",
+  "La griglia conta ",
+  "La grilla cumpiglia "
+ ],
+ " points répartis en ": [
+  " points in ",
+  " Punkte in ",
+  " punti suddivisi in ",
+  " puncts repartids en "
+ ],
+ " parties, de l’arrivée sur le site jusqu’à la sortie. L’équipe CareWatch l’a construite en s’inspirant de trois démarches où des patient·e·s évaluent des lieux de soins : le « 15 Steps Challenge » du NHS, les évaluations PLACE des hôpitaux anglais et le Label Hospitalité de l’AP-HP. Leurs sources sont citées dans le bloc « Sources et cadre légal ».": [
+  " parts, from arrival on site to discharge. The CareWatch team built it drawing on three approaches in which patients assess care settings: the NHS “15 Steps Challenge”, the PLACE assessments of English hospitals and the AP-HP Hospitality Label. Their sources are cited in the “Sources and legal framework” section.",
+  " Teilen, von der Ankunft bis zum Austritt. Das CareWatch-Team hat sie nach dem Vorbild von drei Verfahren erstellt, in denen Patient:innen Gesundheitseinrichtungen beurteilen: der «15 Steps Challenge» des NHS, die PLACE-Beurteilungen englischer Spitäler und das Label Hospitalité der AP-HP. Die Quellen stehen im Abschnitt «Quellen und rechtlicher Rahmen».",
+  " parti, dall’arrivo fino all’uscita. Il team CareWatch l’ha costruita ispirandosi a tre approcci in cui i pazienti valutano i luoghi di cura: il «15 Steps Challenge» del NHS, le valutazioni PLACE degli ospedali inglesi e il Label Hospitalité dell’AP-HP. Le fonti sono citate nella sezione «Fonti e quadro legale».",
+  " parts, da l’arrivada fin a la sortida. L’equipa da CareWatch l’ha construida tenor trais proceduras nua che pazientas e pazients evalueschan lieus da tgira: il «15 Steps Challenge» dal NHS, las evaluaziuns PLACE dals ospitals englais ed il Label Hospitalité da l’AP-HP. Las funtaunas èn citadas en il bloc «Funtaunas e basa legala»."
+ ],
+ "Chaque point décrit un fait que l’on peut voir sans interroger personne, par exemple « L’attente au guichet dure moins de 5 minutes ». La partie « Pendant vos soins » est réservée aux patient·e·s et à leurs proches. La grille n’a pas encore été validée par une étude scientifique.": [
+  "Each point describes a fact that can be seen without asking anyone, for example “The wait at the desk is under 5 minutes”. The “During your care” part is reserved for patients and their relatives. The checklist has not yet been validated by a scientific study.",
+  "Jeder Punkt beschreibt eine Tatsache, die man ohne Befragung sehen kann, zum Beispiel «Die Wartezeit am Schalter beträgt weniger als 5 Minuten». Der Teil «Während Ihrer Behandlung» ist Patient:innen und ihren Angehörigen vorbehalten. Die Liste wurde noch nicht durch eine wissenschaftliche Studie validiert.",
+  "Ogni punto descrive un fatto osservabile senza interrogare nessuno, per esempio «L’attesa allo sportello dura meno di 5 minuti». La parte «Durante le vostre cure» è riservata ai pazienti e ai loro familiari. La griglia non è ancora stata validata da uno studio scientifico.",
+  "Mintga punct descriva in fatg che sa vesa senza dumandar insatgi, per exempel «La spetga al biro dura main che 5 minutas». La part «Durant Vossa tgira» è reservada a las pazientas, als pazients ed a lur confamigliars. La grilla n’è anc betg vegnida validada d’in studi scientific."
  ]
 }
