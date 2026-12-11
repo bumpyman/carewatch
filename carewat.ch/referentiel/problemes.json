@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "plaintes-non-ecoutees-morts-evitables",
+    "titre": "Plaintes non écoutées et morts évitables",
+    "en_clair": "Quand les patient·e·s ne sont pas cru·e·s, les signes d'aggravation passent inaperçus. En Angleterre, un jeune homme vivant avec une drépanocytose est mort d'une crise reconnue trop tard. Les témoignages, une association, le parlement et le régulateur ont ensuite obtenu des changements.",
+    "chiffres": [
+      {
+        "texte": "Evan Nathan Smith avait 21 ans. L'équipe d'hématologie a été avertie de son admission cinq jours après son arrivée.",
+        "source": "https://www.leighday.co.uk/news/news/2021-news/inquest-finds-failure-to-appreciate-sickle-cell-crisis-symptoms-in-the-death-of-21-year-old-evan-nathan-smith"
+      },
+      {
+        "texte": "Le rapport No One's Listening repose sur des auditions et plus de cent contributions écrites.",
+        "source": "https://www.infectedbloodinquiry.org.uk/sites/default/files/documents/RLIT0001928%20-%20NO%20ONE%E2%80%99S%20LISTENINGAN%20INQUIRY%20INTO%20THE%20AVOIDABLE%20DEATHS%20AND%20FAILURES%20OF%20CARE%20FOR%20SICKLE%20CELL%20PATIENTS%20IN%20SECONDARY%20CARE%20-%2001%20Nov%202021.pdf"
+      },
+      {
+        "texte": "Selon la CQC, des membres du personnel considéraient les patient·e·s vivant avec une drépanocytose comme difficiles. Une patiente dit avoir été traitée comme une toxicomane quand elle demandait un antidouleur.",
+        "source": "https://cqc.org.uk/news/releases/cqc-tells-north-middlesex-university-hospital-trust-make-improvements-its-services"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Inquest into death of Evan Nathan Smith",
+        "media": "Leigh Day (communiqué d'avocat·e·s)",
+        "date": "2021-04-06",
+        "url": "https://www.leighday.co.uk/news/news/2021-news/inquest-finds-failure-to-appreciate-sickle-cell-crisis-symptoms-in-the-death-of-21-year-old-evan-nathan-smith",
+        "constat": "Selon le cabinet qui représente la famille, l'enquête du coroner conclut que le retard de transfusion a causé la mort d'Evan Nathan Smith, 21 ans, en avril 2019. L'équipe d'hématologie n'avait été avertie de son admission que cinq jours après son arrivée.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Hope sickle cell report will improve patient care",
+        "media": "Leigh Day (communiqué d'avocat·e·s)",
+        "date": "2021-11-15",
+        "url": "https://www.leighday.co.uk/news/news/2021-news/solicitor-for-the-family-of-evan-nathan-smith-hopes-sickle-cell-report-will-improve-patient-care",
+        "constat": "Selon ce communiqué, l'enquête parlementaire trouve de graves défauts de soins et des attitudes nourries par le racisme envers les personnes vivant avec une drépanocytose.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Inspector slams 'unacceptable' treatment of sickle cell patients at North Mid",
+        "media": "Enfield Dispatch",
+        "date": "2022-02-04",
+        "url": "https://enfielddispatch.co.uk/inspector-slams-unacceptable-treatment-of-sickle-cell-patients-at-north-mid/",
+        "constat": "Selon ce journal local, l'inspection fait suite au décès évitable d'un jeune homme de 21 ans en 2019. Le régulateur demande des améliorations pour les patient·e·s avec une maladie des globules rouges.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Evan Nathan Smith parents' disappointment at CQC report into North Middlesex University Hospital",
+        "media": "Leigh Day (communiqué d'avocat·e·s)",
+        "date": "2022-02-04",
+        "url": "https://www.leighday.co.uk/news/news/2022-news/evan-nathan-smith-parents-disappointment-at-cqc-report-into-north-middlesex-university-hospital",
+        "constat": "Selon ce communiqué, la CQC a fait une inspection ciblée sans préavis en août 2021. Elle juge que les améliorations après le décès de 2019 avancent trop lentement.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Evan Nathan Smith's parents settle claim and work to improve care for sickle cell patients",
+        "media": "Leigh Day (communiqué d'avocat·e·s)",
+        "date": "2022-11-21",
+        "url": "https://www.leighday.co.uk/news/press-releases/2022-news/evan-nathan-smith-s-parents-settle-claim-and-play-key-role-in-working-to-improve-care-for-sickle-cell-patients/",
+        "constat": "Selon ce communiqué, l'établissement a reconnu sa responsabilité dans les défaillances qui ont mené au décès. Les parents participent au travail d'amélioration des soins.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "2023 Sickle Cell Nursing Care Report, 'The Difference Between Life and Death'",
+        "media": "UCLH, The Red Cell Network",
+        "date": "2023-11",
+        "url": "https://www.uclh.nhs.uk/theredcellnetwork/news/2023-sickle-cell-nursing-care-report-difference-between-life-and-death",
+        "constat": "Selon ce réseau hospitalier, la Sickle Cell Society a poursuivi le travail de No One's Listening par un rapport sur les soins infirmiers aux personnes vivant avec une drépanocytose.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "All-Party Parliamentary Group on Sickle Cell and Thalassaemia, Sickle Cell Society. No One's Listening, an inquiry into the avoidable deaths and failures of care for sickle cell patients in secondary care. Novembre 2021 (copie versée à l'Infected Blood Inquiry).",
+        "url": "https://www.infectedbloodinquiry.org.uk/sites/default/files/documents/RLIT0001928%20-%20NO%20ONE%E2%80%99S%20LISTENINGAN%20INQUIRY%20INTO%20THE%20AVOIDABLE%20DEATHS%20AND%20FAILURES%20OF%20CARE%20FOR%20SICKLE%20CELL%20PATIENTS%20IN%20SECONDARY%20CARE%20-%2001%20Nov%202021.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Care Quality Commission. CQC tells North Middlesex University Hospital Trust to make improvements to its services for patients with Sickle Cell Disease. Communiqué, 4 février 2022.",
+        "url": "https://cqc.org.uk/news/releases/cqc-tells-north-middlesex-university-hospital-trust-make-improvements-its-services",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "NHS England, Department of Health and Social Care. Can You Tell It's Sickle Cell? Page de la campagne.",
+        "url": "https://campaignresources.dhsc.gov.uk/campaigns/can-you-tell-its-sickle-cell",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "P Goddu A, O'Conor KJ, Lanzkron S et al. Do Words Matter? Stigmatizing Language and the Transmission of Bias in the Medical Record. J Gen Intern Med. 2018;33(5):685-691. doi 10.1007/s11606-017-4289-2 PMID 29374357",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29374357/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "plaintes-retour-plaignant",
+      "audit-equite",
+      "publication-indicateurs",
+      "partenariat-patient",
+      "triage-douleur-equitable",
+      "langage-dossier-patient"
+    ]
+  },
+  {
+    "id": "racisme-envers-personnel",
+    "titre": "Racisme envers le personnel soignant",
+    "en_clair": "Une partie du personnel subit du racisme de la part de collègues, de cadres ou de patient·e·s. En Suisse, les cas signalés dans la santé augmentent.",
+    "chiffres": [
+      {
+        "texte": "En 2024, les centres de conseil suisses ont traité 1211 cas de racisme, contre 876 en 2023.",
+        "source": "https://www.ekr.admin.ch/pdf/250424_humanrights_Rassismusbericht_2024_F.pdf"
+      },
+      {
+        "texte": "Dans un sondage interne d'un département hospitalier genevois, environ 120 personnes sur 487 répondant·e·s disent avoir subi du racisme.",
+        "source": "https://www.srf.ch/news/dialog/umfrage-ueber-120-rassismusfaelle-in-genfer-spitalabteilung"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Plus de 120 employés d'une unité des HUG se disent victimes de racisme",
+        "media": "RTS",
+        "date": "2026-02-18",
+        "url": "https://www.rts.ch/info/regions/geneve/2026/article/racisme-aux-hug-120-employes-du-departement-de-geriatrie-temoignent-29155775.html",
+        "constat": "Selon la RTS, plus de 120 collaborateur·rice·s d'un département d'un hôpital universitaire genevois se disent victimes de racisme dans un sondage interne. L'établissement annonce un renforcement du signalement et du suivi.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Des cas de racisme confirmés au sein du département de gériatrie des Hôpitaux universitaires de Genève",
+        "media": "Le Temps",
+        "date": "2026-02-18",
+        "url": "https://www.letemps.ch/suisse/geneve/des-cas-de-racisme-confirmes-au-sein-du-departement-de-geriatrie-des-hopitaux-universitaires-de-geneve",
+        "constat": "Selon Le Temps, un quart des employé·e·s du département disent avoir subi du racisme ou de la xénophobie au travail, et 44% des employé·e·s de couleur.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Über 120 Rassismusfälle in Genfer Spitalabteilung",
+        "media": "SRF",
+        "date": "2026-02-21",
+        "url": "https://www.srf.ch/news/dialog/umfrage-ueber-120-rassismusfaelle-in-genfer-spitalabteilung",
+        "constat": "Selon la SRF, 120 personnes sur 487 répondant·e·s, soit environ un quart, disent avoir subi du racisme dans ce sondage interne.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "En Suisse, le racisme gangrène la santé",
+        "media": "24 heures",
+        "date": "2025-07-30",
+        "url": "https://www.24heures.ch/le-racisme-gangrene-les-soins-en-suisse-165198636477",
+        "constat": "Selon 24 heures, les discriminations raciales augmentent dans les soins. La branche reconnaît le problème et la Commission fédérale contre le racisme se dit inquiète.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Rassismus gehört in der Schweiz zum Pflegealltag",
+        "media": "NZZ",
+        "date": "2024-02-10",
+        "url": "https://www.nzz.ch/schweiz/rassismus-gehoert-zum-pflegealltag-ld.1791745",
+        "constat": "Selon la NZZ, le personnel étranger des hôpitaux et des homes subit régulièrement l'hostilité de patient·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Réseau de centres de conseil pour les victimes du racisme, humanrights.ch, Commission fédérale contre le racisme (CFR). Incidents racistes traités dans le cadre de consultations, rapport 2024.",
+        "url": "https://www.ekr.admin.ch/pdf/250424_humanrights_Rassismusbericht_2024_F.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "soutien-personnel-racisme",
+      "formation-antiracisme",
+      "canal-signalement-retour",
+      "formation-temoins"
+    ]
+  },
+  {
+    "id": "renoncement-soins-financier",
+    "titre": "Renoncement aux soins pour raisons financières",
+    "en_clair": "Des personnes ne consultent pas ou repoussent un soin parce qu'elles ne peuvent pas payer. Ce renoncement augmente en Suisse avec les primes.",
+    "chiffres": [
+      {
+        "texte": "5,5% de la population a renoncé à un soin nécessaire pour raisons financières en 2024, et 10,0% des personnes de nationalité étrangère.",
+        "source": "https://ind.obsan.admin.ch/en/indicator/monam/unmet-needs-for-necessary-medical-or-dental-services-due-to-lack-of-financial-resources-age-16"
+      },
+      {
+        "texte": "À Genève, 25,8% en 2025 contre 15,8% en 2011.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41383919/"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Plus les primes augmentent, moins les Genevois se soignent, selon une étude des HUG",
+        "media": "RTS",
+        "date": "2025-09-26",
+        "url": "https://www.rts.ch/info/regions/geneve/2025/article/hausse-des-primes-un-genevois-sur-quatre-renonce-aux-soins-selon-les-hug-29010350.html",
+        "constat": "Selon la RTS, une personne sur quatre à Genève dit renoncer à des soins pour des raisons financières. Chaque hausse de 10 francs des primes va avec une hausse de 2,1% du renoncement.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Franchises élevées: ces assurés qui renoncent à se faire soigner faute de moyens",
+        "media": "RTS",
+        "date": "2023-11-24",
+        "url": "https://www.rts.ch/info/suisse/14474323-franchises-elevees-ces-assures-qui-renoncent-a-se-faire-soigner-faute-de-moyens.html",
+        "constat": "Selon Temps présent, beaucoup d'assuré·e·s choisissent la franchise la plus haute pour payer moins de prime, puis renoncent à consulter faute de moyens.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "L'invitée: Santé des seniors: quand le renoncement aux soins s'invite au quotidien",
+        "media": "24 heures",
+        "date": "2026-04-23",
+        "url": "https://www.24heures.ch/seniors-un-retraite-sur-cinq-renonce-a-des-soins-en-suisse-474757806160",
+        "constat": "Selon cette tribune, une personne âgée sur cinq en Suisse a renoncé à au moins un soin pour des raisons financières.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Obsan, MonAM. Unmet needs for necessary medical or dental services due to lack of financial resources (age 16+). Indicateur en ligne.",
+        "url": "https://ind.obsan.admin.ch/en/indicator/monam/unmet-needs-for-necessary-medical-or-dental-services-due-to-lack-of-financial-resources-age-16",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Nehme M, Dumont R, Heritier H et al. Forgoing Healthcare and Insurance Premiums Trends: A 15-Year Population-Based Study in Geneva, Switzerland. Int J Public Health. 2025;70:1609027. doi 10.3389/ijph.2025.1609027 PMID 41383919",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41383919/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Guessous I, Gaspoz JM, Theler JM et al. High prevalence of forgoing healthcare for economic reasons in Switzerland: a population-based study in a region with universal health insurance coverage. Prev Med. 2012;55(5):521-7. doi 10.1016/j.ypmed.2012.08.005 PMID 22940614",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22940614/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "reduire-obstacles-financiers",
+      "reperage-difficultes-financieres",
+      "navigation-patients"
+    ]
+  },
+  {
+    "id": "sans-papiers-acces",
+    "titre": "Accès aux soins des personnes sans papiers",
+    "en_clair": "Les personnes sans papiers évitent souvent les soins par peur d'être découvertes ou faute d'assurance. Beaucoup ont pourtant des maladies chroniques.",
+    "chiffres": [
+      {
+        "texte": "L'OFSP estime leur nombre entre 90'000 et 100'000 en Suisse.",
+        "source": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf"
+      },
+      {
+        "texte": "À Genève, 71,8% de 731 personnes sans papiers suivies avaient au moins une maladie chronique.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30052674/"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Menschen ohne Krankenkasse - Sans-Papiers gehen oft nicht zum Arzt – aus Angst aufzufliegen",
+        "media": "SRF",
+        "date": "2022-11-28",
+        "url": "https://www.srf.ch/news/schweiz/menschen-ohne-krankenkasse-sans-papiers-gehen-oft-nicht-zum-arzt-aus-angst-aufzufliegen",
+        "constat": "Selon la SRF, des personnes sans papiers évitent le médecin par peur d'être découvertes. La Ville de Zurich lance un projet pilote.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Gratis Gesundheitsvorsorge: Stadt Zürich übernimmt Krankenversicherung für Sans-Papiers",
+        "media": "Tages-Anzeiger",
+        "date": "2026-01-07",
+        "url": "https://www.tagesanzeiger.ch/zuerich-gratis-gesundheitsversorgung-fuer-sans-papiers-938489611840",
+        "constat": "Selon le Tages-Anzeiger, 11'000 à 14'000 personnes vivent sans assurance-maladie à Zurich. Le parlement communal pérennise une prise en charge d'environ 1,9 million de francs par an.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Sans-papiers, inquiets pour leur santé",
+        "media": "Le Temps",
+        "date": "2020-08-28",
+        "url": "https://www.letemps.ch/suisse/sanspapiers-inquiets-sante",
+        "constat": "Selon Le Temps, faute de permis, d'assurance ou de maîtrise du français, les personnes sans papiers ont eu de nombreuses difficultés pendant la pandémie.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "L'accès aux soins, un principe dissonant",
+        "media": "Le Courrier",
+        "date": "2023-11-06",
+        "url": "https://lecourrier.ch/2023/11/06/lacces-aux-soins-un-principe-dissonant/",
+        "constat": "Selon Le Courrier, 48% des travailleuses du sexe reçues par l'infirmière d'une association genevoise en 2022 n'avaient pas d'assurance-maladie.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jackson Y, Paignon A, Wolff H et al. Health of undocumented migrants in primary care in Switzerland. PLoS One. 2018;13(7):e0201313. doi 10.1371/journal.pone.0201313 PMID 30052674",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30052674/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Winters M, Rechel B, de Jong L et al. A systematic review on the use of healthcare services by undocumented migrants in Europe. BMC Health Serv Res. 2018;18(1):30. doi 10.1186/s12913-018-2838-y PMID 29347933",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29347933/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). Assurance-maladie, obligation de s'assurer pour les assuré·e·s domicilié·e·s en Suisse (paragraphe sans-papiers). Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/assurance-maladie-obligation-de-sassurer-pour-les-assures-domicilies-en-suisse",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "acces-soins-sans-papiers",
+      "agents-sante-communautaires-mediation"
+    ]
+  },
+  {
+    "id": "barrieres-langue",
+    "titre": "Barrières de langue sans interprète",
+    "en_clair": "Sans interprète professionnel·le, le consentement, le diagnostic et la sécurité des soins sont fragilisés. L'interprétariat n'est pas remboursé par l'assurance de base.",
+    "chiffres": [
+      {
+        "texte": "Environ 200'000 personnes en Suisse ne comprennent pas de langue nationale et pas l'anglais, selon l'OFSP.",
+        "source": "https://www.bag.admin.ch/fr/interpretariat-communautaire"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "L'absence de remboursement des frais d'interprète entrave l'accès aux soins de santé pour les migrants",
+        "media": "Heidi.news",
+        "date": "2019-10-17",
+        "url": "https://www.heidi.news/sante/l-absence-de-remboursement-des-frais-d-interpretariat-entrave-l-acces-aux-soins-de-sante-pour-les-migrants",
+        "constat": "Selon Heidi.news, la LAMal ne rembourse pas l'interprétariat. Le financement varie selon l'institution et le canton.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Langue des signes: Berne veut faciliter l'accès aux soins des personnes sourdes",
+        "media": "24 heures",
+        "date": "2025-02-15",
+        "url": "https://www.24heures.ch/berne-veut-faciliter-lacces-aux-soins-des-personnes-sourdes-473624678013",
+        "constat": "Selon 24 heures, le financement de l'interprétariat en langue des signes n'est pas garanti dans la santé. Une motion veut une prise en charge uniforme.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). Interprétariat communautaire. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Molloy E, Dann S, Cross-Sudworth F et al. Exploring women's views and experiences of language barriers in high income maternity care settings: a qualitative systematic review and thematic synthesis. Int J Equity Health. 2026;25(1):315. doi 10.1186/s12939-026-03019-2 PMID 43161845",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161845/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kiselev N, Morina N, Schick M et al. Barriers to access to outpatient mental health care for refugees and asylum seekers in Switzerland: the therapist's view. BMC Psychiatry. 2020;20(1):378. doi 10.1186/s12888-020-02783-x PMID 32680485",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32680485/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "interpretariat-professionnel",
+      "financement-interpretariat",
+      "reperage-besoin-linguistique"
+    ]
+  },
+  {
+    "id": "lenteur-commissions-plaintes",
+    "titre": "Lenteur des commissions de surveillance",
+    "en_clair": "Quand une commission cantonale met des années à traiter une plainte, les patient·e·s n'obtiennent pas de réponse à temps.",
+    "chiffres": [
+      {
+        "texte": "À Genève, la durée totale des dossiers jugés en plénière est passée de 865 à 1385 jours entre 2017 et 2023.",
+        "source": "https://cdc-ge.ch/wp-content/uploads/2024/10/Rapport_CSPSDP_anonymise_Final.pdf"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Le surveillant des médecins genevois est jugé anormalement lent",
+        "media": "RTS",
+        "date": "2024-10-11",
+        "url": "https://www.rts.ch/info/regions/geneve/2024/article/le-surveillant-des-medecins-genevois-est-juge-anormalement-lent-28658979.html",
+        "constat": "Selon la RTS, la Cour des comptes juge anormalement longs les délais de traitement des plaintes de patient·e·s à Genève.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "A Genève, les patients se plaignant de leur médecin sont bien mal lotis",
+        "media": "Le Temps",
+        "date": "2024-10-10",
+        "url": "https://www.letemps.ch/suisse/a-geneve-les-patients-se-plaignant-de-leur-medecin-sont-bien-mal-lotis",
+        "constat": "Selon Le Temps, la Cour des comptes décrit un organe de contrôle sous-doté, peu transparent et lent.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Patient·es lésé·es prié·es d'attendre",
+        "media": "Le Courrier",
+        "date": "2024-10-10",
+        "url": "https://lecourrier.ch/2024/10/10/patients-leses-pries-dattendre/",
+        "constat": "Le Courrier rappelle le rôle de la commission genevoise, composée de vingt personnes, face aux plaintes de patient·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Cour des comptes de Genève. Analyse de l'efficience de la Commission de surveillance des professions de la santé et des droits des patients (CSPSDP). Lettre-rapport du 10 octobre 2024.",
+        "url": "https://cdc-ge.ch/wp-content/uploads/2024/10/Rapport_CSPSDP_anonymise_Final.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "République et canton de Genève. La commission de surveillance (CSPSDP). Page officielle.",
+        "url": "https://www.ge.ch/surveillance-professions-sante-droit-patients/commission-surveillance-cspsdp",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "République et canton de Genève. Communiqué hebdomadaire du Conseil d'État du 26 novembre 2025 (consultation sur l'avant-projet de loi modifiant la loi sur la commission de surveillance).",
+        "url": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-26-novembre-2025",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "commissions-surveillance-delais",
+      "plaintes-retour-plaignant"
+    ]
+  },
+  {
+    "id": "lanceurs-alerte-sans-protection",
+    "titre": "Lanceur·euse·s d'alerte peu protégé·e·s",
+    "en_clair": "Des soignant·e·s qui signalent des fautes perdent leur emploi. La protection légale reste partielle.",
+    "chiffres": [
+      {
+        "texte": "La loi genevoise sur la protection des lanceur·euse·s d'alerte couvre 3 EMS sur 54, selon la Tribune de Genève.",
+        "source": "https://www.tdg.ch/ems-les-lanceurs-dalerte-restent-sans-protection-a-geneve-860711687400"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "L'hôpital de Zurich licencie un lanceur d'alerte qui a dénoncé des fraudes",
+        "media": "RTS",
+        "date": "2020-05-30",
+        "url": "https://www.rts.ch/info/regions/autres-cantons/11363665-lhopital-de-zurich-licencie-un-lanceur-dalerte-qui-a-denonce-des-fraudes.html",
+        "constat": "Selon la RTS, un médecin qui avait alerté sa direction sur des abus a été licencié avec effet immédiat, alors qu'une enquête externe avait confirmé les faits.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "À Genève, les lanceurs d'alerte en EMS sont sans filet de protection",
+        "media": "Tribune de Genève",
+        "date": "2026-04-21",
+        "url": "https://www.tdg.ch/ems-les-lanceurs-dalerte-restent-sans-protection-a-geneve-860711687400",
+        "constat": "Selon la Tribune de Genève, un infirmier licencié après avoir dénoncé des faits graves a obtenu la reconnaissance d'un licenciement abusif. La loi genevoise sur les lanceur·euse·s d'alerte couvre 3 EMS sur 54.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [],
+    "fiches_liees": [
+      "protection-lanceurs-alerte",
+      "prevention-represailles",
+      "programme-speak-up"
+    ]
+  },
+  {
+    "id": "epuisement-depart-soignants",
+    "titre": "Épuisement et départs du personnel soignant",
+    "en_clair": "Beaucoup de soignant·e·s quittent la profession. L'épuisement nuit aussi à la sécurité des patient·e·s.",
+    "chiffres": [
+      {
+        "texte": "Environ 42% des infirmier·ère·s, assistant·e·s en soins et santé communautaire et sages-femmes ont quitté la profession, selon l'Obsan cité par la RTS.",
+        "source": "https://www.rts.ch/info/sciences-tech/12286619-quatre-soignants-sur-dix-quittent-leur-profession-selon-une-etude.html"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Quatre soignants sur dix quittent leur profession, selon une étude",
+        "media": "RTS",
+        "date": "2021-06-18",
+        "url": "https://www.rts.ch/info/sciences-tech/12286619-quatre-soignants-sur-dix-quittent-leur-profession-selon-une-etude.html",
+        "constat": "Selon l'Obsan cité par la RTS, environ 42% des infirmier·ère·s, assistant·e·s en soins et santé communautaire et sages-femmes ont cessé de travailler ou changé de métier.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "\"Je n'arrivais plus à être empathique\": à bout, des soignantes et soignants témoignent",
+        "media": "RTS",
+        "date": "2025-06-10",
+        "url": "https://www.rts.ch/info/suisse/2025/article/epuisement-des-soignants-temoignages-sur-les-risques-et-les-demissions-28908659.html",
+        "constat": "Selon Mise au point, près d'un·e soignant·e sur deux quitte la profession avant la retraite. Les personnes interrogées décrivent un travail à la chaîne et des risques pour les patient·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [],
+    "fiches_liees": [
+      "prevention-epuisement",
+      "securite-psychologique"
+    ]
+  },
+  {
+    "id": "grossesse-emploi",
+    "titre": "Perte d'emploi après une maternité",
+    "en_clair": "Des femmes perdent leur emploi ou sont poussées au départ après le congé maternité. Les soignantes enceintes doivent être protégées des tâches dangereuses.",
+    "chiffres": [
+      {
+        "texte": "Plus d'une femme sur dix qui avait un emploi n'en a plus après le congé maternité, selon la RTS.",
+        "source": "https://www.rts.ch/info/suisse/12684679-jai-ete-licenciee-apres-mon-conge-maternite.html"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "\"J'ai été licenciée après mon congé maternité\"",
+        "media": "RTS",
+        "date": "2021-12-02",
+        "url": "https://www.rts.ch/info/suisse/12684679-jai-ete-licenciee-apres-mon-conge-maternite.html",
+        "constat": "Selon la RTS, plus d'une femme sur dix qui avait un emploi avant l'accouchement n'en a plus après le congé maternité, malgré le souhait de retravailler.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Après l'accouchement, une jeune mère sur sept est évincée du marché du travail",
+        "media": "24 heures",
+        "date": "2026-04-13",
+        "url": "https://www.24heures.ch/maternite-2500-femmes-perdent-leur-emploi-chaque-annee-943488043894",
+        "constat": "Selon 24 heures, de nombreuses femmes sont congédiées ou poussées vers la sortie après le congé maternité. Des expert·e·s demandent des réformes.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Secrétariat d'État à l'économie (SECO). Protection de la maternité, informations pour l'employeur. Page officielle.",
+        "url": "https://www.seco.admin.ch/fr/protection-maternite-employeur",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Secrétariat d'État à l'économie (SECO). Protection de la maternité, informations pour les travailleuses. Page officielle.",
+        "url": "https://www.seco.admin.ch/fr/maternite-travailleuses",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "protection-grossesse-personnel",
+      "suivi-equite-personnel"
+    ]
+  },
+  {
+    "id": "coercition-accouchement",
+    "titre": "Pressions et gestes sans consentement à l'accouchement",
+    "en_clair": "Des femmes disent avoir subi des pressions ou des gestes sans consentement pendant l'accouchement. Les femmes migrantes ont plus de complications graves.",
+    "chiffres": [
+      {
+        "texte": "27% des femmes interrogées dans une étude de la BFH disent avoir vécu une forme de coercition, selon la RTS.",
+        "source": "https://www.rts.ch/info/suisse/11704722-une-femme-sur-quatre-subirait-des-pressions-a-laccouchement-en-suisse.html"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Une femme sur quatre subirait des pressions à l'accouchement en Suisse",
+        "media": "RTS",
+        "date": "2020-10-26",
+        "url": "https://www.rts.ch/info/suisse/11704722-une-femme-sur-quatre-subirait-des-pressions-a-laccouchement-en-suisse.html",
+        "constat": "Selon une étude de la BFH citée par la RTS, 27% des femmes interrogées disent avoir vécu une forme de coercition à l'accouchement et 10% des remarques insultantes.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "En Suisse aussi, des femmes dénoncent les violences obstétricales",
+        "media": "RTS",
+        "date": "2019-12-08",
+        "url": "https://www.rts.ch/info/suisse/10913353-en-suisse-aussi-des-femmes-denoncent-les-violences-obstetricales.html",
+        "constat": "Selon la RTS, des femmes disent ne pas avoir été informées ou consultées lors de leur accouchement, alors que le consentement est obligatoire.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "After years of calls for data, study confirms Black Canadians face higher risk of maternal complications",
+        "media": "CBC News",
+        "date": "2026-10-05",
+        "url": "https://www.cbc.ca/news/health/black-maternal-complications-canadian-data-9.7368393",
+        "constat": "Selon CBC, une grande étude canadienne trouve 66% de risque en plus de complications graves de grossesse chez les personnes noires, à âge, statut migratoire et santé égaux.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Organisation mondiale de la santé. WHO recommendations, intrapartum care for a positive childbirth experience. 2018.",
+        "url": "https://www.who.int/publications/i/item/9789241550215",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Cantor AG, Jungbauer RM, Skelly AC et al. Respectful Maternity Care : A Systematic Review. Ann Intern Med. 2024;177(1):50-64. doi 10.7326/M23-2676 PMID 38163377",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38163377/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Eslier M, Azria E, Chatzistergiou K et al. Association between migration and severe maternal outcomes in high-income countries: Systematic review and meta-analysis. PLoS Med. 2023;20(6):e1004257. doi 10.1371/journal.pmed.1004257 PMID 37347797",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37347797/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "soins-maternite-respectueux",
+      "decision-partagee"
+    ]
+  },
+  {
+    "id": "stigmatisation-poids",
+    "titre": "Stigmatisation du poids dans les soins",
+    "en_clair": "Des patient·e·s de forte corpulence voient leurs symptômes ramenés à leur poids et retardent ensuite les consultations.",
+    "chiffres": [
+      {
+        "texte": "Une méta-analyse de 41 études trouve que la stigmatisation du poids est un médiateur important du lien entre poids et santé.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43166908/"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "The hidden impact of fat shaming in Australia's medical system",
+        "media": "ABC News (Australie)",
+        "date": "2024-12-10",
+        "url": "https://www.abc.net.au/news/2024-12-11/the-casualties-of-the-war-on-obesity/104517064",
+        "constat": "Selon ABC, une patiente a attendu douze mois avant de consulter pour une douleur, par peur que son poids soit jugé responsable.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Zena wanted help to have a baby. Instead, she was told to lose weight",
+        "media": "ABC News (Australie)",
+        "date": "2023-09-03",
+        "url": "https://www.abc.net.au/news/2023-09-04/calls-to-improve-maternity-care-for-women-in-larger-bodies/102798520",
+        "constat": "Selon ABC, des femmes disent avoir eu honte de leur poids pendant leur suivi de grossesse. Une étude pilote recueille ces expériences.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "'We would like you to drop some weight': People with eating disorders and larger bodies face healthcare stigma",
+        "media": "ABC News (Australie)",
+        "date": "2022-07-13",
+        "url": "https://www.abc.net.au/news/2022-07-14/people-with-eating-disorders-and-larger-bodies-facing-stigma/101233340",
+        "constat": "Selon ABC, les personnes de forte corpulence avec un trouble alimentaire sont souvent renvoyées ou mal diagnostiquées.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "McGarity-Shipley EC, Hebert BJ, Dumasal CM et al. Does Weight Stigma Contribute to the Relationship Between Body Weight and Health? A Systematic Review and Meta-Analysis. Obes Rev. 2026:e70275. doi 10.1111/obr.70275 PMID 43166908",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166908/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jayawickrama RS, Hill B, O'Connor M et al. Efficacy of interventions aimed at reducing explicit and implicit weight bias in healthcare students: A systematic review and meta-analysis. Obes Rev. 2025;26(2):e13847. doi 10.1111/j.2044-8309.1989.tb00844.x PMID 39379318",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39379318/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "stigmatisation-poids",
+      "langage-dossier-patient"
+    ]
+  },
+  {
+    "id": "personnes-trans-soins",
+    "titre": "Soins aux personnes trans et non binaires",
+    "en_clair": "Des personnes trans et non binaires rencontrent des soignant·e·s mal formé·e·s et évitent les soins.",
+    "chiffres": [
+      {
+        "texte": "Selon l'OFSP, les personnes trans et non binaires ont environ trois fois plus souvent des symptômes de dépression.",
+        "source": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Transidentité: «Le manque de connaissances peut aboutir à des erreurs médicales»",
+        "media": "Le Temps",
+        "date": "2022-10-04",
+        "url": "https://www.letemps.ch/societe/transidentite-manque-connaissances-aboutir-erreurs-medicales",
+        "constat": "Selon Le Temps, une association et une médecin genevoises décrivent un manque de connaissances des soignant·e·s sur la santé des personnes trans, avec un risque d'erreurs médicales.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Transgender woman Rosie avoids going to hospital when she is in mental health crisis because of discrimination",
+        "media": "ABC News (Australie)",
+        "date": "2023-06-24",
+        "url": "https://www.abc.net.au/news/2023-06-25/transgender-health-discrimination-lack-of-education/102514396",
+        "constat": "Selon ABC, une personne trans ou de genre divers sur deux rapporte une mauvaise expérience chez le médecin ou à l'hôpital.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). La santé des personnes LGBT. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/la-sante-des-personnes-lgbt",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Holland D, White LCJ, Pantelic M et al. The experiences of transgender and nonbinary adults in primary care: A systematic review. Eur J Gen Pract. 2024;30(1):2296571. doi 10.1080/13814788.2023.2296571 PMID 38197305",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38197305/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "soins-personnes-trans",
+      "accueil-lgbtiq"
+    ]
+  },
+  {
+    "id": "ombrage-diagnostique-psy",
+    "titre": "Symptômes physiques ignorés chez les personnes avec un trouble psychique",
+    "en_clair": "Chez les personnes avec un trouble psychique, des symptômes physiques sont attribués au trouble. Elles reçoivent moins de traitements cardiaques.",
+    "chiffres": [
+      {
+        "texte": "Après un syndrome coronarien aigu, 14% de revascularisations en moins, et 47% en moins en cas de schizophrénie.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/21628705/"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Encore trop de préjugés à l'encontre des maladies mentales",
+        "media": "swissinfo.ch",
+        "date": "2014-11-03",
+        "url": "https://swissinfo.ch/fre/societe/discrimination_encore-trop-de-pr%C3%A9jug%C3%A9s-%C3%A0-l-encontre-des-maladies-mentales/41086818",
+        "constat": "Selon une enquête citée par swissinfo, 38% de la population accepterait d'employer une personne avec un trouble psychique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Mitchell AJ, Lawrence D. Revascularisation and mortality rates following acute coronary syndromes in people with severe mental illness: comparative meta-analysis. Br J Psychiatry. 2011;198(6):434-41. doi 10.1192/bjp.bp.109.076950 PMID 21628705",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21628705/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Molloy R, Brand G, Munro I et al. Seeing the complete picture: A systematic review of mental health consumer and health professional experiences of diagnostic overshadowing. J Clin Nurs. 2023;32(9-10):1662-1673. doi 10.1111/jocn.16151 PMID 34873769",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34873769/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Mitchell AJ, Lord O, Malone D. Differences in the prescribing of medication for physical disorders in individuals with v. without mental illness: meta-analysis. Br J Psychiatry. 2012;201(6):435-43. doi 10.1192/bjp.bp.111.094532 PMID 23209089",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23209089/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "sante-physique-troubles-psychiques",
+      "stigmatisation-psychique-soignants"
+    ]
+  },
+  {
+    "id": "agisme-soins",
+    "titre": "Âgisme dans les soins",
+    "en_clair": "L'âge sert parfois de critère pour limiter un traitement sans raison médicale. Les attitudes âgistes sont très répandues.",
+    "chiffres": [
+      {
+        "texte": "Selon l'OMS, une personne sur deux a des attitudes âgistes. Dans 85% de 149 études, l'âge décidait de l'accès à certains traitements.",
+        "source": "https://www.who.int/news/item/18-03-2021-ageism-is-a-global-challenge-un"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "«Il y a eu une forme d'âgisme au début de la pandémie»",
+        "media": "Le Temps",
+        "date": "2023-01-10",
+        "url": "https://www.letemps.ch/suisse/y-une-forme-dagisme-debut-pandemie",
+        "constat": "Selon Le Temps, un médecin-chef signataire d'un rapport sur la pandémie en EMS parle d'âgisme et de problèmes structurels.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Studie: Altersdiskriminierung häufiger als Sexismus und Rassismus",
+        "media": "swissinfo.ch",
+        "date": "2018-12-28",
+        "url": "https://www.swissinfo.ch/ger/studie-altersdiskriminierung-haeufiger-als-sexismus-und-rassismus/44646874",
+        "constat": "Selon une étude européenne citée par swissinfo, 28% des personnes interrogées ont vécu une discrimination liée à l'âge l'année précédente, contre 22% pour le sexisme et 12% pour le racisme.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Organisation mondiale de la santé. Global report on ageism. 2021.",
+        "url": "https://www.who.int/publications/i/item/9789240016866",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Organisation mondiale de la santé. Ageism is a global challenge, UN. Communiqué du 18 mars 2021.",
+        "url": "https://www.who.int/news/item/18-03-2021-ageism-is-a-global-challenge-un",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Burnes D, Sheppard C, Henderson CR et al. Interventions to Reduce Ageism Against Older Adults: A Systematic Review and Meta-Analysis. Am J Public Health. 2019;109(8):e1-e9. doi 10.2105/AJPH.2019.305123 PMID 31219720",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31219720/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "agisme-soins"
+    ]
+  },
+  {
+    "id": "algorithmes-biaises",
+    "titre": "Algorithmes et dispositifs biaisés",
+    "en_clair": "Des algorithmes et des appareils médicaux fonctionnent moins bien pour certains groupes. Les écarts restent invisibles sans contrôle.",
+    "chiffres": [
+      {
+        "texte": "Corriger le biais d'un algorithme américain faisait passer la part des patient·e·s noir·e·s aidé·e·s de 17,7% à 46,5%.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/31649194/"
+      },
+      {
+        "texte": "Hypoxémie cachée plus fréquente chez les patient·e·s noir·e·s, rapport de prévalence 1,67.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39020232/"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Widely used algorithm for follow-up care in hospitals is racially biased, study finds",
+        "media": "STAT",
+        "date": "2019-10-24",
+        "url": "https://www.statnews.com/2019/10/24/widely-used-algorithm-hospitals-racial-bias/",
+        "constat": "Selon STAT, un algorithme courant classait des patient·e·s blanc·he·s comme plus malades que des patient·e·s noir·e·s aussi malades.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Inaccurate pulse oximeter readings tied to less supplemental oxygen for darker-skinned ICU patients",
+        "media": "STAT",
+        "date": "2022-07-11",
+        "url": "https://www.statnews.com/2022/07/11/inaccurate-pulse-oximeter-readings-tied-to-less-supplemental-oxygen-for-darker-skinned-icu-patients/",
+        "constat": "Selon STAT, des mesures d'oxymètre moins exactes chez les patient·e·s à peau foncée en soins intensifs vont avec moins d'oxygène donné.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Intelligence artificielle et discrimination: la protection en Suisse est faible",
+        "media": "swissinfo.ch",
+        "date": "2025-11-23",
+        "url": "https://www.swissinfo.ch/fre/ia-suisse/intelligence-artificielle-et-discrimination-la-protection-en-suisse-est-faible/90379069",
+        "constat": "Selon swissinfo, les algorithmes peuvent discriminer par des données neutres en apparence, comme le code postal ou le nom. Une analyse juge les garanties juridiques suisses insuffisantes.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Mal employée, l'intelligence artificielle risque d'accentuer les inégalités des systèmes de santé",
+        "media": "Heidi.news",
+        "date": "2019-09-25",
+        "url": "https://www.heidi.news/sciences/l-intelligence-artificielle-risque-d-accentuer-les-inegalites-des-systemes-de-sante-si-elle-est-mal-employee",
+        "constat": "Heidi.news relaie une étude montrant le manque d'équité d'un algorithme qui calcule des scores de risque médical.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Obermeyer Z, Powers B, Vogeli C et al. Dissecting racial bias in an algorithm used to manage the health of populations. Science. 2019;366(6464):447-453. doi 10.1126/science.aax2342 PMID 31649194",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Parr NJ, Beech EH, Young S et al. Racial and Ethnic Disparities in Occult Hypoxemia Prevalence and Clinical Outcomes Among Hospitalized Patients: A Systematic Review and Meta-analysis. J Gen Intern Med. 2024;39(13):2543-2553. doi 10.1007/s11606-024-08852-1 PMID 39020232",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39020232/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Department of Health and Social Care (Royaume-Uni). Equity in medical devices, independent review. Quick read. 11 mars 2024.",
+        "url": "https://www.gov.uk/government/publications/equity-in-medical-devices-independent-review-final-report/equity-in-medical-devices-independent-review-quick-read",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Organisation mondiale de la santé. Ethics and governance of artificial intelligence for health. 2021.",
+        "url": "https://www.who.int/publications/i/item/9789240029200",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "algorithmes-ia-equitables",
+      "dispositifs-medicaux-peau"
+    ]
+  },
+  {
+    "id": "handicap-intellectuel-hopital",
+    "titre": "Personnes avec un handicap intellectuel à l'hôpital",
+    "en_clair": "La communication et le consentement sont souvent mal adaptés aux personnes avec un handicap intellectuel ou autistes. Leurs soins sont moins sûrs.",
+    "chiffres": [
+      {
+        "texte": "Une revue systématique trouve une communication pauvre et des informations mal transmises à l'hôpital.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/33316110/"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Les HUG innovent pour les patients en situation de handicap mental",
+        "media": "RTS",
+        "date": "2019-04-08",
+        "url": "https://www.rts.ch/info/sciences-tech/medecine/10349489-les-hug-innovent-pour-les-patients-en-situation-de-handicap-mental.html",
+        "constat": "Selon la RTS, une neurologue et une infirmière suivent les patient·e·s avec un handicap mental et ont créé une fiche d'admission remplie par les proches ou les éducateur·rice·s.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "'Signs of improvement' in data on learning disability deaths",
+        "media": "Nursing Times",
+        "date": "2024-01-18",
+        "url": "https://www.nursingtimes.net/learning-disabilities/sign-of-improvements-in-data-on-learning-disability-deaths-18-01-2024/",
+        "constat": "Selon Nursing Times, les personnes avec un handicap intellectuel en Angleterre sont moins souvent mortes d'une cause évitable en 2022, grâce notamment aux infirmier·ère·s spécialisé·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "McCormick F, Marsh L, Taggart L et al. Experiences of adults with intellectual disabilities accessing acute hospital services: A systematic review of the international evidence. Health Soc Care Community. 2021;29(5):1222-1232. doi 10.1111/hsc.13253 PMID 33316110",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33316110/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Haute Autorité de santé (France). Accueil, accompagnement et organisation des soins en établissement de santé pour les personnes en situation de handicap. Synthèse, juillet 2017.",
+        "url": "https://has-sante.fr/upload/docs/application/pdf/2018-04/synthese_guide_handicap.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "handicap-intellectuel-autisme",
+      "accessibilite-handicap"
+    ]
+  },
+  {
+    "id": "donnees-equite-lacunaires",
+    "titre": "Données d'équité lacunaires",
+    "en_clair": "Sans données par groupe, les écarts de soins restent invisibles. Les données suisses sont jugées trop lacunaires.",
+    "chiffres": [
+      {
+        "texte": "Le rapport 2025 de l'OFSP juge les données trop lacunaires et signale une réduction possible de l'Enquête suisse sur la santé en 2027.",
+        "source": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf"
+      },
+      {
+        "texte": "10,3% des patient·e·s refuseraient de donner leur orientation sexuelle, alors que 77,8% des clinicien·ne·s pensaient qu'ils et elles refuseraient.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/28437523/"
+      }
+    ],
+    "presse": [],
+    "references": [
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Haider AH, Schneider EB, Kodadek LM et al. Emergency Department Query for Patient-Centered Approaches to Sexual Orientation and Gender Identity : The EQUALITY Study. JAMA Intern Med. 2017;177(6):819-828. doi 10.1001/jamainternmed.2017.0906 PMID 28437523",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28437523/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Bender JL, Tong E, An E et al. Collecting Data on the Social Determinants of Health to Advance Health Equity in Cancer Care in Canada: Patient and Community Perspectives. Curr Oncol. 2025;32(7):406. doi 10.3390/curroncol32070406 PMID 40710215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40710215/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "collecte-donnees-equite",
+      "suivi-national-equite",
+      "tableau-bord-equite"
+    ]
+  },
+  {
+    "id": "biais-genre-diagnostic",
+    "titre": "Diagnostic plus tardif chez les femmes",
+    "en_clair": "Des maladies comme l'infarctus sont plus souvent diagnostiquées trop tard chez les femmes. La recherche a longtemps pris l'homme comme modèle.",
+    "chiffres": [],
+    "presse": [
+      {
+        "titre": "Quand le patient-type est un homme, c'est un vrai problème pour les femmes",
+        "media": "RTS",
+        "date": "2026-03-06",
+        "url": "https://www.rts.ch/info/sante/2026/article/la-recherche-medicale-neglige-les-femmes-avec-des-consequences-graves-29174184.html",
+        "constat": "Selon la RTS, une femme risque davantage de mourir d'un infarctus en Suisse car elle est souvent diagnostiquée trop tard. Le reportage relie ce constat à un biais masculin dans la recherche.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [],
+    "fiches_liees": [
+      "triage-douleur-equitable",
+      "formation-biais-implicites"
+    ]
+  },
+  {
+    "id": "accompagnement-spirituel-minoritaire",
+    "titre": "Accompagnement spirituel des minorités religieuses",
+    "en_clair": "Les patient·e·s de religions non reconnues trouvent moins facilement un accompagnement spirituel à l'hôpital.",
+    "chiffres": [],
+    "presse": [
+      {
+        "titre": "Aumônerie musulmane: un besoin de professionnalisation",
+        "media": "Le Courrier",
+        "date": "2025-11-06",
+        "url": "https://lecourrier.ch/2025/11/06/un-besoin-de-professionnalisation/",
+        "constat": "Le Courrier décrit des questions de convictions à l'hôpital, comme le don d'organes ou l'arrêt d'un traitement, et le besoin de professionnaliser l'aumônerie musulmane.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "L'aumônerie musulmane de Zurich remercie pour le soutien des Eglises",
+        "media": "cath.ch",
+        "date": "2026-08-02",
+        "url": "https://cath.ch/newsf/laumonerie-musulmane-de-zurich-remercie-pour-le-soutien-des-eglises-2026-08-02",
+        "constat": "Selon cath.ch, le financement de l'aumônerie musulmane de Zurich a pris fin, sauf pour l'asile. L'Église réformée de Zurich a voté une aide aux communautés non reconnues.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "references": [
+      {
+        "texte": "Gijsberts MHE, Liefbroer AI, Otten R et al. Spiritual Care in Palliative Care: A Systematic Review of the Recent European Literature. Med Sci (Basel). 2019;7(2):25. doi 10.3390/medsci7020025 PMID 30736416",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30736416/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "fiches_liees": [
+      "spiritualite-fin-de-vie"
+    ]
+  }
+]

@@ -6330,6 +6330,56 @@ function useReferentiel() {
   }, []);
   return r;
 }
+const cwJsonPromesses = {};
+function useJsonRef(nom) {
+  const [r, setR] = useState(null);
+  useEffect(() => {
+    if (!cwJsonPromesses[nom]) cwJsonPromesses[nom] = fetch('referentiel/' + nom + '.json', { cache: 'no-cache' }).then(x => x.ok ? x.json() : []).catch(() => []);
+    cwJsonPromesses[nom].then(d => setR(Array.isArray(d) ? d : []));
+  }, [nom]);
+  return r;
+}
+// Liste de sources : texte lié à son URL.
+function ListeSources({ items, titre }) {
+  if (!items || !items.length) return null;
+  return (<div className="mt-3"><p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-1">{titre}</p>
+    <ul className="space-y-1 text-sm text-gray-700">{items.map((r, i) => <li key={i}>{r.url || r.source ? <a href={r.url || r.source} target="_blank" rel="noopener noreferrer" className="underline text-teal-800">{r.titre ? `${r.titre}, ${r.media || ''}${r.date ? ', ' + cwDateCourte(r.date) : ''}` : r.texte}</a> : r.texte}{r.titre && r.constat ? <span className="block text-gray-600">{r.constat}</span> : null}</li>)}</ul></div>);
+}
+// Fiches liées, ouvrables sur place.
+function FichesLiees({ ids, fiches }) {
+  const l = (ids || []).map(id => fiches.find(f => f.id === id)).filter(Boolean);
+  if (!l.length) return null;
+  return (<div className="mt-3"><p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-1">Mesures du référentiel</p><div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div></div>);
+}
+function ProblemesDocumentes({ fiches }) {
+  const l = useJsonRef('problemes');
+  if (!l) return <p className="text-sm text-gray-500">Chargement…</p>;
+  return (<>
+    <p className="text-sm text-gray-700 mb-4">{l.length} problèmes documentés par des autorités, des enquêtes ou la presse. Chacun renvoie aux mesures du référentiel qui y répondent.</p>
+    {l.map(x => (
+      <GroupeRepliable key={x.id} titre={x.titre}>
+        <p className="text-sm text-gray-800 mt-1 mb-2">{x.en_clair}</p>
+        {(x.chiffres || []).length > 0 && <ul className="space-y-1.5 text-sm text-gray-800 mt-1">{x.chiffres.map((c, i) => <li key={i} className="rounded-lg bg-gray-50 p-2.5">{c.texte} {c.source && <a href={c.source} target="_blank" rel="noopener noreferrer" className="underline text-teal-800 whitespace-nowrap">Source</a>}</li>)}</ul>}
+        <ListeSources items={x.presse} titre="Dans la presse" />
+        <ListeSources items={x.references} titre="Références" />
+        <FichesLiees ids={x.fiches_liees} fiches={fiches} />
+      </GroupeRepliable>))}
+  </>);
+}
+function LacunesRecherche({ fiches }) {
+  const l = useJsonRef('lacunes');
+  if (!l) return <p className="text-sm text-gray-500">Chargement…</p>;
+  return (<>
+    <p className="text-sm text-gray-700 mb-4">Une lacune est un endroit où la recherche ne sait pas encore si une mesure marche. Pour chacune, CareWatch peut fournir la mesure manquante.</p>
+    {l.map((x, i) => (
+      <GroupeRepliable key={x.id} titre={`${i + 1}. ${x.titre}`}>
+        <p className="text-sm text-gray-800 mt-1">{x.en_clair}</p>
+        <p className="text-sm text-gray-800 mt-3 rounded-lg bg-teal-50 p-2.5"><strong>Mesure CareWatch</strong> {x.mesure_carewatch}</p>
+        <ListeSources items={x.references} titre="Références" />
+        <FichesLiees ids={x.fiches} fiches={fiches} />
+      </GroupeRepliable>))}
+  </>);
+}
 const CW_NIVEAUX = { 'Efficace': 'bg-emerald-100 text-emerald-800', 'Probablement efficace': 'bg-teal-100 text-teal-800', 'Preuves mitigées': 'bg-amber-100 text-amber-800', 'Preuves faibles': 'bg-orange-100 text-orange-800', 'Pratique recommandée sans évaluation': 'bg-gray-100 text-gray-700' };
 const CW_THEMES_REF = { patients: 'Soins aux patient·e·s', formation: 'Formation', climat: 'Climat et sécurité pour parler', gouvernance: 'Gouvernance', rh: 'Ressources humaines', autorites: 'Autorités' };
 
@@ -6436,6 +6486,7 @@ function ReferentielPage() {
   const [theme, setTheme] = useState('');
   const [q, setQ] = useState('');
   const [nAff, setNAff] = useState(6);
+  const [vue, setVue] = useState('mesures');
   const fiches = ref ? ref.fiches : [];
   const n = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const roleRef = (CW_ROLES_ETAB.find(r => r.id === role) || {}).ref || role;
@@ -6448,7 +6499,10 @@ function ReferentielPage() {
       <a href="/policy/" className="flex items-center gap-4 rounded-2xl p-4 mb-5 no-underline shadow-sm" style={{ background: 'linear-gradient(180deg,#0a2523,#0e3633)', color: '#f6f1e7' }}><span className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: '#efe2bd', color: '#0b2523' }}><Scale className="w-6 h-6" /></span><span className="flex-1 text-sm"><strong>CareWatch Policy</strong> estime l’effet des lois et des votations suisses sur l’accès aux soins, les années de vie en bonne santé et les inégalités. Choisissez un canton, ajoutez des lois, l’impact s’affiche.</span><ExternalLink className="w-5 h-5" style={{ color: '#efe2bd' }} /></a>
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
       {ref && fiches.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Le référentiel est en préparation. Les premières fiches sont en cours de vérification.</p></Card>}
-      {fiches.length > 0 && (<>
+      {fiches.length > 0 && <Onglets valeur={vue} onChange={setVue} onglets={[['mesures', `Mesures (${fiches.length})`, BookOpen], ['problemes', 'Problèmes documentés', AlertTriangle], ['lacunes', 'Lacunes de la recherche', Search]]} />}
+      {vue === 'problemes' && fiches.length > 0 && <ProblemesDocumentes fiches={fiches} />}
+      {vue === 'lacunes' && fiches.length > 0 && <LacunesRecherche fiches={fiches} />}
+      {vue === 'mesures' && fiches.length > 0 && (<>
         <div className="grid sm:grid-cols-2 gap-3 mb-3">
           <Select label="Rôle" value={role} onChange={setRole} options={[{ value: '', label: 'Tous les rôles' }, ...CW_ROLES_ETAB.map(r => ({ value: r.id, label: r.label }))]} />
           <Select label="Thème" value={theme} onChange={setTheme} options={[{ value: '', label: 'Tous les thèmes' }, ...Object.entries(CW_THEMES_REF).map(([v, l]) => ({ value: v, label: l }))]} />
@@ -6464,16 +6518,17 @@ function ReferentielPage() {
         <p className="text-sm text-gray-600 mb-3">{q.trim() ? `${l.length} fiche${l.length > 1 ? 's' : ''} trouvée${l.length > 1 ? 's' : ''}, de la plus proche à la moins proche.` : l.length === fiches.length ? `${l.length} fiches.` : `${l.length} fiches sur ${fiches.length}.`} {l.length < fiches.length && <button className="underline mr-2" onClick={() => { setRole(''); setTheme(''); setQ(''); }}>Voir toutes les fiches</button>}<a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Construction du référentiel</a></p>
         <div className="space-y-2">{l.slice(0, nAff).map(f => <FicheMesure key={f.id} f={f} />)}</div>
         {l.length > nAff && <div className="text-center pt-3"><Button variant="outline" onClick={() => setNAff(nAff + 6)}>Afficher 6 fiches de plus ({l.length - nAff} restantes)</Button></div>}
-        <Card className="p-4 mt-5 bg-gray-50">
-          <h3 className="text-sm font-semibold mb-2">Niveaux de preuve</h3>
-          <ul className="space-y-1.5 text-sm">{[
-            ['Efficace', 'Plusieurs études solides montrent le même effet.'],
-            ['Probablement efficace', 'Les études vont dans le bon sens, elles sont moins nombreuses.'],
+        <details className="cw-accordeon rounded-2xl border border-gray-200 bg-white p-4 mt-5">
+          <summary className="cursor-pointer text-sm font-semibold">Niveaux de preuve</summary>
+          <ul className="space-y-1.5 text-sm mt-3">{[
+            ['Efficace', 'Plusieurs essais contrôlés, résumés dans une revue systématique, montrent un effet sur les patient·e·s ou le personnel.'],
+            ['Probablement efficace', 'Des essais vont dans le même sens, avec des incertitudes.'],
             ['Preuves mitigées', 'Les études se contredisent.'],
-            ['Preuves faibles', 'Peu d’effet démontré.'],
+            ['Preuves faibles', 'Peu d’études, sans groupe de comparaison, ou un effet mesuré seulement sur les connaissances et les attitudes.'],
             ['Pratique recommandée sans évaluation', 'Des organismes reconnus la recommandent. Aucune étude n’a mesuré son effet.'],
           ].map(([n, d]) => <li key={n} className="flex flex-wrap items-baseline gap-2"><span className={`px-2 py-0.5 rounded text-xs font-medium ${CW_NIVEAUX[n] || 'bg-gray-100 text-gray-700'}`}>{n}</span><span className="text-gray-700">{d}</span></li>)}</ul>
-        </Card>
+          <p className="text-xs text-gray-600 mt-2">Règle de classement inspirée de la méthode GRADE, utilisée par l’OMS et Cochrane.</p>
+        </details>
       </>)}
     </div>
   );

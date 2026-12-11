@@ -1,0 +1,247 @@
+[
+ {
+  "id": "effet-sur-les-ecarts",
+  "titre": "Les essais mesurent un effet moyen, rarement la réduction des écarts entre groupes",
+  "en_clair": "Une mesure peut aider tout le monde sans réduire l'écart entre les groupes. Les revues sur les aides à la décision montrent de meilleurs résultats chez les personnes défavorisées. Une revue de 2021 conclut pourtant qu'elles ne réduisent pas les inégalités. Les études sur l'interprétariat, la littératie, la navigation ou le suivi par sage-femme rapportent rarement leurs résultats par langue, origine ou revenu.",
+  "fiches": [
+   "decision-partagee",
+   "navigation-patients",
+   "interpretariat-professionnel",
+   "teach-back",
+   "communication-litteratie",
+   "soins-maternite-respectueux",
+   "rappels-vaccination-rendez-vous",
+   "education-sante-culturellement-adaptee"
+  ],
+  "mesure_carewatch": "Les témoignages de patient·e·s avec le questionnaire validé DMS (Discrimination in Medical Settings), ventilés par motif, permettent de comparer l'écart entre groupes avant et après une mesure, dans un service qui l'applique et dans un service de comparaison.",
+  "references": [
+   {
+    "texte": "Yen RW, Smith J, Engel J et al. A Systematic Review and Meta-Analysis of Patient Decision Aids for Socially Disadvantaged Populations: Update from the International Patient Decision Aid Standards (IPDAS). Med Decis Making. 2021;41(7):870-896. doi 10.1177/0272989X211020317 PMID 34151614",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34151614/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Durand MA, Carpenter L, Dolan H et al. Do interventions designed to support shared decision-making reduce health inequalities? A systematic review and meta-analysis. PLoS One. 2014;9(4):e94670. doi 10.1371/journal.pone.0094670 PMID 24736389",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24736389/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "formations-sans-resultat-patient",
+  "titre": "Les formations changent les connaissances et les attitudes, sans preuve d'effet sur les soins reçus",
+  "en_clair": "Les formations aux biais, à l'antiracisme, à la stigmatisation du poids ou des troubles psychiques, à l'âgisme et à l'accueil des personnes LGBTIQ mesurent surtout des connaissances et des attitudes, peu de temps après. Une revue Cochrane de 2026 sur la prévention du harcèlement sexuel ne trouve que des effets sur les connaissances. Un essai en cours aux États-Unis mesurera pour la première fois l'écart de douleur après l'accouchement entre femmes noires et blanches après une formation.",
+  "fiches": [
+   "formation-biais-implicites",
+   "formation-antiracisme",
+   "soins-culturellement-surs",
+   "stigmatisation-poids",
+   "stigmatisation-psychique-soignants",
+   "agisme-soins",
+   "accueil-lgbtiq",
+   "formation-initiale-equite",
+   "formation-temoins",
+   "soins-personnes-trans"
+  ],
+  "mesure_carewatch": "Les témoignages DMS par motif (poids, troubles psychiques, âge, origine, identité de genre), recueillis avant et après une formation dans les services formés et dans des services de comparaison, mesurent l'effet sur les soins vécus. Les observations citoyennes complètent les témoignages.",
+  "references": [
+   {
+    "texte": "Dalsbø TK, Greve RA, Jørgensen IL et al. Education and training interventions for healthcare workers to prevent sexual harassment. Cochrane Database Syst Rev. 2026;10(10):CD016096. doi 10.1002/14651858.CD016096.pub2 PMID 42861686",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42861686/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "harcelement-agressions-climat",
+  "titre": "Aucun essai solide sur la prévention du harcèlement, des agressions et du racisme envers le personnel",
+  "en_clair": "Une revue Cochrane sur le harcèlement au travail juge toutes les preuves de très faible qualité. Une revue Cochrane sur les formations contre les agressions de patient·e·s ne trouve pas d'effet sur les agressions à long terme. Une revue Cochrane de 2023 trouve un effet des mesures individuelles contre le stress, avec une certitude faible. Les mesures d'organisation et le soutien au personnel visé par du racisme n'ont pas été évalués par des essais.",
+  "fiches": [
+   "securite-psychologique",
+   "programme-speak-up",
+   "soutien-personnel-racisme",
+   "prevention-represailles",
+   "prevention-epuisement",
+   "culture-juste",
+   "visites-securite-direction"
+  ],
+  "mesure_carewatch": "Le questionnaire du personnel sur la sécurité pour parler et les représailles, répété par équipe, sert de mesure de résultat. Il permet de comparer des équipes qui appliquent une mesure à d'autres équipes, dans le temps.",
+  "references": [
+   {
+    "texte": "Gillen PA, Sinclair M, Kernohan WG et al. Interventions for prevention of bullying in the workplace. Cochrane Database Syst Rev. 2017;1(1):CD009778. doi 10.1002/14651858.CD009778.pub2 PMID 28134445",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28134445/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Geoffrion S, Hills DJ, Ross HM et al. Education and training for preventing and minimizing workplace aggression directed toward healthcare workers. Cochrane Database Syst Rev. 2020;9(9):CD011860. doi 10.1002/14651858.CD011860.pub2 PMID 32898304",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32898304/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Tamminga SJ, Emal LM, Boschman JS et al. Individual-level interventions for reducing occupational stress in healthcare workers. Cochrane Database Syst Rev. 2023;5(5):CD002892. doi 10.1002/14651858.CD002892.pub6 PMID 37169364",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37169364/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "suites-des-signalements",
+  "titre": "L'effet du retour au plaignant et des délais de décision n'est pas mesuré",
+  "en_clair": "Les guides demandent d'accuser réception, de répondre vite et de confier chaque action à une personne avec une échéance. Aucune étude ne mesure l'effet d'un retour systématique ou d'un délai cible sur la confiance des patient·e·s et du personnel. À Genève, la Cour des comptes documente des délais longs pour les plaintes jugées en commission.",
+  "fiches": [
+   "canal-signalement-retour",
+   "registre-decisions-actions",
+   "actions-correctives-fortes",
+   "plaintes-retour-plaignant",
+   "commissions-surveillance-delais",
+   "protection-lanceurs-alerte",
+   "mediation-patients"
+  ],
+  "mesure_carewatch": "Les alertes et les délais de décision mesurent le temps entre un signalement et une décision, et les alertes rouvertes. Le questionnaire du personnel mesure ensuite si les personnes renoncent à signaler. Les deux séries permettent de tester si un délai court va avec plus de confiance.",
+  "references": [
+   {
+    "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Cour des comptes de Genève. Analyse de l'efficience de la Commission de surveillance des professions de la santé et des droits des patients (CSPSDP). Lettre-rapport du 10 octobre 2024.",
+    "url": "https://cdc-ge.ch/wp-content/uploads/2024/10/Rapport_CSPSDP_anonymise_Final.pdf",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "protocoles-standardises",
+  "titre": "Les écarts de triage et de traitement de la douleur sont mesurés, l'effet des protocoles standardisés ne l'est pas",
+  "en_clair": "Une méta-analyse montre moins d'antidouleurs pour des patient·e·s noir·e·s aux États-Unis. Des études y trouvent aussi des triages moins urgents. Aucun essai n'a montré qu'un protocole standardisé réduit ces écarts. Une étude de 2026 trouve que des écarts persistent après l'introduction d'un protocole de récupération rapide après chirurgie. Les mêmes questions se posent pour les dispositifs médicaux, les algorithmes et les mots du dossier patient.",
+  "fiches": [
+   "triage-douleur-equitable",
+   "langage-dossier-patient",
+   "dispositifs-medicaux-peau",
+   "algorithmes-ia-equitables"
+  ],
+  "mesure_carewatch": "Les témoignages DMS par motif (origine, couleur de peau, langue) aux urgences et après une opération, et les observations citoyennes, peuvent montrer si un protocole réduit le sentiment d'être moins bien traité·e. Les données de triage et d'antalgie par groupe restent à suivre par l'établissement.",
+  "references": [
+   {
+    "texte": "Baek A, Smith R, Coots LB et al. Effect of Enhanced Recovery After Surgery on Racial Inequalities in Prescribing Practices for Autologous Breast Reconstruction. J Reconstr Microsurg. 2026;42(4):298-305. doi 10.1055/a-2632-2565 PMID 40609547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40609547/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Meghani SH, Byun E, Gallagher RM. Time to take stock: a meta-analysis and systematic review of analgesic treatment disparities for pain in the United States. Pain Med. 2012;13(2):150-74. doi 10.1111/j.1526-4637.2011.01310.x PMID 22239747",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22239747/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "gouvernance-equite",
+  "titre": "Les mesures de gouvernance de l'équité ne sont pas évaluées",
+  "en_clair": "Un·e responsable de l'équité, un conseil qui supervise, un tableau de bord, un audit ou des exigences d'accréditation sont recommandés. Aucune étude ne mesure leur effet sur les soins reçus. La revue Cochrane sur la publication des indicateurs trouve peu ou pas d'effet sur les choix, avec une faible certitude.",
+  "fiches": [
+   "responsable-equite",
+   "conseil-supervision-equite",
+   "tableau-bord-equite",
+   "audit-equite",
+   "regles-arbitrage-desaccords",
+   "perennisation-mesures",
+   "exigences-equite-contrats",
+   "publication-indicateurs",
+   "suivi-national-equite",
+   "collecte-donnees-equite"
+  ],
+  "mesure_carewatch": "La grille de maturité, les témoignages DMS et les délais de décision suivis dans le temps permettent de comparer des établissements avant et après une mesure de gouvernance, par exemple la nomination d'un·e responsable ou l'adoption d'un tableau de bord.",
+  "references": [
+   {
+    "texte": "Metcalfe D, Rios Diaz AJ, Olufajo OA et al. Impact of public release of performance data on the behaviour of healthcare consumers and providers. Cochrane Database Syst Rev. 2018;9(9):CD004538. doi 10.1002/14651858.CD004538.pub3 PMID 30188566",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30188566/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "groupes-peu-etudies-suisse",
+  "titre": "Peu de données suisses et des groupes presque absents des essais",
+  "en_clair": "Les essais viennent surtout des États-Unis, du Royaume-Uni et d'Australie. Les personnes sans papiers, les personnes avec un handicap intellectuel, les personnes trans, les minorités religieuses et les personnes requérantes d'asile sont rarement incluses. La médiation interculturelle suisse n'a pas été évaluée par un essai.",
+  "fiches": [
+   "acces-soins-sans-papiers",
+   "handicap-intellectuel-autisme",
+   "soins-personnes-trans",
+   "spiritualite-fin-de-vie",
+   "sante-mentale-requerants-asile",
+   "agents-sante-communautaires-mediation",
+   "reperage-besoin-linguistique",
+   "reduire-obstacles-financiers"
+  ],
+  "mesure_carewatch": "Les témoignages par motif, le renoncement aux soins après une expérience et les observations citoyennes donnent des données suisses sur ces groupes, sans attendre un essai. Ils signalent aussi où un essai serait le plus utile.",
+  "references": [
+   {
+    "texte": "Winters M, Rechel B, de Jong L et al. A systematic review on the use of healthcare services by undocumented migrants in Europe. BMC Health Serv Res. 2018;18(1):30. doi 10.1186/s12913-018-2838-y PMID 29347933",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29347933/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Lewin S, Munabi-Babigumira S, Glenton C et al. Lay health workers in primary and community health care for maternal and child health and the management of infectious diseases. Cochrane Database Syst Rev. 2010;2010(3):CD004015. doi 10.1002/14651858.CD004015.pub3 PMID 20238326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20238326/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "equite-parcours-personnel",
+  "titre": "L'effet des mesures RH sur l'équité des carrières n'est pas démontré",
+  "en_clair": "Les entretiens structurés prédisent bien la performance. Leur effet sur l'équité des choix n'a pas été mesuré en milieu de soins. La transparence des promotions, le mentorat et le suivi des écarts reposent sur une entreprise hors des soins, des enquêtes ou des analyses de politiques.",
+  "fiches": [
+   "recrutement-structure",
+   "transparence-mutations-promotions",
+   "mentorat-personnes-racisees",
+   "suivi-equite-personnel",
+   "conflits-interets-parente",
+   "protection-grossesse-personnel"
+  ],
+  "mesure_carewatch": "Le questionnaire du personnel, ventilé par métier et par profil, mesure si les personnes osent signaler une injustice de carrière et si elles craignent des représailles. Répété avant et après une réforme RH, il donne une première mesure d'effet.",
+  "references": [
+   {
+    "texte": "Sackett PR, Zhang C, Berry CM et al. Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range. J Appl Psychol. 2022;107(11):2040-2068. doi 10.1037/apl0000994 PMID 34968080",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34968080/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Castilla EJ. Accounting for the Gap: A Firm Study Manipulating Organizational Accountability and Transparency in Pay Decisions. Organization Science. 2015;26(2):311-333. doi 10.1287/orsc.2014.0950 (métadonnées et résumé vérifiés via Crossref)",
+    "url": "https://doi.org/10.1287/orsc.2014.0950",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ }
+]
