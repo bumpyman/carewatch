@@ -1,0 +1,4662 @@
+{
+ "releve_le": "2026-12-11",
+ "depuis": "2026-06-01",
+ "references_suivies": 60,
+ "nouveautes": [
+  {
+   "titre": "BREAKING THE SILENCE AT WORK: BARRIERS TO REPORTING PSYCHOSOCIAL HAZARDS AND MENTAL HEALTH PROBLEMS IN CONTEMPORARY WORKPLACES: A NARRATIVE REVIEW",
+   "date": "2026-09-09",
+   "type": "review",
+   "revue": "International Journal of Entrepreneurship and Management Practices",
+   "doi": "https://doi.org/10.35631/ijemp.935005",
+   "openalex": "https://openalex.org/W7221767017",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique",
+    "programme-speak-up",
+    "regles-arbitrage-desaccords",
+    "protection-lanceurs-alerte",
+    "prevention-represailles"
+   ]
+  },
+  {
+   "titre": "Improving Healthcare Workforce and Patient Safety: A Scoping Meta-Review",
+   "date": "2026-06-05",
+   "type": "review",
+   "revue": "Workplace Health & Safety",
+   "doi": "https://doi.org/10.1177/21650799261446613",
+   "openalex": "https://openalex.org/W7163696863",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs",
+    "prevention-epuisement",
+    "conseil-supervision-equite",
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "A meta-ethnography of staff experiences of raising concerns about quality and safety in residential aged care",
+   "date": "2026-08-31",
+   "type": "review",
+   "revue": "The Gerontologist",
+   "doi": "https://doi.org/10.1093/geront/gnag214",
+   "openalex": "https://openalex.org/W7204952796",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "programme-speak-up",
+    "regles-arbitrage-desaccords",
+    "protection-lanceurs-alerte",
+    "prevention-represailles"
+   ]
+  },
+  {
+   "titre": "THE EFFECTS OF LANGUAGE BARRIERS ON PATIENT SAFETY AND QUALITY OF CARE: A SYSTEMATIC REVIEW ACROSS HEALTHCARE PROFESSIONS",
+   "date": "2026-06-04",
+   "type": "review",
+   "revue": "Acta Innovations",
+   "doi": "https://doi.org/10.62441/actainnovations.v61i.3878",
+   "openalex": "https://openalex.org/W7241989002",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Speaking up in Nursing: What Policy Promises and Practice Delivers",
+   "date": "2026-07-02",
+   "type": "review",
+   "revue": "Issues in Mental Health Nursing",
+   "doi": "https://doi.org/10.1080/01612840.2026.2676204",
+   "openalex": "https://openalex.org/W7167021630",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique",
+    "protection-lanceurs-alerte",
+    "prevention-represailles"
+   ]
+  },
+  {
+   "titre": "From diversity rhetoric to strategic inclusion: a narrative review of corporate practices, ethnic minority employment, and SDG 8 and SDG 10",
+   "date": "2026-07-08",
+   "type": "review",
+   "revue": "Discover Global Society",
+   "doi": "https://doi.org/10.1007/s44282-026-00488-2",
+   "openalex": "https://openalex.org/W7167719699",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-antiracisme",
+    "responsable-equite",
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "The role of English language proficiency in enhancing healthcare communication: A systematic review",
+   "date": "2026-07-24",
+   "type": "review",
+   "revue": "Multidisciplinary Reviews",
+   "doi": "https://doi.org/10.31893/multirev.2027030",
+   "openalex": "https://openalex.org/W7201972487",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Do Surgical Patients Feel They Are Adequately Informed of Decision-making Prior to Surgery?",
+   "date": "2026-08-06",
+   "type": "review",
+   "revue": "Advances in Surgery",
+   "doi": "https://doi.org/10.1016/j.yasu.2026.05.001",
+   "openalex": "https://openalex.org/W7197031092",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Interpreting in healthcare: a systematic search and mapping of ethical issues in health literature",
+   "date": "2026-08-18",
+   "type": "review",
+   "revue": "Frontiers in Public Health",
+   "doi": "https://doi.org/10.3389/fpubh.2026.1856115",
+   "openalex": "https://openalex.org/W7203668703",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Interventions aimed at advancing gender equity in rheumatology: Insights from the Coalition for Health and Gender Equity (CHANGE) survey",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "Autoimmunity Reviews",
+   "doi": "https://doi.org/10.1016/j.autrev.2026.104172",
+   "openalex": "https://openalex.org/W7204938667",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-biais-implicites",
+    "actions-correctives-fortes",
+    "formation-antiracisme"
+   ]
+  },
+  {
+   "titre": "Women’s leadership development programmes and gender equality: a systematic review in healthcare, academia and beyond",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "EClinicalMedicine",
+   "doi": "https://doi.org/10.1016/j.eclinm.2026.104185",
+   "openalex": "https://openalex.org/W7161270769",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-antiracisme",
+    "responsable-equite",
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "Cancer care barriers and interventions among immigrant workers: an evidence map and practice-oriented review",
+   "date": "2026-09-14",
+   "type": "review",
+   "revue": "Frontiers in Oncology",
+   "doi": "https://doi.org/10.3389/fonc.2026.1922610",
+   "openalex": "https://openalex.org/W7213077414",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Best practice recommendations for spoken and signed language interpreter-mediated clinical neuropsychological services",
+   "date": "2026-09-21",
+   "type": "review",
+   "revue": "The Clinical Neuropsychologist",
+   "doi": "https://doi.org/10.1080/13854046.2026.2732045",
+   "openalex": "https://openalex.org/W7213877598",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Prevalence of Professional Interpreter Use in Emergency Departments: A Systematic Review and Meta‐Analysis",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "Academic Emergency Medicine",
+   "doi": "https://doi.org/10.1111/acem.70427",
+   "openalex": "https://openalex.org/W7221768445",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Unlocking Employee Well-Being, Psychological Safety as the Missing Link in Human Resource Management: A Systematic Literature Review and Bibliometric Analysis",
+   "date": "2026-10-30",
+   "type": "review",
+   "revue": "African Journal Of Applied Research",
+   "doi": "https://doi.org/10.26437/hrmjfk24",
+   "openalex": "https://openalex.org/W7224837285",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique",
+    "programme-speak-up",
+    "regles-arbitrage-desaccords"
+   ]
+  },
+  {
+   "titre": "Interpretation and Translation-Mediated Telemental Health Services for Adults With Limited Language Proficiency: Scoping Review",
+   "date": "2026-11-25",
+   "type": "review",
+   "revue": "JMIR Mental Health",
+   "doi": "https://doi.org/10.2196/81632",
+   "openalex": "https://openalex.org/W7215177838",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Social determinants of health and gaps in follow-up after recommended coronary revascularization: A narrative review and illustrative case",
+   "date": "2026-11-26",
+   "type": "review",
+   "revue": "American Heart Journal Plus Cardiology Research and Practice",
+   "doi": "https://doi.org/10.1016/j.ahjo.2026.101040",
+   "openalex": "https://openalex.org/W7240046801",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel",
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "A Three‐Pillar Framework for Nurse Well‐Being: An Integrative Review of Multilevel Strategies",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "International Journal of Nursing Practice",
+   "doi": "https://doi.org/10.1111/ijn.70163",
+   "openalex": "https://openalex.org/W7165623938",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique",
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Moving from change agents to improvement architects through the Four Cs model: rethinking healthcare's complexity, cultures, contexts and connections",
+   "date": "2026-06-02",
+   "type": "review",
+   "revue": "Frontiers in Health Services",
+   "doi": "https://doi.org/10.3389/frhs.2026.1687699",
+   "openalex": "https://openalex.org/W7163141213",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "conseil-supervision-equite",
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "From assumptions to outcomes: How unconscious bias shapes obstetric care",
+   "date": "2026-06-05",
+   "type": "review",
+   "revue": "International Journal of Gynecology & Obstetrics",
+   "doi": "https://doi.org/10.1002/ijgo.71111",
+   "openalex": "https://openalex.org/W7163653814",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-biais-implicites",
+    "actions-correctives-fortes"
+   ]
+  },
+  {
+   "titre": "Resident Physicians’ Work-Related Emotional Experiences: A Scoping Review of Qualitative Research",
+   "date": "2026-06-08",
+   "type": "review",
+   "revue": "Journal of General Internal Medicine",
+   "doi": "https://doi.org/10.1007/s11606-026-10470-y",
+   "openalex": "https://openalex.org/W7163923453",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-temoins",
+    "soutien-personnel-racisme"
+   ]
+  },
+  {
+   "titre": "A Systematic Review of Empirical Data from Behavior Analysis on Anti-Black Bias",
+   "date": "2026-06-09",
+   "type": "review",
+   "revue": "Perspectives on Behavior Science",
+   "doi": "https://doi.org/10.1007/s40614-026-00506-3",
+   "openalex": "https://openalex.org/W7163995003",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-biais-implicites",
+    "actions-correctives-fortes"
+   ]
+  },
+  {
+   "titre": "A systematic review and meta-analysis of interventions addressing sexual and gender minority stress",
+   "date": "2026-06-15",
+   "type": "review",
+   "revue": "Clinical Psychology Review",
+   "doi": "https://doi.org/10.1016/j.cpr.2026.102779",
+   "openalex": "https://openalex.org/W7164865470",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-biais-implicites",
+    "actions-correctives-fortes"
+   ]
+  },
+  {
+   "titre": "Teaching Procedural Skills: A Structured, Evidence-Informed Framework for Clinician-Educators Across Resource Settings",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "Journal of Medical Education and Curricular Development",
+   "doi": "https://doi.org/10.1177/23821205261474074",
+   "openalex": "https://openalex.org/W7171410884",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication",
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Impact of Multidisciplinary Teamwork on Patient Outcomes in Respiratory Emergencies: A Narrative Review",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "Journal of Advances and Scholarly Researches in Allied Education",
+   "doi": "https://doi.org/10.29070/b47yfx97",
+   "openalex": "https://openalex.org/W7208835032",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication",
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Peer accountability in patient safety: an under-examined determinant of team performance",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "International Journal for Quality in Health Care",
+   "doi": "https://doi.org/10.1093/intqhc/mzag134",
+   "openalex": "https://openalex.org/W7212260899",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique",
+    "programme-speak-up"
+   ]
+  },
+  {
+   "titre": "Training medical students as peer simulated patients in undergraduate medical education: a narrative review and implementation framework",
+   "date": "2026-07-31",
+   "type": "review",
+   "revue": "Postgraduate Medical Journal",
+   "doi": "https://doi.org/10.1093/postmj/qgag100",
+   "openalex": "https://openalex.org/W7171956782",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication",
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "A Scoping Review of Person-Centered Mental Health Care for Migrants and Refugees in Humanitarian Settings",
+   "date": "2026-08-03",
+   "type": "review",
+   "revue": "International Journal of Social Psychiatry",
+   "doi": "https://doi.org/10.1177/00207640261473294",
+   "openalex": "https://openalex.org/W7172279538",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "reperage-besoin-linguistique",
+    "financement-interpretariat"
+   ]
+  },
+  {
+   "titre": "Conflict Resolution and Negotiation",
+   "date": "2026-08-12",
+   "type": "review",
+   "revue": "Medical Clinics of North America",
+   "doi": "https://doi.org/10.1016/j.mcna.2026.06.007",
+   "openalex": "https://openalex.org/W7202184798",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "programme-speak-up",
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Conflict in intensive care units: a conceptual framework for patient, family, team, and inter-service disagreement",
+   "date": "2026-08-15",
+   "type": "review",
+   "revue": "Critical Care",
+   "doi": "https://doi.org/10.1186/s13054-026-06248-7",
+   "openalex": "https://openalex.org/W7203540008",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique",
+    "programme-speak-up"
+   ]
+  },
+  {
+   "titre": "Patient Perspectives of Health Care Teams: A Narrative Review",
+   "date": "2026-08-24",
+   "type": "review",
+   "revue": "Medical Care Research and Review",
+   "doi": "https://doi.org/10.1177/10775587261477957",
+   "openalex": "https://openalex.org/W7204157943",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies",
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Culture and the Intensive Care Unit Team: Factors Driving Teamwork, Safety, Quality, and Well-Being",
+   "date": "2026-08-26",
+   "type": "review",
+   "revue": "Critical Care Clinics",
+   "doi": "https://doi.org/10.1016/j.ccc.2026.07.003",
+   "openalex": "https://openalex.org/W7204242987",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "conseil-supervision-equite",
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "Communication and medical errors: a bibliometric analysis of research trends and knowledge structures",
+   "date": "2026-08-28",
+   "type": "review",
+   "revue": "Frontiers in Medicine",
+   "doi": "https://doi.org/10.3389/fmed.2026.1856744",
+   "openalex": "https://openalex.org/W7204536486",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee",
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Linking Healthcare Quality and Knowledge Management in Traditional and Ethnomedicine-Oriented Hospitals: A Scoping Review and Implementation Framework",
+   "date": "2026-08-29",
+   "type": "review",
+   "revue": "Cureus",
+   "doi": "https://doi.org/10.7759/cureus.115408",
+   "openalex": "https://openalex.org/W7204630833",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs",
+    "formation-antiracisme"
+   ]
+  },
+  {
+   "titre": "Recommendations from the Spanish Society of Medical Oncology to advance the humanization in cancer care",
+   "date": "2026-09-03",
+   "type": "review",
+   "revue": "Clinical & Translational Oncology",
+   "doi": "https://doi.org/10.1007/s12094-026-04513-3",
+   "openalex": "https://openalex.org/W7207847859",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee",
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "From information to action― a phase-based analysis of patient engagement in inpatient fall prevention: A scoping review",
+   "date": "2026-09-10",
+   "type": "review",
+   "revue": "International Journal of Nursing Studies Advances",
+   "doi": "https://doi.org/10.1016/j.ijnsa.2026.100677",
+   "openalex": "https://openalex.org/W7212143183",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee",
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "From Patient Voice to Organizational Adaptability: A Critical Narrative Review and Conceptual Model for Personalized Care",
+   "date": "2026-09-17",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14183064",
+   "openalex": "https://openalex.org/W7213862932",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient",
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Exploring teacher identity formation in outdoor education: a systematic literature review",
+   "date": "2026-10-15",
+   "type": "review",
+   "revue": "Asia-Pacific Journal of Teacher Education",
+   "doi": "https://doi.org/10.1080/1359866x.2026.2737252",
+   "openalex": "https://openalex.org/W7221886062",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "conseil-supervision-equite",
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "Getting by “With a Little Help From My Friends”: Collegial and peer support in allergy-immunology",
+   "date": "2026-10-21",
+   "type": "review",
+   "revue": "Journal of Allergy and Clinical Immunology Global",
+   "doi": "https://doi.org/10.1016/j.jacig.2026.100804",
+   "openalex": "https://openalex.org/W7223096079",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement",
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "Shared Decision-Making in Cosmetic Procedures and Aesthetic Plastic Surgery: A Systematic Review of Decision Aids, Clinical Benefits, Ethical Challenges, and Future Perspectives",
+   "date": "2026-10-29",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14213672",
+   "openalex": "https://openalex.org/W7224652560",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee",
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Peran Budaya Organisasi Dan Keterlibatan Karyawan Dalam Keberhasilan Implementasi Lean Management Di Rumah Sakit: Systematic Literature Review",
+   "date": "2026-10-31",
+   "type": "review",
+   "revue": "Jurnal Manajemen dan Administrasi Rumah Sakit Indonesia (MARSI)",
+   "doi": "https://doi.org/10.52643/marsi.v10i4.9254",
+   "openalex": "https://openalex.org/W7247567353",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "conseil-supervision-equite",
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "Integrated Hospital Governance for Quality, Safety and Value: A Narrative Review and Provisional Framework for Evaluation",
+   "date": "2026-11-12",
+   "type": "review",
+   "revue": "Journal of Evaluation in Clinical Practice",
+   "doi": "https://doi.org/10.1111/jep.70748",
+   "openalex": "https://openalex.org/W7225897337",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "regles-arbitrage-desaccords",
+    "conseil-supervision-equite"
+   ]
+  },
+  {
+   "titre": "Bridging the Gap Between Efficacy and Practice: A Systematic Review of Shared Decision-Making in Severe Mental Illness",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "Journal of Multidisciplinary Healthcare",
+   "doi": "https://doi.org/10.2147/jmdh.s610845",
+   "openalex": "https://openalex.org/W7164895562",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Virtual Reality in Health Information and Patient Outcomes: A Literature Review.",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "PubMed",
+   "doi": null,
+   "openalex": "https://openalex.org/W4417274908",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "Exploring patient satisfaction, care experience, and access to primary care services — who are we listening to? a systematic scoping review of surveys",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "British Journal of General Practice",
+   "doi": "https://doi.org/10.3399/bjgp.2025.0525",
+   "openalex": "https://openalex.org/W7163076037",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Problem-based learning in the age of generative AI: A structured blueprint for medical curricula",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "Zeitschrift für Evidenz Fortbildung und Qualität im Gesundheitswesen",
+   "doi": "https://doi.org/10.1016/j.zefq.2026.03.012",
+   "openalex": "https://openalex.org/W7163009364",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Thematic Evolution in Medical Education Research (2000–2024): A Large-Scale BERTopic Analysis",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "Advances in Medical Education and Practice",
+   "doi": "https://doi.org/10.2147/amep.s618140",
+   "openalex": "https://openalex.org/W7166652434",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Raising Emotionally Healthy ICU Doctors: From Burnout to Resilience – a Comprehensive Review of the Emotional Wellbeing of Intensive Care Physicians",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "SN Comprehensive Clinical Medicine",
+   "doi": "https://doi.org/10.1007/s42399-026-02441-5",
+   "openalex": "https://openalex.org/W7163063661",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Workplace Stress and Coping Mechanisms among Multidisciplinary Healthcare Professionals A Systematic Review",
+   "date": "2026-06-01",
+   "type": "review",
+   "revue": "Journal of Advances and Scholarly Researches in Allied Education",
+   "doi": "https://doi.org/10.29070/mm0pfa62",
+   "openalex": "https://openalex.org/W7169754551",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Digital platforms and shared decision-making tools for home wound care: An integrative review",
+   "date": "2026-06-02",
+   "type": "review",
+   "revue": "International Journal of Nursing Studies",
+   "doi": "https://doi.org/10.1016/j.ijnurstu.2026.105609",
+   "openalex": "https://openalex.org/W7163128659",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Exploring how to improve experimenter training in experimental psychopathology: Lessons from and for the trauma film paradigm",
+   "date": "2026-06-03",
+   "type": "review",
+   "revue": "Clinical Psychology Review",
+   "doi": "https://doi.org/10.1016/j.cpr.2026.102765",
+   "openalex": "https://openalex.org/W7163353699",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "The current status and influencing factors of medication literacy among patients with cardiovascular diseases: a systematic review and meta-analysis",
+   "date": "2026-06-03",
+   "type": "review",
+   "revue": "Frontiers in Pharmacology",
+   "doi": "https://doi.org/10.3389/fphar.2026.1849302",
+   "openalex": "https://openalex.org/W7163381324",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Solving for Engagement: A Systematic Review of Task Variation and Problem-Solving Demands in Motivating Employees",
+   "date": "2026-06-03",
+   "type": "review",
+   "revue": "Administrative Sciences",
+   "doi": "https://doi.org/10.3390/admsci16060266",
+   "openalex": "https://openalex.org/W7163322925",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Simulation-Based Training for Coronary Artery Bypass Grafting: Systematic Review and Meta-analysis",
+   "date": "2026-06-04",
+   "type": "review",
+   "revue": "Journal of surgical education",
+   "doi": "https://doi.org/10.1016/j.jsurg.2026.104010",
+   "openalex": "https://openalex.org/W7163581223",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Validity of constructed‐response situational judgement tests in health professions education: A systematic review and meta‐analysis",
+   "date": "2026-06-04",
+   "type": "review",
+   "revue": "Medical Education",
+   "doi": "https://doi.org/10.1111/medu.70245",
+   "openalex": "https://openalex.org/W7163533008",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "recrutement-structure"
+   ]
+  },
+  {
+   "titre": "Health Literacy Interventions and Knowledge Regarding Cardiovascular Diseases among Adults: A Systematic Review",
+   "date": "2026-06-06",
+   "type": "review",
+   "revue": "International Journal of Drug Delivery Technology",
+   "doi": "https://doi.org/10.25258/ijddt.16.47s.52",
+   "openalex": "https://openalex.org/W7163747354",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "communication-litteratie"
+   ]
+  },
+  {
+   "titre": "Effects of online advance care planning (ACP) decision aid programmes on adults with cancer: a systematic review and meta-analysis",
+   "date": "2026-06-06",
+   "type": "review",
+   "revue": "BMC Palliative Care",
+   "doi": "https://doi.org/10.1186/s12904-026-02184-z",
+   "openalex": "https://openalex.org/W7163750471",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Facilitating patient-professional dialogue about complementary and alternative medicine in routine cancer care: A scoping review of interventions",
+   "date": "2026-06-08",
+   "type": "review",
+   "revue": "Patient Education and Counseling",
+   "doi": "https://doi.org/10.1016/j.pec.2026.109732",
+   "openalex": "https://openalex.org/W7163898483",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "From case-control averages to validated subgroups: Interpreting inflammatory and neuroaxonal-injury biomarkers in schizophrenia and major depression",
+   "date": "2026-06-08",
+   "type": "review",
+   "revue": "Brain Behavior & Immunity - Health",
+   "doi": "https://doi.org/10.1016/j.bbih.2026.101285",
+   "openalex": "https://openalex.org/W7163889503",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "MEKANISME INTERPERSONAL EFEKTIVITAS TIM KERJA DI ERA FLEKSIBEL: SYSTEMATIC LITERATURE REVIEW PREDIKTOR PSIKOLOGIS DAN KOMUNIKASI",
+   "date": "2026-06-08",
+   "type": "review",
+   "revue": "PSIKOLOGI KONSELING",
+   "doi": "https://doi.org/10.24114/145dj833",
+   "openalex": "https://openalex.org/W7167247756",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Outpatient step-up dosing of bispecific antibodies in relapsed or refractory multiple myeloma: an oncology nursing framework for monitoring and supportive care",
+   "date": "2026-06-09",
+   "type": "review",
+   "revue": "Frontiers in Oncology",
+   "doi": "https://doi.org/10.3389/fonc.2026.1859755",
+   "openalex": "https://openalex.org/W7164045423",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Algorithmic inclusion? The role of AI-assisted inclusive leadership in shaping gendered outcomes in multicultural academic teams",
+   "date": "2026-06-09",
+   "type": "review",
+   "revue": "Frontiers in Psychology",
+   "doi": "https://doi.org/10.3389/fpsyg.2026.1808574",
+   "openalex": "https://openalex.org/W7163988489",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Psychological Well-Being and Innovative Work Behaviour Among Entrepreneurs: A Systematic Review and Integrative Theoretical Framework",
+   "date": "2026-06-09",
+   "type": "review",
+   "revue": "African Scientific Journal",
+   "doi": "https://doi.org/10.5281/zenodo.20613747",
+   "openalex": "https://openalex.org/W7163990788",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Determinants of Health Service Quality in Health Service Institutions in The Era of The Regional Public Service Agency (BLUD): Systematic Literature Review",
+   "date": "2026-06-10",
+   "type": "review",
+   "revue": "Siber Nusantara of Economic and Finance Review",
+   "doi": "https://doi.org/10.38035/snefr.v2i2.832",
+   "openalex": "https://openalex.org/W7165461022",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Evolving Competences of Nurse Mentors in Clinical Education: A Mini-Review of Recent International Evidence",
+   "date": "2026-06-11",
+   "type": "review",
+   "revue": "Interdisciplinary Journal of Nursing and Health",
+   "doi": "https://doi.org/10.82051/ijnh-2026-264",
+   "openalex": "https://openalex.org/W7164325469",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Blended and Technology-Enhanced Education in Pediatric Emergency Nursing: A Systematic Review",
+   "date": "2026-06-11",
+   "type": "review",
+   "revue": "Pediatric Reports",
+   "doi": "https://doi.org/10.3390/pediatric18030080",
+   "openalex": "https://openalex.org/W7165050562",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "How cultural safety is conceptualized, operationalized & evaluated in health services systems: A scoping review",
+   "date": "2026-06-17",
+   "type": "review",
+   "revue": "Social Sciences & Humanities Open",
+   "doi": "https://doi.org/10.1016/j.ssaho.2026.103041",
+   "openalex": "https://openalex.org/W7165050350",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Promoting Brain Health in the Context of Normal Aging and Mild Cognitive Impairment: A Tutorial",
+   "date": "2026-06-18",
+   "type": "review",
+   "revue": "American Journal of Speech-Language Pathology",
+   "doi": "https://doi.org/10.1044/2026_ajslp-25-00494",
+   "openalex": "https://openalex.org/W7165185729",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Preoperative Nonpharmacological Anxiety Management in Adult Ophthalmic Surgery: A Scoping Review",
+   "date": "2026-06-18",
+   "type": "review",
+   "revue": "Journal of PeriAnesthesia Nursing",
+   "doi": "https://doi.org/10.1016/j.jopan.2026.05.034",
+   "openalex": "https://openalex.org/W7165195929",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Health literacy in perioperative care: toward better shared decision-making through navigation and communication design",
+   "date": "2026-06-19",
+   "type": "review",
+   "revue": "Journal of Anesthesia",
+   "doi": "https://doi.org/10.1007/s00540-026-03805-w",
+   "openalex": "https://openalex.org/W7165151115",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "The role of immersive extended reality for the development and evaluation of clinical reasoning in health professions education: A scoping review",
+   "date": "2026-06-22",
+   "type": "review",
+   "revue": "Medical Teacher",
+   "doi": "https://doi.org/10.1080/0142159x.2026.2688559",
+   "openalex": "https://openalex.org/W7165529085",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "How to… conduct a systematic review to inform practice, policy and research in healthcare simulation",
+   "date": "2026-06-22",
+   "type": "review",
+   "revue": "Journal of Healthcare Simulation",
+   "doi": "https://doi.org/10.54531/jgpf2091",
+   "openalex": "https://openalex.org/W7165631049",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Optimizing Surgical Performance: Evidence-Based Feedback Strategies for Trainees and Junior Staff",
+   "date": "2026-06-22",
+   "type": "review",
+   "revue": "Cureus",
+   "doi": "https://doi.org/10.7759/cureus.111316",
+   "openalex": "https://openalex.org/W7165546781",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Cascade Testing Barriers: How to Overcome?",
+   "date": "2026-06-23",
+   "type": "review",
+   "revue": "International Journal of Cancer",
+   "doi": "https://doi.org/10.1002/ijc.70604",
+   "openalex": "https://openalex.org/W7165656580",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "European simulation-based education and training in anaesthesiology and intensive care: evidence, value and inevitable evolution",
+   "date": "2026-06-23",
+   "type": "review",
+   "revue": "European Journal of Anaesthesiology",
+   "doi": "https://doi.org/10.1097/eja.0000000000002448",
+   "openalex": "https://openalex.org/W7165740036",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Health Care Quality Measures: Methodological Considerations and the Role of the Consensus-Based Entity (Battelle Partnership for Quality Measurement)",
+   "date": "2026-06-24",
+   "type": "review",
+   "revue": "Thoracic surgery clinics/Thorac. surg. clin.",
+   "doi": "https://doi.org/10.1016/j.thorsurg.2026.05.009",
+   "openalex": "https://openalex.org/W7165810595",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "FACTORS INFLUENCING PATIENT RECRUITMENT INTO HEALTHCARE RESEARCH: A QUALITATIVE NARRATIVE REVIEW",
+   "date": "2026-06-24",
+   "type": "review",
+   "revue": "International Journal of Health Services Research and Policy",
+   "doi": "https://doi.org/10.33457/ijhsrp.1867190",
+   "openalex": "https://openalex.org/W7165795015",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Expert opinion in decision-making: a systematic review of methods and the INTEGRITY framework for incorporating expert consultation into research",
+   "date": "2026-06-24",
+   "type": "review",
+   "revue": "Research Integrity and Peer Review",
+   "doi": "https://doi.org/10.1186/s41073-026-00213-2",
+   "openalex": "https://openalex.org/W7165612860",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Cultural Safety for Transgender, Nonbinary, and Gender-Expansive Patients",
+   "date": "2026-06-25",
+   "type": "review",
+   "revue": "Nursing Clinics of North America",
+   "doi": "https://doi.org/10.1016/j.cnur.2026.04.001",
+   "openalex": "https://openalex.org/W7165868143",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Applications, Challenges, and Future Directions of Large Language Models in Health Care Communication: Scoping Review",
+   "date": "2026-06-26",
+   "type": "review",
+   "revue": "Journal of Medical Internet Research",
+   "doi": "https://doi.org/10.2196/84726",
+   "openalex": "https://openalex.org/W7166123255",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Science Is About Thinking: How Can We Protect Thinking Time in a Distracted Digital World?",
+   "date": "2026-06-27",
+   "type": "review",
+   "revue": "Brain Sciences",
+   "doi": "https://doi.org/10.3390/brainsci16070677",
+   "openalex": "https://openalex.org/W7166673594",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Budaya Keselamatan Pasien dan Fenomena Underreporting Insiden Keselamatan Pasien di Rumah Sakit: Suatu Systematic Literature Review tentang Peran Just Culture, Dukungan Manajemen, dan Respons Nonpunitif",
+   "date": "2026-06-28",
+   "type": "review",
+   "revue": "Ekasakti Jurnal Penelitian & Pengabdian",
+   "doi": "https://doi.org/10.31933/ejpp.v6i2.1447",
+   "openalex": "https://openalex.org/W7167240485",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Psychological wellbeing of healthcare professionals in regional, rural and remote emergency departments: an integrative review",
+   "date": "2026-06-29",
+   "type": "review",
+   "revue": "BMC Emergency Medicine",
+   "doi": "https://doi.org/10.1186/s12873-026-01660-2",
+   "openalex": "https://openalex.org/W7166588576",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Feminist perspectives on labiaplasty: liberation, objectification, or medicalization of normal anatomy?",
+   "date": "2026-06-30",
+   "type": "review",
+   "revue": "Sexual Medicine Reviews",
+   "doi": "https://doi.org/10.1093/sxmrev/qeag045",
+   "openalex": "https://openalex.org/W7167489209",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Factors influencing workplace collaboration and learning between resident doctors and senior nurses: a scoping review",
+   "date": "2026-06-30",
+   "type": "review",
+   "revue": "Advances in Health Sciences Education",
+   "doi": "https://doi.org/10.1007/s10459-026-10557-5",
+   "openalex": "https://openalex.org/W7166743857",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "When We Thrive, How Will We Behave? A Meta-Analysis of Thriving and Work Behaviors Across Countries and Gender",
+   "date": "2026-06-30",
+   "type": "review",
+   "revue": "Journal of East European Management Studies",
+   "doi": "https://doi.org/10.31083/jeems39900",
+   "openalex": "https://openalex.org/W7167592598",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Compassionate Arts-Based Clinical Education (C-ACE): A Narrative Review and Translational Framework for Clinician Well-Being, Empathy and Patient Safety",
+   "date": "2026-06-30",
+   "type": "review",
+   "revue": "Medical - Clinical - Research",
+   "doi": "https://doi.org/10.52106/3069-9088.1025",
+   "openalex": "https://openalex.org/W7168270740",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Optimizing Medication Use in Older Adults in Primary Care: A Systematic Review of the Effectiveness of Deprescribing Interventions",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "Geriatrics and gerontology international/Geriatrics & gerontology international",
+   "doi": "https://doi.org/10.1111/ggi.70677",
+   "openalex": "https://openalex.org/W7170140795",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "The Evolving Role of Anti-VEGF Therapy in Proliferative Diabetic Retinopathy: Evidence, Challenges, and Future Directions",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "Clinical ophthalmology",
+   "doi": "https://doi.org/10.2147/opth.s620330",
+   "openalex": "https://openalex.org/W7170094493",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Aligning awareness, systems and policy to increase equitable access to genomically driven cancer care",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "BMJ Oncology",
+   "doi": "https://doi.org/10.1136/bmjonc-2025-000856",
+   "openalex": "https://openalex.org/W7204585099",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "A Systematic Review and Narrative Synthesis of Studies Investigating Shared Decision Making prior to Emergency Surgery",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "MDM Policy & Practice",
+   "doi": "https://doi.org/10.1177/23814683261499337",
+   "openalex": "https://openalex.org/W7236642678",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Evidence on the links between patient experience and safety: a systematic review",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "BMJ Open Quality",
+   "doi": "https://doi.org/10.1136/bmjoq-2026-004150",
+   "openalex": "https://openalex.org/W7172336164",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Personalized Learning in Health Professions Education: A Comprehensive Review",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "Advances in Medical Education and Practice",
+   "doi": "https://doi.org/10.2147/amep.s612028",
+   "openalex": "https://openalex.org/W7167798393",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Leadership in Graduate Medical Education",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "Medical Clinics of North America",
+   "doi": "https://doi.org/10.1016/j.mcna.2026.05.005",
+   "openalex": "https://openalex.org/W7166823769",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Patients and staff perspectives on hospital ward strain and its impacts on patient care and the workforce: a mixed-methods systematic review",
+   "date": "2026-07-01",
+   "type": "review",
+   "revue": "International Journal for Quality in Health Care",
+   "doi": "https://doi.org/10.1093/intqhc/mzag101",
+   "openalex": "https://openalex.org/W7170039002",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "programme-speak-up"
+   ]
+  },
+  {
+   "titre": "Surgery on the edge: shaping the future between motivation, burnout, and gender inequities—a narrative review",
+   "date": "2026-07-02",
+   "type": "review",
+   "revue": "Updates in Surgery",
+   "doi": "https://doi.org/10.1007/s13304-026-02748-x",
+   "openalex": "https://openalex.org/W7167034276",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Parenthood in US Medical Training Across Specialty Groups: Scoping Review",
+   "date": "2026-07-02",
+   "type": "review",
+   "revue": "JMIR Medical Education",
+   "doi": "https://doi.org/10.2196/87284",
+   "openalex": "https://openalex.org/W7167032073",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Effectiveness of decision aids on decisional conflict and treatment or disease knowledge among women diagnosed with breast cancer: a systematic review and meta-analysis",
+   "date": "2026-07-03",
+   "type": "review",
+   "revue": "Journal of Cancer Survivorship",
+   "doi": "https://doi.org/10.1007/s11764-026-02075-5",
+   "openalex": "https://openalex.org/W7167238716",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Digital Health Communication Between Healthcare Providers and Patients During COVID-19: A Narrative Review",
+   "date": "2026-07-03",
+   "type": "review",
+   "revue": "INJECT (Interdisciplinary Journal of Communication)",
+   "doi": "https://doi.org/10.18326/inject.v11i2.7200",
+   "openalex": "https://openalex.org/W7167351312",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Micromanagement in Healthcare: A Narrative Review of Antecedents, Consequences, and Mitigation Strategies",
+   "date": "2026-07-05",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14131995",
+   "openalex": "https://openalex.org/W7167468095",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "A new paradigm for esophageal disease management: the application and future prospects of Shared Decision Making (SDM)",
+   "date": "2026-07-06",
+   "type": "review",
+   "revue": "World Journal of Surgical Oncology",
+   "doi": "https://doi.org/10.1186/s12957-026-04487-0",
+   "openalex": "https://openalex.org/W7167425114",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Effectiveness of Decision Aids for Breast Cancer Treatment: A Systematic Review and Meta-Analysis",
+   "date": "2026-07-06",
+   "type": "review",
+   "revue": "Cancer Nursing",
+   "doi": "https://doi.org/10.1097/ncc.0000000000001574",
+   "openalex": "https://openalex.org/W7169765334",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "BARRIERS AND ENABLERS OF A REPORTING CULTURE: A SYSTEMATIC REVIEW OF PATIENT SAFETY INCIDENT REPORTING BY HOSPITAL HEALTHCARE WORKERS",
+   "date": "2026-07-06",
+   "type": "review",
+   "revue": "Nurse and Health Jurnal Keperawatan",
+   "doi": "https://doi.org/10.36720/nhjk.v15i1.904",
+   "openalex": "https://openalex.org/W7167494175",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "culture-juste"
+   ]
+  },
+  {
+   "titre": "Clinical Nursing for Climate Justice and Planetary Health",
+   "date": "2026-07-10",
+   "type": "review",
+   "revue": "Nursing Clinics of North America",
+   "doi": "https://doi.org/10.1016/j.cnur.2026.06.003",
+   "openalex": "https://openalex.org/W7167922212",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Education and training models for point-of-care ultrasound in perioperative medicine: a narrative review",
+   "date": "2026-07-10",
+   "type": "review",
+   "revue": "Frontiers in Medicine",
+   "doi": "https://doi.org/10.3389/fmed.2026.1873520",
+   "openalex": "https://openalex.org/W7167940535",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "A systematic review of patient decision aids for hypertension",
+   "date": "2026-07-11",
+   "type": "review",
+   "revue": "BMC Medical Informatics and Decision Making",
+   "doi": "https://doi.org/10.1186/s12911-026-03700-0",
+   "openalex": "https://openalex.org/W7168048208",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Caregiver Experiences of Intervention for Paediatric Feeding Disorder: A Scoping Review",
+   "date": "2026-07-11",
+   "type": "review",
+   "revue": "Acta Paediatrica",
+   "doi": "https://doi.org/10.1111/apa.70675",
+   "openalex": "https://openalex.org/W7168032278",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Use of the Teach-Back Method in Adults with Cardiovascular Disease: A Scoping Review",
+   "date": "2026-07-13",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14142093",
+   "openalex": "https://openalex.org/W7168164992",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Health literacy–sensitive self-management interventions for chronic obstructive pulmonary disease: a systematic review and meta-analysis",
+   "date": "2026-07-13",
+   "type": "review",
+   "revue": "npj Primary Care Respiratory Medicine",
+   "doi": "https://doi.org/10.1038/s41533-026-00539-w",
+   "openalex": "https://openalex.org/W7168130919",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "communication-litteratie"
+   ]
+  },
+  {
+   "titre": "Teleconsultations Compared to In-Person Consultations in Pre-Anesthetic Evaluation: a Systematic Review with Meta-Analysis and Trial Sequential Analysis of Randomized Clinical Trials",
+   "date": "2026-07-14",
+   "type": "review",
+   "revue": "Periódicos Brasil Pesquisa Científica",
+   "doi": "https://doi.org/10.36557/2674-9432.2026v5n5p650-666",
+   "openalex": "https://openalex.org/W7168963291",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "A Systematic Review of Healthcare Providers’ Approaches to Practices That Contribute to Secondary Victimization of Sexual Assault Survivors",
+   "date": "2026-07-14",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14142111",
+   "openalex": "https://openalex.org/W7168252558",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Embracing Digital as a Paradigm Shift in Medical Affairs",
+   "date": "2026-07-14",
+   "type": "review",
+   "revue": "Pharmaceutical Medicine",
+   "doi": "https://doi.org/10.1007/s40290-026-00623-z",
+   "openalex": "https://openalex.org/W7168289756",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "A systematic literature review of cultural concepts taught by pharmacist preceptors during pharmacy student experiential placements",
+   "date": "2026-07-15",
+   "type": "review",
+   "revue": "Currents in Pharmacy Teaching and Learning",
+   "doi": "https://doi.org/10.1016/j.cptl.2026.102740",
+   "openalex": "https://openalex.org/W7168429301",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Implementation of shared decision-making in the management of chronic musculoskeletal pain: A scoping review",
+   "date": "2026-07-20",
+   "type": "review",
+   "revue": "Patient Education and Counseling",
+   "doi": "https://doi.org/10.1016/j.pec.2026.109773",
+   "openalex": "https://openalex.org/W7169791249",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Obstetric management and counseling for threatened periviable birth",
+   "date": "2026-07-20",
+   "type": "review",
+   "revue": "Current Opinion in Obstetrics & Gynecology",
+   "doi": "https://doi.org/10.1097/gco.0000000000001130",
+   "openalex": "https://openalex.org/W7169797022",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "The RESTORE Framework: An Integrative Theory of Resilience and Sustainable Thriving in Nursing Academia",
+   "date": "2026-07-20",
+   "type": "review",
+   "revue": "Journal of Advanced Nursing",
+   "doi": "https://doi.org/10.1111/jan.70666",
+   "openalex": "https://openalex.org/W7169798370",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Communication Barriers in Patient-Provider Interactions in Health Care: Scoping Review",
+   "date": "2026-07-21",
+   "type": "review",
+   "revue": "Journal of Medical Internet Research",
+   "doi": "https://doi.org/10.2196/79744",
+   "openalex": "https://openalex.org/W7169877203",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Interventions to prevent sexual harassment in universities: an umbrella review of systematic reviews",
+   "date": "2026-07-23",
+   "type": "review",
+   "revue": "BMC Public Health",
+   "doi": "https://doi.org/10.1186/s12889-026-28435-5",
+   "openalex": "https://openalex.org/W7170162792",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-temoins"
+   ]
+  },
+  {
+   "titre": "Healthcare Utilization and Access Barriers among Particularly Vulnerable Tribal Groups (PVTGs) in India: A Systematic Review and Meta-analysis",
+   "date": "2026-07-24",
+   "type": "review",
+   "revue": "International Journal of Scientific and Research Publications",
+   "doi": "https://doi.org/10.29322/ijsrp.16.07.2026.p17504",
+   "openalex": "https://openalex.org/W7204004594",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Overwhelmed and Unnoticed—Burnout in Biomedical Scientists: A Narrative Review",
+   "date": "2026-07-25",
+   "type": "review",
+   "revue": "International Journal of Environmental Research and Public Health",
+   "doi": "https://doi.org/10.3390/ijerph23080963",
+   "openalex": "https://openalex.org/W7171353472",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Translating Genomic Competencies Into Cancer Nursing Practice: A Scoping Review",
+   "date": "2026-07-27",
+   "type": "review",
+   "revue": "Journal of Clinical Nursing",
+   "doi": "https://doi.org/10.1111/jocn.70470",
+   "openalex": "https://openalex.org/W7171432420",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Shared Decision making aids in palliative care: A systematic review & meta-analysis of randomized controlled trials",
+   "date": "2026-07-28",
+   "type": "review",
+   "revue": "Palliative Medicine",
+   "doi": "https://doi.org/10.1177/02692163261464375",
+   "openalex": "https://openalex.org/W7171551927",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Measures of recovery used in clinical settings among people with opioid use disorder: a rapid review of the literature",
+   "date": "2026-07-28",
+   "type": "review",
+   "revue": "Addiction Science & Clinical Practice",
+   "doi": "https://doi.org/10.1186/s13722-026-00700-3",
+   "openalex": "https://openalex.org/W7171520564",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Feedback and Feedback Culture in Medical Education: Evolution, Evidence, and Emerging Horizons",
+   "date": "2026-07-28",
+   "type": "review",
+   "revue": "International Medical Education",
+   "doi": "https://doi.org/10.3390/ime5030071",
+   "openalex": "https://openalex.org/W7171546142",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Best Evidence Summary for the Management of Frailty in Elderly Patients in Emergency Department–Integrative Review",
+   "date": "2026-07-29",
+   "type": "review",
+   "revue": "Nursing Open",
+   "doi": "https://doi.org/10.1002/nop2.70720",
+   "openalex": "https://openalex.org/W7171890203",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "Beyond Tradition: Building the Organizational Infrastructure for Nursing Innovation",
+   "date": "2026-07-29",
+   "type": "review",
+   "revue": "Creative Nursing",
+   "doi": "https://doi.org/10.1177/10784535261472789",
+   "openalex": "https://openalex.org/W7171876303",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "The global health workforce crisis toward 2030: A scoping review and systems-based policy framework",
+   "date": "2026-07-29",
+   "type": "review",
+   "revue": "Public Health in Practice",
+   "doi": "https://doi.org/10.1016/j.puhip.2026.100836",
+   "openalex": "https://openalex.org/W7171560445",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Nurse-led care clinics: transformative healthcare model or modern branding buzzword? A critical systematic review",
+   "date": "2026-07-30",
+   "type": "review",
+   "revue": "International Journal of Research in Medical Sciences",
+   "doi": "https://doi.org/10.18203/2320-6012.ijrms20262653",
+   "openalex": "https://openalex.org/W7171842399",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Workplace Mental Health Programs for Healthcare Workers: A Systematic Review",
+   "date": "2026-07-30",
+   "type": "review",
+   "revue": "International Journal of Environmental Research and Public Health",
+   "doi": "https://doi.org/10.3390/ijerph23081002",
+   "openalex": "https://openalex.org/W7171789098",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Internal Communication Conditions Shaping Employee Voice and Organizational Silence: A Systematic Review of Scopus-Indexed Empirical Studies",
+   "date": "2026-07-31",
+   "type": "review",
+   "revue": "F1000Research",
+   "doi": "https://doi.org/10.12688/f1000research.187147.1",
+   "openalex": "https://openalex.org/W7171971318",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Nursing‐Led Support Across the Standard Care–Clinical Trial–Standard Care Pathway in Inflammatory Bowel Disease: A Review With Realist‐Informed Interpretation",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "JGH Open",
+   "doi": "https://doi.org/10.1002/jgh3.70458",
+   "openalex": "https://openalex.org/W7203760208",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "AI-Augmented Teach-Back in Dentistry: From Patient Education to Verified Clinical Understanding",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "Cureus",
+   "doi": "https://doi.org/10.7759/cureus.113774",
+   "openalex": "https://openalex.org/W7172217157",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "“You’ll be Fine. Probably.” Communicating Risk in Clinical Medicine",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "Mayo Clinic Proceedings",
+   "doi": "https://doi.org/10.1016/j.mayocp.2026.08.008",
+   "openalex": "https://openalex.org/W7204185273",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Integration of the patient, caregiver and community voice into paediatric care, education and research: the SickKids model of advisor-centred engagement",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2025-106535",
+   "openalex": "https://openalex.org/W7204600806",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "Hospital Tariff Setting, Patient Experience, and Patient Satisfaction under New Public Management Reforms: A Systematic Review",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "Journal of Health and Nutrition Research",
+   "doi": "https://doi.org/10.56303/jhnresearch.v5i2.1456",
+   "openalex": "https://openalex.org/W7171971940",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Systematic Review and Meta-analysis of the Efficacy of Simulation Training in Gynecologic Laparoscopy",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "Journal of Minimally Invasive Gynecology",
+   "doi": "https://doi.org/10.1016/j.jmig.2026.08.029",
+   "openalex": "https://openalex.org/W7204711826",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Factors Influencing Nurses' Experiences and Support as Second Victims Following Adverse Events: A Scoping Review",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "Nursing Open",
+   "doi": "https://doi.org/10.1002/nop2.70556",
+   "openalex": "https://openalex.org/W7202340169",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Understanding the contexts and mechanisms that drive high-quality maternity care outcomes within organisations: generating 11 initial programme theories as phase 1 of a realist review",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-119351",
+   "openalex": "https://openalex.org/W7204839065",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "How nurses contribute to medical treatment decision-making with physicians: a scoping review",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2025-112842",
+   "openalex": "https://openalex.org/W7203829995",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "programme-speak-up"
+   ]
+  },
+  {
+   "titre": "Burnout among US radiation oncologists and suggested interventions—a narrative review",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "International Journal of Radiation Oncology*Biology*Physics",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2026.07.054",
+   "openalex": "https://openalex.org/W7203662531",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Addressing Racial and Ethnic Inequities in Pediatric Pain Management in Emergent Settings",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "PEDIATRICS",
+   "doi": "https://doi.org/10.1542/peds.2026-076070e",
+   "openalex": "https://openalex.org/W7165051221",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "tableau-bord-equite"
+   ]
+  },
+  {
+   "titre": "Female Leadership in Emergency Medicine: A Narrative Review (1999–2024)",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "Journal of Healthcare Leadership",
+   "doi": "https://doi.org/10.2147/jhl.s617088",
+   "openalex": "https://openalex.org/W7204154751",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "Mentorship initiatives supporting grant acquisition and research capacity among early-career African scientists: systematic review and meta-synthesis",
+   "date": "2026-08-01",
+   "type": "review",
+   "revue": "The Lancet Regional Health - Africa",
+   "doi": "https://doi.org/10.1016/j.lanafr.2026.100144",
+   "openalex": "https://openalex.org/W7204460090",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "Past, Present and Future: A Historical Analysis and Reflection of 100 Years of Nursing Leadership",
+   "date": "2026-08-02",
+   "type": "review",
+   "revue": "Nursing Inquiry",
+   "doi": "https://doi.org/10.1111/nin.70152",
+   "openalex": "https://openalex.org/W7172204925",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Global Trends, Inequalities, and Citation Dynamics in Burnout Research Among Healthcare Professionals: A Bibliometric Analysis (1987–2024)",
+   "date": "2026-08-02",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14152356",
+   "openalex": "https://openalex.org/W7172298583",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "In search of guidance for cultural safety in physiotherapy with Pacific peoples: A narrative review",
+   "date": "2026-08-03",
+   "type": "review",
+   "revue": "New Zealand Journal of Physiotherapy",
+   "doi": "https://doi.org/10.15619/nzjp.v54i2.463",
+   "openalex": "https://openalex.org/W7172348444",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-antiracisme"
+   ]
+  },
+  {
+   "titre": "Online Negative Reviews and Complaints in Healthcare and Dentistry: A Narrative Review of Patient Experiences",
+   "date": "2026-08-05",
+   "type": "review",
+   "revue": "Hygiene",
+   "doi": "https://doi.org/10.3390/hygiene6030049",
+   "openalex": "https://openalex.org/W7172493301",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "A Systematic Review of Healthcare Providers’ Approaches to Practices That Contribute to Secondary Victimization of Sexual Assault Survivors",
+   "date": "2026-08-05",
+   "type": "review",
+   "revue": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+   "doi": "https://doi.org/10.17615/ax4f-4z49",
+   "openalex": "https://openalex.org/W7172488220",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Psychological Safety and Organizational Communication in Improving Team Effectiveness: A Systematic Literature Review in Organizational Behavior Perspective",
+   "date": "2026-08-05",
+   "type": "review",
+   "revue": "Journal of Creative Power and Ambition",
+   "doi": "https://doi.org/10.70610/jcpa.v4i02.1785",
+   "openalex": "https://openalex.org/W7172508559",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Perceived Value And Destination Image : Systematic Literature Reviews",
+   "date": "2026-08-05",
+   "type": "review",
+   "revue": "Jurnal Ekonomi Manajemen dan Bisnis (JEMB)",
+   "doi": "https://doi.org/10.47233/jemb.v5i2.5197",
+   "openalex": "https://openalex.org/W7196941959",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Learner handover in surgical and procedural training: continuity of coaching or reputational contamination? A narrative review",
+   "date": "2026-08-05",
+   "type": "review",
+   "revue": "Postgraduate Medical Journal",
+   "doi": "https://doi.org/10.1093/postmj/qgag103",
+   "openalex": "https://openalex.org/W7196966524",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "The Role Of Stress, Resilience, And Social Support In Academic Burnout Among Medical Students : A Systematic Review",
+   "date": "2026-08-05",
+   "type": "review",
+   "revue": "Journal of Innovation Research and Knowledge",
+   "doi": null,
+   "openalex": "https://openalex.org/W7221277255",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "The three faces of organizational cronyism: a systematic review and configurational typology",
+   "date": "2026-08-07",
+   "type": "review",
+   "revue": "Management Review Quarterly",
+   "doi": "https://doi.org/10.1007/s11301-026-00623-y",
+   "openalex": "https://openalex.org/W7196946916",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Physical Activity and Burnout-Related Outcomes in Healthcare Workers: A Narrative Review of Current Evidence and Practical Implications",
+   "date": "2026-08-09",
+   "type": "review",
+   "revue": "Quality in Sport",
+   "doi": "https://doi.org/10.12775/qs.2026.67.74353",
+   "openalex": "https://openalex.org/W7202081240",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Humanization interventions in primary health care: an umbrella review",
+   "date": "2026-08-10",
+   "type": "review",
+   "revue": "Frontiers in Health Services",
+   "doi": "https://doi.org/10.3389/frhs.2026.1835535",
+   "openalex": "https://openalex.org/W7202069347",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "The effect of digital-based educational methods on learning outcomes ın nursing students: An integrative review proposing a conceptual framework",
+   "date": "2026-08-10",
+   "type": "review",
+   "revue": "Nurse Education Today",
+   "doi": "https://doi.org/10.1016/j.nedt.2026.107312",
+   "openalex": "https://openalex.org/W7202082876",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Artificial Intelligence in Medical Education: Implications for Undergraduate, Postgraduate, and Continuing Training in Family Medicine",
+   "date": "2026-08-10",
+   "type": "review",
+   "revue": "Journal of Medical Education and Family Medicine",
+   "doi": "https://doi.org/10.62425/jmefm.1850362",
+   "openalex": "https://openalex.org/W7202092728",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Diagnosing Integrated Clinical Performance: A Practical Educational Framework for High-Stakes Clinical Assessment",
+   "date": "2026-08-10",
+   "type": "review",
+   "revue": "Cureus",
+   "doi": "https://doi.org/10.7759/cureus.114316",
+   "openalex": "https://openalex.org/W7202200730",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Exercise-containing multimodal prehabilitation on functional outcome of patients with hepatobiliary and pancreatic cancer after surgery: a meta-analysis",
+   "date": "2026-08-11",
+   "type": "review",
+   "revue": "BMC Cancer",
+   "doi": "https://doi.org/10.1186/s12885-026-16581-3",
+   "openalex": "https://openalex.org/W7202117686",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "Educational interventions to improve medical students’ bad news communication skills: A systematic review and meta-analysis",
+   "date": "2026-08-11",
+   "type": "review",
+   "revue": "Patient Education and Counseling",
+   "doi": "https://doi.org/10.1016/j.pec.2026.109818",
+   "openalex": "https://openalex.org/W7202155300",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Patient decision aids for pain medication management: A scoping review",
+   "date": "2026-08-12",
+   "type": "review",
+   "revue": "Patient Education and Counseling",
+   "doi": "https://doi.org/10.1016/j.pec.2026.109819",
+   "openalex": "https://openalex.org/W7202284063",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Developing Cultural Self-Awareness for Intervention in Diversity Contexts: A Scoping Review",
+   "date": "2026-08-13",
+   "type": "review",
+   "revue": "Transcultural Psychiatry",
+   "doi": "https://doi.org/10.1177/13634615261471969",
+   "openalex": "https://openalex.org/W7202386217",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-antiracisme"
+   ]
+  },
+  {
+   "titre": "Principles of Leadership",
+   "date": "2026-08-13",
+   "type": "review",
+   "revue": "Medical Clinics of North America",
+   "doi": "https://doi.org/10.1016/j.mcna.2025.12.007",
+   "openalex": "https://openalex.org/W7202377946",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Leadership as Healthcare Architecture: Designing Effective Clinical Teams",
+   "date": "2026-08-13",
+   "type": "review",
+   "revue": "Medical Clinics of North America",
+   "doi": "https://doi.org/10.1016/j.mcna.2026.04.001",
+   "openalex": "https://openalex.org/W7202384166",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Efficacy and Acceptability of Digital and Web-Based Interventions for Stress and Burnout Among Physicians: A Systematic Review and Meta-analysis",
+   "date": "2026-08-14",
+   "type": "review",
+   "revue": "Academic Psychiatry",
+   "doi": "https://doi.org/10.1007/s40596-026-02408-7",
+   "openalex": "https://openalex.org/W7203439895",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Bridging the Gap between Intent and Implementation: A Mixed-Methods Systematic Review of Barriers and Enablers of Shared Decision Making in Postmastectomy Breast Reconstruction",
+   "date": "2026-08-17",
+   "type": "review",
+   "revue": "Medical Decision Making",
+   "doi": "https://doi.org/10.1177/0272989x261473627",
+   "openalex": "https://openalex.org/W7203626791",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "The Role of Nurse Managers in Promoting Psychological Safety and Patient Safety Culture in Nursing Teams: A Scoping Review",
+   "date": "2026-08-18",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14162590",
+   "openalex": "https://openalex.org/W7203717834",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Teachers’ mental health from the perspectives of moral injury and institutional betrayal, and on trauma-sensitive organizational environments: a narrative review",
+   "date": "2026-08-18",
+   "type": "review",
+   "revue": "Journal of Yeungnam Medical Science",
+   "doi": "https://doi.org/10.12701/jyms.2026.43.57",
+   "openalex": "https://openalex.org/W7203662532",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "How safe is too safe? A dual-pathway framework for understanding the dark side of psychological safety",
+   "date": "2026-08-18",
+   "type": "review",
+   "revue": "Frontiers in Psychology",
+   "doi": "https://doi.org/10.3389/fpsyg.2026.1879175",
+   "openalex": "https://openalex.org/W7203698306",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Serious games and gamification in emergency and critical care training: Implications for health professions education",
+   "date": "2026-08-19",
+   "type": "review",
+   "revue": "Medical Teacher",
+   "doi": "https://doi.org/10.1080/0142159x.2026.2710216",
+   "openalex": "https://openalex.org/W7203794395",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Interventions to Support the Mental Health of Frontline Healthcare Workers During the COVID-19 Pandemic: A Systematic Review",
+   "date": "2026-08-19",
+   "type": "review",
+   "revue": "International Journal of Environmental Research and Public Health",
+   "doi": "https://doi.org/10.3390/ijerph23081082",
+   "openalex": "https://openalex.org/W7203762152",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Pedagogy of Empowerment; Critical Learning Approaches in Community Health Promotion: An Umbrella Review",
+   "date": "2026-08-21",
+   "type": "review",
+   "revue": "Health Promotion Perspectives",
+   "doi": "https://doi.org/10.34172/hpp.48231",
+   "openalex": "https://openalex.org/W7224123960",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Psychological Safety in Nursing Education: A Narrative Review of Contemporary Evidence, Educational Strategies, and Implications for Student Learning and Patient Safety",
+   "date": "2026-08-21",
+   "type": "review",
+   "revue": "International Journal of Clinical Nursing Research Society",
+   "doi": "https://doi.org/10.5005/ijcnrs-11024-0021",
+   "openalex": "https://openalex.org/W7204213654",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Effects of Self-Guided Digital Mindfulness Interventions on the Mental Health of Health Care Workers: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "date": "2026-08-21",
+   "type": "review",
+   "revue": "JMIR mhealth and uhealth",
+   "doi": "https://doi.org/10.2196/74272",
+   "openalex": "https://openalex.org/W7203885009",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Pharmacy-based interventions for patients with limited health literacy and chronic disease: A systematic review of intervention outcomes with a focus on co-design",
+   "date": "2026-08-22",
+   "type": "review",
+   "revue": "Research in Social and Administrative Pharmacy",
+   "doi": "https://doi.org/10.1016/j.sapharm.2026.08.006",
+   "openalex": "https://openalex.org/W7203965985",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Nursing work environment as a determinant of health care outcomes: A scoping review",
+   "date": "2026-08-24",
+   "type": "review",
+   "revue": "Nursing",
+   "doi": "https://doi.org/10.1097/nsg.0000000000000455",
+   "openalex": "https://openalex.org/W7202191356",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Structured Debriefing After Adult ICU Intubation: A Narrative Review and Implementation Framework",
+   "date": "2026-08-24",
+   "type": "review",
+   "revue": "ATS Scholar",
+   "doi": "https://doi.org/10.1093/atsscholar/aapag050",
+   "openalex": "https://openalex.org/W7204083586",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Digital health interventions for reducing occupational burnout in nurses: a systematic review and meta-analysis",
+   "date": "2026-08-24",
+   "type": "review",
+   "revue": "Frontiers in Public Health",
+   "doi": "https://doi.org/10.3389/fpubh.2026.1879258",
+   "openalex": "https://openalex.org/W7204126076",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Rapid review of drivers, barriers, and facilitators to pre-exposure prophylaxis uptake among indigenous peoples for improved HIV prevention outcomes",
+   "date": "2026-08-25",
+   "type": "review",
+   "revue": "Discover Public Health",
+   "doi": "https://doi.org/10.1186/s12982-026-02198-1",
+   "openalex": "https://openalex.org/W7204172097",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Beyond the scalpel: humanistic training and professional identity formation in postgraduate plastic surgery education",
+   "date": "2026-08-25",
+   "type": "review",
+   "revue": "Frontiers in Medicine",
+   "doi": "https://doi.org/10.3389/fmed.2026.1922150",
+   "openalex": "https://openalex.org/W7165828694",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Patient experience with pharmaceutical care: a systematic review of service users’ experience with pharmacist-led services in ambulatory care",
+   "date": "2026-08-26",
+   "type": "review",
+   "revue": "International Journal of Pharmacy Practice",
+   "doi": "https://doi.org/10.1093/ijpp/riag118",
+   "openalex": "https://openalex.org/W7204232930",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Reframing workplace safety, wellbeing, and performance among operating room nurses in contemporary healthcare systems",
+   "date": "2026-08-26",
+   "type": "review",
+   "revue": "Frontiers in Public Health",
+   "doi": "https://doi.org/10.3389/fpubh.2026.1900907",
+   "openalex": "https://openalex.org/W7204255898",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "An evidence-informed framework for workforce well-being and burnout prevention in emergency medicine",
+   "date": "2026-08-26",
+   "type": "review",
+   "revue": "Internal and Emergency Medicine",
+   "doi": "https://doi.org/10.1007/s11739-026-04503-x",
+   "openalex": "https://openalex.org/W7204260394",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "New perspectives from evidence to action — patient-centered evidence transformation in evidence-based nursing: a narrative review",
+   "date": "2026-08-28",
+   "type": "review",
+   "revue": "Frontiers in Public Health",
+   "doi": "https://doi.org/10.3389/fpubh.2026.1877125",
+   "openalex": "https://openalex.org/W7204534969",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Burnout among doctors in India: epidemiology, determinants, consequences and policy imperatives",
+   "date": "2026-08-29",
+   "type": "review",
+   "revue": "International Journal of Research in Medical Sciences",
+   "doi": "https://doi.org/10.18203/2320-6012.ijrms20263145",
+   "openalex": "https://openalex.org/W7204663189",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Impact of Decision Aids for Shared Decision-Making for Patients with Early Stage Breast Cancer: A Systematic Review",
+   "date": "2026-08-30",
+   "type": "review",
+   "revue": "Current Oncology",
+   "doi": "https://doi.org/10.3390/curroncol33090518",
+   "openalex": "https://openalex.org/W7204820500",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Beyond individual virtue: Institutionalizing humanism, agency, and algorithmic governance in health systems",
+   "date": "2026-08-31",
+   "type": "review",
+   "revue": "BioScience Trends",
+   "doi": "https://doi.org/10.5582/bst.2026.01231",
+   "openalex": "https://openalex.org/W7204789992",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Multimodal generative AI for pre-practicum mental health support competency development: a human-supervised framework for education–childcare partnerships",
+   "date": "2026-08-31",
+   "type": "review",
+   "revue": "Frontiers in Psychiatry",
+   "doi": "https://doi.org/10.3389/fpsyt.2026.1922251",
+   "openalex": "https://openalex.org/W7204811078",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Psychological safety in simulation-based nursing education: A scoping review",
+   "date": "2026-08-31",
+   "type": "review",
+   "revue": "Journal of Professional Nursing",
+   "doi": "https://doi.org/10.1016/j.profnurs.2026.08.024",
+   "openalex": "https://openalex.org/W7204745277",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Unveiling Racism: A Systematic Review of Racism Survey Measures in Education",
+   "date": "2026-08-31",
+   "type": "review",
+   "revue": "Review of Educational Research",
+   "doi": "https://doi.org/10.3102/00346543261462172",
+   "openalex": "https://openalex.org/W7204784216",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Patient-reported outcomes in studies evaluating shared decision-making interventions: protocol for a systematic review and meta-analysis",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-124305",
+   "openalex": "https://openalex.org/W7213280034",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Scoping review of the methods used to map clinical expertise and knowledge in the creation of knowledge-based clinical decision support systems",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-116525",
+   "openalex": "https://openalex.org/W7213886958",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "FERTILITY PRESERVATION IN YOUNG WOMEN WITH BREAST CANCER: UPTAKE, DETERMINANTS OF ACCESS, AND LONG-TERM REPRODUCTIVE OUTCOMES: A REVIEW",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "Annals of Research in Oncology",
+   "doi": "https://doi.org/10.48286/aro.2026.129",
+   "openalex": "https://openalex.org/W7214654520",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Barriers and Facilitators to Implementing Patient-Reported Outcome and Experience Measures in Health Systems: A Comprehensive Overview of Systematic Reviews",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "Value in Health",
+   "doi": "https://doi.org/10.1016/j.jval.2026.09.3113",
+   "openalex": "https://openalex.org/W7214588495",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "How do doctors build knowledge around obstetric emergencies? A scoping review",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-119725",
+   "openalex": "https://openalex.org/W7213359801",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "A constraint-led approach for integrating Lean and high-reliability principles in complex health systems: a narrative review",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "Journal of Hospital Management and Health Policy",
+   "doi": "https://doi.org/10.21037/jhmhp-2026-1-0014",
+   "openalex": "https://openalex.org/W7212443442",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Beyond Survival",
+   "date": "2026-09-01",
+   "type": "review",
+   "revue": "Primary Care Clinics in Office Practice",
+   "doi": "https://doi.org/10.1016/j.pop.2026.07.008",
+   "openalex": "https://openalex.org/W7204939694",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Structural Components of Indigenous Diabetes Care: An Indigenous-informed Scoping Review",
+   "date": "2026-09-02",
+   "type": "review",
+   "revue": "Journal of Racial and Ethnic Health Disparities",
+   "doi": "https://doi.org/10.1007/s40615-026-03162-0",
+   "openalex": "https://openalex.org/W7205707670",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Teach-Back in Clinical Communication: A Systematic Review and Meta-analysis",
+   "date": "2026-09-03",
+   "type": "review",
+   "revue": "Journal of General Internal Medicine",
+   "doi": "https://doi.org/10.1007/s11606-026-10678-y",
+   "openalex": "https://openalex.org/W7207533437",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Exploring and Comparing Patient Satisfaction Instruments in Pharmacy Services: A Systematic Review",
+   "date": "2026-09-03",
+   "type": "review",
+   "revue": "Advances in health sciences research/Advances in Health Sciences Research",
+   "doi": "https://doi.org/10.2991/978-94-6239-762-0_12",
+   "openalex": "https://openalex.org/W7205000861",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Effectiveness of cultural competency interventions to improve healthcare provider behaviour and care for ethnic minority patients – a systematic review and narrative synthesis",
+   "date": "2026-09-03",
+   "type": "review",
+   "revue": "Health Psychology Review",
+   "doi": "https://doi.org/10.1080/17437199.2026.2724952",
+   "openalex": "https://openalex.org/W7207729771",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "From Matching Models to Recruiting Agents: A Systematized Narrative Review of AI Recruitment Systems, Evaluation, and Governance",
+   "date": "2026-09-03",
+   "type": "review",
+   "revue": "arXiv",
+   "doi": "https://doi.org/10.48550/arxiv.2609.04286",
+   "openalex": "https://openalex.org/W7211894716",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "recrutement-structure"
+   ]
+  },
+  {
+   "titre": "Examining the layered veil of pay transparency: Implications for perceived ambiguity, sensemaking, and negotiation",
+   "date": "2026-09-04",
+   "type": "review",
+   "revue": "Current Opinion in Psychology",
+   "doi": "https://doi.org/10.1016/j.copsyc.2026.102436",
+   "openalex": "https://openalex.org/W7208766900",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "transparence-mutations-promotions"
+   ]
+  },
+  {
+   "titre": "Effective training and support of ICU teams: The cornerstone for improved patient and staff outcomes",
+   "date": "2026-09-07",
+   "type": "review",
+   "revue": "Journal of Critical Care",
+   "doi": "https://doi.org/10.1016/j.jcrc.2026.155733",
+   "openalex": "https://openalex.org/W7211893553",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Rethinking cultural appropriateness: a critical literature review of definitions, fit, and practice in Black interventions, support, and care",
+   "date": "2026-09-08",
+   "type": "review",
+   "revue": "Ethnicity and Health",
+   "doi": "https://doi.org/10.1080/13557858.2026.2729320",
+   "openalex": "https://openalex.org/W7211961419",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Implementing school-based nutrition interventions in low- and middle-income countries: a scoping review of implementation strategies, frameworks, and outcomes",
+   "date": "2026-09-08",
+   "type": "review",
+   "revue": "Global Health Action",
+   "doi": "https://doi.org/10.1080/16549716.2026.2727312",
+   "openalex": "https://openalex.org/W7211926594",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "Impact of LLM-supported patient education on patient perspectives and patient-reported outcomes: a mixed-methods systematic review",
+   "date": "2026-09-10",
+   "type": "review",
+   "revue": "npj Digital Medicine",
+   "doi": "https://doi.org/10.1038/s41746-026-03228-7",
+   "openalex": "https://openalex.org/W7212184019",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Patient-Specific Vascular Anatomy for Bedside Safety: A Targeted Narrative Review and the VASC-N Framework",
+   "date": "2026-09-10",
+   "type": "review",
+   "revue": "Nursing Reports",
+   "doi": "https://doi.org/10.3390/nursrep16090333",
+   "openalex": "https://openalex.org/W7212134444",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Maintaining the balance: wellbeing strategies for abdominal radiologists",
+   "date": "2026-09-10",
+   "type": "review",
+   "revue": "Abdominal Radiology",
+   "doi": "https://doi.org/10.1007/s00261-026-05763-z",
+   "openalex": "https://openalex.org/W7212109178",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Shared Decision-Making and Decision Support in Advanced Chronic Kidney Disease: A Systematic Review of Models, Treatment Pathways, and Patient-Centered Outcomes",
+   "date": "2026-09-11",
+   "type": "review",
+   "revue": "Cureus",
+   "doi": "https://doi.org/10.7759/cureus.116118",
+   "openalex": "https://openalex.org/W7212378739",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Technology-Based Vestibular Education",
+   "date": "2026-09-11",
+   "type": "review",
+   "revue": "Neurologic Clinics",
+   "doi": "https://doi.org/10.1016/j.ncl.2026.07.019",
+   "openalex": "https://openalex.org/W7212153932",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Collective Educator Efficacy in Medical Education: A Conceptual Synthesis and Framework for Program Evaluation",
+   "date": "2026-09-12",
+   "type": "review",
+   "revue": "MedEdPublish",
+   "doi": "https://doi.org/10.12688/mep.21825.1",
+   "openalex": "https://openalex.org/W7212394580",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Factors influencing fertility preservation communication and decision support for cancer patients: a qualitative evidence synthesis of healthcare professionals’ perspectives",
+   "date": "2026-09-14",
+   "type": "review",
+   "revue": "Frontiers in Endocrinology",
+   "doi": "https://doi.org/10.3389/fendo.2026.1913624",
+   "openalex": "https://openalex.org/W7212694457",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Building health-literate artificial intelligence",
+   "date": "2026-09-15",
+   "type": "review",
+   "revue": "Nature Human Behaviour",
+   "doi": "https://doi.org/10.1038/s41562-026-02595-1",
+   "openalex": "https://openalex.org/W7213313348",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Methods used to design audit and feedback interventions to change clinical practice: a scoping review",
+   "date": "2026-09-15",
+   "type": "review",
+   "revue": "Frontiers in Health Services",
+   "doi": "https://doi.org/10.3389/frhs.2026.1907196",
+   "openalex": "https://openalex.org/W7213342784",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "Understanding the implementation and impact of health equity frameworks in health systems: a mixed methods systematic review",
+   "date": "2026-09-16",
+   "type": "review",
+   "revue": "International Journal for Equity in Health",
+   "doi": "https://doi.org/10.1186/s12939-026-03013-8",
+   "openalex": "https://openalex.org/W7213437390",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Root-Cause and Thematic Analysis for Major Incident Management: A Review",
+   "date": "2026-09-17",
+   "type": "review",
+   "revue": "INTERNATIONAL JOURNAL OF SOCIAL SCIENCES AND MANAGEMENT RESEARCH",
+   "doi": "https://doi.org/10.56201/ijssmr.v7.no4.2021.pg100.131",
+   "openalex": "https://openalex.org/W7213444459",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Ethical Leadership and Gen Z Engagement in the Digital Era: A Systematic Review",
+   "date": "2026-09-17",
+   "type": "review",
+   "revue": "Jurnal Ilmiah Manajemen Kesatuan",
+   "doi": "https://doi.org/10.37641/jimkes.v14i5.5454",
+   "openalex": "https://openalex.org/W7213432187",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "A systematic review and meta-analysis of physician resident burnout in Egypt",
+   "date": "2026-09-18",
+   "type": "review",
+   "revue": "BMC Public Health",
+   "doi": "https://doi.org/10.1186/s12889-026-29497-1",
+   "openalex": "https://openalex.org/W7213556144",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Large language models and artificial intelligence for generating, simplifying, and enhancing outpatient clinic letters: A systematic review",
+   "date": "2026-09-22",
+   "type": "review",
+   "revue": "PLOS Digital Health",
+   "doi": "https://doi.org/10.1371/journal.pdig.0001745",
+   "openalex": "https://openalex.org/W7214023269",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "communication-litteratie"
+   ]
+  },
+  {
+   "titre": "From transformer to large language models for automated generation of hospital discharge summaries: a systematic review",
+   "date": "2026-09-22",
+   "type": "review",
+   "revue": "Network Modeling Analysis in Health Informatics and Bioinformatics",
+   "doi": "https://doi.org/10.1007/s13721-026-00876-3",
+   "openalex": "https://openalex.org/W7213970970",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "When Personalization Does Not Change Care: A Critical Narrative Review and an Organizational Decoupling Framework",
+   "date": "2026-09-22",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14193136",
+   "openalex": "https://openalex.org/W7213971810",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "A systematic review of the effects of educational interventions on health literacy knowledge and communication techniques among healthcare professionals",
+   "date": "2026-09-23",
+   "type": "review",
+   "revue": "Discover Public Health",
+   "doi": "https://doi.org/10.1186/s12982-026-02720-5",
+   "openalex": "https://openalex.org/W7214074757",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Parenting experiences and family dynamics in pediatric burn care settings from hospitalization to the return home: a scoping review",
+   "date": "2026-09-23",
+   "type": "review",
+   "revue": "Frontiers in Psychology",
+   "doi": "https://doi.org/10.3389/fpsyg.2026.1897592",
+   "openalex": "https://openalex.org/W7214115352",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Sonopsychology: integrating psychological awareness and patient-centered outcomes into ultrasound practice",
+   "date": "2026-09-23",
+   "type": "review",
+   "revue": "Medical Ultrasonography",
+   "doi": "https://doi.org/10.11152/mu-4554",
+   "openalex": "https://openalex.org/W4416140791",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "De‐Escalation in United Kingdom Inpatient Mental Health Care: A Structured Critical Narrative Synthesis of People, Capability and Context",
+   "date": "2026-09-23",
+   "type": "review",
+   "revue": "International Journal of Mental Health Nursing",
+   "doi": "https://doi.org/10.1111/inm.70364",
+   "openalex": "https://openalex.org/W7214101940",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Navigating the formative-summative tension in principal supervision: a systematic review of frameworks, trust-building, and accountability",
+   "date": "2026-09-23",
+   "type": "review",
+   "revue": "Frontiers in Education",
+   "doi": "https://doi.org/10.3389/feduc.2026.1884537",
+   "openalex": "https://openalex.org/W7214063278",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Interventions for reducing post-traumatic stress disorder symptoms among nurses: A systematic review",
+   "date": "2026-09-23",
+   "type": "review",
+   "revue": "Nursing Outlook",
+   "doi": "https://doi.org/10.1016/j.outlook.2026.102906",
+   "openalex": "https://openalex.org/W7214092792",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Interpersonal Communication Strategies in Adult Inpatient Nursing Care and Patient Experience: A Scoping Review",
+   "date": "2026-09-25",
+   "type": "review",
+   "revue": "Jurnal Ilmiah Pengabdian Masyarakat Bidang Kesehatan (Abdigermas)",
+   "doi": "https://doi.org/10.58723/abdigermas.v4i2.835",
+   "openalex": "https://openalex.org/W7221938176",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Digital Patient Decision Aids for Endometriosis Management: A Scoping Review",
+   "date": "2026-09-25",
+   "type": "review",
+   "revue": "Health Expectations",
+   "doi": "https://doi.org/10.1111/hex.70881",
+   "openalex": "https://openalex.org/W7214362013",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "EDUCATIONAL AND SELF-MANAGEMENT STRATEGIES FOR PREVENTING CATHETER-ASSOCIATED URINARY TRACT INFECTION IN HOME CARE: A STRUCTURED NARRATIVE REVIEW",
+   "date": "2026-09-27",
+   "type": "review",
+   "revue": "Jurnal Ilmu Kesehatan & Kebidanan Nusantara",
+   "doi": "https://doi.org/10.62710/2jdtjz81",
+   "openalex": "https://openalex.org/W7214530469",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Treatment Burden Experienced by Peritoneal Dialysis Patients: A Systematic Review of Qualitative Studies",
+   "date": "2026-09-28",
+   "type": "review",
+   "revue": "Kidney Medicine",
+   "doi": "https://doi.org/10.1016/j.xkme.2026.101552",
+   "openalex": "https://openalex.org/W7214667665",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "The role of digital twin technology in transforming medical education: a scoping review",
+   "date": "2026-09-28",
+   "type": "review",
+   "revue": "npj Digital Medicine",
+   "doi": "https://doi.org/10.1038/s41746-026-03263-4",
+   "openalex": "https://openalex.org/W7214673585",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Primary healthcare, climate-related health impacts and intercultural dialogue: bibliometric evidence of a fragmented research field",
+   "date": "2026-09-30",
+   "type": "review",
+   "revue": "Frontiers in Health Services",
+   "doi": "https://doi.org/10.3389/frhs.2026.1909093",
+   "openalex": "https://openalex.org/W7214995464",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Use of Telehealth Technology in the Delivery of Community Health Services for Children and Young People in New Zealand. A Scoping Review",
+   "date": "2026-09-30",
+   "type": "review",
+   "revue": "Journal of Paediatrics and Child Health",
+   "doi": "https://doi.org/10.1111/jpc.70616",
+   "openalex": "https://openalex.org/W7215082087",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "A Conceptual Framework for Individualized Patient Education in Healthcare: A Scoping Review",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "Patient Preference and Adherence",
+   "doi": "https://doi.org/10.2147/ppa.s642480",
+   "openalex": "https://openalex.org/W7219151060",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "The PSA test for prostate cancer screening: an abridged Cochrane review",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "British Journal of Urology",
+   "doi": "https://doi.org/10.1111/bju.70455",
+   "openalex": "https://openalex.org/W7215038767",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Character Education for Inclusive Leadership: A Systematic Review of Disability Inclusion, Racial Bias, and Gender Stereotypes in Schools",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "Jurnal Pendidikan Karakter",
+   "doi": null,
+   "openalex": "https://openalex.org/W7218935152",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-biais-implicites"
+   ]
+  },
+  {
+   "titre": "AI-Enabled automated feedback and debriefing in simulation-based healthcare education: a systematic review of educational effectiveness",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": null,
+   "doi": "https://doi.org/10.65759/jwrsv661",
+   "openalex": "https://openalex.org/W7215121157",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "When leaders listen, employees speak up: a systematic review of communicative leadership, voice and technology in hybrid internal communication",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "Corporate Communications An International Journal",
+   "doi": "https://doi.org/10.1108/ccij-03-2026-0088",
+   "openalex": "https://openalex.org/W7215042529",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "How Are Healthcare, Public Health, and Social Services Organizations’ Continuous Use of Evidence-Based Interventions and Practice Improvement Supported? A Scoping Review",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "Implementation Research and Practice",
+   "doi": "https://doi.org/10.1177/26334895261499601",
+   "openalex": "https://openalex.org/W7223707209",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Wellness and Career Sustainability in Neurology",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "CONTINUUM Lifelong Learning in Neurology",
+   "doi": "https://doi.org/10.1212/cont.0000000000001751",
+   "openalex": "https://openalex.org/W7216567731",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "A Scoping Review of Health Literacy Measurement in U.S. Interventions: Trends, Tools, and Gaps",
+   "date": "2026-10-01",
+   "type": "review",
+   "revue": "HLRP Health Literacy Research and Practice",
+   "doi": "https://doi.org/10.3928/24748307-20260508-01",
+   "openalex": "https://openalex.org/W7221311866",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "Making stroke science accessible to people with lived experience: a narrative review",
+   "date": "2026-10-02",
+   "type": "review",
+   "revue": "British Journal of Neuroscience Nursing",
+   "doi": "https://doi.org/10.12968/bjnn.2026.0068",
+   "openalex": "https://openalex.org/W7223100601",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Diagnostic Communication and the Care That Follows: A Critical Narrative Review",
+   "date": "2026-10-03",
+   "type": "review",
+   "revue": "Diagnostics",
+   "doi": "https://doi.org/10.3390/diagnostics16193211",
+   "openalex": "https://openalex.org/W7220361362",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Patient Feedback in Digital Primary Care: A Critical Narrative Review of Measurement, Organisational Learning and Trust",
+   "date": "2026-10-04",
+   "type": "review",
+   "revue": "Data plus.",
+   "doi": "https://doi.org/10.62887/dataplus.004.02.00129",
+   "openalex": "https://openalex.org/W7219916744",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Just culture in nursing: Implications for patient safety and nurse retention",
+   "date": "2026-10-05",
+   "type": "review",
+   "revue": "Nursing Outlook",
+   "doi": "https://doi.org/10.1016/j.outlook.2026.102912",
+   "openalex": "https://openalex.org/W7220426519",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "culture-juste"
+   ]
+  },
+  {
+   "titre": "Artificial intelligence as a constructivist scaffold in anaesthesia education: a mini review",
+   "date": "2026-10-06",
+   "type": "review",
+   "revue": "Frontiers in Education",
+   "doi": "https://doi.org/10.3389/feduc.2026.1893582",
+   "openalex": "https://openalex.org/W7220732355",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Implementing exercise therapy for hip and knee osteoarthritis in the clinic: a best practice narrative review",
+   "date": "2026-10-09",
+   "type": "review",
+   "revue": "Best Practice & Research Clinical Rheumatology",
+   "doi": "https://doi.org/10.1016/j.berh.2026.102205",
+   "openalex": "https://openalex.org/W7221102897",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Kindness in veterinary practice: clinical behaviors that support safer care",
+   "date": "2026-10-09",
+   "type": "review",
+   "revue": "Journal of the American Veterinary Medical Association",
+   "doi": "https://doi.org/10.2460/javma.26.06.0498",
+   "openalex": "https://openalex.org/W7221162722",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Molecular Genetics and Reproductive Genomic Medicine in Cleft Lip and Palate: Current Evidence, Preimplantation Testing, and Clinical Translation—A Narrative Review",
+   "date": "2026-10-10",
+   "type": "review",
+   "revue": "International Journal of Molecular Sciences",
+   "doi": "https://doi.org/10.3390/ijms27208980",
+   "openalex": "https://openalex.org/W7221342977",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "What Shapes Psychological Safety Among Middle Adolescents? A Systematic Literature Review",
+   "date": "2026-10-10",
+   "type": "review",
+   "revue": "Psikoborneo Jurnal Ilmiah Psikologi",
+   "doi": "https://doi.org/10.30872/s0f3sm52",
+   "openalex": "https://openalex.org/W7223207801",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Beyond Patency: Patient-Centered Outcomes and the Proposed Accountability Gap in Chronic Limb-Threatening Ischemia",
+   "date": "2026-10-12",
+   "type": "review",
+   "revue": "Angiology",
+   "doi": "https://doi.org/10.1177/00033197261494448",
+   "openalex": "https://openalex.org/W7221674254",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Intensive Interventions for Burnout, Stress and Occupational Well-Being: A Critical Review and a Delivery-Format Framework",
+   "date": "2026-10-13",
+   "type": "review",
+   "revue": "Journal of Clinical Medicine",
+   "doi": "https://doi.org/10.3390/jcm15207887",
+   "openalex": "https://openalex.org/W7221601204",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Procedural Optimisation and Unmeasured Implementation in External Cephalic Version at Term: A Narrative Review of a Measurement Asymmetry",
+   "date": "2026-10-15",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14203452",
+   "openalex": "https://openalex.org/W7222144451",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Parental participation in empirical studies about sexual health: a systematic review of challenges and opportunities",
+   "date": "2026-10-15",
+   "type": "review",
+   "revue": "Humanities and Social Sciences Communications",
+   "doi": "https://doi.org/10.1057/s41599-026-09349-4",
+   "openalex": "https://openalex.org/W7221930561",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "Assessing clinical reasoning in anesthesiology: rationale, multimodal methods, global implementation, and future directions",
+   "date": "2026-10-15",
+   "type": "review",
+   "revue": "Scientific Reviews",
+   "doi": "https://doi.org/10.1038/s44573-026-00013-1",
+   "openalex": "https://openalex.org/W7222178069",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Patient-reported outcome measures and shared decision-making in contemporary dentistry: a narrative review",
+   "date": "2026-10-17",
+   "type": "review",
+   "revue": "SAP Dentistry",
+   "doi": "https://doi.org/10.62486/dent2026276",
+   "openalex": "https://openalex.org/W7224084197",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Expanding Patient Choice in Diabetes Care: Reducing Access Barriers to Inhaled Insulin",
+   "date": "2026-10-19",
+   "type": "review",
+   "revue": "Diabetes Technology & Therapeutics",
+   "doi": "https://doi.org/10.1177/15209156261500243",
+   "openalex": "https://openalex.org/W7223027088",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Technology Acceptance and Complaint-Related Readiness in Mobile JKN: A Systematic Review of Acceptance, Satisfaction, and Feedback Outcomes",
+   "date": "2026-10-19",
+   "type": "review",
+   "revue": "Dinasti International Journal of Education Management And Social Science",
+   "doi": "https://doi.org/10.38035/dijemss.v8i1.6774",
+   "openalex": "https://openalex.org/W7247788066",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "plaintes-retour-plaignant"
+   ]
+  },
+  {
+   "titre": "Building mentorship infrastructure for cancer surgery training: a scoping review from COST Action CA24158 DISSECT",
+   "date": "2026-10-19",
+   "type": "review",
+   "revue": "European Journal of Surgical Oncology",
+   "doi": "https://doi.org/10.1016/j.ejso.2026.112323",
+   "openalex": "https://openalex.org/W7222934322",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "Simulation-Based Education for Developing Pharmacy Students' Competence in Self-Medication and Self-Care Consultations: A Systematic Review",
+   "date": "2026-10-20",
+   "type": "review",
+   "revue": "Natural Resources for Human Health",
+   "doi": "https://doi.org/10.52710/nrfhh.5265",
+   "openalex": "https://openalex.org/W7242591699",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Effectiveness of Kaizen-Based Programmes in Improving Patient Safety Incident Reporting: A Systematic Review Protocol with Monte Carlo Validation",
+   "date": "2026-10-20",
+   "type": "review",
+   "revue": "Jurnal Locus Penelitian dan Pengabdian",
+   "doi": "https://doi.org/10.58344/locus.v5i10.6458",
+   "openalex": "https://openalex.org/W7223001711",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Disenfranchised Grief: The Silent Price of Minimising Negative Behaviours in Nursing",
+   "date": "2026-10-20",
+   "type": "review",
+   "revue": "Issues in Mental Health Nursing",
+   "doi": "https://doi.org/10.1080/01612840.2026.2748906",
+   "openalex": "https://openalex.org/W7223030545",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Management of cardiometabolic risk in prostate cancer: expert consensus from Singapore and Malaysia",
+   "date": "2026-10-21",
+   "type": "review",
+   "revue": "Frontiers in Oncology",
+   "doi": "https://doi.org/10.3389/fonc.2026.1781791",
+   "openalex": "https://openalex.org/W7223114422",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Measuring the outcomes of emergency care short courses offered to healthcare professionals in emergency care settings: a scoping review",
+   "date": "2026-10-24",
+   "type": "review",
+   "revue": "African Journal of Emergency Medicine",
+   "doi": "https://doi.org/10.1016/j.afjem.2026.101018",
+   "openalex": "https://openalex.org/W7223455854",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Patient-initiated conversational AI between appointments in breast cancer care: a multidisciplinary clinical and policy perspective",
+   "date": "2026-10-26",
+   "type": "review",
+   "revue": "Frontiers in Oncology",
+   "doi": "https://doi.org/10.3389/fonc.2026.1981490",
+   "openalex": "https://openalex.org/W7223695784",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Operationalizing interprofessional collaborative practice: an evolutionary concept analysis of collaborative team functioning in healthcare",
+   "date": "2026-10-26",
+   "type": "review",
+   "revue": "Frontiers in Psychology",
+   "doi": "https://doi.org/10.3389/fpsyg.2026.1898051",
+   "openalex": "https://openalex.org/W7223682382",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Functional Health Illiteracy in Cancer Patients and Caregivers in the Era of Precision Medicine and Immunotherapy: A Narrative Review",
+   "date": "2026-10-27",
+   "type": "review",
+   "revue": "Anticancer Research",
+   "doi": "https://doi.org/10.21873/anticanres.18428",
+   "openalex": "https://openalex.org/W7223832402",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Repetitive low-level blast exposure and brain health: State-of-the-science and clinical priorities in 2026",
+   "date": "2026-10-27",
+   "type": "review",
+   "revue": "Neuroscience & Biobehavioral Reviews",
+   "doi": "https://doi.org/10.1016/j.neubiorev.2026.107052",
+   "openalex": "https://openalex.org/W7223992773",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Environmental scan of Indigenous resources and culturally specific tools across intensive care units in Alberta, Canada",
+   "date": "2026-10-27",
+   "type": "review",
+   "revue": "Canadian Journal of Anesthesia/Journal canadien d anesthésie",
+   "doi": "https://doi.org/10.1007/s12630-026-03213-4",
+   "openalex": "https://openalex.org/W7223921355",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "formation-antiracisme"
+   ]
+  },
+  {
+   "titre": "Teaching Modalities for Hyperbaric Oxygen Therapy Education: A Systematic Review and Narrative Synthesis",
+   "date": "2026-10-28",
+   "type": "review",
+   "revue": "Healthcare",
+   "doi": "https://doi.org/10.3390/healthcare14213661",
+   "openalex": "https://openalex.org/W7224103823",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Cultural Competence in the Modern Slavery Sector in the United Kingdom: A Rapid Scoping Review",
+   "date": "2026-10-29",
+   "type": "review",
+   "revue": "Trauma Violence & Abuse",
+   "doi": "https://doi.org/10.1177/15248380261480162",
+   "openalex": "https://openalex.org/W7224549428",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "The effect of spiritual interventions on job satisfaction and burnout among medical sciences therapists: a review article",
+   "date": "2026-10-29",
+   "type": "review",
+   "revue": "معنویت‌پژوهی در علوم سلامت.",
+   "doi": "https://doi.org/10.34172/srhs.2026.004",
+   "openalex": "https://openalex.org/W7225386202",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "The Patient Perspectives of Clinical Pharmacist Services in Hospitals and Clinics: A Focused Narrative Review of Qualitative Studies",
+   "date": "2026-10-30",
+   "type": "review",
+   "revue": "Basic & Clinical Pharmacology & Toxicology",
+   "doi": "https://doi.org/10.1111/bcpt.70327",
+   "openalex": "https://openalex.org/W7225008957",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Brief, Handoff, Backbrief, Forecast, Review: A Communication Cycle for Safer Trauma and Surgical Intensive Care Unit Transitions",
+   "date": "2026-10-30",
+   "type": "review",
+   "revue": "HCA Healthcare Journal of Medicine",
+   "doi": "https://doi.org/10.36518/2689-0216.2623",
+   "openalex": "https://openalex.org/W7224993838",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Building Patient Loyalty in Private Hospitals: A Narrative Review of Key Determinants",
+   "date": "2026-10-31",
+   "type": "review",
+   "revue": "EKOMA Jurnal Ekonomi Manajemen Akuntansi",
+   "doi": "https://doi.org/10.56799/ekoma.v6i1.21156",
+   "openalex": "https://openalex.org/W7240933935",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Augmented Reality, Teach-Back, and Discharge Planning for Hemodialysis Patients and Family Caregivers: A Systematic Review of Educational Interventions",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "Journal of Applied Nursing and Health",
+   "doi": "https://doi.org/10.55018/janh.v8i3.802",
+   "openalex": "https://openalex.org/W7225658617",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Effectiveness of hospital-based interventions to improve medication safety in children: a systematic review of randomized controlled trials",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "Research in Social and Administrative Pharmacy",
+   "doi": "https://doi.org/10.1016/j.sapharm.2026.11.013",
+   "openalex": "https://openalex.org/W7237362672",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Effects of shared decision-making aids for anticoagulation in atrial fibrillation: a systematic review and meta-analysis",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-121799",
+   "openalex": "https://openalex.org/W7225864441",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Systematic Review of Patient Priorities and Shared Decision Making in Lower Extremity Peripheral Artery Disease Treatment Decisions*",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "European Journal of Vascular and Endovascular Surgery",
+   "doi": "https://doi.org/10.1016/j.ejvs.2026.11.039",
+   "openalex": "https://openalex.org/W7238880270",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Mapping the tools used to measure the patient experience of patients followed by an advanced practice nurse: A scoping review",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "Nursing Outlook",
+   "doi": "https://doi.org/10.1016/j.outlook.2026.102940",
+   "openalex": "https://openalex.org/W7225318676",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Micro-Simulation in Clinical Healthcare Teaching: A Theory-Informed Narrative Review",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "Journal of Medical Education and Curricular Development",
+   "doi": "https://doi.org/10.1177/23821205261504934",
+   "openalex": "https://openalex.org/W7226029096",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Immersive Technologies in Health Education: A Scoping Review",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "American Journal of Pharmaceutical Education",
+   "doi": "https://doi.org/10.1016/j.ajpe.2026.102130",
+   "openalex": "https://openalex.org/W7240077830",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Healthcare professionals’ experiences with discrimination in clinical settings: Advancing the discussion",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "The Journal of Medicine Access",
+   "doi": "https://doi.org/10.1177/27550834261451828",
+   "openalex": "https://openalex.org/W7225785593",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soutien-personnel-racisme"
+   ]
+  },
+  {
+   "titre": "Occupational burnout among ophthalmologists: A systematic review and meta-analysis",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "Survey of Ophthalmology",
+   "doi": "https://doi.org/10.1016/j.survophthal.2026.11.001",
+   "openalex": "https://openalex.org/W7225729194",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Workplace-related doctors’ deaths: A narrative review",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "JRSM Open",
+   "doi": "https://doi.org/10.1177/20542704261499887",
+   "openalex": "https://openalex.org/W7225873582",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Prevention of occupational hazards for urologists: Practical recommendations",
+   "date": "2026-11-01",
+   "type": "review",
+   "revue": "The French Journal of Urology",
+   "doi": "https://doi.org/10.1016/j.fjurol.2026.103236",
+   "openalex": "https://openalex.org/W7237192643",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "Facilitating generative mentoring in higher education: a systematic review and measurement framework for mentoring, generativity, and the minority tax",
+   "date": "2026-11-03",
+   "type": "review",
+   "revue": "International Journal of Mentoring and Coaching in Education",
+   "doi": "https://doi.org/10.1108/ijmce-01-2026-0009",
+   "openalex": "https://openalex.org/W7224809696",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "mentorat-personnes-racisees"
+   ]
+  },
+  {
+   "titre": "Barriers and facilitators to implementing a new emergency department triage strategy that promotes patient engagement",
+   "date": "2026-11-04",
+   "type": "review",
+   "revue": "International Emergency Nursing",
+   "doi": "https://doi.org/10.1016/j.ienj.2026.101927",
+   "openalex": "https://openalex.org/W7225227479",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "The Cross-Border Care Model, a middle-range nursing theory for mobile populations in Latin America and beyond: Discussion paper",
+   "date": "2026-11-04",
+   "type": "review",
+   "revue": "International Journal of Nursing Studies Advances",
+   "doi": "https://doi.org/10.1016/j.ijnsa.2026.100734",
+   "openalex": "https://openalex.org/W7225250006",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Precision additive manufacturing for pediatric minimally invasive surgery training in congenital gastrointestinal malformations: technologies, materials, workflow, and future perspectives: a narrative review",
+   "date": "2026-11-05",
+   "type": "review",
+   "revue": "Frontiers in Pediatrics",
+   "doi": "https://doi.org/10.3389/fped.2026.1949029",
+   "openalex": "https://openalex.org/W7225308314",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Online Patient Feedback About Medical Services: A Systematic Critical Review",
+   "date": "2026-11-09",
+   "type": "review",
+   "revue": "Clinics and Practice",
+   "doi": "https://doi.org/10.3390/clinpract16110211",
+   "openalex": "https://openalex.org/W7225614914",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "Pediatric Dentistry in Migrant Populations: A Systematic Review of Access, Needs, and Oral Health Outcomes",
+   "date": "2026-11-09",
+   "type": "review",
+   "revue": "Children",
+   "doi": "https://doi.org/10.3390/children13111548",
+   "openalex": "https://openalex.org/W7161940382",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Emergency Response and Patient Transport in Remote Indigenous Communities: A Scoping Review",
+   "date": "2026-11-09",
+   "type": "review",
+   "revue": "Prehospital Emergency Care",
+   "doi": "https://doi.org/10.1080/10903127.2026.2754848",
+   "openalex": "https://openalex.org/W7225647455",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Exploring the Experiences of Culturally and Linguistically Diverse Residents in Australian Residential Aged Care Facilities: A Scoping Review",
+   "date": "2026-11-10",
+   "type": "review",
+   "revue": "Australian Journal on Ageing",
+   "doi": "https://doi.org/10.1111/ajag.70248",
+   "openalex": "https://openalex.org/W7225707861",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "EAO Announcement: Mindfulness, Stress, and Resilience in the Dental Profession: Lessons From the EAO Junior Committee Summer Camp—A Narrative Review",
+   "date": "2026-11-10",
+   "type": "review",
+   "revue": "Clinical Oral Implants Research",
+   "doi": "https://doi.org/10.1111/clr.70186",
+   "openalex": "https://openalex.org/W7225721226",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Before Changing an Exercise Prescription: A Delivery-First Approach to Apparent Nonresponse",
+   "date": "2026-11-12",
+   "type": "review",
+   "revue": "Journal of Functional Morphology and Kinesiology",
+   "doi": "https://doi.org/10.3390/jfmk11040474",
+   "openalex": "https://openalex.org/W7225857159",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Shared decision-making in the treatment of metastatic prostate cancer",
+   "date": "2026-11-13",
+   "type": "review",
+   "revue": "Nature Reviews Urology",
+   "doi": "https://doi.org/10.1038/s41585-026-01204-0",
+   "openalex": "https://openalex.org/W7226025143",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Medical Education and Training in Fetal Surgery and Therapy: A Narrative Review of Evidence and Conceptual Models",
+   "date": "2026-11-13",
+   "type": "review",
+   "revue": "Geburtshilfe und Frauenheilkunde",
+   "doi": "https://doi.org/10.1055/a-2986-9689",
+   "openalex": "https://openalex.org/W7226008946",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Application of Technology in Employee Recruitment and Selection Processes as an Effort to Improve the Effectiveness of Human Resource Management: A Systematic Literature Review of Publications",
+   "date": "2026-11-13",
+   "type": "review",
+   "revue": "PENG Jurnal Ekonomi dan Manajemen",
+   "doi": "https://doi.org/10.62710/m423g560",
+   "openalex": "https://openalex.org/W7225993330",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "recrutement-structure"
+   ]
+  },
+  {
+   "titre": "Fostering surgical trainee wellness in selected Sub-Saharan African settings: a focused narrative review and institutional experience from Uganda",
+   "date": "2026-11-14",
+   "type": "review",
+   "revue": "Global Surgical Education - Journal of the Association for Surgical Education",
+   "doi": "https://doi.org/10.1007/s44186-026-00634-z",
+   "openalex": "https://openalex.org/W7232205320",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "How may mechanisms of cultural competency facilitate or hinder interprofessional collaboration in healthcare? A meta-synthesis",
+   "date": "2026-11-15",
+   "type": "review",
+   "revue": "Journal of Interprofessional Care",
+   "doi": "https://doi.org/10.1080/13561820.2026.2755021",
+   "openalex": "https://openalex.org/W7233545440",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Interprofessional simulation-based training for obstetric and neonatal emergencies: a systematic review",
+   "date": "2026-11-16",
+   "type": "review",
+   "revue": "Journal of Healthcare Simulation",
+   "doi": "https://doi.org/10.54531/tawt3068",
+   "openalex": "https://openalex.org/W4410173660",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Emergency department care experiences of patients with a migration history: a systematic mixed-studies review",
+   "date": "2026-11-17",
+   "type": "review",
+   "revue": "BMC Emergency Medicine",
+   "doi": "https://doi.org/10.1186/s12873-026-01852-w",
+   "openalex": "https://openalex.org/W7234950418",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "Nursing Excellence in Chest Pain Centers: Advancing Care for Acute Coronary Syndrome",
+   "date": "2026-11-17",
+   "type": "review",
+   "revue": "Frontiers in Cardiovascular Medicine",
+   "doi": "https://doi.org/10.3389/fcvm.2026.1859665",
+   "openalex": "https://openalex.org/W7234944372",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Enhancing structural competency in healthcare professionals: a systematic review",
+   "date": "2026-11-18",
+   "type": "review",
+   "revue": "BMC Medical Education",
+   "doi": "https://doi.org/10.1186/s12909-026-10735-4",
+   "openalex": "https://openalex.org/W7225444826",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Policy and technology levers against burnout in the health and long-term care workforce: a structured narrative review",
+   "date": "2026-11-18",
+   "type": "review",
+   "revue": "Health Policy and Technology",
+   "doi": "https://doi.org/10.1016/j.hlpt.2026.101368",
+   "openalex": "https://openalex.org/W7235872035",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Mapping the evolution of ChatGPT research in medical education: a bibliometric analysis and conceptual framework",
+   "date": "2026-11-19",
+   "type": "review",
+   "revue": "Medical Education Online",
+   "doi": "https://doi.org/10.1080/10872981.2026.2762588",
+   "openalex": "https://openalex.org/W7236743089",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Paramedic Experiences When Communicating With Limited English Proficiency in the Prehospital Setting: A Systematic Review",
+   "date": "2026-11-20",
+   "type": "review",
+   "revue": "Tuwhera (Auckland University of Technology)",
+   "doi": null,
+   "openalex": "https://openalex.org/W7242555910",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "interpretariat-professionnel"
+   ]
+  },
+  {
+   "titre": "Evaluating healthcare services in Saudi Arabia’s private sector from patients’ perspectives: A systematic review",
+   "date": "2026-11-20",
+   "type": "review",
+   "revue": "Medicine",
+   "doi": "https://doi.org/10.1097/md.0000000000051444",
+   "openalex": "https://openalex.org/W7237036366",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
+   ]
+  },
+  {
+   "titre": "The Infection Guard: orchestrating sterility for safer surgeries",
+   "date": "2026-11-20",
+   "type": "review",
+   "revue": "Infection Prevention in Practice",
+   "doi": "https://doi.org/10.1016/j.infpip.2026.100628",
+   "openalex": "https://openalex.org/W7236706677",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Mechanism-based clinical reasoning in anesthesiology education: instructional design, assessment and learning transfer",
+   "date": "2026-11-24",
+   "type": "review",
+   "revue": "Frontiers in Medicine",
+   "doi": "https://doi.org/10.3389/fmed.2026.1996574",
+   "openalex": "https://openalex.org/W7239353649",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Capturing patient preferences to optimize perioperative decision-making in hip and knee arthroplasty: a systematic review of discrete choice experiment studies",
+   "date": "2026-11-26",
+   "type": "review",
+   "revue": "Frontiers in Public Health",
+   "doi": "https://doi.org/10.3389/fpubh.2026.1978190",
+   "openalex": "https://openalex.org/W7240029840",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "Patient–Caregiver Dyads' Illness Experience and Coping Strategies in Multiple Myeloma: A Qualitative Systematic Review and Meta‐Aggregation",
+   "date": "2026-11-27",
+   "type": "review",
+   "revue": "Journal of Clinical Nursing",
+   "doi": "https://doi.org/10.1111/jocn.70680",
+   "openalex": "https://openalex.org/W7240208570",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "decision-partagee"
+   ]
+  },
+  {
+   "titre": "A Systematic Literature Review of Talent Management in Improving Organizational Performance",
+   "date": "2026-11-29",
+   "type": "review",
+   "revue": "Nexus of Talent and Organizational Innovation",
+   "doi": "https://doi.org/10.52909/ntoi.v1i4.455",
+   "openalex": "https://openalex.org/W7224905491",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "recrutement-structure"
+   ]
+  },
+  {
+   "titre": "Ageing well in the LGBTQ+ community: A systematic review and meta-ethnography",
+   "date": "2026-12-01",
+   "type": "review",
+   "revue": "Social Science & Medicine",
+   "doi": "https://doi.org/10.1016/j.socscimed.2026.120116",
+   "openalex": "https://openalex.org/W4415836676",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soins-culturellement-surs"
+   ]
+  },
+  {
+   "titre": "Healthcare professionals’ experiences of compassionate extubation in pediatrics: Systematic review of qualitative studies",
+   "date": "2026-12-01",
+   "type": "review",
+   "revue": "Palliative & Supportive Care",
+   "doi": "https://doi.org/10.1017/s147895152610412x",
+   "openalex": "https://openalex.org/W7241945273",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Effect of Simulation-Based Learning on Anxiety in Nursing Students: A Narrative Review",
+   "date": "2026-12-01",
+   "type": "review",
+   "revue": "Journal of chemical health risks",
+   "doi": null,
+   "openalex": "https://openalex.org/W7242059448",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "Direct payment models in headache medicine: A narrative review of an alternative model in headache subspecialty care",
+   "date": "2026-12-02",
+   "type": "review",
+   "revue": "Headache The Journal of Head and Face Pain",
+   "doi": "https://doi.org/10.1111/head.70206",
+   "openalex": "https://openalex.org/W7242199958",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Effectiveness and sustainability of near real-time feedback on patient quality of care and experience: a mixed-methods systematic review",
+   "date": "2026-12-02",
+   "type": "review",
+   "revue": "British Journal of Healthcare Management",
+   "doi": "https://doi.org/10.12968/bjhc.2026.0018",
+   "openalex": "https://openalex.org/W7248764648",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "perennisation-mesures"
+   ]
+  },
+  {
+   "titre": "Training Community Health Volunteers for Diabetic Foot Screening: A Narrative Review of Screening Tools, Teaching Strategies, and Evaluation Approaches",
+   "date": "2026-12-03",
+   "type": "review",
+   "revue": "Research in Education Technology and Multiculture",
+   "doi": "https://doi.org/10.61436/rietm/v5i4.pp517-533",
+   "openalex": "https://openalex.org/W7242409171",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "teach-back"
+   ]
+  },
+  {
+   "titre": "Creating the conditions for positive well-being and thriving in veterinary practice",
+   "date": "2026-12-03",
+   "type": "review",
+   "revue": "New Zealand Veterinary Journal",
+   "doi": "https://doi.org/10.1080/00480169.2026.2766578",
+   "openalex": "https://openalex.org/W7242404610",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "Involvement of older persons and their next of kin in quality improvement in nursing homes: a systematic review",
+   "date": "2026-12-04",
+   "type": "review",
+   "revue": "BMC Geriatrics",
+   "doi": "https://doi.org/10.1186/s12877-026-08763-2",
+   "openalex": "https://openalex.org/W7242622418",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "partenariat-patient"
+   ]
+  },
+  {
+   "titre": "INCLUSIVE LEADERSHIP DAN PSYCHOLOGICAL SAFETY PADA TIM KERJA NON-KLINIS: A SYSTEMATIC LITERATURE REVIEW",
+   "date": "2026-12-05",
+   "type": "review",
+   "revue": "NETIZEN: JOURNAL OF SOCIETY AND BUSSINESS",
+   "doi": "https://doi.org/10.5281/zenodo.24855477",
+   "openalex": "https://openalex.org/W7242820262",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "securite-psychologique"
+   ]
+  },
+  {
+   "titre": "ARTIFICIAL INTELLIGENCE-BASED TRIAGE IN EMERGENCY DEPARTMENTS: A STRUCTURED NARRATIVE REVIEW OF PREDICTIVE ACCURACY, PATIENT FLOW AND EQUITY OF CARE",
+   "date": "2026-12-08",
+   "type": "review",
+   "revue": "International Journal of Innovative Technologies in Social Science",
+   "doi": "https://doi.org/10.31435/ijitss.4(52).2026.6789",
+   "openalex": "https://openalex.org/W7249688927",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "triage-douleur-equitable"
+   ]
+  },
+  {
+   "titre": "A Systematic Review of Simulation-Based Teaching Within Undergraduate Orthopaedic Education",
+   "date": "2026-12-09",
+   "type": "review",
+   "revue": "Cureus",
+   "doi": "https://doi.org/10.7759/cureus.120932",
+   "openalex": "https://openalex.org/W7249568341",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  },
+  {
+   "titre": "AI-Supported Interventions in Health Professions Education: Instructional Component–Informed Systematic Review and Multilevel Meta-Analysis",
+   "date": "2026-12-09",
+   "type": "review",
+   "revue": "JMIR Medical Education",
+   "doi": "https://doi.org/10.2196/110601",
+   "openalex": "https://openalex.org/W7249959682",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "simulation-communication"
+   ]
+  }
+ ]
+}

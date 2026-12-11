@@ -43,7 +43,7 @@ Les personnes qui signalent ou répondent n'entrent jamais dans le volet Établi
 ## 4. Règles communes
 
 1. Aucun témoignage individuel dans le volet. Seulement des agrégats et des alertes.
-2. Seuils : une alerte s'ouvre à trois témoignages vérifiés convergents. Les indicateurs du module E3 sont masqués sous cinq réponses. **Point à trancher :** la page « Vos données » promet des indicateurs calculés à partir de cinq témoignages, le tableau de bord actuel masque sous trois.
+2. Seuils : une alerte s'ouvre à trois témoignages vérifiés convergents. Aucun indicateur n'est montré sous cinq témoignages ou réponses, partout (décision du 11 décembre 2026, script `sql/carewatch_v2_supabase_seuil_5.sql`).
 3. Cascade : chaque échelon voit les agrégats des échelons inférieurs, jamais le détail.
 4. Publicité : le public voit, par établissement, le nombre d'alertes ouvertes, d'alertes restées sans décision écrite plus de 90 jours et d'alertes clôturées.
 5. Référentiel : chaque fiche porte un niveau de preuve, des sources vérifiées et une date de révision. Une fiche n'est jamais présentée comme une obligation.

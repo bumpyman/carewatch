@@ -1,0 +1,1851 @@
+[
+  {
+    "id": "interpretariat-professionnel",
+    "titre": "Recourir à des interprètes professionnel·le·s",
+    "theme": "patients",
+    "probleme": "Des patient·e·s allophones reçoivent des soins de moindre qualité quand la consultation se fait sans interprète formé·e.",
+    "en_pratique": "Faire appel à un·e interprète professionnel·le, sur place, par téléphone ou par vidéo, pour chaque échange médical important. Éviter de confier ce rôle aux proches, aux enfants ou à du personnel non formé. Prévoir un budget et une procédure de réservation simple dans chaque service. Inclure la langue des signes.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "equipe",
+      "canton"
+    ],
+    "declencheurs": [
+      "motif:language",
+      "motif:nationality",
+      "motif:ethnicity",
+      "motif:disability",
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Deux revues systématiques concluent que les interprètes professionnel·le·s améliorent la communication, le recours aux soins, les résultats cliniques et la satisfaction, avec moins d'erreurs qu'avec des interprètes improvisé·e·s. En Suisse, une étude aux urgences pédiatriques trouve une satisfaction plus élevée avec un·e interprète professionnel·le (5,5 contre 4,8).",
+    "limites": "Les études sont surtout nord-américaines et observationnelles, et l'étude suisse ne compte que 14 familles avec interprète.",
+    "references": [
+      {
+        "texte": "Karliner LS, Jacobs EA, Chen AH et al. Do professional interpreters improve clinical care for patients with limited English proficiency? A systematic review of the literature. Health Serv Res. 2007;42(2):727-54. doi 10.1111/j.1475-6773.2006.00629.x PMID 17362215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17362215/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Flores G. The impact of medical interpreter services on the quality of health care: a systematic review. Med Care Res Rev. 2005;62(3):255-99. doi 10.1177/1077558705275416 PMID 15894705",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15894705/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Gmünder M, Gessler N, Buser S et al. Caregivers with limited language proficiency and their satisfaction with paediatric emergency care related to the use of professional interpreters: a mixed methods study. BMJ Open. 2024;14(1):e077716. doi 10.1136/bmjopen-2023-077716 PMID 38216184",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38216184/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). Interprétariat communautaire. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "reperage-besoin-linguistique",
+      "financement-interpretariat",
+      "teach-back",
+      "prems-stratifies"
+    ],
+    "exemples": [
+      {
+        "texte": "L'OFSP soutient l'interprétariat communautaire et renvoie vers l'association INTERPRET, qui recense les services régionaux d'interprétariat en Suisse.",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Le Swiss Health Network for Equity réunit des établissements suisses engagés pour un accès égal aux soins, quelle que soit la langue des patient·e·s.",
+        "url": "https://migesplus.ch/en/publications/swiss-health-network-for-equity",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "reperage-besoin-linguistique",
+    "titre": "Repérer le besoin d'interprète dès l'admission",
+    "theme": "patients",
+    "probleme": "Des services disposent d'interprètes et les utilisent peu, faute de repérer les patient·e·s qui en ont besoin.",
+    "en_pratique": "Demander et enregistrer la langue préférée de chaque patient·e dès l'admission, dans un champ visible du dossier. Déclencher une alerte qui propose un·e interprète pour les rendez-vous suivants. Suivre chaque trimestre la part des consultations avec interprète parmi les personnes concernées.",
+    "pour_qui": [
+      "qualite",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "motif:language",
+      "motif:nationality",
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une enquête menée en Suisse romande montre un recours aux interprètes professionnel·le·s variant de 5 % à 39 % selon la langue, malgré un service disponible. Les auteur·e·s recommandent des procédures de repérage systématique du besoin linguistique.",
+    "limites": "Le repérage seul n'a pas été évalué comme intervention isolée.",
+    "references": [
+      {
+        "texte": "Bischoff A, Hudelson P. Communicating with foreign language-speaking patients: is access to professional interpreters enough? J Travel Med. 2010;17(1):15-20. doi 10.1111/j.1708-8305.2009.00314.x PMID 20074097",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20074097/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Karliner LS, Jacobs EA, Chen AH et al. Do professional interpreters improve clinical care for patients with limited English proficiency? A systematic review of the literature. Health Serv Res. 2007;42(2):727-54. doi 10.1111/j.1475-6773.2006.00629.x PMID 17362215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17362215/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "interpretariat-professionnel",
+      "prems-stratifies",
+      "tableau-bord-equite"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "teach-back",
+    "titre": "Vérifier la compréhension par la reformulation (teach-back)",
+    "theme": "patients",
+    "probleme": "Des patient·e·s repartent sans avoir compris leur traitement ou les consignes de sortie.",
+    "en_pratique": "Demander à la personne de redire avec ses mots les consignes à suivre, sans la mettre à l'épreuve. Réexpliquer autrement si la reformulation est incomplète, puis vérifier à nouveau. Former les équipes et observer la pratique lors d'audits courts. Combiner avec un·e interprète pour les personnes allophones.",
+    "pour_qui": [
+      "equipe",
+      "qualite"
+    ],
+    "declencheurs": [
+      "motif:literacy",
+      "motif:language",
+      "motif:age",
+      "indicateur:partenariat",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Une revue systématique de 20 études trouve un effet favorable dans 19 d'entre elles, sur les connaissances, l'autogestion, les réadmissions ou la qualité de vie. L'AHRQ intègre la méthode dans sa boîte à outils de précautions universelles en littératie en santé.",
+    "limites": "Les études sont hétérogènes et de qualité moyenne, et peu décrivent comment ancrer la pratique dans la durée.",
+    "references": [
+      {
+        "texte": "Talevski J, Wong Shee A, Rasmussen B et al. Teach-back: A systematic review of implementation and impacts. PLoS One. 2020;15(4):e0231350. doi 10.1371/journal.pone.0231350 PMID 32287296",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32287296/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "AHRQ. Use the Teach-Back Method, Tool 5. Health Literacy Universal Precautions Toolkit, 3e édition.",
+        "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "communication-litteratie",
+      "interpretariat-professionnel",
+      "decision-partagee"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "communication-litteratie",
+    "titre": "Adapter l'information au niveau de littératie en santé",
+    "theme": "patients",
+    "probleme": "Des documents et des explications trop complexes excluent les personnes avec une faible littératie en santé.",
+    "en_pratique": "Rédiger les documents en langage simple, avec l'information essentielle en premier. Ajouter des pictogrammes, des schémas de risque et des vidéos. Tester les documents avec des patient·e·s avant diffusion. Appliquer ces règles à tous les patient·e·s, sans chercher à identifier qui a des difficultés.",
+    "pour_qui": [
+      "qualite",
+      "equipe"
+    ],
+    "declencheurs": [
+      "motif:literacy",
+      "motif:language",
+      "motif:socioeconomic",
+      "motif:age",
+      "indicateur:renoncement",
+      "indicateur:partenariat"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une revue de 38 études trouve que certains choix de présentation améliorent la compréhension, et que des programmes intensifs d'autogestion réduisent les urgences et les hospitalisations. Les effets sur les autres résultats restent limités ou contradictoires. Une revue récente sur les consignes de sortie pédiatriques conclut que la langue commune seule ne suffit pas.",
+    "limites": "Chaque élément de présentation n'a été testé que dans une ou quelques études.",
+    "references": [
+      {
+        "texte": "Sheridan SL, Halpern DJ, Viera AJ et al. Interventions for individuals with low health literacy: a systematic review. J Health Commun. 2011;16 Suppl 3:30-54. doi 10.1080/10810730.2011.604391 PMID 21951242",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21951242/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Almulla A, Cardenas A, Nelson C et al. Improving Discharge Instructions: Systematic Review of Language and Health Literacy Interventions. Hosp Pediatr. 2026. doi 10.1542/hpeds.2026-009374 PMID 42844913",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42844913/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "teach-back",
+      "interpretariat-professionnel",
+      "accessibilite-handicap"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "decision-partagee",
+    "titre": "Décider ensemble avec des aides à la décision",
+    "theme": "patients",
+    "probleme": "Des patient·e·s subissent des décisions de traitement sans connaître les options ni pouvoir exprimer leurs préférences.",
+    "en_pratique": "Utiliser des aides à la décision validées pour les choix fréquents, comme le dépistage ou la chirurgie élective. Présenter les options, les bénéfices et les risques, puis demander à la personne ses priorités et ses valeurs. Confier à un membre de la direction la responsabilité de déployer la décision partagée dans tout l'établissement.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "equipe"
+    ],
+    "declencheurs": [
+      "indicateur:partenariat",
+      "motif:literacy",
+      "motif:age",
+      "motif:gender",
+      "motif:disability"
+    ],
+    "niveau": "Efficace",
+    "pourquoi": "Une revue Cochrane de 209 essais et 107 698 participant·e·s montre avec une certitude élevée de meilleures connaissances (11,9 points sur 100) et des perceptions du risque plus justes. Elle ne trouve aucune différence de regret décisionnel. Le NICE recommande de rendre un·e membre de la direction responsable de la décision partagée.",
+    "limites": "Les aides à la décision sont souvent conçues pour des personnes lettrées et doivent être adaptées aux langues et à la littératie.",
+    "references": [
+      {
+        "texte": "Stacey D, Lewis KB, Smith M et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1(1):CD001431. doi 10.1002/14651858.CD001431.pub6 PMID 38284415",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38284415/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "NICE. Shared decision making. Guideline NG197, recommandations 1.1.",
+        "url": "https://www.nice.org.uk/guidance/ng197/chapter/Recommendations",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "teach-back",
+      "partenariat-patient",
+      "communication-litteratie"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "partenariat-patient",
+    "titre": "Associer des patient·e·s partenaires aux décisions de l'établissement",
+    "theme": "patients",
+    "probleme": "Les services se réorganisent sans entendre les patient·e·s les plus exposé·e·s aux discriminations.",
+    "en_pratique": "Inviter des patient·e·s partenaires dans les comités qualité et les projets de réorganisation, avec un mandat écrit et une indemnisation. Recruter des personnes de profils variés, y compris allophones ou en situation de handicap. Leur rendre compte des décisions prises après leurs avis.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "conseil"
+    ],
+    "declencheurs": [
+      "indicateur:partenariat",
+      "indicateur:discrimination_vecue",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une revue systématique montre que l'engagement des patient·e·s produit surtout des documents quand il est consultatif, et des changements de processus ou de gouvernance quand il prend la forme de co-conception. Certain·e·s patient·e·s décrivent une implication symbolique quand les décisions étaient déjà prises.",
+    "limites": "L'effet sur la qualité des soins elle-même reste peu démontré.",
+    "references": [
+      {
+        "texte": "Bombard Y, Baker GR, Orlando E et al. Engaging patients to improve quality of care: a systematic review. Implement Sci. 2018;13(1):98. doi 10.1186/s13012-018-0784-z PMID 30045735",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30045735/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "decision-partagee",
+      "plaintes-retour-plaignant",
+      "conseil-supervision-equite"
+    ],
+    "exemples": [
+      {
+        "texte": "Le Swiss Health Network for Equity promeut en Suisse l'égalité d'accès aux soins de qualité et met en lien des établissements engagés sur ce thème.",
+        "url": "https://migesplus.ch/en/publications/swiss-health-network-for-equity",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "prems-stratifies",
+    "titre": "Mesurer l'expérience patient par profil",
+    "theme": "patients",
+    "probleme": "Une moyenne globale de satisfaction masque les groupes de patient·e·s qui vivent des soins moins respectueux.",
+    "en_pratique": "Analyser les questionnaires d'expérience patient (PREMs) par langue, nationalité, âge, genre et handicap, quand les effectifs le permettent. Proposer le questionnaire dans plusieurs langues et en version facile à lire. Présenter les écarts aux équipes et à la direction avec un plan d'action daté.",
+    "pour_qui": [
+      "qualite",
+      "direction",
+      "canton"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "indicateur:partenariat",
+      "motif:language",
+      "motif:nationality",
+      "motif:ethnicity",
+      "motif:age",
+      "motif:gender",
+      "motif:disability"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue systématique associe une meilleure expérience patient à de meilleurs résultats cliniques et à plus de sécurité. En Suisse, l'ANQ mesure l'expérience patient avec le Swiss PREMs (33 questions sur l'expérience et 4 questions personnelles) et publie les résultats de façon transparente.",
+    "limites": "La stratification elle-même n'a pas été évaluée comme intervention, et les petits effectifs limitent l'analyse par groupe.",
+    "references": [
+      {
+        "texte": "Doyle C, Lennox L, Bell D. A systematic review of evidence on the links between patient experience and clinical safety and effectiveness. BMJ Open. 2013;3(1). doi 10.1136/bmjopen-2012-001570 PMID 23293244",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23293244/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "ANQ. Expérience des patient·e·s et des parents (Swiss PREMs), soins aigus. Page officielle.",
+        "url": "https://www.anq.ch/fr/domaines/soins-aigus/informations-sur-les-mesures-en-soins-aigus/experience-des-patient-e-s-des-parents-prems/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "tableau-bord-equite",
+      "publication-indicateurs",
+      "reperage-besoin-linguistique"
+    ],
+    "exemples": [
+      {
+        "texte": "L'ANQ conduit en Suisse une mesure nationale de l'expérience des patient·e·s en soins aigus avec le questionnaire Swiss PREMs et publie les résultats.",
+        "url": "https://www.anq.ch/fr/domaines/soins-aigus/informations-sur-les-mesures-en-soins-aigus/experience-des-patient-e-s-des-parents-prems/",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "plaintes-retour-plaignant",
+    "titre": "Traiter chaque plainte avec un retour au plaignant",
+    "theme": "patients",
+    "probleme": "Des plaintes pour discrimination restent sans réponse et sans trace des mesures prises.",
+    "en_pratique": "Enregistrer chaque plainte avec un motif codé, un·e responsable et une échéance de réponse. Écrire au plaignant ou à la plaignante pour expliquer les constats et les mesures décidées. Analyser les plaintes par thème chaque trimestre et transmettre les tendances à la direction. Coder à part les plaintes liées à une discrimination.",
+    "pour_qui": [
+      "qualite",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "alerte:sans_decision",
+      "alerte:en_retard",
+      "alerte:rouverte",
+      "motif:ethnicity",
+      "motif:religion",
+      "motif:gender"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue de 59 études propose une taxonomie des plaintes, où la communication représente 13,7 % des motifs. Une revue de 2024 identifie le soutien managérial, le temps disponible et la culture comme conditions d'un bon traitement. En Suède, l'analyse de plaintes pour discrimination montre des situations souvent subtiles, liées à la communication ou à la méfiance.",
+    "limites": "L'effet d'un retour systématique au plaignant sur la confiance ou sur les récidives n'a pas été mesuré.",
+    "references": [
+      {
+        "texte": "Reader TW, Gillespie A, Roberts J. Patient complaints in healthcare systems: a systematic review and coding taxonomy. BMJ Qual Saf. 2014;23(8):678-89. doi 10.1136/bmjqs-2013-002437 PMID 24876289",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24876289/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Antonopoulou V, Meyer C, Chadwick P et al. Understanding healthcare professionals' responses to patient complaints in secondary and tertiary care in the UK: A systematic review and behavioural analysis using the Theoretical Domains Framework. Health Res Policy Syst. 2024;22(1):137. doi 10.1186/s12961-024-01209-4 PMID 39354470",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39354470/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Eriksson L, Carlbom A, Essén B. Unfulfilled expectations of equal, respectful, or different treatment: Complaints of perceived ethnic, religious and gender discrimination in Swedish healthcare. Scand J Public Health. 2026;54(8):845-853. doi 10.1177/14034948251393867 PMID 41277636",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41277636/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "mediation-patients",
+      "registre-decisions-actions",
+      "canal-signalement-retour"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "mediation-patients",
+    "titre": "Offrir une médiation indépendante aux patient·e·s",
+    "theme": "patients",
+    "probleme": "Des conflits entre patient·e·s et soignant·e·s s'enveniment faute d'un lieu neutre pour les résoudre.",
+    "en_pratique": "Informer chaque patient·e de l'existence d'une instance de médiation indépendante, gratuite et confidentielle. Organiser des séances avec un·e médiateur·rice formé·e et les professionnel·le·s concerné·e·s. Suivre le nombre de médiations, leur délai et leur issue, sans dévoiler l'identité des personnes.",
+    "pour_qui": [
+      "canton",
+      "direction",
+      "qualite"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "alerte:rouverte",
+      "motif:ethnicity",
+      "motif:religion",
+      "motif:disability"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "La médiation santé existe dans plusieurs cantons et la CFR recense des instances de médiation pour les litiges avec l'administration. Aucune évaluation comparative de leurs effets sur l'équité des soins n'a été trouvée.",
+    "limites": "La médiation ne remplace ni l'enquête interne ni les voies de droit.",
+    "references": [
+      {
+        "texte": "État de Vaud. Bureau cantonal de médiation santé et social. Page officielle.",
+        "url": "https://www.vd.ch/sante-soins-et-handicap/patients-et-residents-droits-et-qualite-de-soins/plaintes-pour-patients-et-residents-droits-des-patients/bureau-cantonal-de-mediation-sante-et-social",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale contre le racisme (CFR). Médiation. Page officielle.",
+        "url": "https://www.ekr.admin.ch/prestations/f420.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "plaintes-retour-plaignant",
+      "soutien-personnel-racisme"
+    ],
+    "exemples": [
+      {
+        "texte": "Le canton de Vaud propose un Bureau cantonal de médiation santé et social pour les conflits entre patient·e·s, résident·e·s et professionnel·le·s.",
+        "url": "https://www.vd.ch/sante-soins-et-handicap/patients-et-residents-droits-et-qualite-de-soins/plaintes-pour-patients-et-residents-droits-des-patients/bureau-cantonal-de-mediation-sante-et-social",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "accessibilite-handicap",
+    "titre": "Rendre les soins accessibles aux personnes en situation de handicap",
+    "theme": "patients",
+    "probleme": "Des personnes en situation de handicap renoncent à des soins ou les reçoivent de façon inadaptée à cause d'obstacles physiques, de communication ou d'attitude.",
+    "en_pratique": "Faire un audit d'accessibilité des bâtiments, du matériel et des informations, avec des personnes concernées. Prévoir des consultations plus longues, l'interprétariat en langue des signes et des documents en langage facile à lire. Former les équipes à l'accueil et noter dans le dossier les adaptations nécessaires.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "equipe",
+      "canton"
+    ],
+    "declencheurs": [
+      "motif:disability",
+      "indicateur:renoncement",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "L'OMS estime à 1,3 milliard le nombre de personnes vivant avec un handicap important, soit 16 % de la population mondiale, et recommande des actions des systèmes de santé pour réduire les inégalités. En Suisse, le BFEH agit pour l'égalité depuis l'entrée en vigueur de la LHand en 2004.",
+    "limites": "Les recommandations reposent sur des constats d'inégalités plus que sur des essais d'interventions.",
+    "references": [
+      {
+        "texte": "Organisation mondiale de la santé. Global report on health equity for persons with disabilities. Genève, 2022.",
+        "url": "https://www.who.int/publications/i/item/9789240063600",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Bureau fédéral de l'égalité pour les personnes handicapées (BFEH). Page officielle.",
+        "url": "https://www.edi.admin.ch/edi/fr/home/fachstellen/bfeh.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "communication-litteratie",
+      "interpretariat-professionnel",
+      "prems-stratifies"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "soins-culturellement-surs",
+    "titre": "Pratiquer des soins culturellement sûrs",
+    "theme": "patients",
+    "probleme": "Des patient·e·s racisé·e·s ou issu·e·s de la migration se sentent jugé·e·s ou mal compris·es par les soignant·e·s.",
+    "en_pratique": "Travailler la posture des équipes sur leurs propres présupposés et sur les rapports de pouvoir, plutôt que sur des listes de traits culturels. Laisser les patient·e·s dire quand un soin leur paraît sûr, par exemple via les PREMs ou des groupes de discussion. Revoir les procédures qui créent des obstacles pour certains groupes.",
+    "pour_qui": [
+      "equipe",
+      "qualite",
+      "direction"
+    ],
+    "declencheurs": [
+      "motif:ethnicity",
+      "motif:nationality",
+      "motif:religion",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue Cochrane sur la formation aux compétences culturelles trouve des preuves de faible qualité, insuffisantes pour conclure. Une autre revue trouve des effets allant de nul à modéré dans sept études de qualité faible à moyenne. Le concept de sécurité culturelle déplace l'attention vers les pratiques des soignant·e·s et des institutions.",
+    "limites": "La sécurité culturelle a surtout été développée pour les peuples autochtones et son transfert au contexte suisse reste à évaluer.",
+    "references": [
+      {
+        "texte": "Horvat L, Horey D, Romios P et al. Cultural competence education for health professionals. Cochrane Database Syst Rev. 2014;2014(5):CD009405. doi 10.1002/14651858.CD009405.pub2 PMID 24793445",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24793445/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Lie DA, Lee-Rey E, Gomez A et al. Does cultural competency training of health professionals improve patient outcomes? A systematic review and proposed algorithm for future research. J Gen Intern Med. 2011;26(3):317-25. doi 10.1007/s11606-010-1529-0 PMID 20953728",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20953728/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Curtis E, Jones R, Tipene-Leach D et al. Why cultural safety rather than cultural competency is required to achieve health equity: a literature review and recommended definition. Int J Equity Health. 2019;18(1):174. doi 10.1186/s12939-019-1082-3 PMID 31727076",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31727076/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "formation-antiracisme",
+      "prems-stratifies",
+      "partenariat-patient"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "triage-douleur-equitable",
+    "titre": "Réduire les écarts dans le triage et le traitement de la douleur",
+    "theme": "patients",
+    "probleme": "Des patient·e·s racisé·e·s reçoivent des scores de triage moins urgents et moins d'antalgiques à situation clinique comparable.",
+    "en_pratique": "Utiliser des protocoles de triage et d'antalgie standardisés, fondés sur des critères cliniques mesurables. Auditer chaque trimestre les scores de triage, les délais et l'antalgie par langue, nationalité et genre. Discuter les écarts en équipe et ajuster les protocoles.",
+    "pour_qui": [
+      "qualite",
+      "equipe",
+      "direction"
+    ],
+    "declencheurs": [
+      "motif:ethnicity",
+      "motif:nationality",
+      "motif:language",
+      "motif:gender",
+      "motif:weight",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Une méta-analyse américaine trouve moins de prescriptions d'opioïdes pour les patient·e·s noir·e·s (OR 0,66 pour la douleur non traumatique). Des études aux urgences trouvent des scores de triage moins urgents pour des enfants noirs (OR ajusté 1,89) et pour des adultes noirs. Les protocoles et les audits stratifiés découlent de ces constats sans évaluation directe de leur effet.",
+    "limites": "Les données viennent des États-Unis et les écarts en Suisse restent à mesurer.",
+    "references": [
+      {
+        "texte": "Meghani SH, Byun E, Gallagher RM. Time to take stock: a meta-analysis and systematic review of analgesic treatment disparities for pain in the United States. Pain Med. 2012;13(2):150-74. doi 10.1111/j.1526-4637.2011.01310.x PMID 22239747",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22239747/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Zook HG, Kharbanda AB, Flood A et al. Racial Differences in Pediatric Emergency Department Triage Scores. J Emerg Med. 2016;50(5):720-7. doi 10.1016/j.jemermed.2015.02.056 PMID 26899520",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26899520/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Schrader CD, Lewis LM. Racial disparity in emergency department triage. J Emerg Med. 2013;44(2):511-8. doi 10.1016/j.jemermed.2012.05.010 PMID 22818646",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22818646/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "tableau-bord-equite",
+      "formation-biais-implicites",
+      "simulation-communication"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "navigation-patients",
+    "titre": "Accompagner les patient·e·s à risque de renoncement",
+    "theme": "patients",
+    "probleme": "Des patient·e·s en situation précaire renoncent à des soins ou reviennent en urgence faute de suivi coordonné.",
+    "en_pratique": "Désigner un·e infirmier·ère ou un·e travailleur·euse social·e comme navigateur·rice pour les patient·e·s à risque. Organiser les rendez-vous, l'aide aux démarches d'assurance et le lien avec les services de proximité. Repérer les personnes concernées par un court questionnaire sur le renoncement et les difficultés financières.",
+    "pour_qui": [
+      "direction",
+      "equipe",
+      "canton"
+    ],
+    "declencheurs": [
+      "indicateur:renoncement",
+      "motif:socioeconomic",
+      "motif:insurance",
+      "motif:nationality",
+      "motif:language"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Une revue Cochrane de 2025 conclut que la navigation de soins dans la communauté réduit probablement les hospitalisations sur 12 mois et augmente les rendez-vous ambulatoires, avec une certitude modérée à élevée. Elle trouve peu ou pas d'effet sur les passages aux urgences.",
+    "limites": "L'effet sur le renoncement aux soins pour raisons financières n'a pas été mesuré directement.",
+    "references": [
+      {
+        "texte": "Pang RK, Shannon B, Collyer T et al. Community care navigation intervention for people who are at risk of unplanned hospital presentations. Cochrane Database Syst Rev. 2025;6(6):CD014713. doi 10.1002/14651858.CD014713.pub2 PMID 40470624",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40470624/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "interpretariat-professionnel",
+      "prems-stratifies"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "formation-biais-implicites",
+    "titre": "Former aux biais implicites avec des attentes réalistes",
+    "theme": "formation",
+    "probleme": "Les établissements misent sur des formations aux biais implicites pour corriger des comportements discriminatoires.",
+    "en_pratique": "Utiliser la formation pour faire connaître les biais et les procédures de l'établissement, sans en attendre un changement durable des comportements. L'associer à des mesures structurelles comme les protocoles standardisés, les audits stratifiés et les critères écrits. Mesurer les résultats pour les patient·e·s plutôt que la satisfaction des participant·e·s.",
+    "pour_qui": [
+      "rh",
+      "qualite",
+      "direction"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "motif:ethnicity",
+      "motif:gender",
+      "motif:weight",
+      "motif:age"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Un essai de 9 interventions auprès de 6321 participant·e·s montre une baisse immédiate des biais implicites, qui disparaît après quelques heures à quelques jours. Une méta-analyse trouve des effets faibles sur les mesures implicites et des changements de comportement négligeables. Une revue systématique appelle à la prudence et soutient plutôt des changements structurels.",
+    "limites": "Ces études portent surtout sur des étudiant·e·s et des tâches de laboratoire.",
+    "references": [
+      {
+        "texte": "Lai CK, Skinner AL, Cooley E et al. Reducing implicit racial preferences: II. Intervention effectiveness across time. J Exp Psychol Gen. 2016;145(8):1001-16. doi 10.1037/xge0000179 PMID 27454041",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27454041/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Forscher PS, Lai CK, Axt JR et al. A meta-analysis of procedures to change implicit measures. J Pers Soc Psychol. 2019;117(3):522-559. doi 10.1037/pspa0000160 PMID 31192631",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31192631/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "FitzGerald C, Martin A, Berner D et al. Interventions designed to reduce implicit prejudices and implicit stereotypes in real world contexts: a systematic review. BMC Psychol. 2019;7(1):29. doi 10.1186/s40359-019-0299-7 PMID 31097028",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31097028/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "triage-douleur-equitable",
+      "recrutement-structure",
+      "formation-antiracisme"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "formation-antiracisme",
+    "titre": "Former à l'antiracisme dans un plan d'ensemble",
+    "theme": "formation",
+    "probleme": "Le personnel manque de repères communs pour reconnaître et traiter le racisme dans les soins et entre collègues.",
+    "en_pratique": "Proposer des formations répétées dans le temps, axées sur les situations concrètes et les compétences de réaction. Les inscrire dans un plan qui comprend un·e responsable désigné·e, des procédures de signalement et des indicateurs suivis. Associer des personnes concernées à la conception.",
+    "pour_qui": [
+      "rh",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "motif:ethnicity",
+      "motif:nationality",
+      "motif:religion",
+      "indicateur:leadership"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une méta-analyse de 40 ans de formations à la diversité trouve un effet global modéré (g 0,38), plus fort sur les connaissances, qui s'estompe pour les attitudes. Les effets sont plus grands quand la formation s'inscrit dans d'autres initiatives et dure. Une étude de 708 entreprises montre que la formation seule fait peu progresser la diversité des cadres.",
+    "limites": "Peu d'études mesurent des effets sur les patient·e·s ou sur les signalements.",
+    "references": [
+      {
+        "texte": "Bezrukova K, Spell CS, Perry JL et al. A meta-analytical integration of over 40 years of research on diversity training evaluation. Psychol Bull. 2016;142(11):1227-1274. doi 10.1037/bul0000067 PMID 27618543",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27618543/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kalev A, Dobbin F, Kelly E. Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies. American Sociological Review. 2006;71(4):589-617. doi 10.1177/000312240607100404 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.1177/000312240607100404",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Hardy BJ, Filipenko S, Smylie D et al. Systematic review of Indigenous cultural safety training interventions for healthcare professionals in Australia, Canada, New Zealand and the United States. BMJ Open. 2023;13(10):e073320. doi 10.1136/bmjopen-2023-073320 PMID 37793931",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37793931/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "formation-temoins",
+      "responsable-equite",
+      "soins-culturellement-surs"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "formation-temoins",
+    "titre": "Former les témoins à intervenir (upstander)",
+    "theme": "formation",
+    "probleme": "Des collègues assistent à des propos racistes ou humiliants sans savoir comment réagir.",
+    "en_pratique": "Enseigner quelques réponses simples, comme interrompre, soutenir la personne visée, documenter et signaler. S'entraîner par jeux de rôle sur des situations réelles, y compris avec des patient·e·s qui tiennent des propos discriminants. Rappeler la procédure de signalement et le soutien disponible.",
+    "pour_qui": [
+      "equipe",
+      "rh"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "indicateur:securite_parler",
+      "motif:ethnicity",
+      "motif:gender",
+      "motif:religion"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une méta-analyse de 15 études (6104 participant·e·s) montre des effets favorables des programmes de témoins sur l'intention et l'action d'intervenir, dans la prévention des agressions sexuelles à l'université. Une étude qualitative auprès de médecins décrit le malaise des témoins face aux propos biaisés de patient·e·s et un besoin de formation.",
+    "limites": "Les preuves viennent surtout d'un autre contexte et les formations en milieu de soins sont peu évaluées.",
+    "references": [
+      {
+        "texte": "Kettrey HH, Marx RA. The Effects of Bystander Programs on the Prevention of Sexual Assault across the College Years: A Systematic Review and Meta-analysis. J Youth Adolesc. 2019;48(2):212-227. doi 10.1007/s10964-018-0927-1 PMID 30264210",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30264210/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wheeler M, de Bourmont S, Paul-Emile K et al. Physician and Trainee Experiences With Patient Bias. JAMA Intern Med. 2019;179(12):1678-1685. doi 10.1001/jamainternmed.2019.4122 PMID 31657839",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31657839/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Polick C, Harding C, Lee E et al. Interdisciplinary Upstander Intervention Training to Address Bias in Clinical Encounters. Acad Med. 2025;100(12):1562. doi 10.1097/ACM.0000000000006130 PMID 40550149",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40550149/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "soutien-personnel-racisme",
+      "formation-antiracisme",
+      "simulation-communication"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "simulation-communication",
+    "titre": "Entraîner les équipes par simulation",
+    "theme": "formation",
+    "probleme": "Les équipes manquent de pratique pour les situations tendues, comme une annonce difficile ou une remarque discriminatoire.",
+    "en_pratique": "Organiser des séances de simulation avec acteur·rice·s ou patient·e·s standardisé·e·s, suivies d'un débriefing structuré. Inclure des scénarios avec interprète, avec faible littératie et avec propos discriminants. Répéter les séances et suivre les changements de pratique.",
+    "pour_qui": [
+      "equipe",
+      "qualite",
+      "rh"
+    ],
+    "declencheurs": [
+      "indicateur:securite_parler",
+      "indicateur:discrimination_vecue",
+      "motif:language",
+      "motif:literacy"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Une méta-analyse de la simulation en formation des professionnel·le·s de santé trouve de grands effets sur les connaissances et les compétences, et des effets modérés sur les résultats pour les patient·e·s (0,50) par rapport à l'absence de formation.",
+    "limites": "Ces résultats portent surtout sur des compétences techniques et peu d'études ciblent la communication équitable.",
+    "references": [
+      {
+        "texte": "Cook DA, Hatala R, Brydges R et al. Technology-enhanced simulation for health professions education: a systematic review and meta-analysis. JAMA. 2011;306(9):978-88. doi 10.1001/jama.2011.1234 PMID 21900138",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21900138/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "formation-temoins",
+      "teach-back",
+      "programme-speak-up"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "securite-psychologique",
+    "titre": "Construire la sécurité psychologique des équipes",
+    "theme": "climat",
+    "probleme": "Des membres d'équipe se taisent sur des erreurs ou des comportements inacceptables par peur d'être jugé·e·s.",
+    "en_pratique": "Former les cadres à poser des questions ouvertes, à remercier les personnes qui signalent un problème et à reconnaître leurs propres erreurs. Inclure la sécurité psychologique dans les entretiens annuels des cadres. Mesurer le climat chaque année par équipe et discuter les résultats avec elle.",
+    "pour_qui": [
+      "direction",
+      "equipe",
+      "rh"
+    ],
+    "declencheurs": [
+      "indicateur:securite_parler",
+      "indicateur:renonce_declarer",
+      "indicateur:leadership",
+      "indicateur:epuisement"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une étude fondatrice de 51 équipes associe la sécurité psychologique aux comportements d'apprentissage. Une revue en santé identifie le soutien des cadres et la qualité des relations comme facteurs clés. Une revue des interventions trouve des résultats inconstants, limités par l'absence de mesures objectives.",
+    "limites": "Les interventions purement éducatives changent peu des habitudes de silence bien ancrées.",
+    "references": [
+      {
+        "texte": "Edmondson A. Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly. 1999;44(2):350-383. doi 10.2307/2666999 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.2307/2666999",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "O'donovan R, Mcauliffe E. A systematic review of factors that enable psychological safety in healthcare teams. Int J Qual Health Care. 2020;32(4):240-250. doi 10.1093/intqhc/mzaa025 PMID 32232323",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32232323/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "O'Donovan R, McAuliffe E. A systematic review exploring the content and outcomes of interventions to improve psychological safety, speaking up and voice behaviour. BMC Health Serv Res. 2020;20(1):101. doi 10.1186/s12913-020-4931-2 PMID 32041595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32041595/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "programme-speak-up",
+      "culture-juste",
+      "visites-securite-direction"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "programme-speak-up",
+    "titre": "Mettre en place un programme « speak up »",
+    "theme": "climat",
+    "probleme": "Des soignant·e·s n'osent pas exprimer une inquiétude pour la sécurité d'un·e patient·e, surtout face à la hiérarchie.",
+    "en_pratique": "Adopter une formulation commune pour exprimer une inquiétude, connue de tous les métiers. Former l'ensemble des équipes, cadres et médecins compris, et afficher l'engagement de la direction. Désigner des personnes de confiance pour écouter les préoccupations. Mesurer le climat de parole et le silence avant et après.",
+    "pour_qui": [
+      "direction",
+      "equipe",
+      "qualite"
+    ],
+    "declencheurs": [
+      "indicateur:securite_parler",
+      "indicateur:renonce_declarer",
+      "indicateur:represailles",
+      "indicateur:leadership"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une revue de 34 études trouve des résultats le plus souvent non concluants, freinés par les hiérarchies et le manque de sécurité psychologique. En Suisse, une enquête associe un environnement encourageant à moins de silence (OR 0,82) et la résignation à plus de silence (OR 1,5).",
+    "limites": "La formation seule ne suffit pas quand la hiérarchie reste fermée à la critique.",
+    "references": [
+      {
+        "texte": "Jones A, Blake J, Adams M et al. Interventions promoting employee \"speaking-up\" within healthcare workplaces: A systematic narrative review of the international literature. Health Policy. 2021;125(3):375-384. doi 10.1016/j.healthpol.2020.12.016 PMID 33526279",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33526279/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Schwappach D, Richard A. Speak up-related climate and its association with healthcare workers' speaking up and withholding voice behaviours: a cross-sectional survey in Switzerland. BMJ Qual Saf. 2018;27(10):827-835. doi 10.1136/bmjqs-2017-007388 PMID 29572300",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29572300/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Okuyama A, Wagner C, Bijnen B. Speaking up for patient safety by hospital-based health care professionals: a literature review. BMC Health Serv Res. 2014;14:61. doi 10.1186/1472-6963-14-61 PMID 24507747",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24507747/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Fondation Sécurité des patients Suisse. Speak up. Page officielle.",
+        "url": "https://patientensicherheit.ch/fr/recherche-developpement/securite-des-patients-speak-up/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "securite-psychologique",
+      "canal-signalement-retour",
+      "prevention-represailles"
+    ],
+    "exemples": [
+      {
+        "texte": "La Fondation Sécurité des patients Suisse conduit un programme Speak up et propose des outils pour exprimer les préoccupations de sécurité.",
+        "url": "https://patientensicherheit.ch/fr/recherche-developpement/securite-des-patients-speak-up/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "En Angleterre, le National Guardian's Office forme et soutient un réseau de Freedom to Speak Up Guardians dans les établissements du NHS.",
+        "url": "https://nationalguardian.org.uk/about-us/",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "culture-juste",
+    "titre": "Instaurer une culture juste après une erreur",
+    "theme": "climat",
+    "probleme": "Des collaborateur·rice·s ne déclarent plus leurs erreurs par crainte de sanctions.",
+    "en_pratique": "Adopter une procédure écrite qui distingue l'erreur humaine, le comportement à risque et la faute délibérée. Analyser d'abord les causes liées au système et soutenir les personnes impliquées. Associer les RH, la qualité et les partenaires sociaux à la procédure. Suivre le nombre de déclarations et les sanctions prononcées.",
+    "pour_qui": [
+      "direction",
+      "rh",
+      "qualite",
+      "federal"
+    ],
+    "declencheurs": [
+      "indicateur:renonce_declarer",
+      "indicateur:represailles",
+      "indicateur:securite_parler",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue de la portée de 2026 recense des interventions de culture juste et restauratrice et appelle à de meilleures méthodes d'évaluation. Une étude dans un trust du NHS décrit, après le passage à une culture juste et restauratrice, moins de suspensions et de licenciements et plus de déclarations d'événements. La Commission fédérale pour la qualité recommande de protéger les systèmes de déclaration des erreurs.",
+    "limites": "Les données d'effet viennent surtout d'études avant-après sans groupe témoin.",
+    "references": [
+      {
+        "texte": "Brown K, Danby G, D'Souza N et al. Just culture and restorative just culture in healthcare settings: a scoping review of interventions, activities, factors and outcomes. BMC Health Serv Res. 2026;26(1). doi 10.1186/s12913-026-14095-z PMID 41612347",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41612347/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kaur M, De Boer RJ, Oates A, Rafferty J, Dekker S. Restorative Just Culture: a Study of the Practical and Economic Effects of Implementing Restorative Justice in an NHS Trust. MATEC Web of Conferences. 2019;273:01007. doi 10.1051/matecconf/201927301007 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.1051/matecconf/201927301007",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale pour la qualité (CFQ). Promotion de la culture juste dans le système de santé suisse. Recommandation. Berne, juin 2025.",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/dRz2-CuI5zRj/Empfehlungen_Just-Culture_EQK_FR.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Fondation Sécurité des patients Suisse. Just Culture. Page officielle.",
+        "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "securite-psychologique",
+      "canal-signalement-retour",
+      "prevention-represailles"
+    ],
+    "exemples": [
+      {
+        "texte": "Un trust de santé mentale et communautaire du NHS a introduit en 2016 une culture juste et apprenante pour revoir sa réponse aux incidents et aux plaintes contre le personnel.",
+        "url": "https://doi.org/10.1051/matecconf/201927301007",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "La Fondation Sécurité des patients Suisse a réalisé une étude de faisabilité sur la culture juste, sur mandat de la Commission fédérale pour la qualité.",
+        "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "protection-lanceurs-alerte",
+    "titre": "Protéger les lanceur·euse·s d'alerte, y compris anonymes",
+    "theme": "climat",
+    "probleme": "Des personnes qui signalent un abus subissent des représailles, et les signalements anonymes sont écartés.",
+    "en_pratique": "Ouvrir un canal de signalement indépendant de la hiérarchie, qui accepte les signalements anonymes et permet un échange sécurisé. Garantir par écrit la protection contre les représailles, y compris quand une personne anonyme est identifiée plus tard. Confier le canal à une instance externe ou à un service rattaché au conseil.",
+    "pour_qui": [
+      "direction",
+      "conseil",
+      "rh",
+      "canton"
+    ],
+    "declencheurs": [
+      "indicateur:represailles",
+      "indicateur:securite_parler",
+      "alerte:sans_decision",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "La directive européenne 2019/1937 protège les personnes qui ont signalé anonymement puis ont été identifiées. En Suisse, le Contrôle fédéral des finances exploite une plateforme qui accepte les signalements anonymes. Les études sur l'alerte en santé décrivent des répercussions lourdes pour les personnes qui signalent.",
+    "limites": "L'effet des canaux anonymes sur la qualité des soins n'a pas été évalué.",
+    "references": [
+      {
+        "texte": "Directive (UE) 2019/1937 sur la protection des personnes qui signalent des violations du droit de l'Union, article 6 (copie officielle sur legislation.gov.uk).",
+        "url": "https://www.legislation.gov.uk/eudr/2019/1937/article/6",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Contrôle fédéral des finances (CDF). Plateforme de signalement (whistleblowing). Page officielle.",
+        "url": "https://www.efk.admin.ch/en/whistleblowing",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Mannion R, Davies HT. Cultures of Silence and Cultures of Voice: The Role of Whistleblowing in Healthcare Organisations. Int J Health Policy Manag. 2015;4(8):503-5. doi 10.15171/ijhpm.2015.120 PMID 26340388",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26340388/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jackson D, Hickman LD, Hutchinson M et al. Whistleblowing: An integrative literature review of data-based studies involving nurses. Contemp Nurse. 2014;48(2):240-52. doi 10.1080/10376178.2014.11081946 PMID 25549718",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25549718/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "canal-signalement-retour",
+      "prevention-represailles",
+      "conseil-supervision-equite"
+    ],
+    "exemples": [
+      {
+        "texte": "Le Contrôle fédéral des finances propose une plateforme de signalement externe et sécurisée, qui accepte les signalements anonymes.",
+        "url": "https://www.efk.admin.ch/en/whistleblowing",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "canal-signalement-retour",
+    "titre": "Accuser réception et informer de la suite donnée",
+    "theme": "climat",
+    "probleme": "Des signalements remontent sans réponse, et le personnel cesse de signaler.",
+    "en_pratique": "Accuser réception de chaque signalement dans les 7 jours. Informer la personne des mesures prises dans un délai de trois mois au plus. Publier chaque trimestre un résumé anonymisé des signalements et des actions décidées. Mesurer le délai de réponse et le taux de signalements clos avec un retour.",
+    "pour_qui": [
+      "qualite",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "alerte:sans_decision",
+      "alerte:en_retard",
+      "indicateur:renonce_declarer",
+      "indicateur:securite_parler"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue sur les systèmes de déclaration d'incidents identifie 15 exigences pour un retour efficace et insiste sur des actions correctives rapides pour boucler la boucle. La directive européenne 2019/1937 fixe un accusé de réception sous 7 jours et un retour sous trois mois au plus.",
+    "limites": "Les preuves directes sur l'effet du retour d'information restent limitées.",
+    "references": [
+      {
+        "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Directive (UE) 2019/1937, chapitre II, article 9 sur les canaux de signalement internes (copie officielle sur legislation.gov.uk).",
+        "url": "https://www.legislation.gov.uk/eudr/2019/1937/chapter/II/data.htm?view=plain",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "registre-decisions-actions",
+      "protection-lanceurs-alerte",
+      "plaintes-retour-plaignant"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "soutien-personnel-racisme",
+    "titre": "Soutenir le personnel visé par du racisme, y compris de patient·e·s",
+    "theme": "climat",
+    "probleme": "Des soignant·e·s subissent des propos racistes de patient·e·s ou de collègues et se sentent seul·e·s.",
+    "en_pratique": "Adopter une politique écrite qui dit comment répondre aux propos discriminants de patient·e·s et quand accepter ou refuser une demande de changement de soignant·e. Offrir un débriefing, un soutien psychologique et un accompagnement juridique. Enregistrer ces incidents et en rendre compte à la direction.",
+    "pour_qui": [
+      "rh",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "indicateur:epuisement",
+      "indicateur:securite_parler",
+      "motif:ethnicity",
+      "motif:religion",
+      "motif:nationality"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Une étude qualitative décrit chez les médecins visé·e·s de l'épuisement, du doute et un besoin de politiques institutionnelles claires. Des recommandations publiées en 2020 guident les établissements sur la réponse, le soutien et le signalement. En Suisse, un réseau de centres de conseil accompagne les victimes du racisme.",
+    "limites": "Ces recommandations reposent sur des avis d'expert·e·s et sur des études qualitatives.",
+    "references": [
+      {
+        "texte": "Wheeler M, de Bourmont S, Paul-Emile K et al. Physician and Trainee Experiences With Patient Bias. JAMA Intern Med. 2019;179(12):1678-1685. doi 10.1001/jamainternmed.2019.4122 PMID 31657839",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31657839/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Paul-Emile K, Critchfield JM, Wheeler M et al. Addressing Patient Bias Toward Health Care Workers: Recommendations for Medical Centers. Ann Intern Med. 2020;173(6):468-473. doi 10.7326/M20-0176 PMID 32658573",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32658573/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale contre le racisme (CFR). Réseau de centres de conseil pour les victimes du racisme. Page officielle.",
+        "url": "https://www.ekr.admin.ch/prestations/f259.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "formation-temoins",
+      "prevention-epuisement",
+      "prevention-represailles"
+    ],
+    "exemples": [
+      {
+        "texte": "Le Réseau de centres de conseil pour les victimes du racisme, projet commun de humanrights.ch et de la CFR, publie chaque année un rapport sur les incidents recensés.",
+        "url": "https://www.ekr.admin.ch/prestations/f259.html",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "prevention-represailles",
+    "titre": "Prévenir et sanctionner les représailles",
+    "theme": "climat",
+    "probleme": "Des personnes qui ont signalé un problème sont mutées, mal évaluées ou isolées.",
+    "en_pratique": "Écrire la liste des représailles interdites dans le règlement du personnel. Vérifier pendant deux ans les mutations, évaluations et non-renouvellements des personnes qui ont signalé. Confier les plaintes pour représailles à une instance indépendante de la hiérarchie concernée.",
+    "pour_qui": [
+      "rh",
+      "direction",
+      "conseil"
+    ],
+    "declencheurs": [
+      "indicateur:represailles",
+      "indicateur:securite_parler",
+      "indicateur:renonce_declarer"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "La directive européenne 2019/1937 interdit notamment la rétrogradation, la mutation, l'évaluation négative, l'intimidation et l'ostracisme. Une revue sur les infirmier·ère·s décrit des répercussions importantes pour celles et ceux qui alertent.",
+    "limites": "Le suivi des personnes ayant signalé doit respecter leur confidentialité et son effet n'a pas été évalué.",
+    "references": [
+      {
+        "texte": "Directive (UE) 2019/1937, article 19 sur l'interdiction des représailles (copie officielle sur legislation.gov.uk).",
+        "url": "https://www.legislation.gov.uk/eudr/2019/1937/article/19",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jackson D, Hickman LD, Hutchinson M et al. Whistleblowing: An integrative literature review of data-based studies involving nurses. Contemp Nurse. 2014;48(2):240-52. doi 10.1080/10376178.2014.11081946 PMID 25549718",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25549718/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Mannion R, Davies HT. Cultures of Silence and Cultures of Voice: The Role of Whistleblowing in Healthcare Organisations. Int J Health Policy Manag. 2015;4(8):503-5. doi 10.15171/ijhpm.2015.120 PMID 26340388",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26340388/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "protection-lanceurs-alerte",
+      "culture-juste",
+      "transparence-mutations-promotions"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "visites-securite-direction",
+    "titre": "Organiser des visites de terrain de la direction",
+    "theme": "climat",
+    "probleme": "La direction connaît mal le vécu des équipes et les problèmes remontent peu.",
+    "en_pratique": "Planifier des visites régulières de membres de la direction dans les services, avec le personnel présent. Poser des questions ouvertes sur les risques et les obstacles, puis noter chaque problème avec un·e responsable et une échéance. Revenir dans le service pour annoncer les décisions prises.",
+    "pour_qui": [
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "indicateur:leadership",
+      "indicateur:securite_parler",
+      "alerte:sans_decision"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue systématique de cinq études quantitatives et trois qualitatives associe ces visites à une amélioration de la culture de sécurité et du dialogue entre soignant·e·s et cadres. L'effet dépend de la présence des soignant·e·s et du suivi donné.",
+    "limites": "Les études sont peu nombreuses et des attitudes contre-productives de cadres ont été rapportées.",
+    "references": [
+      {
+        "texte": "Girerd-Genessay I, Michel P. [Should we establish patient safety leadership walkrounds? A systematic review]. Rev Epidemiol Sante Publique. 2015;63(5):315-23. doi 10.1016/j.respe.2015.08.005 PMID 26386636",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26386636/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "securite-psychologique",
+      "registre-decisions-actions"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "prevention-epuisement",
+    "titre": "Prévenir l'épuisement professionnel",
+    "theme": "climat",
+    "probleme": "L'épuisement du personnel augmente les risques d'erreur et de comportements irrespectueux.",
+    "en_pratique": "Combiner des mesures individuelles, comme des groupes de parole, avec des mesures d'organisation, comme les horaires et la charge de travail. Mesurer l'épuisement chaque année par équipe. Donner aux équipes concernées des moyens concrets et un calendrier de mise en œuvre.",
+    "pour_qui": [
+      "rh",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "indicateur:epuisement",
+      "indicateur:leadership"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Une méta-analyse de 15 essais et 37 études de cohorte chez les médecins montre une baisse de l'épuisement global de 54 % à 44 %. Les mesures individuelles et organisationnelles réduisent toutes deux l'épuisement.",
+    "limites": "Les données portent sur les médecins et l'effet chez les autres métiers reste à confirmer.",
+    "references": [
+      {
+        "texte": "West CP, Dyrbye LN, Erwin PJ et al. Interventions to prevent and reduce physician burnout: a systematic review and meta-analysis. Lancet. 2016;388(10057):2272-2281. doi 10.1016/S0140-6736(16)31279-X PMID 27692469",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27692469/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "securite-psychologique",
+      "soutien-personnel-racisme"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "registre-decisions-actions",
+    "titre": "Tenir un registre des décisions avec responsable et échéance",
+    "theme": "gouvernance",
+    "probleme": "Des alertes remontent sans décision, sans responsable désigné et sans échéance.",
+    "en_pratique": "Inscrire chaque alerte dans un registre avec une décision écrite, une personne responsable nommément, une échéance et une mesure de résultat. Revoir le registre chaque mois en comité de direction et escalader les actions en retard. Rendre compte au conseil des alertes rouvertes et des délais.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "conseil"
+    ],
+    "declencheurs": [
+      "alerte:sans_decision",
+      "alerte:en_retard",
+      "alerte:rouverte",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Le guide RCA2 considère comme insuffisante une analyse dont le suivi est confié à un groupe plutôt qu'à une personne, dont les actions n'ont pas de date d'achèvement ou de mesure, ou qui dure plus de 45 jours. Une revue sur les systèmes de déclaration insiste sur des actions correctives rapides.",
+    "limites": "Le registre lui-même n'a pas été évalué dans des essais comparatifs.",
+    "references": [
+      {
+        "texte": "National Patient Safety Foundation. RCA2: Improving Root Cause Analyses and Actions to Prevent Harm. Boston, 2015 (hébergé par l'IHI).",
+        "url": "https://www.ihi.org/sites/default/files/RCA2_ImprovingRootCauseAnalysesandActionstoPreventHarm.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "actions-correctives-fortes",
+      "canal-signalement-retour",
+      "conseil-supervision-equite"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "actions-correctives-fortes",
+    "titre": "Choisir des actions correctives fortes",
+    "theme": "gouvernance",
+    "probleme": "Des problèmes reviennent parce que les mesures prises se limitent à des rappels ou à des formations.",
+    "en_pratique": "Classer chaque action selon sa force, en privilégiant les changements de processus, d'organisation ou d'outils. Réserver les rappels et les formations aux compléments. Vérifier après six mois si le problème a disparu et rouvrir l'analyse sinon.",
+    "pour_qui": [
+      "qualite",
+      "direction"
+    ],
+    "declencheurs": [
+      "alerte:rouverte",
+      "alerte:en_retard",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Le guide RCA2 propose une hiérarchie des actions et rappelle qu'une analyse sans actions mises en œuvre et mesurées ne sert à rien. Une revue sur les formations aux biais implicites montre le peu d'effet durable des mesures éducatives seules.",
+    "limites": "La hiérarchie des actions repose sur l'expérience d'autres secteurs à risque.",
+    "references": [
+      {
+        "texte": "National Patient Safety Foundation. RCA2: Improving Root Cause Analyses and Actions to Prevent Harm. Boston, 2015 (hébergé par l'IHI).",
+        "url": "https://www.ihi.org/sites/default/files/RCA2_ImprovingRootCauseAnalysesandActionstoPreventHarm.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Forscher PS, Lai CK, Axt JR et al. A meta-analysis of procedures to change implicit measures. J Pers Soc Psychol. 2019;117(3):522-559. doi 10.1037/pspa0000160 PMID 31192631",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31192631/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "registre-decisions-actions",
+      "perennisation-mesures"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "regles-arbitrage-desaccords",
+    "titre": "Écrire les règles pour trancher les désaccords entre responsables",
+    "theme": "gouvernance",
+    "probleme": "Des désaccords entre responsables bloquent des décisions, faute de règles claires sur qui tranche.",
+    "en_pratique": "Écrire dans un règlement qui décide, sur quel sujet et dans quel délai, avec un niveau d'escalade en cas de désaccord. Documenter chaque arbitrage avec ses motifs dans le registre des décisions. Revoir les règles chaque année avec les cadres.",
+    "pour_qui": [
+      "direction",
+      "conseil"
+    ],
+    "declencheurs": [
+      "alerte:sans_decision",
+      "alerte:en_retard",
+      "indicateur:leadership",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Aucune étude n'évalue directement des règles d'arbitrage écrites en milieu hospitalier. Une revue sur la supervision par les conseils souligne l'importance d'objectifs clairs et mesurables. Une revue sur la prise de parole montre le poids des hiérarchies et des relations entre métiers.",
+    "limites": "Cette fiche s'appuie sur des principes de gouvernance plus que sur des preuves d'effet.",
+    "references": [
+      {
+        "texte": "Millar R, Mannion R, Freeman T et al. Hospital board oversight of quality and patient safety: a narrative review and synthesis of recent empirical research. Milbank Q. 2013;91(4):738-70. doi 10.1111/1468-0009.12032 PMID 24320168",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24320168/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jones A, Blake J, Adams M et al. Interventions promoting employee \"speaking-up\" within healthcare workplaces: A systematic narrative review of the international literature. Health Policy. 2021;125(3):375-384. doi 10.1016/j.healthpol.2020.12.016 PMID 33526279",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33526279/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "registre-decisions-actions",
+      "conseil-supervision-equite"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "conseil-supervision-equite",
+    "titre": "Faire superviser la culture et l'équité par le conseil",
+    "theme": "gouvernance",
+    "probleme": "Le conseil d'administration suit les finances et peu la culture, la sécurité et l'équité.",
+    "en_pratique": "Inscrire la culture, la sécurité et l'équité à chaque séance du conseil, avec un tableau de bord commun. Former les membres du conseil à la qualité et à l'équité. Nommer un·e membre du conseil responsable du suivi des signalements et des alertes.",
+    "pour_qui": [
+      "conseil",
+      "direction"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:leadership",
+      "alerte:sans_decision",
+      "alerte:rouverte"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une enquête auprès de conseils d'hôpitaux américains trouve que moins de la moitié placent la qualité parmi leurs deux priorités, avec de fortes différences entre hôpitaux performants et peu performants. Une revue associe une supervision efficace à un leadership engagé, des objectifs mesurables et des membres formés.",
+    "limites": "Les études sont observationnelles et ne prouvent pas un lien de cause à effet.",
+    "references": [
+      {
+        "texte": "Jha A, Epstein A. Hospital governance and the quality of care. Health Aff (Millwood). 2010;29(1):182-7. doi 10.1377/hlthaff.2009.0297 PMID 19897509",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19897509/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Millar R, Mannion R, Freeman T et al. Hospital board oversight of quality and patient safety: a narrative review and synthesis of recent empirical research. Milbank Q. 2013;91(4):738-70. doi 10.1111/1468-0009.12032 PMID 24320168",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24320168/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Braithwaite J, Herkes J, Ludlow K et al. Association between organisational and workplace cultures, and patient outcomes: systematic review. BMJ Open. 2017;7(11):e017708. doi 10.1136/bmjopen-2017-017708 PMID 29122796",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29122796/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "tableau-bord-equite",
+      "registre-decisions-actions",
+      "responsable-equite"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "tableau-bord-equite",
+    "titre": "Suivre un tableau de bord d'équité",
+    "theme": "gouvernance",
+    "probleme": "Les écarts entre groupes de patient·e·s restent invisibles dans les indicateurs moyens.",
+    "en_pratique": "Ventiler les indicateurs clés, comme les délais, les plaintes et l'expérience patient, par langue, nationalité, âge, genre et handicap. Afficher les tendances dans le temps avec des cartes de contrôle. Présenter le tableau chaque trimestre à la direction et au conseil avec les actions décidées.",
+    "pour_qui": [
+      "qualite",
+      "direction",
+      "conseil",
+      "canton"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement",
+      "maturite:gouvernance",
+      "motif:language",
+      "motif:nationality",
+      "motif:age",
+      "motif:gender",
+      "motif:disability"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Un tableau de bord d'équité aux urgences pédiatriques a révélé une attente plus longue de 15 minutes pour les familles hispanophones (81 contre 66 minutes). L'IHI recommande de faire de l'équité une priorité stratégique soutenue par des structures et des mesures.",
+    "limites": "Ces travaux décrivent la détection des écarts et peu leur réduction.",
+    "references": [
+      {
+        "texte": "Valderrama G, Fronk A, Overmann K et al. To Keep Us on Track: An Equity Dashboard for the Pediatric Emergency Department. Hosp Pediatr. 2025;15(12):978-985. doi 10.1542/hpeds.2025-008427 PMID 41242532",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41242532/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "prems-stratifies",
+      "conseil-supervision-equite",
+      "publication-indicateurs"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "responsable-equite",
+    "titre": "Nommer un·e responsable de l'équité avec des moyens",
+    "theme": "gouvernance",
+    "probleme": "Les engagements d'équité restent sans pilote ni budget.",
+    "en_pratique": "Nommer un·e membre de la direction responsable de l'équité, avec un mandat écrit, un budget et un rapport annuel au conseil. Créer un comité qui réunit RH, qualité, soins et patient·e·s partenaires. Fixer des objectifs chiffrés et datés.",
+    "pour_qui": [
+      "direction",
+      "conseil",
+      "rh"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:leadership",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une étude de 708 entreprises sur 30 ans montre que désigner des responsables de la diversité produit les progrès les plus larges dans la diversité des cadres, et renforce l'effet des autres mesures. L'IHI place la priorité stratégique et les structures dédiées parmi les cinq composantes de l'équité.",
+    "limites": "Les données viennent d'entreprises privées américaines et non d'établissements de soins.",
+    "references": [
+      {
+        "texte": "Kalev A, Dobbin F, Kelly E. Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies. American Sociological Review. 2006;71(4):589-617. doi 10.1177/000312240607100404 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.1177/000312240607100404",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "conseil-supervision-equite",
+      "formation-antiracisme",
+      "tableau-bord-equite"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "perennisation-mesures",
+    "titre": "Pérenniser les mesures après une crise",
+    "theme": "gouvernance",
+    "probleme": "Les mesures prises sous la pression d'une crise s'essoufflent une fois l'attention retombée.",
+    "en_pratique": "Inscrire chaque mesure dans un budget pluriannuel et dans les objectifs des cadres. Prévoir dès le départ un suivi à un an et à trois ans, avec les indicateurs à atteindre. Confier à une instance indépendante un bilan public à l'échéance.",
+    "pour_qui": [
+      "direction",
+      "conseil",
+      "canton"
+    ],
+    "declencheurs": [
+      "alerte:rouverte",
+      "maturite:gouvernance",
+      "indicateur:leadership"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue de 125 études trouve rarement un maintien complet des programmes quand la pérennité est mesurée avec rigueur, et relève le rôle du contexte, des capacités et des processus. Une revue de 62 études associe une culture positive à de meilleurs résultats pour les patient·e·s. Une autre revue recense 40 facteurs de pérennité, dont 6 présents dans 75 % des modèles.",
+    "limites": "Les modèles de pérennité ont rarement été testés de façon prospective.",
+    "references": [
+      {
+        "texte": "Wiltsey Stirman S, Kimberly J, Cook N et al. The sustainability of new programs and innovations: a review of the empirical literature and recommendations for future research. Implement Sci. 2012;7:17. doi 10.1186/1748-5908-7-17 PMID 22417162",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22417162/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Lennox L, Maher L, Reed J. Navigating the sustainability landscape: a systematic review of sustainability approaches in healthcare. Implement Sci. 2018;13(1):27. doi 10.1186/s13012-017-0707-4 PMID 29426341",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29426341/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Braithwaite J, Herkes J, Ludlow K et al. Association between organisational and workplace cultures, and patient outcomes: systematic review. BMJ Open. 2017;7(11):e017708. doi 10.1136/bmjopen-2017-017708 PMID 29122796",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29122796/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "registre-decisions-actions",
+      "actions-correctives-fortes",
+      "audit-equite"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "recrutement-structure",
+    "titre": "Recruter avec des entretiens structurés et des critères écrits",
+    "theme": "rh",
+    "probleme": "Des recrutements reposent sur des impressions et des réseaux personnels, sans critères écrits.",
+    "en_pratique": "Définir les critères du poste par écrit avant l'annonce. Poser les mêmes questions à chaque candidat·e et noter chaque réponse sur une grille commune. Réunir un jury d'au moins trois personnes de profils variés et conserver les notes motivées.",
+    "pour_qui": [
+      "rh",
+      "direction"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "maturite:gouvernance",
+      "motif:ethnicity",
+      "motif:gender",
+      "motif:nationality",
+      "motif:age"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Une réanalyse des méta-analyses en sélection du personnel place les entretiens structurés au premier rang des méthodes pour prédire la performance. Une revue en formation médicale juge les méthodes structurées plus efficaces et généralement plus équitables que les entretiens classiques.",
+    "limites": "L'effet propre d'un jury diversifié sur l'équité des choix n'a pas été démontré.",
+    "references": [
+      {
+        "texte": "Sackett PR, Zhang C, Berry CM et al. Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range. J Appl Psychol. 2022;107(11):2040-2068. doi 10.1037/apl0000994 PMID 34968080",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34968080/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Patterson F, Knight A, Dowell J et al. How effective are selection methods in medical education? A systematic review. Med Educ. 2016;50(1):36-60. doi 10.1111/medu.12817 PMID 26695465",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26695465/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "transparence-mutations-promotions",
+      "conflits-interets-parente",
+      "formation-biais-implicites"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "transparence-mutations-promotions",
+    "titre": "Rendre transparentes les mutations et promotions",
+    "theme": "rh",
+    "probleme": "Des mutations et promotions se décident sans critères écrits et sans explication aux personnes concernées.",
+    "en_pratique": "Publier les postes ouverts en interne avec leurs critères. Motiver par écrit chaque décision de mutation ou de promotion. Analyser chaque année les décisions par genre, nationalité et âge, et faire valider l'analyse par un comité qui rend des comptes.",
+    "pour_qui": [
+      "rh",
+      "direction",
+      "conseil"
+    ],
+    "declencheurs": [
+      "indicateur:represailles",
+      "maturite:gouvernance",
+      "motif:ethnicity",
+      "motif:gender",
+      "motif:nationality",
+      "motif:age"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Dans une grande entreprise, l'introduction de procédures de responsabilité et de transparence a réduit l'écart de primes au détriment des femmes, des minorités et des personnes nées à l'étranger, sur près de 9000 employé·e·s. Une méta-synthèse sur les infirmières issues de minorités identifie les biais dans le recrutement et la promotion comme obstacle majeur.",
+    "limites": "La preuve principale vient d'une seule entreprise hors du secteur des soins.",
+    "references": [
+      {
+        "texte": "Castilla EJ. Accounting for the Gap: A Firm Study Manipulating Organizational Accountability and Transparency in Pay Decisions. Organization Science. 2015;26(2):311-333. doi 10.1287/orsc.2014.0950 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.1287/orsc.2014.0950",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Pincha Baduge MSS, Garth B, Mousa M et al. Systemic and organizational barriers and facilitators to the advancement of ethnic minority women nurses in healthcare leadership: A meta-synthesis. Int J Nurs Stud. 2025;166:105052. doi 10.1016/j.ijnurstu.2025.105052 PMID 40158499",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40158499/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "recrutement-structure",
+      "prevention-represailles",
+      "suivi-equite-personnel"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "conflits-interets-parente",
+    "titre": "Gérer les conflits d'intérêts et les liens de parenté",
+    "theme": "rh",
+    "probleme": "Des décisions de recrutement ou d'évaluation sont prises par des personnes liées aux candidat·e·s.",
+    "en_pratique": "Demander une déclaration d'intérêts et de liens familiaux à toute personne qui recrute, évalue ou décide. Imposer la récusation quand un lien existe et la noter au dossier. Tenir un registre des déclarations, revu chaque année par un service indépendant.",
+    "pour_qui": [
+      "rh",
+      "direction",
+      "conseil"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:represailles"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Les lignes directrices de l'OCDE de 2003 citent les intérêts familiaux parmi les sources de conflit d'intérêts et recommandent des procédures d'identification, de déclaration et de résolution. Aucune évaluation de leur effet en établissement de soins n'a été trouvée.",
+    "limites": "Les lignes directrices visent le service public et doivent être adaptées aux établissements de soins.",
+    "references": [
+      {
+        "texte": "OCDE. Recommandation du Conseil sur les lignes directrices pour la gestion des conflits d'intérêts dans le service public. 28 mai 2003.",
+        "url": "https://legalinstruments.oecd.org/public/doc/130/body-text.en.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "recrutement-structure",
+      "transparence-mutations-promotions"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "mentorat-personnes-racisees",
+    "titre": "Offrir mentorat et parcours aux personnes racisées",
+    "theme": "rh",
+    "probleme": "Les personnes racisées accèdent moins aux postes de cadre et manquent de réseaux de soutien.",
+    "en_pratique": "Proposer un mentorat structuré avec des objectifs de carrière et des mentor·e·s formé·e·s. Associer des parrainages actifs par des cadres qui recommandent les personnes pour des postes. Financer le programme sur le budget ordinaire et suivre les promotions des participant·e·s.",
+    "pour_qui": [
+      "rh",
+      "direction"
+    ],
+    "declencheurs": [
+      "motif:ethnicity",
+      "motif:nationality",
+      "indicateur:discrimination_vecue",
+      "indicateur:leadership"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue sur le mentorat en médecine académique juge les preuves peu solides, issues surtout d'enquêtes transversales. Une revue sur les programmes pour les minorités sous-représentées relève des financements temporaires et des évaluations limitées. Une étude de 708 entreprises trouve des effets modestes du mentorat sur la diversité des cadres.",
+    "limites": "Le mentorat seul laisse en place les obstacles structurels.",
+    "references": [
+      {
+        "texte": "Sambunjak D, Straus SE, Marusić A. Mentoring in academic medicine: a systematic review. JAMA. 2006;296(9):1103-15. doi 10.1001/jama.296.9.1103 PMID 16954490",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16954490/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Beech BM, Calles-Escandon J, Hairston KG et al. Mentoring programs for underrepresented minority faculty in academic medical centers: a systematic review of the literature. Acad Med. 2013;88(4):541-9. doi 10.1097/ACM.0b013e31828589e3 PMID 23425989",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23425989/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kalev A, Dobbin F, Kelly E. Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies. American Sociological Review. 2006;71(4):589-617. doi 10.1177/000312240607100404 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.1177/000312240607100404",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Morris D, Rauf S, Riach K et al. Women's leadership development programmes and gender equality: a systematic review in healthcare, academia and beyond. EClinicalMedicine. 2026;99:104185. doi 10.1016/j.eclinm.2026.104185 PMID 42733425",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42733425/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "transparence-mutations-promotions",
+      "responsable-equite",
+      "suivi-equite-personnel"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "suivi-equite-personnel",
+    "titre": "Suivre l'équité dans les parcours du personnel",
+    "theme": "rh",
+    "probleme": "Les écarts de recrutement, de promotion et de sanction entre groupes de personnel restent invisibles.",
+    "en_pratique": "Publier chaque année des indicateurs sur l'embauche, la promotion, la formation et les procédures disciplinaires, par genre, nationalité et âge. Comparer les résultats d'une année à l'autre. Lier chaque écart à une action, un·e responsable et une échéance.",
+    "pour_qui": [
+      "rh",
+      "direction",
+      "conseil",
+      "canton"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "indicateur:represailles",
+      "maturite:gouvernance",
+      "motif:nationality",
+      "motif:gender",
+      "motif:ethnicity"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "En Angleterre, le Workforce Race Equality Standard rend obligatoire le diagnostic des écarts entre personnels. Une analyse de 2026 constate que la politique nationale identifie mieux les écarts qu'elle ne les corrige, et recommande de lier la mesure à des obligations d'enquête et d'action.",
+    "limites": "L'effet de ces indicateurs sur la réduction des écarts n'est pas démontré.",
+    "references": [
+      {
+        "texte": "Reuben P, Wang W, Maniatopoulos G. From compliance to inclusion? An interpretive policy analysis of NHS workforce race equality policymaking, 1978-2023. J Health Serv Res Policy. 2026. 13558196261504675. doi 10.1177/13558196261504675 PMID 42989992",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42989992/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Morris D, Rauf S, Riach K et al. Women's leadership development programmes and gender equality: a systematic review in healthcare, academia and beyond. EClinicalMedicine. 2026;99:104185. doi 10.1016/j.eclinm.2026.104185 PMID 42733425",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42733425/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "transparence-mutations-promotions",
+      "tableau-bord-equite",
+      "mentorat-personnes-racisees"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "exigences-equite-contrats",
+    "titre": "Inscrire des exigences d'équité dans les mandats et l'accréditation",
+    "theme": "autorites",
+    "probleme": "Les autorités financent les établissements sans exiger de mesures d'équité.",
+    "en_pratique": "Ajouter aux mandats de prestations des exigences mesurables, comme l'accès à l'interprétariat, le canal de signalement avec retour et le suivi stratifié de l'expérience patient. Demander un rapport annuel sur ces points. Lier une partie du financement ou de l'accréditation au respect de ces exigences.",
+    "pour_qui": [
+      "canton",
+      "federal"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement",
+      "alerte:sans_decision"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Aux États-Unis, la Joint Commission a introduit des standards d'équité pour l'accréditation des hôpitaux. Une enquête menée juste après leur publication trouve des progrès surtout dans la gouvernance et moins dans l'usage des données et les soins.",
+    "limites": "L'effet de ces exigences sur les résultats des patient·e·s n'a pas encore été mesuré.",
+    "references": [
+      {
+        "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "financement-interpretariat",
+      "publication-indicateurs",
+      "audit-equite"
+    ],
+    "exemples": []
+  },
+  {
+    "id": "financement-interpretariat",
+    "titre": "Financer l'interprétariat par les pouvoirs publics",
+    "theme": "autorites",
+    "probleme": "Le coût de l'interprétariat freine son usage dans les établissements et les cabinets.",
+    "en_pratique": "Prévoir un financement cantonal ou tarifaire de l'interprétariat communautaire, sans charge pour les patient·e·s. Simplifier l'accès par une centrale de réservation commune. Suivre le nombre d'heures d'interprétariat par établissement et par langue.",
+    "pour_qui": [
+      "canton",
+      "federal"
+    ],
+    "declencheurs": [
+      "motif:language",
+      "motif:nationality",
+      "indicateur:renoncement",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "L'OFSP indique que le financement de l'interprétariat communautaire varie selon les cantons. Une étude suisse décrit des interprètes professionnel·le·s utilisé·e·s en dernier recours, en partie pour des raisons de coût. L'effet bénéfique des interprètes sur les soins est documenté par plusieurs revues.",
+    "limites": "Le mode de financement lui-même n'a pas été comparé dans des études.",
+    "references": [
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). Interprétariat communautaire. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Bischoff A, Hudelson P. Communicating with foreign language-speaking patients: is access to professional interpreters enough? J Travel Med. 2010;17(1):15-20. doi 10.1111/j.1708-8305.2009.00314.x PMID 20074097",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20074097/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Karliner LS, Jacobs EA, Chen AH et al. Do professional interpreters improve clinical care for patients with limited English proficiency? A systematic review of the literature. Health Serv Res. 2007;42(2):727-54. doi 10.1111/j.1475-6773.2006.00629.x PMID 17362215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17362215/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "interpretariat-professionnel",
+      "exigences-equite-contrats"
+    ],
+    "exemples": [
+      {
+        "texte": "L'OFSP soutient la promotion et la qualité de l'interprétariat communautaire en Suisse et met à disposition des ressources sur son financement.",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "publication-indicateurs",
+    "titre": "Publier les indicateurs de qualité et d'équité",
+    "theme": "autorites",
+    "probleme": "Les patient·e·s et le public ne voient pas comment chaque établissement traite l'équité.",
+    "en_pratique": "Publier chaque année, par établissement, des indicateurs d'expérience patient, de plaintes et de délais, ventilés par profil quand c'est possible. Accompagner chaque chiffre d'une explication simple et des actions prévues. Associer les établissements à la méthode avant publication.",
+    "pour_qui": [
+      "canton",
+      "federal",
+      "direction"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:discrimination_vecue",
+      "indicateur:partenariat"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une revue Cochrane trouve, avec une faible certitude, peu ou pas d'effet de la publication sur les choix des patient·e·s et des prestataires. Elle note une possible légère amélioration de certains résultats pour les patient·e·s. L'ANQ publie déjà en Suisse des résultats d'expérience patient de façon transparente.",
+    "limites": "Peu de données existent sur la publication d'indicateurs d'équité en particulier.",
+    "references": [
+      {
+        "texte": "Metcalfe D, Rios Diaz AJ, Olufajo OA et al. Impact of public release of performance data on the behaviour of healthcare consumers and providers. Cochrane Database Syst Rev. 2018;9(9):CD004538. doi 10.1002/14651858.CD004538.pub3 PMID 30188566",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30188566/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "ANQ. Expérience des patient·e·s et des parents (Swiss PREMs), soins aigus. Page officielle.",
+        "url": "https://www.anq.ch/fr/domaines/soins-aigus/informations-sur-les-mesures-en-soins-aigus/experience-des-patient-e-s-des-parents-prems/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "tableau-bord-equite",
+      "prems-stratifies",
+      "audit-equite"
+    ],
+    "exemples": [
+      {
+        "texte": "L'ANQ publie de façon transparente les résultats de la mesure de l'expérience des patient·e·s dans les hôpitaux suisses.",
+        "url": "https://www.anq.ch/fr/domaines/soins-aigus/informations-sur-les-mesures-en-soins-aigus/experience-des-patient-e-s-des-parents-prems/",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "audit-equite",
+    "titre": "Conduire des audits d'équité indépendants",
+    "theme": "autorites",
+    "probleme": "Après des signalements graves, les établissements s'évaluent eux-mêmes sans regard extérieur.",
+    "en_pratique": "Mandater une instance indépendante pour auditer les plaintes, les signalements, les décisions RH et les indicateurs stratifiés. Publier un résumé des constats et un plan d'action daté. Programmer un audit de suivi après un an.",
+    "pour_qui": [
+      "canton",
+      "federal",
+      "conseil"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "alerte:sans_decision",
+      "alerte:rouverte",
+      "indicateur:represailles",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Aucune évaluation comparative des audits d'équité en établissement de soins n'a été trouvée. Une analyse des politiques anglaises montre que le diagnostic des écarts ne suffit pas sans obligations d'enquête, de moyens et d'action. L'IHI propose un outil d'auto-évaluation de l'équité.",
+    "limites": "La qualité de l'audit dépend de l'indépendance et des moyens de l'auditeur·rice.",
+    "references": [
+      {
+        "texte": "Reuben P, Wang W, Maniatopoulos G. From compliance to inclusion? An interpretive policy analysis of NHS workforce race equality policymaking, 1978-2023. J Health Serv Res Policy. 2026. 13558196261504675. doi 10.1177/13558196261504675 PMID 42989992",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42989992/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "exigences-equite-contrats",
+      "perennisation-mesures",
+      "publication-indicateurs"
+    ],
+    "exemples": []
+  }
+]

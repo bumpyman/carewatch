@@ -1,0 +1,261 @@
+{
+ "derniere_revue": "2026-12-11",
+ "requetes": [
+  {
+   "requete": "professional interpreters limited English proficiency systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "interpreter Switzerland hospital limited language proficiency outcomes",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "teach-back systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "teach-back limited English proficiency",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "low health literacy interventions systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "health literacy universal precautions",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "decision aids Cochrane",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "patient engagement quality of care systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "patient experience clinical safety effectiveness systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "patient complaints systematic review taxonomy",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "patient complaint response handling systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "health care ombudsman patients complaints",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "mediation medical malpractice disputes",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "cultural competence education Cochrane",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "cultural competency training patient outcomes",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "cultural safety rather than cultural competency",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "analgesic treatment disparities meta-analysis",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "racial differences emergency department triage",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "patient navigation meta-analysis",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "community care navigation Cochrane",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "disability accessibility health care barriers systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "sign language interpreter deaf patients outcomes",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "weight stigma healthcare interventions systematic review",
+   "theme": "Soins aux patient·e·s"
+  },
+  {
+   "requete": "interventions implicit prejudices real world systematic review",
+   "theme": "Formation"
+  },
+  {
+   "requete": "meta-analysis procedures change implicit measures",
+   "theme": "Formation"
+  },
+  {
+   "requete": "reducing implicit racial preferences across time",
+   "theme": "Formation"
+  },
+  {
+   "requete": "diversity training meta-analysis",
+   "theme": "Formation"
+  },
+  {
+   "requete": "anti-racism training healthcare evaluation systematic review",
+   "theme": "Formation"
+  },
+  {
+   "requete": "anti-racism intervention health care review",
+   "theme": "Formation"
+  },
+  {
+   "requete": "bystander intervention meta-analysis",
+   "theme": "Formation"
+  },
+  {
+   "requete": "upstander health care",
+   "theme": "Formation"
+  },
+  {
+   "requete": "bystander training medical or nursing",
+   "theme": "Formation"
+  },
+  {
+   "requete": "technology-enhanced simulation health professions meta-analysis",
+   "theme": "Formation"
+  },
+  {
+   "requete": "psychological safety healthcare teams systematic review",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "speaking up patient safety literature review",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "interventions promoting speaking-up systematic review",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "speak up climate Switzerland",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "just culture healthcare review",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "feedback from incident reporting",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "incident reporting systems feedback systematic review",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "whistleblowing healthcare review",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "whistleblowing nurses review",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "racism from patients toward healthcare workers",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "patient bias physicians trainees",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "leadership walkrounds safety climate",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "interventions physician burnout meta-analysis",
+   "theme": "Climat et sécurité de parole"
+  },
+  {
+   "requete": "hospital board oversight quality patient safety",
+   "theme": "Gouvernance"
+  },
+  {
+   "requete": "hospital governance quality of care",
+   "theme": "Gouvernance"
+  },
+  {
+   "requete": "organisational culture patient outcomes systematic review",
+   "theme": "Gouvernance"
+  },
+  {
+   "requete": "sustainability healthcare programs systematic review",
+   "theme": "Gouvernance"
+  },
+  {
+   "requete": "health equity dashboard hospital stratified measures",
+   "theme": "Gouvernance"
+  },
+  {
+   "requete": "revisiting meta-analytic validity personnel selection",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "selection methods medical education systematic review",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "structured interview residency selection",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "mentoring underrepresented minority faculty",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "mentoring academic medicine systematic review",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "ethnic minority nurses career progression barriers",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "women leadership development programmes systematic review",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "conflict of interest hospital nepotism",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "Workforce Race Equality Standard",
+   "theme": "Ressources humaines"
+  },
+  {
+   "requete": "public release of performance data Cochrane",
+   "theme": "Autorités"
+  },
+  {
+   "requete": "Joint Commission health care equity standards",
+   "theme": "Autorités"
+  },
+  {
+   "requete": "health equity impact assessment evaluation",
+   "theme": "Autorités"
+  },
+  {
+   "requete": "Swiss Hospitals for Equity",
+   "theme": "Autorités"
+  }
+ ]
+}

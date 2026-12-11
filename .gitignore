@@ -20,3 +20,5 @@ Thumbs.db
 
 # Clés d'API des sous-sites (policy)
 carewat.ch/policy/.env
+
+__pycache__/
