@@ -19468,5 +19468,35 @@
   "«Nein» beim Punkt: ",
   "«No» al punto: ",
   "«Na» al punct: "
+ ],
+ "Les notes actuelles des établissements": [
+  "Current ratings of institutions",
+  "Aktuelle Bewertungen der Einrichtungen",
+  "Le valutazioni attuali delle strutture",
+  "Las notas actualas da las instituziuns"
+ ],
+ "Chaque établissement reçoit l’un des 4 niveaux, calculé à partir des témoignages vérifiés. Cliquez sur un niveau pour voir la liste des établissements.": [
+  "Each institution receives one of 4 levels, calculated from verified testimonies. Click a level to see the list of institutions.",
+  "Jede Einrichtung erhält eine von 4 Stufen, berechnet aus geprüften Erfahrungsberichten. Klicken Sie auf eine Stufe, um die Liste der Einrichtungen zu sehen.",
+  "Ogni struttura riceve uno dei 4 livelli, calcolato a partire dalle testimonianze verificate. Cliccate su un livello per vedere l’elenco delle strutture.",
+  "Mintga instituziun survegn in dals 4 nivels, calculà a basa da las perditgas verifitgadas. Cliccai sin in nivel per vesair la glista da las instituziuns."
+ ],
+ "Voir la liste": [
+  "See the list",
+  "Liste ansehen",
+  "Vedere l’elenco",
+  "Vesair la glista"
+ ],
+ "établissements n’ont pas encore assez de témoignages vérifiés pour recevoir une note.": [
+  "institutions do not yet have enough verified testimonies to receive a rating.",
+  "Einrichtungen haben noch nicht genug geprüfte Erfahrungsberichte für eine Bewertung.",
+  "strutture non hanno ancora abbastanza testimonianze verificate per ricevere una valutazione.",
+  "instituziuns n’han anc betg avunda perditgas verifitgadas per survegnir ina nota."
+ ],
+ "Comment la note est calculée": [
+  "How the rating is calculated",
+  "Wie die Bewertung berechnet wird",
+  "Come viene calcolata la valutazione",
+  "Co che la nota vegn calculada"
  ]
 }
