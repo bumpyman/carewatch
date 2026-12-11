@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212e';</script>
+    <script>window.CW_I18N_VERSION = '20261212f';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -868,6 +868,9 @@ const CW_GLOSSAIRE = [
   ['Ressources', 'Les appuis pour tenir : reconnaissance, autonomie, sécurité pour dire une erreur, temps pour soi et pour les autres, de 0 à 10. Plus c’est haut, mieux c’est.'],
   ['Stresseurs', 'Les pressions : charge de travail, rythme, tensions sans pouvoir en parler, de 0 à 10. Plus c’est bas, mieux c’est.'],
   ['Épuisement', 'À quel point le personnel se sent épuisé par son travail ces quatre dernières semaines, de 0 (pas du tout) à 10 (complètement). Plus c’est bas, mieux c’est.'],
+  ['Sécurité pour parler', 'À quel point le personnel se sent libre de signaler une erreur ou un problème sans crainte, de 0 à 10. Plus c’est haut, mieux c’est.'],
+  ['Renoncement à déclarer', 'Part du personnel qui a renoncé, au moins une fois ces 12 derniers mois, à signaler une erreur ou un incident. Plus c’est bas, mieux c’est.'],
+  ['Mesures défavorables mises en place après un signalement', 'Part du personnel qui, après avoir signalé un problème, a subi une sanction de l’établissement, par exemple un congé retiré, une formation refusée ou une mise à l’écart. Plus c’est bas, mieux c’est.'],
   ['Leadership', 'Accord avec « ma ou mon responsable se met au service de l’équipe » (écoute, soutien, protection), de 0 à 10. Plus c’est haut, mieux c’est.'],
 ];
 function GlossaireIndicateurs() {
@@ -6317,7 +6320,7 @@ const CW_ROLES_ETAB = [
     indicateurs: ['Discrimination vécue par les patient·e·s', 'Renoncement aux soins après une expérience', 'Partenariat de soins, vu par les patient·e·s et par le personnel', 'Personnel qui renonce à déclarer une erreur'],
     outils: [['etab-alertes', 'Alertes et plan d’action'], ['referentiel', 'Référentiel des mesures'], ['barometre', 'Résultats du questionnaire']] },
   { id: 'rh', label: 'Ressources humaines, diversité et inclusion', court: 'Ressources humaines, santé au travail, formation', interet: 'Protéger le personnel, prévenir l’épuisement et les représailles, recruter et promouvoir sur des critères écrits.',
-    indicateurs: ['Épuisement et leadership vécu', 'Qualité de vie au travail', 'Sécurité pour parler, cadres et équipes séparés', 'Mesures défavorables après un signalement'],
+    indicateurs: ['Épuisement et leadership vécu', 'Qualité de vie au travail', 'Sécurité pour parler, cadres et équipes séparés', 'Mesures défavorables mises en place après un signalement'],
     outils: [['etab-rh', 'Ressources humaines'], ['referentiel', 'Référentiel des mesures'], ['maturite', 'Maturité en équité']] },
   { id: 'equipe', label: 'Cadres de service et représentation du personnel', court: 'Cadres de service, infirmier·ère·s chef·fe·s, médecins cadres', interet: 'Suivre la situation de son service et les engagements pris.',
     indicateurs: ['Indicateurs du service', 'Alertes du service et décisions prises', 'Sécurité pour parler dans les équipes'],
@@ -6329,7 +6332,7 @@ const CW_ROLES_ETAB = [
     indicateurs: ['Position de chaque établissement par rapport à la médiane du canton', 'Alertes sans suite, par établissement', 'Stades de maturité déclarés'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['opendata', 'Données ouvertes']] },
   { id: 'surveillance', ref: 'canton', label: 'Commissions de surveillance', court: 'Professions de la santé et droits des patient·e·s', interet: 'Repérer tôt les établissements et les services où les problèmes se répètent, et vérifier qu’ils y répondent.',
-    indicateurs: ['Alertes sans décision après 90 jours', 'Motifs les plus souvent signalés, par établissement', 'Renoncement à déclarer et mesures défavorables après un signalement'],
+    indicateurs: ['Alertes sans décision après 90 jours', 'Motifs les plus souvent signalés, par établissement', 'Renoncement à déclarer et mesures défavorables mises en place après un signalement'],
     outils: [['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures']] },
   { id: 'audit', ref: 'canton', label: 'Audit et inspection', court: 'Audit interne et externe, Cour des comptes, inspection cantonale, patient·e·s auditeur·rice·s', interet: 'Préparer une visite avec des données continues et vérifiées, puis vérifier sur place.',
     indicateurs: ['Note d’équité et motifs signalés, sur 12 mois', 'Alertes avec décision, échéance et bilan', 'Écart entre le stade de maturité déclaré et les données mesurées'],
@@ -7127,7 +7130,7 @@ function SecuriteSignaler() {
       <p className="text-xs text-gray-500 mb-3">Réponses du personnel au questionnaire rapide. Une personne qui n’ose plus déclarer une erreur met aussi les patient·e·s en danger.</p>
       <div className="overflow-x-auto">
         <table className="cw-tableau w-full text-sm">
-          <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Groupe</th><th className="py-1 pr-3">Réponses</th><th className="py-1 pr-3">Sécurité pour parler</th><th className="py-1 pr-3">A renoncé à déclarer</th><th className="py-1 pr-3">Mesure défavorable après un signalement</th></tr></thead>
+          <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Groupe</th><th className="py-1 pr-3">Réponses</th><th className="py-1 pr-3">Sécurité pour parler</th><th className="py-1 pr-3">A renoncé à déclarer</th><th className="py-1 pr-3">Mesures défavorables mises en place après un signalement</th></tr></thead>
           <tbody>{lignes.map(([l, g]) => g && <tr key={l} className="border-b border-gray-100"><td data-label="Groupe" className="py-1.5 pr-3">{l}</td><td data-label="Réponses" className="py-1.5 pr-3">{g.n < 5 ? 'moins de 5' : g.n}</td><td data-label="Sécurité pour parler" className="py-1.5 pr-3">{f(g.securite, ' / 10')}</td><td data-label="A renoncé à déclarer" className="py-1.5 pr-3">{f(g.renonce_pct, ' %')}</td><td data-label="Mesure défavorable" className="py-1.5 pr-3">{f(g.represailles_pct, ' %')}</td></tr>)}</tbody>
         </table>
       </div>

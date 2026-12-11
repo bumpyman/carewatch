@@ -12412,5 +12412,35 @@
   "Öffentliche Indikatoren, ohne Konto.",
   "Indicatori pubblici, senza account.",
   "Indicaturs publics, senza conto."
+ ],
+ "Mesures défavorables mises en place après un signalement": [
+  "Adverse measures taken after a report",
+  "Nachteilige Massnahmen nach einer Meldung",
+  "Misure sfavorevoli adottate dopo una segnalazione",
+  "Mesiras disfavuraivlas prendidas suenter in rapport"
+ ],
+ "Renoncement à déclarer et mesures défavorables mises en place après un signalement": [
+  "Not reporting, and adverse measures taken after a report",
+  "Verzicht auf Meldung und nachteilige Massnahmen nach einer Meldung",
+  "Rinuncia a segnalare e misure sfavorevoli adottate dopo una segnalazione",
+  "Renunzia d’annunziar e mesiras disfavuraivlas prendidas suenter in rapport"
+ ],
+ "À quel point le personnel se sent libre de signaler une erreur ou un problème sans crainte, de 0 à 10. Plus c’est haut, mieux c’est.": [
+  "How free staff feel to report an error or a problem without fear, from 0 to 10. Higher is better.",
+  "Wie frei sich das Personal fühlt, einen Fehler oder ein Problem ohne Angst zu melden, von 0 bis 10. Je höher, desto besser.",
+  "Quanto il personale si sente libero di segnalare un errore o un problema senza timore, da 0 a 10. Più è alto, meglio è.",
+  "Quant liber ch’il persunal sa senta d’annunziar in sbagl u in problem senza tema, da 0 fin 10. Pli aut, pli bun."
+ ],
+ "Part du personnel qui a renoncé, au moins une fois ces 12 derniers mois, à signaler une erreur ou un incident. Plus c’est bas, mieux c’est.": [
+  "Share of staff who, at least once in the last 12 months, chose not to report an error or an incident. Lower is better.",
+  "Anteil des Personals, das in den letzten 12 Monaten mindestens einmal darauf verzichtet hat, einen Fehler oder einen Vorfall zu melden. Je tiefer, desto besser.",
+  "Quota del personale che almeno una volta negli ultimi 12 mesi ha rinunciato a segnalare un errore o un incidente. Più è basso, meglio è.",
+  "Part dal persunal ch’ha renunzià almain ina giada ils ultims 12 mais d’annunziar in sbagl u in incident. Pli bass, pli bun."
+ ],
+ "Part du personnel qui, après avoir signalé un problème, a subi une sanction de l’établissement, par exemple un congé retiré, une formation refusée ou une mise à l’écart. Plus c’est bas, mieux c’est.": [
+  "Share of staff who, after reporting a problem, faced a sanction from the institution, for example leave withdrawn, training refused or being sidelined. Lower is better.",
+  "Anteil des Personals, das nach der Meldung eines Problems eine Sanktion der Einrichtung erlebt hat, zum Beispiel gestrichene Ferien, eine verweigerte Weiterbildung oder Ausgrenzung. Je tiefer, desto besser.",
+  "Quota del personale che, dopo aver segnalato un problema, ha subito una sanzione della struttura, per esempio un congedo revocato, una formazione rifiutata o un’emarginazione. Più è basso, meglio è.",
+  "Part dal persunal che ha, suenter avair annunzià in problem, subì ina sancziun da l’instituziun, per exempel in congedi retratg, ina furmaziun refusada u in’exclusiun. Pli bass, pli bun."
  ]
 }
