@@ -6435,7 +6435,7 @@ function ReferentielPage() {
   const [role, setRole] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
   const [theme, setTheme] = useState('');
   const [q, setQ] = useState('');
-  const [nAff, setNAff] = useState(10);
+  const [nAff, setNAff] = useState(6);
   const fiches = ref ? ref.fiches : [];
   const n = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const roleRef = (CW_ROLES_ETAB.find(r => r.id === role) || {}).ref || role;
@@ -6463,7 +6463,7 @@ function ReferentielPage() {
         </div>
         <p className="text-sm text-gray-600 mb-3">{q.trim() ? `${l.length} fiche${l.length > 1 ? 's' : ''} trouvée${l.length > 1 ? 's' : ''}, de la plus proche à la moins proche.` : l.length === fiches.length ? `${l.length} fiches.` : `${l.length} fiches sur ${fiches.length}.`} {l.length < fiches.length && <button className="underline mr-2" onClick={() => { setRole(''); setTheme(''); setQ(''); }}>Voir toutes les fiches</button>}<a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Construction du référentiel</a></p>
         <div className="space-y-2">{l.slice(0, nAff).map(f => <FicheMesure key={f.id} f={f} />)}</div>
-        {l.length > nAff && <div className="text-center pt-3"><Button variant="outline" onClick={() => setNAff(nAff + 10)}>Afficher 10 fiches de plus ({l.length - nAff} restantes)</Button></div>}
+        {l.length > nAff && <div className="text-center pt-3"><Button variant="outline" onClick={() => setNAff(nAff + 6)}>Afficher 6 fiches de plus ({l.length - nAff} restantes)</Button></div>}
         <Card className="p-4 mt-5 bg-gray-50">
           <h3 className="text-sm font-semibold mb-2">Niveaux de preuve</h3>
           <ul className="space-y-1.5 text-sm">{[
@@ -6643,18 +6643,16 @@ function EtabAlertesPage() {
 }
 
 function EtabRhPage() {
+  const [ongletRh, setOngletRh] = useState('resultats');
   return (
     <div>
       <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-4xl mx-auto">
         <EnteteVolet titre="Ressources humaines" icone={Users}>Le climat de travail compte pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</EnteteVolet>
-        <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-4">{[[Activity, 'Épuisement'], [Users, 'Vécu du leadership'], [Heart, 'Qualité de vie au travail'], [MessageCircle, 'Sécurité pour parler'], [Eye, 'Renoncement à déclarer'], [Shield, 'Mesures défavorables après un signalement']].map(([I, t]) => (
-          <li key={t} className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white p-2.5 text-sm text-gray-800"><I className="w-4 h-4 text-teal-700 flex-shrink-0" />{t}</li>))}</ul>
-        <Card className="p-4 mb-2">
-          <p className="text-sm text-gray-700">Notre questionnaire rapide à destination du personnel permet de mesurer l’épuisement, le vécu du leadership, la qualité de vie au travail, le sentiment de sécurité pour parler, le taux de renoncement à déclarer et le taux de mesures défavorables mises en place après un signalement. Les réponses des cadres et celles des équipes sont présentées séparément. Pour protéger l’anonymat, les résultats d’un service s’affichent à partir de 5 réponses.</p>
-          <MesuresProposees declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} />
-        </Card>
+        <p className="text-sm text-gray-700 mb-4">Notre questionnaire rapide à destination du personnel permet de mesurer l’épuisement, le vécu du leadership, la qualité de vie au travail, le sentiment de sécurité pour parler, le taux de renoncement à déclarer et le taux de mesures défavorables mises en place après un signalement. Les réponses des cadres et celles des équipes sont présentées séparément. Pour protéger l’anonymat, les résultats d’un service s’affichent à partir de 5 réponses.</p>
+        <Onglets valeur={ongletRh} onChange={setOngletRh} onglets={[['resultats', 'Résultats du personnel', BarChart3], ['mesures', 'Mesures proposées', BookOpen]]} />
+        {ongletRh === 'mesures' && <MesuresProposees declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} />}
       </div>
-      <BarometreExperience mode="resultats" lectureInit="personnel" />
+      {ongletRh === 'resultats' && <BarometreExperience mode="resultats" lectureInit="personnel" />}
     </div>
   );
 }
@@ -7454,6 +7452,7 @@ const CW_QUESTIONS_DEMO = [
 ];
 function QuestionsPage() {
   const { setView, showDemo } = useApp();
+  const [ongletQ, setOngletQ] = useState('poser');
   const [liste, setListe] = useState(null);
   const [q, setQ] = useState({ texte: '', profil: 'patient', accord: false, busy: false, envoye: false, erreur: '' });
   const [recherche, setRecherche] = useState('');
@@ -7473,18 +7472,21 @@ function QuestionsPage() {
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <p className="text-sm text-rose-800 bg-rose-50 border border-rose-100 rounded-xl px-3 py-2 mb-4">En cas d’urgence : ambulance 144 · police 117 · La Main Tendue 143.</p>
       <div className="flex items-center gap-2 mb-1"><h2 className="text-2xl font-bold">Posez vos questions</h2><span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">en test</span></div>
-      <p className="text-gray-600 mb-2">Une question ? Posez-la ici, anonymement.</p>
-      <p className="text-gray-600 mb-5">Réponse publiée sous dix jours ouvrables, sans vous identifier.</p>
+      <p className="text-gray-600 mb-4">Posez votre question anonymement. La réponse est publiée ici sous dix jours ouvrables.</p>
+      <Onglets valeur={ongletQ} onChange={setOngletQ} onglets={[['poser', 'Poser une question', Plus], ['lire', `Réponses publiées${liste ? ' (' + liste.length + ')' : ''}`, BookOpen]]} />
+      {ongletQ === 'poser' && (<>
 
-      <Card className="p-5 mb-6 bg-teal-50 border-teal-100">
-        <h3 className="font-semibold text-teal-900 mb-3">Vos garanties</h3>
+      <details className="cw-accordeon rounded-2xl border border-teal-100 bg-teal-50 p-4 mb-4">
+        <summary className="cursor-pointer font-semibold text-teal-900">Vos garanties : anonymat, relecture, effacement</summary>
+        <div className="mt-3">
         <div className="grid sm:grid-cols-2 gap-3 text-sm text-teal-900">
           <div className="flex items-start gap-2"><Lock className="w-4 h-4 text-teal-700 flex-shrink-0 mt-0.5" /><span><span className="font-semibold">Vous restez anonyme.</span> Nous enregistrons le texte et le profil choisi, rien d’autre.</span></div>
           <div className="flex items-start gap-2"><Shield className="w-4 h-4 text-teal-700 flex-shrink-0 mt-0.5" /><span><span className="font-semibold">Une relecture avant publication.</span> Noms, lieux précis et dates sont retirés ou généralisés ; aucun cas individuel n’est traité en public.</span></div>
           <div className="flex items-start gap-2"><Users className="w-4 h-4 text-teal-700 flex-shrink-0 mt-0.5" /><span><span className="font-semibold">Des personnes répondent.</span> L’équipe CareWatch, avec ses partenaires juridiques et associatifs, sous dix jours ouvrables.</span></div>
           <div className="flex items-start gap-2"><X className="w-4 h-4 text-teal-700 flex-shrink-0 mt-0.5" /><span><span className="font-semibold">Vous pouvez effacer vos traces.</span> « Quitter le site » remplace aussitôt cette page par celle de la météo. En navigation privée, le navigateur oublie la visite à la fermeture. <button onClick={() => setView('privacy-public')} className="underline">Confidentialité</button></span></div>
         </div>
-      </Card>
+        </div>
+      </details>
 
       <Card className="p-5 mb-6">
         <h3 className="font-semibold text-gray-900 mb-3">Votre question</h3>
@@ -7504,7 +7506,8 @@ function QuestionsPage() {
         )}
       </Card>
 
-      <h3 className="font-semibold text-gray-900 mb-1">Questions et réponses publiques</h3>
+      </>)}
+      {ongletQ === 'lire' && (<>
       {showDemo && <p className="text-xs text-amber-800 bg-amber-50 border border-amber-100 rounded-lg px-3 py-2 mb-3">Exemples fictifs (mode démonstration).</p>}
       {!showDemo && <div className="mb-3" />}
       {liste && liste.length > 0 && (
@@ -7517,13 +7520,13 @@ function QuestionsPage() {
       {liste && liste.length === 0 && <p className="text-sm text-gray-500">Les premières réponses paraîtront ici.</p>}
       <div className="space-y-3">
         {(liste || []).filter(x => (!filtreProfil || x.profil === filtreProfil) && (!recherche.trim() || (x.question + ' ' + x.reponse).toLowerCase().includes(recherche.trim().toLowerCase()))).map(x => (
-          <Card key={x.id} className="p-4">
-            <p className="text-xs text-gray-500 mb-1">{profils[x.profil] || 'Question'}{x.repondu_le ? ` · réponse du ${cwDateCourte(x.repondu_le)}` : ''}</p>
-            <p className="font-medium text-gray-900 mb-2">{x.question}</p>
-            <p className="text-sm text-gray-700 whitespace-pre-wrap">{x.reponse}</p>
-          </Card>
+          <details key={x.id} className="cw-accordeon rounded-xl border border-gray-200 bg-white">
+            <summary className="flex items-start gap-3 p-4 cursor-pointer"><span className="flex-1"><span className="block text-xs text-gray-500 mb-0.5">{profils[x.profil] || 'Question'}{x.repondu_le ? ` · réponse du ${cwDateCourte(x.repondu_le)}` : ''}</span><span className="font-medium text-gray-900">{x.question}</span></span><ChevronDown className="w-4 h-4 text-gray-500 mt-1 cw-accordeon-fleche" /></summary>
+            <p className="px-4 pb-4 text-sm text-gray-700 whitespace-pre-wrap">{x.reponse}</p>
+          </details>
         ))}
       </div>
+      </>)}
     </div>
   );
 }
@@ -9127,6 +9130,7 @@ function AccessCareView() {
   const [searchQuery, setSearchQuery] = useState('');
   const [activeTab, setActiveTab] = useState('equipment');
   useScrollOnChange(activeTab);
+  const [nTop, setNTop] = useState(6);
   const [selectedItem, setSelectedItem] = useState(null);
   const [selectedCanton, setSelectedCanton] = useState('');
   const [modalInst, setModalInst] = useState(null);
@@ -9269,7 +9273,7 @@ function AccessCareView() {
           <h3 className="text-sm font-semibold text-gray-800 mb-3">Classement, {currentTab.label.toLowerCase()}</h3>
           {topInstitutions.length > 0 ? (
             <div className="space-y-2">
-              {topInstitutions.map((inst, idx) => {
+              {topInstitutions.slice(0, nTop).map((inst, idx) => {
                 const access = DB.accessByInstitution[inst.id];
                 const totalForTab = currentTab.items.length;
                 const pct = Math.round((inst.accessCount / totalForTab) * 100);
@@ -9293,6 +9297,7 @@ function AccessCareView() {
                           const catItem = currentTab.items.find(e => e.id === id);
                           return catItem ? <span key={id} className={tc.bgLight + " " + tc.text + " text-xs px-1.5 py-0.5 rounded font-medium"}>{catItem.name}</span> : null;
                         })}
+              {topInstitutions.length > nTop && <div className="text-center pt-1"><Button size="sm" variant="outline" onClick={() => setNTop(nTop + 6)}>Afficher 6 de plus ({topInstitutions.length - nTop} restants)</Button></div>}
                         {access[activeTab].length > 4 && <span className="text-sm text-gray-600 font-medium">+{access[activeTab].length - 4}</span>}
                       </div>
                     )}
@@ -9376,14 +9381,7 @@ function AccessCareView() {
 
   return (
     <div className="p-4 md:p-8">
-      <div className="mb-5">
-        <h2 className="text-xl font-bold text-gray-900 mb-1 flex items-center gap-2">
-          <Stethoscope className="w-6 h-6 text-blue-700" />
-          Accès aux soins spécialisés
-        </h2>
-        <p className="text-sm text-gray-600">Équipements, consultations et programmes en Suisse romande.</p>
-        <p className="text-sm text-gray-500 mt-1 flex items-center gap-1.5"><Lock className="w-3.5 h-3.5 text-blue-600" /> Navigation anonyme.</p>
-      </div>
+      <EnteteVolet titre="Accès aux soins spécialisés" icone={Stethoscope}>Équipements, consultations et programmes en Suisse romande. Navigation anonyme.</EnteteVolet>
 
       {/* Filters */}
       <div className="flex flex-col sm:flex-row gap-2 mb-4">
@@ -9737,6 +9735,7 @@ function SignalementFiche({ fiche, onClose, onDone }) {
 
 function DirectoryView() {
   const { DB, showDemo, setView } = useApp();
+  const [nAff, setNAff] = useState(5);
   const [fiches, setFiches] = useState(null);
   const [erreur, setErreur] = useState('');
   const [searchQuery, setSearchQuery] = useState('');
@@ -9777,17 +9776,11 @@ function DirectoryView() {
 
   return (
     <div className="p-4 md:p-8 max-w-2xl mx-auto">
-      <div className="flex items-start justify-between gap-3 mb-2">
-        <h2 className="text-2xl font-bold">Annuaire</h2>
+      <div className="flex items-start gap-3">
+        <div className="flex-1"><EnteteVolet titre="Annuaire" icone={Users}>Soignant·e·s recommandé·e·s par des personnes qui les ont consulté·e·s. Chaque fiche indique si l’équipe a contrôlé son existence et sa source.</EnteteVolet></div>
         <Button size="sm" icon={Plus} onClick={() => setFormulaire(true)}>Recommander</Button>
       </div>
-      <p className="text-sm text-gray-500 mb-4 flex items-center gap-1.5"><Shield className="w-3.5 h-3.5 text-teal-600" /> Navigation anonyme, sans trace de consultation.</p>
-      <p className="text-gray-600 mb-3">Soignant·e·s recommandé·e·s par des personnes qui les ont consulté·e·s. Chaque fiche indique si l’équipe a contrôlé son existence et sa source.</p>
-      <div className="space-y-1.5 mb-5 text-xs text-gray-600">
-        <p><BadgeFiche valide={true} /> existence et source contrôlées</p>
-        <p><BadgeFiche valide={false} /> publiée dès le dépôt, contrôle à venir</p>
-      </div>
-
+      <p className="flex flex-wrap items-center gap-x-4 gap-y-1 mb-4 text-xs text-gray-600"><span className="flex items-center gap-1.5"><Shield className="w-3.5 h-3.5 text-teal-600" /> Navigation anonyme</span><span><BadgeFiche valide={true} /> contrôlée</span><span><BadgeFiche valide={false} /> contrôle à venir</span></p>
       <div className="flex gap-2 mb-3">
         <div className="relative flex-1">
           <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
@@ -9814,7 +9807,7 @@ function DirectoryView() {
       {fiches === null && <p className="text-sm text-gray-500">Chargement…</p>}
 
       <div className="space-y-3">
-        {filtered.map(p => {
+        {filtered.slice(0, nAff).map(p => {
           const top = Object.entries(p.criteres || {}).sort((a, b) => (Number(b[0] === critere) - Number(a[0] === critere)) || (b[1] - a[1])).slice(0, 4);
           return (
             <Card key={p.id} className="p-4">
@@ -9856,6 +9849,7 @@ function DirectoryView() {
             </Card>
           );
         })}
+        {filtered.length > nAff && <div className="text-center"><Button variant="outline" onClick={() => setNAff(nAff + 5)}>Afficher 5 de plus ({filtered.length - nAff} restantes)</Button></div>}
         {fiches !== null && !erreur && filtered.length === 0 && (
           <Card className="p-8 text-center">
             <Users className="w-12 h-12 mx-auto mb-3 text-gray-400" />
@@ -9865,14 +9859,11 @@ function DirectoryView() {
         )}
       </div>
 
-      <Card className="p-4 mt-6 bg-teal-50 border-teal-100">
-        <p className="text-sm text-teal-900"><span className="font-semibold">Formations.</span> Une formation à l’accueil ou aux discriminations suivie par une personne soignante s’affiche sur sa fiche : en gris tant qu’elle est signalée, en vert une fois attestée par l’équipe. Soignant·e : demandez l’attestation avec le lien « Cette fiche me concerne ou contient une erreur », puis choisissez « faire attester une formation ».</p>
-        <div className="mt-3"><Button size="sm" variant="outline" onClick={() => setView('formations')}>Voir le catalogue de formations</Button></div>
-      </Card>
+      <p className="text-sm text-gray-700 mt-6">Les formations attestées s’affichent sur les fiches. <button onClick={() => setView('formations')} className="underline text-teal-700">Catalogue de formations</button></p>
 
-      <Card className="p-4 mt-6">
+      <Card className="p-4 mt-3">
         <details>
-          <summary className="cursor-pointer font-semibold text-sm text-gray-800">Base des critères</summary>
+          <summary className="cursor-pointer font-semibold text-sm text-gray-800">Base scientifique des critères</summary>
           <div className="mt-3 text-sm text-gray-700 space-y-3">
             <p>Les critères suivent le déroulement d’une consultation : premier contact, communication, respect de la personne, décision et suivi. Chacun décrit un comportement observable par la personne soignée et s’appuie sur un cadre publié de l’accueil centré sur la personne.</p>
             <ul className="list-disc pl-6 space-y-1.5">
@@ -12102,6 +12093,7 @@ function HelpView() {
 
 function NewsView() {
   const { ref, setView, userType, user } = useApp();
+  const [nNews, setNNews] = useState(6);
   const [activeTab, setActiveTab] = useState('news');
   const veille = useVeille();
   const moderateur = !!(user && user.reel);
@@ -12141,16 +12133,10 @@ function NewsView() {
 
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <h2 className="text-2xl font-bold mb-2">Actualités & Recherche</h2>
-      <p className="text-gray-600 mb-1">Veille sur la qualité et l'équité des soins en Suisse</p>
+      <EnteteVolet titre="Actualités et recherche" icone={Bell}>Veille sur la qualité et l’équité des soins en Suisse.</EnteteVolet>
       <p className="text-sm text-gray-500 mb-5 flex items-center gap-1.5"><Shield className="w-3.5 h-3.5 text-teal-600" /> Navigation anonyme, aucune donnée de lecture n'est collectée.</p>
 
-      {/* Tabs */}
-      <div className="flex gap-2 mb-6">
-        <button onClick={() => setActiveTab('news')} className={`px-4 py-2.5 rounded-lg font-semibold text-base ${activeTab === 'news' ? 'bg-teal-100 text-teal-700' : 'bg-gray-100 text-gray-600'}`}>Actualités</button>
-        <button onClick={() => setActiveTab('resources')} className={`px-4 py-2.5 rounded-lg font-semibold text-base ${activeTab === 'resources' ? 'bg-teal-100 text-teal-700' : 'bg-gray-100 text-gray-600'}`}>Ressources</button>
-        <button onClick={() => setActiveTab('publications')} className={`px-4 py-2.5 rounded-lg font-semibold text-base ${activeTab === 'publications' ? 'bg-teal-100 text-teal-700' : 'bg-gray-100 text-gray-600'}`}>Publications</button>
-      </div>
+      <Onglets valeur={activeTab} onChange={setActiveTab} onglets={[['news', 'Actualités', Bell], ['resources', 'Ressources', BookOpen], ['publications', 'Publications', FileText]]} />
 
       {activeTab === 'news' && (
         <div className="space-y-4">
@@ -12161,7 +12147,7 @@ function NewsView() {
               {veilleErreur && <p className="text-sm text-rose-700 mb-2">{veilleErreur}</p>}
               {veille.entrees.length === 0 && <p className="text-sm text-gray-500">Aucune entrée pour l’instant.</p>}
               <div className="divide-y">
-                {(moderateur ? veille.entrees : veille.visibles).slice(0, veilleTout ? 200 : 12).map(e => {
+                {(moderateur ? veille.entrees : veille.visibles).slice(0, veilleTout ? 200 : 6).map(e => {
                   const masque = veille.masques.includes(e.lien);
                   return (
                     <div key={e.lien} className={`py-3 ${masque ? 'opacity-60' : ''}`}>
@@ -12173,12 +12159,12 @@ function NewsView() {
                   );
                 })}
               </div>
-              {(moderateur ? veille.entrees : veille.visibles).length > 12 && (
+              {(moderateur ? veille.entrees : veille.visibles).length > 6 && (
                 <button onClick={() => setVeilleTout(v => !v)} className="text-sm text-teal-700 underline mt-3">{veilleTout ? 'Réduire' : 'Afficher tout'}</button>
               )}
             </Card>
           )}
-          {news.map(n => (
+          {news.slice(0, nNews).map(n => (
             <Card key={n.id} className="p-4">
               <div className="flex items-start justify-between mb-2">
                 <span className={`px-2 py-1 rounded text-xs ${typeColors[n.type]}`}>{typeLabels[n.type]}</span>
@@ -12192,6 +12178,7 @@ function NewsView() {
               </div>
             </Card>
           ))}
+          {news.length > nNews && <div className="text-center"><Button variant="outline" onClick={() => setNNews(nNews + 6)}>Afficher 6 de plus ({news.length - nNews} restantes)</Button></div>}
         </div>
       )}
 
@@ -12459,7 +12446,7 @@ function PeerSupportView() {
 
 function FormationsView() {
   const { setView, userType } = useApp();
-  const [nForm, setNForm] = useState(8);
+  const [nForm, setNForm] = useState(5);
   const [activeTab, setActiveTab] = useState('catalogue');
   useScrollOnChange(activeTab);
   const [registrations, setRegistrations] = useState([]);
@@ -12638,7 +12625,7 @@ function FormationsView() {
                 </Card>
               );
             })}
-            {filteredFormations.length > nForm && <div className="text-center"><Button variant="outline" onClick={() => setNForm(nForm + 8)}>Afficher 8 de plus ({filteredFormations.length - nForm} restantes)</Button></div>}
+            {filteredFormations.length > nForm && <div className="text-center"><Button variant="outline" onClick={() => setNForm(nForm + 5)}>Afficher 5 de plus ({filteredFormations.length - nForm} restantes)</Button></div>}
             {filteredFormations.length === 0 && (
               <Card className="p-8 text-center">
                 <GraduationCap className="w-12 h-12 mx-auto mb-3 text-gray-400" />
