@@ -6739,7 +6739,7 @@ function EtabRhPage() {
         <EnteteVolet titre="Ressources humaines" icone={Users}>Un climat de travail sain est important pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</EnteteVolet>
         <p className="text-sm text-gray-700 mb-4">Cette page suit le climat de travail par service, à partir des réponses anonymes du personnel.</p>
         <Onglets valeur={ongletRh} onChange={setOngletRh} onglets={[['resultats', 'Résultats du personnel', BarChart3], ['questionnaire', 'Questionnaire rapide', ClipboardList], ['mesures', 'Mesures recommandées', BookOpen]]} />
-        {ongletRh === 'mesures' && <MesuresProposees max={5} declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} titre="Mesures recommandées contre l’épuisement, la peur de signaler et les représailles" contexte="Fiches du référentiel classées de la mieux démontrée à la moins démontrée. Aucune n’atteint encore le niveau « Efficace ». Chaque fiche donne la marche à suivre et l’état des preuves." />}
+        {ongletRh === 'mesures' && <MesuresProposees max={5} declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} titre="Mesures recommandées contre l’épuisement, la peur de signaler et les représailles" />}
       </div>
       {ongletRh === 'resultats' && <BarometreExperience mode="resultats" lectureInit="personnel" integre />}
       {ongletRh === 'questionnaire' && <BarometreExperience mode="repondre" roleInit="professionnel" integre />}
