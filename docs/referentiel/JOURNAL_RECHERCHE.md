@@ -104,3 +104,41 @@ Autorités
 - Jurys de recrutement diversifiés. Aucune preuve d'effet propre trouvée, mention intégrée à la fiche sur le recrutement structuré.
 - Exemples de réalisations. Peu d'exemples suisses vérifiables en ligne ont été trouvés pour la gouvernance et les RH. Les fiches concernées n'ont pas d'exemple plutôt qu'un exemple non vérifié.
 - Les déclencheurs associés à chaque fiche relèvent d'un jugement de rédaction et devraient être relus par l'équipe CareWatch.
+
+## Deuxième édition, 11 décembre 2026
+
+### Livrables
+
+- `referentiel_v2_ajouts.json`. 25 fiches nouvelles, avec les champs `presse`, `etapes`, `outils`, `innovations` et `indicateur_suivi`.
+- `referentiel_v2_corrections.json`. 4 corrections, toutes des ajouts d'exemples sur le cas anglais de la drépanocytose (audit-equite, publication-indicateurs, plaintes-retour-plaignant, partenariat-patient).
+- `referentiel_v2_presse_existantes.json`. Articles de presse pour 13 fiches existantes.
+- `problemes_v1.json`. 19 problèmes documentés.
+- `verifier_v2.py`. Contrôle du JSON, des ids, des champs, des liens et des règles de langue. Les liens PubMed sont vérifiés par E-utilities, car le site bloque les robots.
+
+### Sources et requêtes
+
+- PubMed par E-utilities (esearch et efetch), environ 60 requêtes. Exemples de requêtes : stigmatizing language AND medical record, pulse oximetry AND skin pigmentation AND meta-analysis, algorithm bias AND health disparities AND systematic review, weight bias reduction AND meta-analysis, sans-papiers OR undocumented migrants AND Switzerland, refugees AND psychosocial interventions AND network meta-analysis, midwife-led continuity, transgender AND primary care AND systematic review, diagnostic overshadowing, ageism interventions AND meta-analysis, intellectual disability AND hospital AND systematic review, spiritual care AND palliative AND review, experience-based co-design AND systematic review, in situ simulation AND systematic review, natural language processing AND patient complaints, Opening Minds Scale, Refugee Health Screener-15, Mothers on Respect index, Problem Management Plus.
+- Environ 85 notices PubMed lues (résumé complet), dont 83 citées.
+- Sources officielles lues : OFSP et Obsan (rapport 2025 sur les iniquités, indicateur MonAM du renoncement, pages LGBT, assurance obligatoire, interprétariat communautaire), Cour des comptes de Genève (rapport CSPSDP 2024), pages des commissions vaudoise et genevoise, communiqué du Conseil d'État genevois du 26 novembre 2025, rapport 2024 sur le racisme (CFR et humanrights.ch), SECO, OMS (IA, âgisme, accouchement, agent·e·s de santé communautaire, PM+, QualityRights, HEAT), revue britannique sur l'équité des dispositifs médicaux, HAS, eCH, BFH, PROFILES 2, HETSL, migesplus.
+- Outils : 38 pages d'outils ouvertes et vérifiées (guides, questionnaires validés, formations, logiciels).
+- Presse : 49 articles ou communiqués ouverts et lus (titre, média, date et lien relevés). Médias suisses : RTS, SRF, Le Temps, 24 heures, Tribune de Genève, NZZ, Tages-Anzeiger, Heidi.news, Le Courrier, swissinfo.ch, cath.ch. Médias étrangers : STAT, CBC, ABC Australie, Nursing Times, Enfield Dispatch. Pour les articles payants, seuls le titre et le chapeau ont été lus, et le constat s'y limite. La presse illustre et date un problème. Elle ne sert jamais de preuve d'efficacité.
+- Cas anglais de la drépanocytose, demandé par le mandant. Lus : rapport No One's Listening (copie PDF de 56 pages versée à l'Infected Blood Inquiry, la copie du site de la Sickle Cell Society répondait 404), communiqué de la CQC du 4 février 2022, communiqués du cabinet Leigh Day (enquête du coroner en avril 2021, rapport parlementaire en novembre 2021, inspection CQC en février 2022, accord avec la famille en novembre 2022), Enfield Dispatch, page de la campagne Can You Tell It's Sickle Cell?, page de l'UCLH sur le rapport 2023 sur les soins infirmiers.
+
+### Veille
+
+- Veille PubMed : 449 articles. 134 revues par type ou par titre. 13 jugés pertinents, dont 3 lus et retenus (43166908, 43163261, 43161845). Les 10 autres sont pertinents et n'ont pas été lus faute de temps. Les 315 restants sont hors sujet (clinique, charge mondiale de morbidité, vétérinaire, technique).
+- Veille OpenAlex : 328 revues. Environ 6 pertinentes (stress des minorités sexuelles, sécurité culturelle des personnes trans, urgences et personnes migrantes, vieillissement LGBTQ, interprètes aux urgences), non lues. Les autres portent surtout sur l'éducation ou sont hors sujet.
+
+### Sources inaccessibles
+
+- Inaccessibles à l'outil de recherche : Guardian, BBC, NYT, Le Monde, Reuters, AP, Independent, Sky, Wired. Pas de contournement.
+- Refusées au script (403 ou délai) : NPR, ITV, BMJ, pages HAS en jcms (la synthèse PDF est lue), certains communiqués admin.ch. Le site de la Sickle Cell Society répondait 404 le 11 décembre 2026. Les pages NHS England répondaient 202 sans contenu et ne sont pas citées.
+- Le rapport du coroner (Prevention of Future Deaths) et la réponse de la CQC sur judiciary.uk n'ont pas été trouvés en ligne. Les faits de l'enquête viennent du communiqué de Leigh Day. Le bilan « One year on » de la Sickle Cell Society n'a pas pu être ouvert.
+
+### Angles morts
+
+- Peu d'essais mesurent l'effet d'une mesure sur l'équité des soins reçus. La plupart des fiches nouvelles sont en preuves faibles ou sans évaluation.
+- Médiation interculturelle en Suisse, protection de la grossesse du personnel, délais des commissions de surveillance et accompagnement spirituel des minorités. Pas d'évaluation d'effet trouvée.
+- Les étapes, durées et fréquences des champs `etapes` sont des propositions de rédaction fondées sur les guides cités. Elles ne sont pas des normes et devraient être testées avec des établissements.
+- Données suisses par motif (poids, handicap intellectuel, âgisme dans les soins) très rares.
+- Fiche protection-grossesse-personnel sans innovation documentée.

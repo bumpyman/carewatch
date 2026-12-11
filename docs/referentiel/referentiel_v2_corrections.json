@@ -1,0 +1,76 @@
+[
+  {
+    "id": "audit-equite",
+    "champ": "exemples",
+    "ancien": [],
+    "nouveau": [
+      {
+        "texte": "En Angleterre, le régulateur CQC a fait en 2021 une inspection ciblée sans préavis des soins aux personnes vivant avec une drépanocytose dans un hôpital, après un décès évitable. Il a publié ses constats en février 2022.",
+        "url": "https://cqc.org.uk/news/releases/cqc-tells-north-middlesex-university-hospital-trust-make-improvements-its-services",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "raison": "Demande du mandant. Exemple vérifiable d'un contrôle externe ciblé sur un groupe de patient·e·s."
+  },
+  {
+    "id": "publication-indicateurs",
+    "champ": "exemples",
+    "ancien": [
+      {
+        "texte": "L'ANQ publie de façon transparente les résultats de la mesure de l'expérience des patient·e·s dans les hôpitaux suisses.",
+        "url": "https://www.anq.ch/fr/domaines/soins-aigus/informations-sur-les-mesures-en-soins-aigus/experience-des-patient-e-s-des-parents-prems/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "nouveau": [
+      {
+        "texte": "L'ANQ publie de façon transparente les résultats de la mesure de l'expérience des patient·e·s dans les hôpitaux suisses.",
+        "url": "https://www.anq.ch/fr/domaines/soins-aigus/informations-sur-les-mesures-en-soins-aigus/experience-des-patient-e-s-des-parents-prems/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Le rapport parlementaire anglais No One's Listening, publié en 2021, a rendu publics les défauts de soins aux personnes vivant avec une drépanocytose et adressé des recommandations nommées aux autorités et aux hôpitaux.",
+        "url": "https://www.infectedbloodinquiry.org.uk/sites/default/files/documents/RLIT0001928%20-%20NO%20ONE%E2%80%99S%20LISTENINGAN%20INQUIRY%20INTO%20THE%20AVOIDABLE%20DEATHS%20AND%20FAILURES%20OF%20CARE%20FOR%20SICKLE%20CELL%20PATIENTS%20IN%20SECONDARY%20CARE%20-%2001%20Nov%202021.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "raison": "Demande du mandant. Exemple de rapport public qui a conduit à des suites concrètes."
+  },
+  {
+    "id": "plaintes-retour-plaignant",
+    "champ": "exemples",
+    "ancien": [],
+    "nouveau": [
+      {
+        "texte": "Dans le rapport No One's Listening, des personnes vivant avec une drépanocytose disent que leurs plaintes formelles n'ont pas changé les soins, car elles n'étaient pas crues.",
+        "url": "https://www.infectedbloodinquiry.org.uk/sites/default/files/documents/RLIT0001928%20-%20NO%20ONE%E2%80%99S%20LISTENINGAN%20INQUIRY%20INTO%20THE%20AVOIDABLE%20DEATHS%20AND%20FAILURES%20OF%20CARE%20FOR%20SICKLE%20CELL%20PATIENTS%20IN%20SECONDARY%20CARE%20-%2001%20Nov%202021.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "raison": "Demande du mandant. Illustre le coût de plaintes sans retour ni suite."
+  },
+  {
+    "id": "partenariat-patient",
+    "champ": "exemples",
+    "ancien": [
+      {
+        "texte": "Le Swiss Health Network for Equity promeut en Suisse l'égalité d'accès aux soins de qualité et met en lien des établissements engagés sur ce thème.",
+        "url": "https://migesplus.ch/en/publications/swiss-health-network-for-equity",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "nouveau": [
+      {
+        "texte": "Le Swiss Health Network for Equity promeut en Suisse l'égalité d'accès aux soins de qualité et met en lien des établissements engagés sur ce thème.",
+        "url": "https://migesplus.ch/en/publications/swiss-health-network-for-equity",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "En Angleterre, les témoignages de patient·e·s, une association et un groupe parlementaire ont mené au rapport No One's Listening, puis à une campagne nationale du NHS sur les signes d'une crise liée à la drépanocytose.",
+        "url": "https://campaignresources.dhsc.gov.uk/campaigns/can-you-tell-its-sickle-cell",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "raison": "Demande du mandant. Montre le passage des témoignages aux changements."
+  }
+]

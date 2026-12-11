@@ -1,0 +1,3355 @@
+[
+  {
+    "id": "collecte-donnees-equite",
+    "titre": "Collecter les données d'équité avec le consentement des patient·e·s",
+    "theme": "gouvernance",
+    "probleme": "Sans données sur la langue, l'origine, le genre ou la situation sociale, un établissement ne voit pas les écarts de soins entre groupes.",
+    "en_pratique": "Demander à chaque patient·e quelques données sociodémographiques, avec des catégories courtes et une option ne pas répondre. Expliquer à quoi servent les données et qui y a accès. Laisser la personne répondre elle-même, sur papier ou à l'écran, de manière confidentielle. Former le personnel d'accueil. Séparer ces données du dossier clinique quand elles servent au suivi de l'équité. Publier les résultats seulement par groupes assez grands pour protéger l'anonymat.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "canton",
+      "federal"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:discrimination_vecue",
+      "motif:ethnicity",
+      "motif:nationality",
+      "motif:language",
+      "motif:sexual-orientation",
+      "motif:gender-identity",
+      "motif:socioeconomic"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Au Canada, 95% de 549 patient·e·s d'un centre de cancérologie acceptent qu'on recueille leur langue, leur lieu de naissance, leur genre, leur formation et leur handicap, et 82% à 94% leur origine, leur situation sociale ou leur orientation sexuelle. Aux urgences américaines, 10,3% des patient·e·s refuseraient de donner leur orientation sexuelle, alors que 77,8% des clinicien·ne·s pensaient qu'ils et elles refuseraient. Les patient·e·s préfèrent un questionnaire confidentiel à une question posée oralement. En Suisse, l'OFSP juge les données sociales sur le recours aux soins très limitées et demande de mieux saisir l'orientation sexuelle et l'identité de genre.",
+    "limites": "Ces études mesurent l'acceptation de la collecte et non son effet sur l'équité des soins. Dans l'étude canadienne, seule la moitié des répondant·e·s acceptent le stockage dans le dossier électronique.",
+    "references": [
+      {
+        "texte": "Bender JL, Tong E, An E et al. Collecting Data on the Social Determinants of Health to Advance Health Equity in Cancer Care in Canada: Patient and Community Perspectives. Curr Oncol. 2025;32(7):406. doi 10.3390/curroncol32070406 PMID 40710215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40710215/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Haider AH, Schneider EB, Kodadek LM et al. Emergency Department Query for Patient-Centered Approaches to Sexual Orientation and Gender Identity : The EQUALITY Study. JAMA Intern Med. 2017;177(6):819-828. doi 10.1001/jamainternmed.2017.0906 PMID 28437523",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28437523/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Deutsch MB, Plasencia N. Patient Attitudes on Collection of Sexual Orientation and Gender Identity Data in a Women's Health Clinic with an Embedded Transgender Medicine Program. LGBT Health. 2023;10(7):552-559. doi 10.1089/lgbt.2021.0381 PMID 37103964",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37103964/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). La santé des personnes LGBT. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/la-sante-des-personnes-lgbt",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "tableau-bord-equite",
+      "prems-stratifies",
+      "suivi-national-equite",
+      "publication-indicateurs"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Choisir les variables",
+        "qui": "responsable qualité avec le service juridique",
+        "comment": "Retenir 6 à 8 variables, par exemple langue, pays de naissance, nationalité, formation, difficulté à payer les factures, genre et identité de genre. Reprendre les catégories de l'Enquête suisse sur la santé pour comparer. Prévoir une réponse « je ne souhaite pas répondre » à chaque question.",
+        "livrable": "liste des variables et catégories"
+      },
+      {
+        "titre": "Faire valider la base légale et le consentement",
+        "qui": "délégué·e à la protection des données",
+        "comment": "Vérifier la base légale cantonale et rédiger une note d'information courte. Dire à quoi servent les données, qui les voit et combien de temps on les garde. Faire relire la note par 3 à 5 patient·e·s partenaires.",
+        "livrable": "note d'information validée"
+      },
+      {
+        "titre": "Tester le questionnaire",
+        "qui": "équipe qualité et patient·e·s partenaires",
+        "comment": "Tester sur 30 à 50 patient·e·s dans deux services, sur papier et sur tablette. Noter les questions sautées ou mal comprises. Corriger avant l'extension.",
+        "livrable": "rapport de test"
+      },
+      {
+        "titre": "Former l'accueil",
+        "qui": "cadre de l'admission",
+        "comment": "Former en 1 heure le personnel d'accueil à expliquer la démarche en deux phrases. Utiliser un script commun et un exemple de réponse aux questions fréquentes.",
+        "livrable": "script d'accueil"
+      },
+      {
+        "titre": "Stocker à part et analyser",
+        "qui": "informatique médicale et responsable qualité",
+        "comment": "Stocker les réponses dans un champ séparé, accessible au suivi de la qualité. Analyser chaque trimestre les résultats de soins et de satisfaction par groupe. Masquer les groupes de moins de 10 personnes.",
+        "livrable": "tableau trimestriel par groupe"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Do Ask, Do Tell",
+        "type": "guide",
+        "url": "https://www.lgbtqiahealtheducation.org/publication/do-ask-do-tell-talking-to-your-provider-about-being-lgbt/",
+        "description": "Guide du Fenway Institute pour parler de l'orientation sexuelle et de l'identité de genre en consultation.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Accountable Health Communities screening tool",
+        "type": "questionnaire validé",
+        "url": "https://www.cms.gov/priorities/innovation/files/worksheets/ahcm-screeningtool.pdf",
+        "description": "Questionnaire court des CMS sur le logement, l'alimentation, le transport, les factures et la sécurité.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
+        "type": "logiciel",
+        "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+        "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "ANQ, mesures nationales de la qualité",
+        "type": "questionnaire validé",
+        "url": "https://www.anq.ch/fr/",
+        "description": "Mesures obligatoires de la qualité dans les hôpitaux suisses, dont l'expérience des patient·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Questionnaire auto-administré sur tablette en salle d'attente. Les patient·e·s y préfèrent une saisie confidentielle à une question orale sur l'orientation sexuelle.",
+        "references": [
+          {
+            "texte": "Haider AH, Schneider EB, Kodadek LM et al. Emergency Department Query for Patient-Centered Approaches to Sexual Orientation and Gender Identity : The EQUALITY Study. JAMA Intern Med. 2017;177(6):819-828. doi 10.1001/jamainternmed.2017.0906 PMID 28437523",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28437523/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Deutsch MB, Plasencia N. Patient Attitudes on Collection of Sexual Orientation and Gender Identity Data in a Women's Health Clinic with an Embedded Transgender Medicine Program. LGBT Health. 2023;10(7):552-559. doi 10.1089/lgbt.2021.0381 PMID 37103964",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37103964/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des patient·e·s avec les variables d'équité remplies, et part des refus",
+      "source": "dossier patient",
+      "frequence": "chaque trimestre",
+      "indicateur_carewatch": "maturite:gouvernance"
+    },
+    "revisions": []
+  },
+  {
+    "id": "algorithmes-ia-equitables",
+    "titre": "Vérifier l'équité des algorithmes et de l'IA clinique avant et après leur mise en service",
+    "theme": "gouvernance",
+    "probleme": "Un algorithme de tri, de score de risque ou d'IA peut reproduire ou aggraver les écarts entre groupes de patient·e·s, sans que personne ne le voie.",
+    "en_pratique": "Tenir la liste des algorithmes utilisés pour décider des soins. Pour chacun, demander au fournisseur sur quelles données il a été construit et testé. Vérifier ses résultats par groupe (sexe, âge, origine, langue) avant la mise en service puis chaque année. Se méfier des variables qui remplacent le besoin de soins, comme les coûts passés. Nommer un·e responsable et un circuit pour signaler un résultat suspect. Garder une décision humaine pour les choix importants.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "conseil",
+      "federal",
+      "canton"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:discrimination_vecue",
+      "motif:ethnicity",
+      "motif:skin-color",
+      "motif:gender",
+      "motif:age",
+      "motif:socioeconomic"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Aux États-Unis, un algorithme très utilisé prédisait les coûts au lieu des besoins. À score égal, les patient·e·s noir·e·s étaient plus malades, et corriger ce biais faisait passer leur part dans le programme d'aide de 17,7% à 46,5%. Une revue systématique de l'AHRQ conclut que les algorithmes peuvent réduire, maintenir ou aggraver les écarts, et décrit sept stratégies de correction. Le consensus STANDING Together, construit avec plus de 350 personnes de 58 pays, donne 29 recommandations sur la transparence des données d'entraînement. L'OMS a publié six principes pour une IA en santé au service de toutes et tous.",
+    "limites": "La revue de l'AHRQ s'appuie surtout sur des études de modélisation, très liées au contexte. Aucune étude n'a mesuré l'effet d'un audit d'équité sur les résultats de santé.",
+    "references": [
+      {
+        "texte": "Obermeyer Z, Powers B, Vogeli C et al. Dissecting racial bias in an algorithm used to manage the health of populations. Science. 2019;366(6464):447-453. doi 10.1126/science.aax2342 PMID 31649194",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Siddique SM, Tipton K, Leas B et al. The Impact of Health Care Algorithms on Racial and Ethnic Disparities : A Systematic Review. Ann Intern Med. 2024;177(4):484-496. doi 10.7326/M23-2960 PMID 38467001",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38467001/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Alderman JE, Palmer J, Laws E et al. Tackling algorithmic bias and promoting transparency in health datasets: the STANDING Together consensus recommendations. Lancet Digit Health. 2025;7(1):e64-e88. doi 10.1016/S2589-7500(24)00224-3 PMID 39701919",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39701919/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Organisation mondiale de la santé. Ethics and governance of artificial intelligence for health. 2021.",
+        "url": "https://www.who.int/publications/i/item/9789240029200",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Ganta T, Kia A, Parchure P et al. Fairness in Predicting Cancer Mortality Across Racial Subgroups. JAMA Netw Open. 2024;7(7):e2421290. doi 10.1001/jamanetworkopen.2024.21290 PMID 38985468",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38985468/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "dispositifs-medicaux-peau",
+      "collecte-donnees-equite",
+      "audit-equite",
+      "tableau-bord-equite"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "Widely used algorithm for follow-up care in hospitals is racially biased, study finds",
+        "media": "STAT",
+        "date": "2019-10-24",
+        "url": "https://www.statnews.com/2019/10/24/widely-used-algorithm-hospitals-racial-bias/",
+        "constat": "Selon STAT, un algorithme courant classait des patient·e·s blanc·he·s comme plus malades que des patient·e·s noir·e·s aussi malades.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Intelligence artificielle et discrimination: la protection en Suisse est faible",
+        "media": "swissinfo.ch",
+        "date": "2025-11-23",
+        "url": "https://www.swissinfo.ch/fre/ia-suisse/intelligence-artificielle-et-discrimination-la-protection-en-suisse-est-faible/90379069",
+        "constat": "Selon swissinfo, les algorithmes peuvent discriminer par des données neutres en apparence, comme le code postal ou le nom. Une analyse juge les garanties juridiques suisses insuffisantes.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Mal employée, l'intelligence artificielle risque d'accentuer les inégalités des systèmes de santé",
+        "media": "Heidi.news",
+        "date": "2019-09-25",
+        "url": "https://www.heidi.news/sciences/l-intelligence-artificielle-risque-d-accentuer-les-inegalites-des-systemes-de-sante-si-elle-est-mal-employee",
+        "constat": "Heidi.news relaie une étude montrant le manque d'équité d'un algorithme qui calcule des scores de risque médical.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Inventorier les algorithmes",
+        "qui": "direction médicale et informatique",
+        "comment": "Lister en 1 mois tous les scores, règles automatiques et outils d'IA qui influencent une décision de soins. Noter le fournisseur, la population d'origine et la variable prédite.",
+        "livrable": "registre des algorithmes"
+      },
+      {
+        "titre": "Exiger des données par groupe",
+        "qui": "service des achats",
+        "comment": "Ajouter à chaque appel d'offres une clause qui demande la performance par sexe, âge, origine et langue. Refuser un outil sans ces données ou fixer un délai pour les obtenir.",
+        "livrable": "clause contractuelle type"
+      },
+      {
+        "titre": "Tester localement",
+        "qui": "data scientist et clinicien·ne référent·e",
+        "comment": "Avant la mise en service, comparer sur 6 à 12 mois de données locales la calibration et les erreurs par groupe. Chercher les variables qui remplacent le besoin, comme les coûts.",
+        "livrable": "rapport d'audit d'équité"
+      },
+      {
+        "titre": "Décider avec un comité",
+        "qui": "comité d'éthique ou de la qualité",
+        "comment": "Présenter le rapport à un comité qui inclut un·e patient·e partenaire. Décider de la mise en service, d'une correction ou d'un refus.",
+        "livrable": "décision écrite"
+      },
+      {
+        "titre": "Surveiller et signaler",
+        "qui": "responsable qualité",
+        "comment": "Revoir les écarts par groupe chaque année et après chaque mise à jour du modèle. Ouvrir un canal pour que les équipes signalent un résultat suspect.",
+        "livrable": "rapport annuel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "STANDING Together, recommandations",
+        "type": "grille",
+        "url": "https://www.datadiversity.org/",
+        "description": "29 recommandations sur la transparence et la diversité des données de santé utilisées par l'IA.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Algorithmic impact assessment in healthcare",
+        "type": "modèle",
+        "url": "https://www.adalovelaceinstitute.org/project/algorithmic-impact-assessment-healthcare/",
+        "description": "Modèle d'étude d'impact algorithmique de l'Ada Lovelace Institute, testé avec le NHS.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OMS, Ethics and governance of AI for health",
+        "type": "guide",
+        "url": "https://www.who.int/publications/i/item/9789240029200",
+        "description": "Six principes et recommandations pour une IA en santé.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Equity in medical devices, independent review",
+        "type": "guide",
+        "url": "https://www.gov.uk/government/publications/equity-in-medical-devices-independent-review-final-report/equity-in-medical-devices-independent-review-quick-read",
+        "description": "Revue britannique avec recommandations pour les oxymètres, l'IA et la génomique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Étude d'impact algorithmique avant l'accès aux données, testée avec le NHS par l'Ada Lovelace Institute.",
+        "references": [
+          {
+            "texte": "Ada Lovelace Institute. Algorithmic impact assessment in healthcare.",
+            "url": "https://www.adalovelaceinstitute.org/project/algorithmic-impact-assessment-healthcare/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Études par patient·e·s fictif·ve·s (« audit study »). Des demandes de rendez-vous identiques ne varient que par le nom ou l'identité de genre, pour mesurer la discrimination à l'accès.",
+        "references": [
+          {
+            "texte": "Fumarco L, Harrell BJ, Button P et al. Gender Identity-, Race-, and Ethnicity-Based Discrimination in Access to Mental Health Care. Am J Health Econ. 2024;10(2):182-214. doi 10.1086/728931 PMID 41142655",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41142655/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des algorithmes en service avec un audit d'équité de moins d'un an",
+      "source": "registre des algorithmes",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "maturite:gouvernance"
+    },
+    "revisions": []
+  },
+  {
+    "id": "dispositifs-medicaux-peau",
+    "titre": "Vérifier que les dispositifs médicaux fonctionnent sur toutes les couleurs de peau",
+    "theme": "patients",
+    "probleme": "Les oxymètres de pouls surestiment l'oxygène dans le sang des personnes à peau foncée. Un traitement peut alors être retardé.",
+    "en_pratique": "Informer les équipes que l'oxymètre peut surestimer l'oxygène chez les personnes à peau foncée. Contrôler par une gazométrie quand les signes cliniques ne collent pas avec la valeur affichée. À l'achat, exiger du fournisseur des données de précision par couleur de peau. Faire le même contrôle pour les autres dispositifs optiques et les outils d'IA.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "equipe",
+      "federal"
+    ],
+    "declencheurs": [
+      "motif:skin-color",
+      "motif:ethnicity",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Une méta-analyse de 15 études et de plus de 207'000 patient·e·s hospitalisé·e·s trouve une hypoxémie cachée plus fréquente chez les patient·e·s noir·e·s que chez les patient·e·s blanc·he·s (rapport de prévalence 1,67). La revue indépendante commandée par le gouvernement britannique trouve des preuves étendues d'une moins bonne performance des oxymètres sur peau foncée. Elle recommande des mesures immédiates pour les appareils déjà en service.",
+    "limites": "La revue britannique n'a pas trouvé d'étude montrant un effet sur les soins dans le NHS. L'effet des mesures correctives n'a pas encore été évalué.",
+    "references": [
+      {
+        "texte": "Parr NJ, Beech EH, Young S et al. Racial and Ethnic Disparities in Occult Hypoxemia Prevalence and Clinical Outcomes Among Hospitalized Patients: A Systematic Review and Meta-analysis. J Gen Intern Med. 2024;39(13):2543-2553. doi 10.1007/s11606-024-08852-1 PMID 39020232",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39020232/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Department of Health and Social Care (Royaume-Uni). Equity in medical devices, independent review. Quick read. 11 mars 2024.",
+        "url": "https://www.gov.uk/government/publications/equity-in-medical-devices-independent-review-final-report/equity-in-medical-devices-independent-review-quick-read",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Department of Health and Social Care (Royaume-Uni). Government response to the report of the equity in medical devices independent review. 2024.",
+        "url": "https://www.gov.uk/government/publications/government-response-to-the-report-of-the-equity-in-medical-devices-independent-review/government-response-to-the-report-of-the-equity-in-medical-devices-independent-review",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "algorithmes-ia-equitables",
+      "triage-douleur-equitable"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "Inaccurate pulse oximeter readings tied to less supplemental oxygen for darker-skinned ICU patients",
+        "media": "STAT",
+        "date": "2022-07-11",
+        "url": "https://www.statnews.com/2022/07/11/inaccurate-pulse-oximeter-readings-tied-to-less-supplemental-oxygen-for-darker-skinned-icu-patients/",
+        "constat": "Selon STAT, des mesures d'oxymètre moins exactes chez les patient·e·s à peau foncée en soins intensifs vont avec moins d'oxygène donné.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Informer les équipes",
+        "qui": "médecin-chef·fe des soins intensifs et des urgences",
+        "comment": "Diffuser une note d'une page sur la surestimation de la saturation chez les personnes à peau foncée. Présenter le sujet en 15 minutes au colloque.",
+        "livrable": "note clinique"
+      },
+      {
+        "titre": "Fixer une règle de contrôle",
+        "qui": "équipe médico-soignante",
+        "comment": "Écrire une règle locale de gazométrie quand la clinique ne correspond pas à la saturation affichée. L'ajouter au protocole d'oxygénothérapie.",
+        "livrable": "protocole mis à jour"
+      },
+      {
+        "titre": "Exiger des données à l'achat",
+        "qui": "ingénierie biomédicale et achats",
+        "comment": "Demander au fournisseur des données de précision par pigmentation de peau pour chaque oxymètre et dispositif optique. Les noter dans le dossier d'achat.",
+        "livrable": "grille d'achat"
+      },
+      {
+        "titre": "Contrôler par une revue de cas",
+        "qui": "responsable qualité",
+        "comment": "Revoir une fois par an un échantillon de paires saturation et gazométrie par groupe de patient·e·s.",
+        "livrable": "rapport de revue"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Equity in medical devices, independent review",
+        "type": "guide",
+        "url": "https://www.gov.uk/government/publications/equity-in-medical-devices-independent-review-final-report/equity-in-medical-devices-independent-review-quick-read",
+        "description": "Revue britannique avec recommandations pour les oxymètres, l'IA et la génomique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Analyse de paires oxymètre et gazométrie dans les dossiers pour repérer les écarts par groupe, méthode des études de la méta-analyse.",
+        "references": [
+          {
+            "texte": "Parr NJ, Beech EH, Young S et al. Racial and Ethnic Disparities in Occult Hypoxemia Prevalence and Clinical Outcomes Among Hospitalized Patients: A Systematic Review and Meta-analysis. J Gen Intern Med. 2024;39(13):2543-2553. doi 10.1007/s11606-024-08852-1 PMID 39020232",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39020232/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Écart moyen entre saturation affichée et gazométrie, par groupe",
+      "source": "dossier patient et laboratoire",
+      "frequence": "chaque année"
+    },
+    "revisions": []
+  },
+  {
+    "id": "langage-dossier-patient",
+    "titre": "Écrire dans le dossier patient sans mots stigmatisants",
+    "theme": "patients",
+    "probleme": "Des mots péjoratifs dans le dossier transmettent des préjugés d'un·e soignant·e à l'autre et changent les décisions de traitement.",
+    "en_pratique": "Décrire les faits observés plutôt que juger la personne. Éviter les termes qui mettent en doute la parole du ou de la patient·e ou qui le ou la blâment. Donner aux équipes une courte liste de formulations à éviter et d'alternatives. Relire un échantillon de notes chaque année, par groupe de patient·e·s. Rappeler que les patient·e·s peuvent lire leur dossier.",
+    "pour_qui": [
+      "equipe",
+      "qualite",
+      "direction"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "motif:ethnicity",
+      "motif:skin-color",
+      "motif:weight",
+      "motif:mental-health",
+      "motif:chronic-illness"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Dans un essai randomisé sur dossier fictif auprès de 413 médecins en formation, une note stigmatisante sur une personne vivant avec une drépanocytose a rendu les attitudes plus négatives et le traitement de la douleur moins intensif. Dans 48'651 notes d'admission d'un centre américain, 2,5% contenaient un langage stigmatisant, plus souvent pour des patient·e·s noir·e·s. Une revue de la littérature et une taxonomie récente décrivent comment ces mots discréditent les patient·e·s.",
+    "limites": "Les études viennent des États-Unis. L'essai porte sur une situation fictive. Aucune étude n'a mesuré l'effet d'une formation sur l'écriture des notes.",
+    "references": [
+      {
+        "texte": "P Goddu A, O'Conor KJ, Lanzkron S et al. Do Words Matter? Stigmatizing Language and the Transmission of Bias in the Medical Record. J Gen Intern Med. 2018;33(5):685-691. doi 10.1007/s11606-017-4289-2 PMID 29374357",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29374357/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Himmelstein G, Bates D, Zhou L. Examination of Stigmatizing Language in the Electronic Health Record. JAMA Netw Open. 2022;5(1):e2144967. doi 10.1001/jamanetworkopen.2021.44967 PMID 35084481",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35084481/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Barcelona V, Scharp D, Idnay BR et al. Identifying stigmatizing language in clinical documentation: A scoping review of emerging literature. PLoS One. 2024;19(6):e0303653. doi 10.1371/journal.pone.0303653 PMID 38941299",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38941299/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "McArthur A, Ahmad A, Links AR et al. How words discredit: A taxonomy of stigmatizing language in the electronic health record. Patient Educ Couns. 2026;147:109520. doi 10.1016/j.pec.2026.109520 PMID 41689951",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41689951/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "formation-biais-implicites",
+      "triage-douleur-equitable",
+      "stigmatisation-poids",
+      "sante-physique-troubles-psychiques"
+    ],
+    "exemples": [
+      {
+        "texte": "Le rapport parlementaire anglais No One's Listening rapporte des personnes vivant avec une drépanocytose qui ne sont pas crues quand elles demandent un antidouleur.",
+        "url": "https://www.infectedbloodinquiry.org.uk/sites/default/files/documents/RLIT0001928%20-%20NO%20ONE%E2%80%99S%20LISTENINGAN%20INQUIRY%20INTO%20THE%20AVOIDABLE%20DEATHS%20AND%20FAILURES%20OF%20CARE%20FOR%20SICKLE%20CELL%20PATIENTS%20IN%20SECONDARY%20CARE%20-%2001%20Nov%202021.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Écrire une liste de formulations",
+        "qui": "groupe de soignant·e·s et patient·e·s partenaires",
+        "comment": "En 2 séances, dresser une liste de 15 à 20 termes à éviter, avec une formulation neutre pour chacun. S'inspirer des guides existants.",
+        "livrable": "liste de formulations"
+      },
+      {
+        "titre": "Former en courte séance",
+        "qui": "cadres de service",
+        "comment": "Présenter la liste en 20 minutes, avec des exemples réels anonymisés. Rappeler que les patient·e·s peuvent lire leur dossier.",
+        "livrable": "support de formation"
+      },
+      {
+        "titre": "Revoir un échantillon de notes",
+        "qui": "équipe qualité",
+        "comment": "Chaque année, relire 100 notes tirées au hasard et compter les termes stigmatisants par groupe de patient·e·s.",
+        "livrable": "rapport de revue"
+      },
+      {
+        "titre": "Partager les résultats",
+        "qui": "direction des soins",
+        "comment": "Présenter les résultats aux équipes sans viser de personne. Fixer un objectif de réduction.",
+        "livrable": "plan d'action"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "NIDA, Words Matter",
+        "type": "guide",
+        "url": "https://nida.nih.gov/research-topics/addiction-science/words-matter-preferred-language-talking-about-addiction",
+        "description": "Guide de formulations non stigmatisantes, avec tableau de termes à éviter et de remplacements.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Revue ciblée de notes de dossier par motif. Comparer les mots employés selon le groupe de patient·e·s pour repérer les biais.",
+        "references": [
+          {
+            "texte": "Himmelstein G, Bates D, Zhou L. Examination of Stigmatizing Language in the Electronic Health Record. JAMA Netw Open. 2022;5(1):e2144967. doi 10.1001/jamanetworkopen.2021.44967 PMID 35084481",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35084481/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Détection automatique de termes stigmatisants dans les notes, avec relecture humaine, à partir d'une taxonomie publiée.",
+        "references": [
+          {
+            "texte": "McArthur A, Ahmad A, Links AR et al. How words discredit: A taxonomy of stigmatizing language in the electronic health record. Patient Educ Couns. 2026;147:109520. doi 10.1016/j.pec.2026.109520 PMID 41689951",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41689951/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des notes contenant au moins un terme stigmatisant, par groupe",
+      "source": "revue de dossiers",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "accessibilite-numerique",
+    "titre": "Rendre les services numériques de l'établissement accessibles à toutes et tous",
+    "theme": "patients",
+    "probleme": "Portails patients, prise de rendez-vous en ligne et formulaires numériques excluent des personnes âgées, peu formées, handicapées ou allophones.",
+    "en_pratique": "Appliquer la norme suisse eCH-0059 et les WCAG à tous les sites, portails et formulaires. Tester avec des personnes concernées, y compris avec un lecteur d'écran. Proposer une version en langue facile à lire et dans les langues les plus parlées. Garder toujours une voie non numérique, par téléphone ou au guichet. Offrir une aide pour ouvrir un compte et se servir du portail.",
+    "pour_qui": [
+      "direction",
+      "qualite",
+      "canton",
+      "federal"
+    ],
+    "declencheurs": [
+      "motif:disability",
+      "motif:age",
+      "motif:literacy",
+      "motif:language",
+      "motif:socioeconomic",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une méta-analyse sur les portails patients des hôpitaux trouve que l'âge, la formation et l'emploi influencent l'usage, avec 22% d'usage en plus chez les personnes qui travaillent. Une revue systématique de 18 études trouve que 12 interventions augmentent l'usage du portail chez des groupes vulnérables, surtout par un accompagnement individuel. La norme eCH-0059 s'appuie sur les WCAG 2.1 et inclut la langue facile à lire et la langue des signes. Une étude pilote de la BFH publiée en 2026 fait le point sur l'accessibilité des sites suisses.",
+    "limites": "La plupart des études viennent des États-Unis et d'Allemagne. Un quart des études de la revue ont un risque de biais élevé ou incertain. Aucune étude ne relie l'accessibilité numérique aux résultats de santé.",
+    "references": [
+      {
+        "texte": "Goldberg N, Herrmann C, Di Gion P et al. Sociodemographic and Socioeconomic Determinants for the Usage of Digital Patient Portals in Hospitals: Systematic Review and Meta-Analysis on the Digital Divide. J Med Internet Res. 2025;27:e68091. doi 10.2196/68091 PMID 40460427",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40460427/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Grossman LV, Masterson Creber RM, Benda NC et al. Interventions to increase patient portal use in vulnerable populations: a systematic review. J Am Med Inform Assoc. 2019;26(8-9):855-870. doi 10.1093/jamia/ocz023 PMID 30958532",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30958532/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "eCH. e-Accessibility, article sur l'adoption de la norme eCH-0059 fondée sur les WCAG 2.1.",
+        "url": "https://ech.ch/sites/default/files/artikel/e-accessibility_f.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Haute école spécialisée bernoise (BFH). Ensemble pour une Suisse numérique inclusive. Actualité du 1er décembre 2026.",
+        "url": "https://www.bfh.ch/fr/actualites/news/2026/ensemble-pour-une-suisse-numerique-inclusive/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "accessibilite-handicap",
+      "communication-litteratie",
+      "reperage-besoin-linguistique"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Inventorier les services numériques",
+        "qui": "responsable du numérique",
+        "comment": "Lister le site, le portail patient, la prise de rendez-vous, les formulaires et les bornes. Noter qui les utilise et qui les gère.",
+        "livrable": "inventaire"
+      },
+      {
+        "titre": "Faire un audit d'accessibilité",
+        "qui": "prestataire spécialisé ou fondation",
+        "comment": "Faire tester chaque service selon eCH-0059 et les WCAG niveau AA. Inclure un test par 3 à 5 personnes concernées, dont une avec un lecteur d'écran.",
+        "livrable": "rapport d'audit"
+      },
+      {
+        "titre": "Corriger par priorité",
+        "qui": "équipe numérique",
+        "comment": "Corriger d'abord les blocages qui empêchent un rendez-vous ou l'accès au dossier. Fixer un calendrier sur 12 mois.",
+        "livrable": "plan de correction"
+      },
+      {
+        "titre": "Garder une voie non numérique",
+        "qui": "direction",
+        "comment": "Garder un numéro de téléphone et un guichet pour chaque démarche. Former l'accueil à aider à ouvrir un compte.",
+        "livrable": "procédure d'aide"
+      },
+      {
+        "titre": "Mesurer l'usage par groupe",
+        "qui": "responsable qualité",
+        "comment": "Comparer chaque année l'usage du portail par âge, langue et code postal.",
+        "livrable": "tableau d'usage"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Norme eCH-0059",
+        "type": "grille",
+        "url": "https://ech.ch/sites/default/files/artikel/e-accessibility_f.pdf",
+        "description": "Norme suisse d'accessibilité fondée sur les WCAG 2.1.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "WCAG 2, règles d'accessibilité des contenus web",
+        "type": "grille",
+        "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+        "description": "Norme internationale du W3C avec critères de succès testables.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Fondation Accès pour tous (Zugang für alle)",
+        "type": "guide",
+        "url": "https://access-for-all.ch/",
+        "description": "Centre suisse de compétence et organisme de certification de l'accessibilité numérique.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Health Literacy Universal Precautions Toolkit, 2e édition",
+        "type": "guide",
+        "url": "https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html",
+        "description": "Boîte à outils de l'AHRQ pour rendre la communication et les documents compréhensibles par toutes et tous.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Accompagnement individuel à l'usage du portail, qui augmente l'usage dans la plupart des études d'une revue systématique.",
+        "references": [
+          {
+            "texte": "Grossman LV, Masterson Creber RM, Benda NC et al. Interventions to increase patient portal use in vulnerable populations: a systematic review. J Am Med Inform Assoc. 2019;26(8-9):855-870. doi 10.1093/jamia/ocz023 PMID 30958532",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30958532/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Usage du portail par âge et langue, et nombre de critères WCAG non respectés",
+      "source": "statistiques du portail et audit",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:renoncement"
+    },
+    "revisions": []
+  },
+  {
+    "id": "reperage-difficultes-financieres",
+    "titre": "Repérer les difficultés financières et orienter vers une aide",
+    "theme": "patients",
+    "probleme": "Des patient·e·s renoncent à un examen, un traitement ou un suivi faute d'argent, sans que l'équipe le sache.",
+    "en_pratique": "Poser à chaque patient·e une question simple, par exemple sur la difficulté à payer ses factures pendant l'année. En cas de réponse positive, orienter vers le service social, les subsides de primes ou une association. Tenir à jour une liste des aides locales. Vérifier ensuite que l'aide a été reçue. Poser la question avec tact et garder la réponse confidentielle.",
+    "pour_qui": [
+      "equipe",
+      "direction",
+      "qualite"
+    ],
+    "declencheurs": [
+      "indicateur:renoncement",
+      "motif:socioeconomic",
+      "motif:insurance",
+      "motif:nationality"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Dans une étude suisse en médecine de famille, la question sur la difficulté à payer ses factures repère mieux le renoncement aux soins que quatre mesures du statut social. Elle exclut le renoncement avec une valeur prédictive négative de 96%. Une revue systématique trouve de meilleurs résultats quand l'orientation est directe ou accompagnée. Une revue sur le repérage à l'hôpital trouve des patient·e·s ouvert·e·s à la question, à condition d'éviter la stigmatisation et de protéger la vie privée.",
+    "limites": "Les revues signalent un risque de biais élevé et des effets variables. L'effet sur le renoncement lui-même n'a pas été démontré.",
+    "references": [
+      {
+        "texte": "Bodenmann P, Favrat B, Wolff H et al. Screening primary-care patients forgoing health care for economic reasons. PLoS One. 2014;9(4):e94006. doi 10.1371/journal.pone.0094006 PMID 24699726",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24699726/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Ruiz Escobar E, Pathak S, Blanchard CM. Screening and Referral Care Delivery Services and Unmet Health-Related Social Needs: A Systematic Review. Prev Chronic Dis. 2021;18:E78. doi 10.5888/pcd18.200569 PMID 34387188",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34387188/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Trochez RJ, Sharma S, Stolldorf DP et al. Screening Health-Related Social Needs in Hospitals: A Systematic Review of Health Care Professional and Patient Perspectives. Popul Health Manag. 2023;26(3):157-167. doi 10.1089/pop.2022.0279 PMID 37092962",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37092962/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Neadley KE, Shoubridge C, Lynch JW et al. Hospital-Based Interventions Addressing Social Needs: A Systematic Narrative Review. Am J Prev Med. 2025;69(1):107624. doi 10.1016/j.amepre.2025.03.004 PMID 40154814",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40154814/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "navigation-patients",
+      "reduire-obstacles-financiers",
+      "agents-sante-communautaires-mediation"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Choisir la question",
+        "qui": "médecin-chef·fe et service social",
+        "comment": "Utiliser une question validée sur la difficulté à payer ses factures, posée à l'admission ou en consultation. Prévoir deux ou trois questions de plus sur le logement et l'alimentation si besoin.",
+        "livrable": "question intégrée au formulaire"
+      },
+      {
+        "titre": "Créer un circuit d'orientation",
+        "qui": "service social",
+        "comment": "Écrire qui reçoit l'alerte et dans quel délai, par exemple 5 jours ouvrables. Tenir une liste à jour des aides, comme les subsides et les associations.",
+        "livrable": "carte des aides locales"
+      },
+      {
+        "titre": "Former les équipes",
+        "qui": "cadres de service",
+        "comment": "Former en 30 minutes à poser la question avec tact et à expliquer l'aide possible.",
+        "livrable": "support de formation"
+      },
+      {
+        "titre": "Suivre l'issue",
+        "qui": "service social",
+        "comment": "Noter si l'aide a été reçue après 1 et 3 mois. Analyser chaque semestre les cas sans solution.",
+        "livrable": "registre de suivi"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Accountable Health Communities screening tool",
+        "type": "questionnaire validé",
+        "url": "https://www.cms.gov/priorities/innovation/files/worksheets/ahcm-screeningtool.pdf",
+        "description": "Questionnaire court des CMS sur le logement, l'alimentation, le transport, les factures et la sécurité.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Orientation accompagnée par un·e navigateur·rice plutôt qu'une simple liste d'adresses, associée à de meilleurs résultats dans une revue systématique.",
+        "references": [
+          {
+            "texte": "Ruiz Escobar E, Pathak S, Blanchard CM. Screening and Referral Care Delivery Services and Unmet Health-Related Social Needs: A Systematic Review. Prev Chronic Dis. 2021;18:E78. doi 10.5888/pcd18.200569 PMID 34387188",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34387188/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des patient·e·s repéré·e·s qui reçoivent une aide dans les 3 mois",
+      "source": "registre du service social",
+      "frequence": "chaque semestre",
+      "indicateur_carewatch": "indicateur:renoncement"
+    },
+    "revisions": []
+  },
+  {
+    "id": "reduire-obstacles-financiers",
+    "titre": "Réduire les obstacles financiers aux soins nécessaires",
+    "theme": "autorites",
+    "probleme": "En Suisse, le renoncement aux soins pour raisons financières augmente avec les primes et touche surtout les personnes à bas revenu.",
+    "en_pratique": "Suivre chaque année le renoncement aux soins par revenu, nationalité et région. Adapter les subsides de primes à la hausse des primes. Informer activement les ayants droit. Étudier l'effet des franchises élevées et de la quote-part sur les ménages modestes. Soutenir les soins dentaires des personnes à bas revenu, très touchées par le renoncement.",
+    "pour_qui": [
+      "canton",
+      "federal",
+      "commune"
+    ],
+    "declencheurs": [
+      "indicateur:renoncement",
+      "motif:socioeconomic",
+      "motif:insurance",
+      "motif:nationality"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Selon l'Obsan, 5,5% de la population suisse a renoncé à un soin nécessaire pour raisons financières en 2024, contre environ 3% entre 2015 et 2022, et 10,0% des personnes de nationalité étrangère. À Genève, le renoncement est passé de 15,8% en 2011 à 25,8% en 2025, en parallèle d'une hausse de 61,9% des primes. Une étude genevoise antérieure trouvait 30,9% de renoncement dans les ménages gagnant moins de 3000 francs par mois, et un lien avec une franchise plus élevée. Une comparaison de dix pays riches relie la part payée de sa poche aux obstacles d'accès perçus.",
+    "limites": "Ces études montrent des associations et non l'effet d'une mesure précise. Les données genevoises ne valent pas pour toute la Suisse.",
+    "references": [
+      {
+        "texte": "Obsan, MonAM. Unmet needs for necessary medical or dental services due to lack of financial resources (age 16+). Indicateur en ligne.",
+        "url": "https://ind.obsan.admin.ch/en/indicator/monam/unmet-needs-for-necessary-medical-or-dental-services-due-to-lack-of-financial-resources-age-16",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Nehme M, Dumont R, Heritier H et al. Forgoing Healthcare and Insurance Premiums Trends: A 15-Year Population-Based Study in Geneva, Switzerland. Int J Public Health. 2025;70:1609027. doi 10.3389/ijph.2025.1609027 PMID 41383919",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41383919/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Guessous I, Gaspoz JM, Theler JM et al. High prevalence of forgoing healthcare for economic reasons in Switzerland: a population-based study in a region with universal health insurance coverage. Prev Med. 2012;55(5):521-7. doi 10.1016/j.ypmed.2012.08.005 PMID 22940614",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22940614/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wolff H, Gaspoz JM, Guessous I. Health care renunciation for economic reasons in Switzerland. Swiss Med Wkly. 2011;141:w13165. doi 10.4414/smw.2011.13165 PMID 21337175",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21337175/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Rice T, Quentin W, Anell A et al. Revisiting out-of-pocket requirements: trends in spending, financial access barriers, and policy in ten high-income countries. BMC Health Serv Res. 2018;18(1):371. doi 10.1186/s12913-018-3185-8 PMID 29776404",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29776404/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "reperage-difficultes-financieres",
+      "navigation-patients",
+      "suivi-national-equite"
+    ],
+    "exemples": [
+      {
+        "texte": "L'étude Bus santé des HUG suit le renoncement aux soins pour raisons financières à Genève depuis 2011. Elle permet de suivre l'effet des primes.",
+        "url": "https://www.hug.ch/actualite/quart-population-genevoise-renonce-soins-pour-raisons-financieres",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Plus les primes augmentent, moins les Genevois se soignent, selon une étude des HUG",
+        "media": "RTS",
+        "date": "2025-09-26",
+        "url": "https://www.rts.ch/info/regions/geneve/2025/article/hausse-des-primes-un-genevois-sur-quatre-renonce-aux-soins-selon-les-hug-29010350.html",
+        "constat": "Selon la RTS, une personne sur quatre à Genève dit renoncer à des soins pour des raisons financières. Chaque hausse de 10 francs des primes va avec une hausse de 2,1% du renoncement.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Franchises élevées: ces assurés qui renoncent à se faire soigner faute de moyens",
+        "media": "RTS",
+        "date": "2023-11-24",
+        "url": "https://www.rts.ch/info/suisse/14474323-franchises-elevees-ces-assures-qui-renoncent-a-se-faire-soigner-faute-de-moyens.html",
+        "constat": "Selon Temps présent, beaucoup d'assuré·e·s choisissent la franchise la plus haute pour payer moins de prime, puis renoncent à consulter faute de moyens.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "L'invitée: Santé des seniors: quand le renoncement aux soins s'invite au quotidien",
+        "media": "24 heures",
+        "date": "2026-04-23",
+        "url": "https://www.24heures.ch/seniors-un-retraite-sur-cinq-renonce-a-des-soins-en-suisse-474757806160",
+        "constat": "Selon cette tribune, une personne âgée sur cinq en Suisse a renoncé à au moins un soin pour des raisons financières.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Mesurer le renoncement",
+        "qui": "office cantonal de la statistique avec l'Obsan",
+        "comment": "Publier chaque année le renoncement aux soins par revenu, nationalité et région, avec les données de l'Obsan ou une enquête cantonale.",
+        "livrable": "tableau annuel"
+      },
+      {
+        "titre": "Revoir les subsides",
+        "qui": "service cantonal de l'assurance-maladie",
+        "comment": "Comparer chaque année la hausse des primes et celle des subsides. Simuler l'effet sur les ménages modestes.",
+        "livrable": "note au gouvernement"
+      },
+      {
+        "titre": "Informer activement",
+        "qui": "canton et communes",
+        "comment": "Écrire aux ayants droit présumé·e·s, avec des informations en plusieurs langues. Former les services sociaux communaux.",
+        "livrable": "campagne d'information"
+      },
+      {
+        "titre": "Soutenir les soins dentaires",
+        "qui": "canton",
+        "comment": "Évaluer une aide aux soins dentaires pour les personnes à bas revenu, très touchées par le renoncement.",
+        "livrable": "projet chiffré"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
+        "type": "logiciel",
+        "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+        "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "migesplus",
+        "type": "guide",
+        "url": "https://www.migesplus.ch/",
+        "description": "Plateforme de la Croix-Rouge suisse avec des informations de santé en plusieurs langues.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Suivi annuel de cohorte de population comme le Bus santé genevois, qui relie l'évolution des primes à celle du renoncement.",
+        "references": [
+          {
+            "texte": "Nehme M, Dumont R, Heritier H et al. Forgoing Healthcare and Insurance Premiums Trends: A 15-Year Population-Based Study in Geneva, Switzerland. Int J Public Health. 2025;70:1609027. doi 10.3389/ijph.2025.1609027 PMID 41383919",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41383919/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part de la population qui renonce à un soin nécessaire pour raisons financières",
+      "source": "Obsan, MonAM",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:renoncement"
+    },
+    "revisions": []
+  },
+  {
+    "id": "acces-soins-sans-papiers",
+    "titre": "Garantir l'accès aux soins des personnes sans papiers",
+    "theme": "autorites",
+    "probleme": "Les personnes sans papiers ont souvent des maladies chroniques et peu d'accès aux soins, par peur d'être dénoncées, faute d'assurance ou d'information.",
+    "en_pratique": "Rappeler aux équipes et aux assureurs que les personnes sans papiers résidant en Suisse doivent être assurées et y ont droit. Garantir par écrit la confidentialité envers les autorités migratoires. Financer un lieu de soins de premier recours à bas seuil et une aide pour s'assurer et demander un subside. Informer dans plusieurs langues par des associations de confiance. Suivre les soins de grossesse des femmes sans papiers.",
+    "pour_qui": [
+      "canton",
+      "commune",
+      "direction",
+      "federal"
+    ],
+    "declencheurs": [
+      "motif:nationality",
+      "motif:insurance",
+      "motif:socioeconomic",
+      "motif:language",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue systématique européenne trouve un sous-recours aux soins des personnes sans papiers et une méconnaissance de leurs droits. À Genève, 71,8% de 731 personnes sans papiers suivies en premier recours avaient au moins une maladie chronique. Une étude genevoise de suivi trouve plus de consultations après une régularisation du séjour. Une revue sur l'Europe trouve un accès limité aux soins prénataux des femmes sans papiers et plus d'anxiété. L'OFSP estime leur nombre entre 90'000 et 100'000 en Suisse et rappelle leur obligation d'assurance.",
+    "limites": "Les études sont observationnelles. L'effet d'un dispositif à bas seuil sur la santé n'a pas été évalué par un essai.",
+    "references": [
+      {
+        "texte": "Winters M, Rechel B, de Jong L et al. A systematic review on the use of healthcare services by undocumented migrants in Europe. BMC Health Serv Res. 2018;18(1):30. doi 10.1186/s12913-018-2838-y PMID 29347933",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29347933/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jackson Y, Paignon A, Wolff H et al. Health of undocumented migrants in primary care in Switzerland. PLoS One. 2018;13(7):e0201313. doi 10.1371/journal.pone.0201313 PMID 30052674",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30052674/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Fakhoury J, Burton-Jeangros C, Consoli L et al. Association Between Residence Status Regularization and Access to Healthcare for Undocumented Migrants in Switzerland: A Panel Study. Front Public Health. 2022;10:832090. doi 10.3389/fpubh.2022.832090 PMID 35664122",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35664122/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Osuide JO, Parsa AD, Mahmud I et al. The effect of limited access to antenatal care on pregnancy experiences and outcomes among undocumented migrant women in Europe: a systematic review. Front Glob Womens Health. 2024;5:1289784. doi 10.3389/fgwh.2024.1289784 PMID 38379839",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38379839/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). Assurance-maladie, obligation de s'assurer pour les assuré·e·s domicilié·e·s en Suisse (paragraphe sans-papiers). Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/assurance-maladie-obligation-de-sassurer-pour-les-assures-domicilies-en-suisse",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "reduire-obstacles-financiers",
+      "agents-sante-communautaires-mediation",
+      "interpretariat-professionnel",
+      "soins-maternite-respectueux"
+    ],
+    "exemples": [
+      {
+        "texte": "La Croix-Rouge suisse offre à Wabern et à Bienne des soins et des conseils confidentiels aux personnes sans statut de séjour, avec des informations sur l'assurance et les subsides.",
+        "url": "https://www.migesplus.ch/en/publications/right-to-receive-medical-care-for-sans-papiers",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Menschen ohne Krankenkasse - Sans-Papiers gehen oft nicht zum Arzt – aus Angst aufzufliegen",
+        "media": "SRF",
+        "date": "2022-11-28",
+        "url": "https://www.srf.ch/news/schweiz/menschen-ohne-krankenkasse-sans-papiers-gehen-oft-nicht-zum-arzt-aus-angst-aufzufliegen",
+        "constat": "Selon la SRF, des personnes sans papiers évitent le médecin par peur d'être découvertes. La Ville de Zurich lance un projet pilote.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Gratis Gesundheitsvorsorge: Stadt Zürich übernimmt Krankenversicherung für Sans-Papiers",
+        "media": "Tages-Anzeiger",
+        "date": "2026-01-07",
+        "url": "https://www.tagesanzeiger.ch/zuerich-gratis-gesundheitsversorgung-fuer-sans-papiers-938489611840",
+        "constat": "Selon le Tages-Anzeiger, 11'000 à 14'000 personnes vivent sans assurance-maladie à Zurich. Le parlement communal pérennise une prise en charge d'environ 1,9 million de francs par an.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Sans-papiers, inquiets pour leur santé",
+        "media": "Le Temps",
+        "date": "2020-08-28",
+        "url": "https://www.letemps.ch/suisse/sanspapiers-inquiets-sante",
+        "constat": "Selon Le Temps, faute de permis, d'assurance ou de maîtrise du français, les personnes sans papiers ont eu de nombreuses difficultés pendant la pandémie.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "L'accès aux soins, un principe dissonant",
+        "media": "Le Courrier",
+        "date": "2023-11-06",
+        "url": "https://lecourrier.ch/2023/11/06/lacces-aux-soins-un-principe-dissonant/",
+        "constat": "Selon Le Courrier, 48% des travailleuses du sexe reçues par l'infirmière d'une association genevoise en 2022 n'avaient pas d'assurance-maladie.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Écrire la règle de confidentialité",
+        "qui": "canton et direction des établissements",
+        "comment": "Rappeler par écrit que les données médicales ne sont pas transmises aux autorités migratoires. Diffuser la règle aux équipes d'accueil et de facturation.",
+        "livrable": "directive écrite"
+      },
+      {
+        "titre": "Ouvrir un accès à bas seuil",
+        "qui": "canton, commune et association",
+        "comment": "Financer une consultation de premier recours sans condition d'assurance, avec infirmier·ère et médecin. Prévoir l'aide pour s'assurer et demander un subside.",
+        "livrable": "convention de financement"
+      },
+      {
+        "titre": "Informer par des relais de confiance",
+        "qui": "association et médiateur·rice·s",
+        "comment": "Diffuser l'information en plusieurs langues par des associations et des pair·e·s. Éviter les canaux associés aux autorités.",
+        "livrable": "supports multilingues"
+      },
+      {
+        "titre": "Suivre la grossesse",
+        "qui": "maternité et consultation à bas seuil",
+        "comment": "Proposer un suivi prénatal à toute femme sans papiers repérée, avec un·e interprète.",
+        "livrable": "circuit prénatal"
+      },
+      {
+        "titre": "Mesurer",
+        "qui": "canton",
+        "comment": "Compter chaque année les consultations, les affiliations obtenues et les recours aux urgences.",
+        "livrable": "rapport annuel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "migesplus",
+        "type": "guide",
+        "url": "https://www.migesplus.ch/",
+        "description": "Plateforme de la Croix-Rouge suisse avec des informations de santé en plusieurs langues.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OFSP, interprétariat communautaire",
+        "type": "guide",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "description": "Page de l'OFSP avec offres de soutien et service national d'interprétariat téléphonique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Prise en charge financée par une ville. À Zurich, un projet pilote a été pérennisé par le parlement communal selon le Tages-Anzeiger.",
+        "references": [
+          {
+            "texte": "Gratis Gesundheitsvorsorge: Stadt Zürich übernimmt Krankenversicherung für Sans-Papiers. Tages-Anzeiger, 2026.",
+            "url": "https://www.tagesanzeiger.ch/zuerich-gratis-gesundheitsversorgung-fuer-sans-papiers-938489611840",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Nombre de personnes sans papiers affiliées à une assurance après un passage dans le dispositif",
+      "source": "registre du dispositif",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:renoncement"
+    },
+    "revisions": []
+  },
+  {
+    "id": "sante-mentale-requerants-asile",
+    "titre": "Offrir des soins psychiques accessibles aux personnes réfugiées et requérantes d'asile",
+    "theme": "patients",
+    "probleme": "Beaucoup de personnes réfugiées ou requérantes d'asile souffrent de dépression, d'anxiété ou de stress post-traumatique sans recevoir de soins.",
+    "en_pratique": "Repérer la détresse psychique dès l'arrivée, avec un outil simple et un·e interprète. Proposer des interventions psychosociales reconnues, en groupe ou en individuel. Financer l'interprétariat en psychothérapie ambulatoire. Former les médecins de famille pour qu'ils et elles prennent en charge les cas légers et moyens. Réduire les facteurs de stress liés à l'attente et à l'hébergement.",
+    "pour_qui": [
+      "canton",
+      "federal",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "motif:nationality",
+      "motif:language",
+      "motif:mental-health",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une revue de revues trouve que la dépression et l'anxiété touchent jusqu'à 40% des personnes réfugiées et requérantes d'asile, autant que le stress post-traumatique. Une méta-analyse de 2019 conclut que les interventions psychosociales devraient être offertes de façon routinière. Une méta-analyse en réseau de 2025 ne trouve pas de différence nette avec les soins habituels, avec une confiance faible. En Suisse, des thérapeutes citent le financement des interprètes comme le premier obstacle à la prise en charge.",
+    "limites": "Les résultats des essais varient beaucoup. Les études suisses décrivent les obstacles sans mesurer d'effet.",
+    "references": [
+      {
+        "texte": "Turrini G, Purgato M, Ballette F et al. Common mental disorders in asylum seekers and refugees: umbrella review of prevalence and intervention studies. Int J Ment Health Syst. 2017;11:51. doi 10.1186/s13033-017-0156-0 PMID 28855963",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28855963/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Turrini G, Purgato M, Acarturk C et al. Efficacy and acceptability of psychosocial interventions in asylum seekers and refugees: systematic review and meta-analysis. Epidemiol Psychiatr Sci. 2019;28(4):376-388. doi 10.1017/S2045796019000027 PMID 30739625",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30739625/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Turrini G, Purgato M, Cadorin C et al. Comparative efficacy and acceptability of psychosocial interventions for PTSD, depression, and anxiety in asylum seekers, refugees, and other migrant populations: a systematic review and network meta-analysis of randomised controlled studies. Lancet Reg Health Eur. 2025;48:101152. doi 10.1016/j.lanepe.2024.101152 PMID 39687671",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39687671/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kiselev N, Morina N, Schick M et al. Barriers to access to outpatient mental health care for refugees and asylum seekers in Switzerland: the therapist's view. BMC Psychiatry. 2020;20(1):378. doi 10.1186/s12888-020-02783-x PMID 32680485",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32680485/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "interpretariat-professionnel",
+      "acces-soins-sans-papiers",
+      "agents-sante-communautaires-mediation"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Repérer à l'arrivée",
+        "qui": "infirmier·ère des centres d'asile",
+        "comment": "Faire passer le RHS-15 avec un·e interprète au premier bilan de santé. Orienter les résultats positifs dans les 2 semaines.",
+        "livrable": "procédure de repérage"
+      },
+      {
+        "titre": "Offrir une aide brève",
+        "qui": "aidant·e·s formé·e·s et psychologue superviseur·e",
+        "comment": "Proposer PM+ en 5 séances, individuel ou en groupe, par des aidant·e·s formé·e·s en 8 jours et supervisé·e·s chaque semaine.",
+        "livrable": "programme PM+"
+      },
+      {
+        "titre": "Financer l'interprétariat",
+        "qui": "canton",
+        "comment": "Prendre en charge l'interprète en psychothérapie ambulatoire pour les personnes du domaine de l'asile.",
+        "livrable": "décision de financement"
+      },
+      {
+        "titre": "Orienter les cas sévères",
+        "qui": "psychiatrie",
+        "comment": "Fixer un délai maximal de prise en charge spécialisée pour les cas graves ou suicidaires.",
+        "livrable": "convention de collaboration"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Refugee Health Screener-15 (RHS-15)",
+        "type": "questionnaire validé",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23347455/",
+        "description": "Questionnaire de 15 items pour repérer anxiété, dépression et stress post-traumatique chez les personnes réfugiées.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Problem Management Plus (PM+)",
+        "type": "guide",
+        "url": "https://www.who.int/publications/i/item/problem-management-plus-(-pm-)-individual-psychological-help-for-adults-impaired-by-distress-in-communities-exposed-to-adversity",
+        "description": "Intervention psychologique brève de l'OMS en 5 séances, délivrable par des aidant·e·s non spécialistes formé·e·s.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OFSP, interprétariat communautaire",
+        "type": "guide",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "description": "Page de l'OFSP avec offres de soutien et service national d'interprétariat téléphonique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Problem Management Plus (PM+) délivré par des aidant·e·s non spécialistes. Aux Pays-Bas, l'effet sur la détresse se maintient à un an. En Suisse, un essai pilote le juge faisable et acceptable.",
+        "references": [
+          {
+            "texte": "de Graaff AM, Cuijpers P, Elsawy M et al. The effectiveness of Problem Management Plus at 1-year follow-up for Syrian refugees in a high-income setting. Epidemiol Psychiatr Sci. 2024;33:e50. doi 10.1017/S2045796024000519 PMID 39449610",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39449610/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Spaaij J, Kiselev N, Berger C et al. Feasibility and acceptability of Problem Management Plus (PM+) among Syrian refugees and asylum seekers in Switzerland: a mixed-method pilot randomized controlled trial. Eur J Psychotraumatol. 2022;13(1):2002027. doi 10.1080/20008198.2021.2002027 PMID 35126880",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35126880/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des personnes repérées qui commencent une aide dans le mois",
+      "source": "registre du centre d'asile",
+      "frequence": "chaque semestre",
+      "indicateur_carewatch": "indicateur:renoncement"
+    },
+    "revisions": []
+  },
+  {
+    "id": "agents-sante-communautaires-mediation",
+    "titre": "Travailler avec des agent·e·s de santé communautaire et des médiateur·rice·s interculturel·le·s",
+    "theme": "patients",
+    "probleme": "Des communautés migrantes ou précaires restent loin des soins, faute de confiance, d'information ou de lien avec les services.",
+    "en_pratique": "Engager et former des personnes issues des communautés concernées pour informer, accompagner et orienter. Définir leur rôle par écrit, à côté de l'interprète professionnel·le, sans le ou la remplacer. Prévoir une supervision et une rémunération. Les associer aux équipes de premier recours et aux services sociaux. Évaluer leur action avec les communautés.",
+    "pour_qui": [
+      "canton",
+      "commune",
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "motif:nationality",
+      "motif:language",
+      "motif:ethnicity",
+      "motif:socioeconomic",
+      "indicateur:renoncement",
+      "indicateur:partenariat"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Une revue Cochrane trouve des bénéfices des agent·e·s de santé non professionnel·le·s pour la vaccination, l'allaitement et le traitement de la tuberculose, comparé aux soins habituels. Une revue de 61 études trouve des effets des agent·e·s de santé communautaire sur les maladies chroniques, avec des coûts raisonnables dans les communautés à bas revenu et racisées. Une revue Cochrane sur les coalitions communautaires trouve des bénéfices pour les comportements de santé des minorités. Une méta-revue sur l'accès aux soins des personnes migrantes recommande d'intégrer la traduction professionnelle et la sensibilité culturelle.",
+    "limites": "La revue Cochrane porte surtout sur des pays à revenu faible ou moyen. La médiation interculturelle en Suisse n'a pas été évaluée par un essai. La formation et la supervision sont rarement décrites.",
+    "references": [
+      {
+        "texte": "Lewin S, Munabi-Babigumira S, Glenton C et al. Lay health workers in primary and community health care for maternal and child health and the management of infectious diseases. Cochrane Database Syst Rev. 2010;2010(3):CD004015. doi 10.1002/14651858.CD004015.pub3 PMID 20238326",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20238326/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kim K, Choi JS, Choi E et al. Effects of Community-Based Health Worker Interventions to Improve Chronic Disease Management and Care Among Vulnerable Populations: A Systematic Review. Am J Public Health. 2016;106(4):e3-e28. doi 10.2105/AJPH.2015.302987 PMID 26890177",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26890177/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Anderson LM, Adeney KL, Shinn C et al. Community coalition-driven interventions to reduce health disparities among racial and ethnic minority populations. Cochrane Database Syst Rev. 2015;2015(6):CD009905. doi 10.1002/14651858.CD009905.pub2 PMID 26075988",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26075988/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Díaz-Millón M, Olvera-Lobo MD. Systematic meta-review on migrant healthcare access: Language barriers and the role of translation. J Migr Health. 2025;12:100358. doi 10.1016/j.jmh.2025.100358 PMID 41079414",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41079414/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). Interprétariat communautaire. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "interpretariat-professionnel",
+      "navigation-patients",
+      "participation-communautaire-communes",
+      "soins-culturellement-surs"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Définir le rôle",
+        "qui": "direction et associations partenaires",
+        "comment": "Écrire un cahier des charges qui distingue la médiation, l'accompagnement et l'interprétariat. Préciser les tâches exclues du rôle.",
+        "livrable": "cahier des charges"
+      },
+      {
+        "titre": "Recruter dans les communautés",
+        "qui": "ressources humaines",
+        "comment": "Recruter des personnes qui parlent les langues des groupes visés et y ont des liens. Rémunérer le travail.",
+        "livrable": "contrats"
+      },
+      {
+        "titre": "Former",
+        "qui": "école de santé ou association",
+        "comment": "Former au système de santé, à la confidentialité et aux limites du rôle, par exemple 10 à 20 jours. Suivre les standards d'INTERPRET pour la médiation.",
+        "livrable": "programme de formation"
+      },
+      {
+        "titre": "Superviser",
+        "qui": "infirmier·ère ou travailleur·euse social·e",
+        "comment": "Organiser une supervision chaque mois et un lien direct avec les équipes de soins.",
+        "livrable": "plan de supervision"
+      },
+      {
+        "titre": "Évaluer avec les communautés",
+        "qui": "responsable qualité",
+        "comment": "Suivre le nombre de personnes accompagnées, les rendez-vous tenus et l'avis des personnes, chaque année.",
+        "livrable": "rapport annuel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "OMS, guideline on community health worker programmes",
+        "type": "guide",
+        "url": "https://www.who.int/publications/i/item/9789241550369",
+        "description": "Recommandations de l'OMS sur la sélection, la formation, la supervision et la rémunération des agent·e·s de santé communautaire.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "INTERPRET",
+        "type": "guide",
+        "url": "https://www.inter-pret.ch/",
+        "description": "Association suisse pour l'interprétariat communautaire et la médiation interculturelle, avec annuaire et standards de formation.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OFSP, interprétariat communautaire",
+        "type": "guide",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "description": "Page de l'OFSP avec offres de soutien et service national d'interprétariat téléphonique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Experience-Based Co-Design (EBCD). Des patient·e·s et des équipes filment ou racontent les moments clés du parcours, puis choisissent ensemble les améliorations. Une revue systématique de 20 études décrit son usage surtout pour l'amélioration de la qualité.",
+        "references": [
+          {
+            "texte": "Green T, Bonner A, Teleni L et al. Use and reporting of experience-based codesign studies in the healthcare setting: a systematic review. BMJ Qual Saf. 2020;29(1):64-76. doi 10.1136/bmjqs-2019-009570 PMID 31548278",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31548278/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Point of Care Foundation. EBCD toolkit.",
+            "url": "https://www.pointofcarefoundation.org.uk/resource/experience-based-co-design-ebcd-toolkit/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Rendez-vous manqués et renoncement chez les personnes accompagnées",
+      "source": "registre du programme",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:renoncement"
+    },
+    "revisions": []
+  },
+  {
+    "id": "pairs-aidants-sante-mentale",
+    "titre": "Intégrer des pair·e·s praticien·ne·s en santé mentale",
+    "theme": "patients",
+    "probleme": "Les personnes avec un trouble psychique se sentent souvent peu écoutées, et leur savoir d'expérience est peu utilisé dans les soins.",
+    "en_pratique": "Engager des pair·e·s praticien·ne·s formé·e·s et rémunéré·e·s dans les équipes de psychiatrie. Écrire leur rôle avec eux et elles et avec les équipes. Prévoir une supervision et une formation des équipes à cette collaboration. Mesurer le rétablissement et le sentiment de pouvoir agir, pas seulement les symptômes.",
+    "pour_qui": [
+      "direction",
+      "equipe",
+      "canton"
+    ],
+    "declencheurs": [
+      "motif:mental-health",
+      "indicateur:partenariat",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une méta-analyse de 18 essais sur 5597 personnes avec un trouble psychique sévère trouve peu d'effets démontrés du soutien par les pair·e·s. Une méta-analyse plus récente trouve un effet modeste sur le rétablissement et le sentiment de pouvoir agir, sans effet sur les symptômes. Une revue de revues de 2024 souligne l'importance de rôles clairs, d'une supervision et d'une hiérarchie réceptive.",
+    "limites": "Les essais sont hétérogènes et souvent mal rapportés. Les effets cliniques restent incertains.",
+    "references": [
+      {
+        "texte": "Lloyd-Evans B, Mayo-Wilson E, Harrison B et al. A systematic review and meta-analysis of randomised controlled trials of peer support for people with severe mental illness. BMC Psychiatry. 2014;14:39. doi 10.1186/1471-244X-14-39 PMID 24528545",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24528545/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "White S, Foster R, Marks J et al. The effectiveness of one-to-one peer support in mental health services: a systematic review and meta-analysis. BMC Psychiatry. 2020;20(1):534. doi 10.1186/s12888-020-02923-3 PMID 33176729",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33176729/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Cooper RE, Saunders KRK, Greenburgh A et al. The effectiveness, implementation, and experiences of peer support approaches for mental health: a systematic umbrella review. BMC Med. 2024;22(1):72. doi 10.1186/s12916-024-03260-y PMID 38418998",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38418998/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Haute école de travail social et de la santé Lausanne (HETSL). Certificat de pair·e praticien·ne en santé mentale, règlement de formation 2025-2026.",
+        "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "partenariat-patient",
+      "stigmatisation-psychique-soignants",
+      "sante-physique-troubles-psychiques"
+    ],
+    "exemples": [
+      {
+        "texte": "En Suisse romande, la HETSL, la CORAASP, Pro Mente Sana, l'association Re-Pairs et La Source organisent ensemble un certificat de pair·e praticien·ne en santé mentale.",
+        "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Préparer les équipes",
+        "qui": "direction des soins",
+        "comment": "Organiser 2 ateliers avec les équipes sur le rôle des pair·e·s praticien·ne·s et leurs craintes.",
+        "livrable": "compte rendu"
+      },
+      {
+        "titre": "Écrire le rôle",
+        "qui": "pair·e·s, cadres et RH",
+        "comment": "Rédiger ensemble un cahier des charges et une place dans le dossier et les colloques.",
+        "livrable": "cahier des charges"
+      },
+      {
+        "titre": "Recruter des personnes formées",
+        "qui": "ressources humaines",
+        "comment": "Recruter des pair·e·s certifié·e·s et les rémunérer comme les autres fonctions.",
+        "livrable": "contrats"
+      },
+      {
+        "titre": "Superviser",
+        "qui": "pair·e senior ou psychologue",
+        "comment": "Offrir une supervision entre pair·e·s chaque mois.",
+        "livrable": "plan de supervision"
+      },
+      {
+        "titre": "Mesurer le rétablissement",
+        "qui": "responsable qualité",
+        "comment": "Mesurer le rétablissement et le sentiment de pouvoir agir chaque année, en plus des symptômes.",
+        "livrable": "rapport annuel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Certificat de pair·e praticien·ne en santé mentale",
+        "type": "formation",
+        "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
+        "description": "Formation romande des pair·e·s praticien·ne·s.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "WHO QualityRights, outils de formation et d'orientation",
+        "type": "formation",
+        "url": "https://www.who.int/publications/i/item/who-qualityrights-guidance-and-training-tools",
+        "description": "Modules de l'OMS sur les droits et le rétablissement en santé mentale.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Pair·e·s praticien·ne·s intégré·e·s aux équipes avec rôles clairs et supervision, conditions de réussite décrites dans une revue de revues.",
+        "references": [
+          {
+            "texte": "Cooper RE, Saunders KRK, Greenburgh A et al. The effectiveness, implementation, and experiences of peer support approaches for mental health: a systematic umbrella review. BMC Med. 2024;22(1):72. doi 10.1186/s12916-024-03260-y PMID 38418998",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38418998/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Score de rétablissement et sentiment de pouvoir agir des patient·e·s",
+      "source": "questionnaire patient",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:partenariat"
+    },
+    "revisions": []
+  },
+  {
+    "id": "participation-communautaire-communes",
+    "titre": "Associer les habitant·e·s aux actions de santé de la commune",
+    "theme": "autorites",
+    "probleme": "Les actions de santé conçues sans les personnes concernées atteignent mal les groupes défavorisés.",
+    "en_pratique": "Créer avec les habitant·e·s et les associations un lieu de dialogue sur la santé dans le quartier. Leur confier une part des décisions et du budget. Soutenir les points d'accès de proximité, les permanences sociales et les lieux de soins à bas seuil. Mesurer la participation des groupes les moins entendus.",
+    "pour_qui": [
+      "commune",
+      "canton"
+    ],
+    "declencheurs": [
+      "indicateur:renoncement",
+      "indicateur:partenariat",
+      "motif:socioeconomic",
+      "motif:nationality"
+    ],
+    "niveau": "Probablement efficace",
+    "pourquoi": "Une méta-analyse de 131 études trouve que les interventions avec participation communautaire améliorent les comportements de santé des groupes défavorisés (taille d'effet 0,33), le sentiment d'efficacité et le soutien social. Une revue Cochrane trouve des bénéfices des interventions portées par des coalitions communautaires auprès des minorités. Une revue sur les agent·e·s de santé communautaire trouve des effets positifs dans les communautés à bas revenu.",
+    "limites": "Aucun modèle de participation ne se montre supérieur aux autres. Les études suisses manquent.",
+    "references": [
+      {
+        "texte": "O'Mara-Eves A, Brunton G, Oliver S et al. The effectiveness of community engagement in public health interventions for disadvantaged groups: a meta-analysis. BMC Public Health. 2015;15:129. doi 10.1186/s12889-015-1352-y PMID 25885588",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25885588/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Anderson LM, Adeney KL, Shinn C et al. Community coalition-driven interventions to reduce health disparities among racial and ethnic minority populations. Cochrane Database Syst Rev. 2015;2015(6):CD009905. doi 10.1002/14651858.CD009905.pub2 PMID 26075988",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26075988/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kim K, Choi JS, Choi E et al. Effects of Community-Based Health Worker Interventions to Improve Chronic Disease Management and Care Among Vulnerable Populations: A Systematic Review. Am J Public Health. 2016;106(4):e3-e28. doi 10.2105/AJPH.2015.302987 PMID 26890177",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26890177/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "agents-sante-communautaires-mediation",
+      "acces-soins-sans-papiers",
+      "partenariat-patient"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "Gratis Gesundheitsvorsorge: Stadt Zürich übernimmt Krankenversicherung für Sans-Papiers",
+        "media": "Tages-Anzeiger",
+        "date": "2026-01-07",
+        "url": "https://www.tagesanzeiger.ch/zuerich-gratis-gesundheitsversorgung-fuer-sans-papiers-938489611840",
+        "constat": "Selon le Tages-Anzeiger, 11'000 à 14'000 personnes vivent sans assurance-maladie à Zurich. Le parlement communal pérennise une prise en charge d'environ 1,9 million de francs par an.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Cartographier",
+        "qui": "service social ou de santé communal",
+        "comment": "Repérer les quartiers où le renoncement est élevé, avec les données cantonales et les associations.",
+        "livrable": "carte des besoins"
+      },
+      {
+        "titre": "Créer un lieu de dialogue",
+        "qui": "commune",
+        "comment": "Réunir chaque trimestre habitant·e·s, associations et soignant·e·s. Rémunérer ou défrayer les habitant·e·s.",
+        "livrable": "charte du groupe"
+      },
+      {
+        "titre": "Confier un budget",
+        "qui": "conseil communal",
+        "comment": "Réserver un budget participatif santé et laisser le groupe choisir les projets.",
+        "livrable": "décision budgétaire"
+      },
+      {
+        "titre": "Évaluer",
+        "qui": "commune avec une haute école",
+        "comment": "Mesurer qui participe et l'effet des projets sur l'accès aux soins.",
+        "livrable": "rapport d'évaluation"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "NICE NG44, Community engagement",
+        "type": "guide",
+        "url": "https://www.nice.org.uk/guidance/ng44",
+        "description": "Recommandations du NICE pour associer les communautés aux actions de santé locales.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OMS, guideline on community health worker programmes",
+        "type": "guide",
+        "url": "https://www.who.int/publications/i/item/9789241550369",
+        "description": "Recommandations de l'OMS sur la sélection, la formation, la supervision et la rémunération des agent·e·s de santé communautaire.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Experience-Based Co-Design (EBCD). Des patient·e·s et des équipes filment ou racontent les moments clés du parcours, puis choisissent ensemble les améliorations. Une revue systématique de 20 études décrit son usage surtout pour l'amélioration de la qualité.",
+        "references": [
+          {
+            "texte": "Green T, Bonner A, Teleni L et al. Use and reporting of experience-based codesign studies in the healthcare setting: a systematic review. BMJ Qual Saf. 2020;29(1):64-76. doi 10.1136/bmjqs-2019-009570 PMID 31548278",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31548278/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Point of Care Foundation. EBCD toolkit.",
+            "url": "https://www.pointofcarefoundation.org.uk/resource/experience-based-co-design-ebcd-toolkit/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des participant·e·s issu·e·s des groupes visés, et renoncement dans le quartier",
+      "source": "registre du groupe et enquête",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:partenariat"
+    },
+    "revisions": []
+  },
+  {
+    "id": "commissions-surveillance-delais",
+    "titre": "Donner aux commissions de surveillance les moyens de traiter les plaintes à temps",
+    "theme": "autorites",
+    "probleme": "Quand une commission cantonale met des années à traiter une plainte, les patient·e·s attendent une reconnaissance et les professionnel·le·s une décision.",
+    "en_pratique": "Fixer un délai cible pour chaque étape, de l'ouverture du dossier à la décision. Doter le greffe en personnel selon le nombre de dossiers. Publier chaque année les délais réels et le nombre de dossiers par motif, y compris la discrimination. Informer le ou la plaignant·e à chaque étape. Expliquer la décision dans un langage clair.",
+    "pour_qui": [
+      "surveillance",
+      "canton"
+    ],
+    "declencheurs": [
+      "alerte:en_retard",
+      "alerte:sans_decision",
+      "alerte:rouverte",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "À Genève, la Cour des comptes a analysé 732 dossiers reçus de 2014 à 2023. La durée totale de traitement des dossiers jugés en plénière est passée de 865 à 1385 jours entre 2017 et 2023. Elle explique les retards par le manque de moyens du greffe. Une étude britannique sur les réponses aux plaintes montre qu'elles minimisent souvent le vécu des plaignant·e·s. Une étude australienne montre que les plaintes passées aident à repérer les professionnel·le·s à risque de nouvelles plaintes.",
+    "limites": "Aucune étude n'a mesuré l'effet d'un délai cible sur la confiance des patient·e·s. Les données viennent surtout de Genève.",
+    "references": [
+      {
+        "texte": "Cour des comptes de Genève. Analyse de l'efficience de la Commission de surveillance des professions de la santé et des droits des patients (CSPSDP). Lettre-rapport du 10 octobre 2024.",
+        "url": "https://cdc-ge.ch/wp-content/uploads/2024/10/Rapport_CSPSDP_anonymise_Final.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "République et canton de Genève. La commission de surveillance (CSPSDP). Page officielle.",
+        "url": "https://www.ge.ch/surveillance-professions-sante-droit-patients/commission-surveillance-cspsdp",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "État de Vaud. Commission d'examen des plaintes des patient·e·s, résident·e·s ou usager·ère·s d'établissements sanitaires et socio-éducatifs. Page officielle.",
+        "url": "https://www.vd.ch/sante-soins-et-handicap/patients-et-residents-droits-et-qualite-de-soins/plaintes-pour-patients-et-residents-droits-des-patients/commission-dexamen-des-plaintes-des-patients-residents-ou-usagers-detablissements-sanitaires-et-detablissements-socio-educatifs",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "McCreaddie M, Benwell B, Gritti A. A qualitative study of National Health Service (NHS) complaint-responses. BMC Health Serv Res. 2021;21(1):696. doi 10.1186/s12913-021-06733-5 PMID 34266429",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34266429/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Spittal MJ, Bismark MM, Studdert DM. Identification of practitioners at high risk of complaints to health profession regulators. BMC Health Serv Res. 2019;19(1):380. doi 10.1186/s12913-019-4214-y PMID 31196074",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31196074/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Rhys CS, Benwell B, Erofeeva M et al. Harnessing the power of language to enhance patient experience of the NHS complaint journey in Northern Ireland: a mixed-methods study. Health Soc Care Deliv Res. 2024;12(33):1-129. doi 10.3310/NRGA3207 PMID 39323375",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39323375/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "plaintes-retour-plaignant",
+      "mediation-patients",
+      "publication-indicateurs"
+    ],
+    "exemples": [
+      {
+        "texte": "Dans le canton de Vaud, la procédure devant la Commission d'examen des plaintes est gratuite. La commission peut ordonner la fin d'une violation des droits et prononcer des sanctions.",
+        "url": "https://www.vd.ch/sante-soins-et-handicap/patients-et-residents-droits-et-qualite-de-soins/plaintes-pour-patients-et-residents-droits-des-patients/commission-dexamen-des-plaintes-des-patients-residents-ou-usagers-detablissements-sanitaires-et-detablissements-socio-educatifs",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Le Conseil d'État genevois a mis en consultation en novembre 2025 un avant-projet de loi modifiant la loi sur la commission de surveillance.",
+        "url": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-26-novembre-2025",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "En Angleterre, le régulateur CQC a inspecté sans préavis un service hospitalier après le décès évitable d'un jeune homme vivant avec une drépanocytose. Il a publié ses constats et exigé des améliorations.",
+        "url": "https://cqc.org.uk/news/releases/cqc-tells-north-middlesex-university-hospital-trust-make-improvements-its-services",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Le surveillant des médecins genevois est jugé anormalement lent",
+        "media": "RTS",
+        "date": "2024-10-11",
+        "url": "https://www.rts.ch/info/regions/geneve/2024/article/le-surveillant-des-medecins-genevois-est-juge-anormalement-lent-28658979.html",
+        "constat": "Selon la RTS, la Cour des comptes juge anormalement longs les délais de traitement des plaintes de patient·e·s à Genève.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "A Genève, les patients se plaignant de leur médecin sont bien mal lotis",
+        "media": "Le Temps",
+        "date": "2024-10-10",
+        "url": "https://www.letemps.ch/suisse/a-geneve-les-patients-se-plaignant-de-leur-medecin-sont-bien-mal-lotis",
+        "constat": "Selon Le Temps, la Cour des comptes décrit un organe de contrôle sous-doté, peu transparent et lent.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Patient·es lésé·es prié·es d'attendre",
+        "media": "Le Courrier",
+        "date": "2024-10-10",
+        "url": "https://lecourrier.ch/2024/10/10/patients-leses-pries-dattendre/",
+        "constat": "Le Courrier rappelle le rôle de la commission genevoise, composée de vingt personnes, face aux plaintes de patient·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Fixer des délais cibles",
+        "qui": "présidence de la commission",
+        "comment": "Fixer un délai pour chaque étape, par exemple accusé de réception en 10 jours et décision en 12 mois. Publier ces délais.",
+        "livrable": "règlement de délais"
+      },
+      {
+        "titre": "Calculer les moyens",
+        "qui": "secrétariat général du département",
+        "comment": "Calculer le personnel du greffe selon le nombre de dossiers et les délais cibles.",
+        "livrable": "note de dotation"
+      },
+      {
+        "titre": "Suivre chaque dossier",
+        "qui": "greffe",
+        "comment": "Suivre chaque dossier dans un outil avec alertes de retard. Informer le ou la plaignant·e à chaque étape.",
+        "livrable": "tableau de suivi"
+      },
+      {
+        "titre": "Coder les motifs",
+        "qui": "greffe",
+        "comment": "Coder les plaintes de discrimination par motif pour repérer les tendances.",
+        "livrable": "codage des motifs"
+      },
+      {
+        "titre": "Publier un rapport annuel",
+        "qui": "commission",
+        "comment": "Publier les délais réels, le nombre de dossiers par motif et les suites données.",
+        "livrable": "rapport annuel public"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "NHS Complaint Standards",
+        "type": "guide",
+        "url": "https://www.ombudsman.org.uk/organisations-we-investigate/complaint-standards",
+        "description": "Standards publics de l'Ombudsman britannique pour traiter les plaintes, avec modèles de procédure.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Classement automatique des plaintes par traitement du langage, avec relecture humaine. Un système chinois atteint une exactitude de 0,91 sur un jeu de test externe.",
+        "references": [
+          {
+            "texte": "Li X, Shu Q, Kong C et al. An Intelligent System for Classifying Patient Complaints Using Machine Learning and Natural Language Processing: Development and Validation Study. J Med Internet Res. 2025;27:e55721. doi 10.2196/55721 PMID 39778195",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39778195/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Repérage des professionnel·le·s à risque de nouvelles plaintes à partir des plaintes passées, avec l'outil PRONE.",
+        "references": [
+          {
+            "texte": "Spittal MJ, Bismark MM, Studdert DM. Identification of practitioners at high risk of complaints to health profession regulators. BMC Health Serv Res. 2019;19(1):380. doi 10.1186/s12913-019-4214-y PMID 31196074",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31196074/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Délai médian entre réception et décision",
+      "source": "registre de la commission",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "alerte:en_retard"
+    },
+    "revisions": []
+  },
+  {
+    "id": "formation-initiale-equite",
+    "titre": "Enseigner l'équité en santé dès la formation initiale",
+    "theme": "formation",
+    "probleme": "Beaucoup de professionnel·le·s terminent leur formation sans avoir appris les déterminants sociaux de la santé ni les besoins de groupes souvent discriminés.",
+    "en_pratique": "Inscrire les déterminants sociaux, le racisme, le genre, le handicap et la santé des personnes LGBTIQ dans les objectifs d'apprentissage. Enseigner avec des cas réels, des stages auprès d'associations et des patient·e·s partenaires. Évaluer ces compétences aux examens. Former les enseignant·e·s. Suivre l'effet sur les attitudes et les pratiques des diplômé·e·s.",
+    "pour_qui": [
+      "canton",
+      "federal",
+      "direction"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "motif:ethnicity",
+      "motif:sexual-orientation",
+      "motif:gender-identity",
+      "motif:disability",
+      "motif:socioeconomic"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue de la portée sur l'enseignement des déterminants sociaux en médecine trouve peu de programmes décrits et peu d'outils d'évaluation. Une revue sur la compétence structurelle décrit des méthodes comme l'exploration de quartier ou les stages en association. Une revue de 23 études trouve des progrès à court terme des connaissances et des attitudes après une formation à la santé des personnes LGBT. En Suisse, PROFILES 2 a ajouté la diversité, l'équité et l'inclusion aux objectifs des études de médecine.",
+    "limites": "Les études mesurent surtout des effets à court terme sur les connaissances. L'effet sur les soins reçus par les patient·e·s n'est pas démontré.",
+    "references": [
+      {
+        "texte": "Doobay-Persaud A, Adler MD, Bartell TR et al. Teaching the Social Determinants of Health in Undergraduate Medical Education: a Scoping Review. J Gen Intern Med. 2019;34(5):720-730. doi 10.1007/s11606-019-04876-0 PMID 30993619",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30993619/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Gholar VM, Palokas M, Tacy J. Structural competency curriculum in health sciences education: a scoping review. JBI Evid Synth. 2023;21(7):1408-1452. doi 10.11124/JBIES-22-00101 PMID 37278654",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37278654/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Sekoni AO, Gale NK, Manga-Atangana B et al. The effects of educational curricula and training on LGBT-specific health issues for healthcare students and professionals: a mixed-method systematic review. J Int AIDS Soc. 2017;20(1):21624. doi 10.7448/IAS.20.1.21624 PMID 28782330",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28782330/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "McCann E, Brown M. The inclusion of LGBT+ health issues within undergraduate healthcare education and professional training programmes: A systematic review. Nurse Educ Today. 2018;64:204-214. doi 10.1016/j.nedt.2018.02.028 PMID 29510349",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29510349/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Swiss Medical Weekly. Revision of a nationwide competency framework for undergraduate medical education in Switzerland, PROFILES 2.",
+        "url": "https://www.smw.ch/index.php/smw/article/view/4389",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "formation-antiracisme",
+      "formation-biais-implicites",
+      "accueil-lgbtiq",
+      "agisme-soins"
+    ],
+    "exemples": [
+      {
+        "texte": "PROFILES 2, cadre national des études de médecine en Suisse, intègre la diversité, l'équité et l'inclusion parmi ses nouveaux domaines.",
+        "url": "https://www.smw.ch/index.php/smw/article/view/4389",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Transidentité: «Le manque de connaissances peut aboutir à des erreurs médicales»",
+        "media": "Le Temps",
+        "date": "2022-10-04",
+        "url": "https://www.letemps.ch/societe/transidentite-manque-connaissances-aboutir-erreurs-medicales",
+        "constat": "Selon Le Temps, une association et une médecin genevoises décrivent un manque de connaissances des soignant·e·s sur la santé des personnes trans, avec un risque d'erreurs médicales.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Inscrire les objectifs",
+        "qui": "doyen·ne et responsables de filière",
+        "comment": "Relier les cours aux objectifs de PROFILES 2 et des plans d'études cadres. Fixer des objectifs mesurables.",
+        "livrable": "plan d'études révisé"
+      },
+      {
+        "titre": "Enseigner avec des cas et des personnes concernées",
+        "qui": "enseignant·e·s et patient·e·s partenaires",
+        "comment": "Prévoir des cas réels, des témoignages et un stage auprès d'une association.",
+        "livrable": "modules"
+      },
+      {
+        "titre": "Évaluer aux examens",
+        "qui": "commission des examens",
+        "comment": "Ajouter des stations d'examen clinique sur la communication avec un·e interprète ou une personne trans.",
+        "livrable": "stations d'examen"
+      },
+      {
+        "titre": "Former les enseignant·e·s",
+        "qui": "centre de pédagogie",
+        "comment": "Former chaque année les enseignant·e·s cliniques aux biais et au langage.",
+        "livrable": "programme de formation"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Profils de compétences PROFILES 2",
+        "type": "grille",
+        "url": "https://www.smw.ch/index.php/smw/article/view/4389",
+        "description": "Cadre suisse des objectifs d'apprentissage en médecine, avec un domaine diversité, équité et inclusion.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "National LGBTQIA+ Health Education Center",
+        "type": "formation",
+        "url": "https://www.lgbtqiahealtheducation.org/",
+        "description": "Formations en ligne gratuites et guides pratiques du Fenway Institute.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Observation participante (« shadowing »). Un·e membre du personnel ou un·e patient·e partenaire suit une personne pendant tout son parcours et note ce qu'elle vit. Une étude qualitative propose dix principes pour en faire une méthode d'amélioration.",
+        "references": [
+          {
+            "texte": "Goodrich J, Ridge D, Cartwright T. A qualitative study exploring patient shadowing as a method to improve patient-centred care: 10 principles for a new gold standard. Int J Qual Health Care. 2022;34(2):mzac018. doi 10.1093/intqhc/mzac018 PMID 35311958",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35311958/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Résultats aux stations d'examen sur l'équité, et attitudes des diplômé·e·s",
+      "source": "examens et enquête",
+      "frequence": "chaque année"
+    },
+    "revisions": []
+  },
+  {
+    "id": "stigmatisation-poids",
+    "titre": "Soigner sans stigmatiser le poids",
+    "theme": "patients",
+    "probleme": "Des patient·e·s de forte corpulence voient leurs symptômes attribués à leur poids et évitent ensuite de consulter.",
+    "en_pratique": "Examiner chaque plainte pour elle-même, sans tout ramener au poids. Demander l'accord avant de peser et avant de parler du poids. Équiper les services de chaises, brassards, blouses, lits et tables adaptés. Former les équipes aux causes de l'obésité et à un langage respectueux. Recueillir l'avis des patient·e·s concerné·e·s.",
+    "pour_qui": [
+      "equipe",
+      "direction",
+      "qualite"
+    ],
+    "declencheurs": [
+      "motif:weight",
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une méta-analyse de 2026 trouve que la stigmatisation du poids est un médiateur important entre poids et santé physique et mentale. Une méta-analyse chez des étudiant·e·s en santé trouve un petit effet des formations sur les préjugés conscients (g = -0,31), sans effet sur les préjugés implicites. Une autre méta-analyse chez des soignant·e·s trouve une baisse petite à modérée des préjugés (g = -0,38).",
+    "limites": "Les études mesurent les attitudes et non les soins reçus. Le lien entre stigmatisation et santé repose surtout sur des études transversales.",
+    "references": [
+      {
+        "texte": "McGarity-Shipley EC, Hebert BJ, Dumasal CM et al. Does Weight Stigma Contribute to the Relationship Between Body Weight and Health? A Systematic Review and Meta-Analysis. Obes Rev. 2026:e70275. doi 10.1111/obr.70275 PMID 43166908",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166908/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jayawickrama RS, Hill B, O'Connor M et al. Efficacy of interventions aimed at reducing explicit and implicit weight bias in healthcare students: A systematic review and meta-analysis. Obes Rev. 2025;26(2):e13847. doi 10.1111/j.2044-8309.1989.tb00844.x PMID 39379318",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39379318/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Moore CH, Oliver TL, Randolph J et al. Interventions for reducing weight bias in healthcare providers: An interprofessional systematic review and meta-analysis. Clin Obes. 2022;12(6):e12545. doi 10.1111/cob.12545 PMID 35946476",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35946476/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "langage-dossier-patient",
+      "formation-biais-implicites",
+      "soins-maternite-respectueux"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "The hidden impact of fat shaming in Australia's medical system",
+        "media": "ABC News (Australie)",
+        "date": "2024-12-10",
+        "url": "https://www.abc.net.au/news/2024-12-11/the-casualties-of-the-war-on-obesity/104517064",
+        "constat": "Selon ABC, une patiente a attendu douze mois avant de consulter pour une douleur, par peur que son poids soit jugé responsable.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Zena wanted help to have a baby. Instead, she was told to lose weight",
+        "media": "ABC News (Australie)",
+        "date": "2023-09-03",
+        "url": "https://www.abc.net.au/news/2023-09-04/calls-to-improve-maternity-care-for-women-in-larger-bodies/102798520",
+        "constat": "Selon ABC, des femmes disent avoir eu honte de leur poids pendant leur suivi de grossesse. Une étude pilote recueille ces expériences.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "'We would like you to drop some weight': People with eating disorders and larger bodies face healthcare stigma",
+        "media": "ABC News (Australie)",
+        "date": "2022-07-13",
+        "url": "https://www.abc.net.au/news/2022-07-14/people-with-eating-disorders-and-larger-bodies-facing-stigma/101233340",
+        "constat": "Selon ABC, les personnes de forte corpulence avec un trouble alimentaire sont souvent renvoyées ou mal diagnostiquées.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Équiper les services",
+        "qui": "logistique",
+        "comment": "Inventorier chaises, brassards, blouses, balances et lits adaptés dans chaque service. Combler les manques en 12 mois.",
+        "livrable": "inventaire et achats"
+      },
+      {
+        "titre": "Changer la pesée",
+        "qui": "équipe soignante",
+        "comment": "Peser seulement si c'est utile et avec l'accord de la personne, dans un lieu discret.",
+        "livrable": "protocole de pesée"
+      },
+      {
+        "titre": "Former",
+        "qui": "cadres et médecins",
+        "comment": "Former en 1 heure avec un module du Rudd Center ou d'Obesity Canada.",
+        "livrable": "attestation de formation"
+      },
+      {
+        "titre": "Écouter les patient·e·s",
+        "qui": "responsable qualité",
+        "comment": "Analyser les plaintes et les questionnaires de satisfaction qui citent le poids.",
+        "livrable": "rapport annuel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Weight Bias & Stigma, ressources du Rudd Center",
+        "type": "formation",
+        "url": "https://uconnruddcenter.org/research/weight-bias-stigma/",
+        "description": "Ressources gratuites de l'Université du Connecticut sur la stigmatisation du poids, avec modules pour soignant·e·s.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Obesity Canada, ressources pour les professionnel·le·s",
+        "type": "guide",
+        "url": "https://obesitycanada.ca/healthcare-professionals/",
+        "description": "Outils et formations pour soigner les personnes vivant avec l'obésité sans stigmatiser.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "15 Steps Challenge du NHS. Une petite équipe avec des patient·e·s parcourt un service et note ses premières impressions de sécurité, d'accueil et de respect.",
+        "references": [
+          {
+            "texte": "Callard L, Williams A. The 15 steps challenge: a toolkit for good care. Nurs Manag (Harrow). 2012;19(8):14-8. doi 10.7748/nm2012.12.19.8.14.c9444 PMID 23285787",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23285787/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Plaintes liées au poids et part des services équipés",
+      "source": "registre des plaintes et inventaire",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "soins-maternite-respectueux",
+    "titre": "Garantir des soins de maternité respectueux et continus",
+    "theme": "patients",
+    "probleme": "Des femmes vivent des pressions, des gestes sans consentement ou des remarques blessantes pendant l'accouchement. Les femmes migrantes et allophones sont plus exposées aux complications.",
+    "en_pratique": "Demander le consentement avant chaque geste et expliquer les options. Offrir un suivi par une même sage-femme ou une petite équipe pendant la grossesse et l'accouchement. Garantir un·e interprète à toute heure. Laisser une personne de confiance accompagner la femme. Proposer un entretien après un accouchement difficile. Suivre l'expérience des femmes par langue et origine.",
+    "pour_qui": [
+      "direction",
+      "equipe",
+      "qualite"
+    ],
+    "declencheurs": [
+      "motif:pregnancy",
+      "motif:language",
+      "motif:nationality",
+      "motif:ethnicity",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une revue Cochrane trouve que le suivi continu par des sages-femmes réduit les naissances prématurées (risque relatif 0,76) et augmente la satisfaction, sans plus d'effets indésirables. L'OMS recommande des soins de maternité respectueux et un·e accompagnant·e choisi·e. Une revue qualitative sur les pays riches montre que les barrières de langue rendent les soins moins sûrs et isolent les femmes. Une méta-analyse trouve un risque de complications graves qui varie selon le pays d'accueil et la région d'origine des femmes migrantes.",
+    "limites": "Une revue de l'AHRQ ne trouve aucune étude sur l'effet de la mise en œuvre de soins respectueux. Les essais sur le suivi continu ne portent pas sur l'équité.",
+    "references": [
+      {
+        "texte": "Sandall J, Soltani H, Gates S et al. Midwife-led continuity models versus other models of care for childbearing women. Cochrane Database Syst Rev. 2016;4(4):CD004667. doi 10.1002/14651858.CD004667.pub5 PMID 27121907",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27121907/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Organisation mondiale de la santé. WHO recommendations, intrapartum care for a positive childbirth experience. 2018.",
+        "url": "https://www.who.int/publications/i/item/9789241550215",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Cantor AG, Jungbauer RM, Skelly AC et al. Respectful Maternity Care : A Systematic Review. Ann Intern Med. 2024;177(1):50-64. doi 10.7326/M23-2676 PMID 38163377",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38163377/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Molloy E, Dann S, Cross-Sudworth F et al. Exploring women's views and experiences of language barriers in high income maternity care settings: a qualitative systematic review and thematic synthesis. Int J Equity Health. 2026;25(1):315. doi 10.1186/s12939-026-03019-2 PMID 43161845",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161845/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Eslier M, Azria E, Chatzistergiou K et al. Association between migration and severe maternal outcomes in high-income countries: Systematic review and meta-analysis. PLoS Med. 2023;20(6):e1004257. doi 10.1371/journal.pmed.1004257 PMID 37347797",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37347797/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Gieles NC, Tankink JB, van Midde M et al. Maternal and perinatal outcomes of asylum seekers and undocumented migrants in Europe: a systematic review. Eur J Public Health. 2019;29(4):714-723. doi 10.1093/eurpub/ckz042 PMID 31098629",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31098629/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "interpretariat-professionnel",
+      "acces-soins-sans-papiers",
+      "decision-partagee",
+      "prems-stratifies"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "Une femme sur quatre subirait des pressions à l'accouchement en Suisse",
+        "media": "RTS",
+        "date": "2020-10-26",
+        "url": "https://www.rts.ch/info/suisse/11704722-une-femme-sur-quatre-subirait-des-pressions-a-laccouchement-en-suisse.html",
+        "constat": "Selon une étude de la BFH citée par la RTS, 27% des femmes interrogées disent avoir vécu une forme de coercition à l'accouchement et 10% des remarques insultantes.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "En Suisse aussi, des femmes dénoncent les violences obstétricales",
+        "media": "RTS",
+        "date": "2019-12-08",
+        "url": "https://www.rts.ch/info/suisse/10913353-en-suisse-aussi-des-femmes-denoncent-les-violences-obstetricales.html",
+        "constat": "Selon la RTS, des femmes disent ne pas avoir été informées ou consultées lors de leur accouchement, alors que le consentement est obligatoire.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "After years of calls for data, study confirms Black Canadians face higher risk of maternal complications",
+        "media": "CBC News",
+        "date": "2026-10-05",
+        "url": "https://www.cbc.ca/news/health/black-maternal-complications-canadian-data-9.7368393",
+        "constat": "Selon CBC, une grande étude canadienne trouve 66% de risque en plus de complications graves de grossesse chez les personnes noires, à âge, statut migratoire et santé égaux.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Mesurer l'expérience",
+        "qui": "maternité",
+        "comment": "Faire remplir le MORi aux femmes après l'accouchement, avec traduction. Analyser par langue et origine.",
+        "livrable": "rapport MORi"
+      },
+      {
+        "titre": "Organiser la continuité",
+        "qui": "sage-femme cheffe",
+        "comment": "Créer des petites équipes de sages-femmes qui suivent la même femme.",
+        "livrable": "modèle d'organisation"
+      },
+      {
+        "titre": "Garantir un·e interprète",
+        "qui": "direction",
+        "comment": "Garantir un·e interprète à toute heure, sur place ou en vidéo.",
+        "livrable": "convention d'interprétariat"
+      },
+      {
+        "titre": "Recueillir le consentement",
+        "qui": "équipe obstétricale",
+        "comment": "Écrire une règle de consentement pour chaque geste et l'enseigner.",
+        "livrable": "protocole"
+      },
+      {
+        "titre": "Proposer un entretien après l'accouchement",
+        "qui": "sage-femme",
+        "comment": "Proposer un entretien aux femmes qui disent un vécu difficile.",
+        "livrable": "procédure"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Mothers on Respect index (MORi)",
+        "type": "questionnaire validé",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35180852/",
+        "description": "Questionnaire validé de respect perçu pendant l'accouchement, version néerlandaise validée.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OFSP, interprétariat communautaire",
+        "type": "guide",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "description": "Page de l'OFSP avec offres de soutien et service national d'interprétariat téléphonique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Experience-Based Co-Design (EBCD). Des patient·e·s et des équipes filment ou racontent les moments clés du parcours, puis choisissent ensemble les améliorations. Une revue systématique de 20 études décrit son usage surtout pour l'amélioration de la qualité.",
+        "references": [
+          {
+            "texte": "Green T, Bonner A, Teleni L et al. Use and reporting of experience-based codesign studies in the healthcare setting: a systematic review. BMJ Qual Saf. 2020;29(1):64-76. doi 10.1136/bmjqs-2019-009570 PMID 31548278",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31548278/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Point of Care Foundation. EBCD toolkit.",
+            "url": "https://www.pointofcarefoundation.org.uk/resource/experience-based-co-design-ebcd-toolkit/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Score MORi moyen par langue et origine",
+      "source": "questionnaire MORi",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "protection-grossesse-personnel",
+    "titre": "Protéger les employées enceintes et les jeunes mères",
+    "theme": "rh",
+    "probleme": "Des soignantes enceintes restent exposées à des tâches dangereuses ou perdent leur poste après le congé maternité.",
+    "en_pratique": "Faire analyser les risques des postes par un·e spécialiste de la santé au travail, comme la loi l'exige pour les tâches dangereuses ou pénibles. Informer chaque employée des risques dès l'annonce de la grossesse. Proposer un poste équivalent sans danger ou de jour. Suivre les départs et les licenciements dans l'année qui suit le congé maternité. Offrir le temps partiel au retour quand le service le permet.",
+    "pour_qui": [
+      "rh",
+      "direction"
+    ],
+    "declencheurs": [
+      "motif:pregnancy",
+      "motif:gender",
+      "indicateur:represailles",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Selon le SECO, tout employeur doit protéger les femmes enceintes et celles qui allaitent des dangers au travail. Les entreprises qui les affectent à des tâches dangereuses ou pénibles doivent faire réaliser une analyse de risques par un·e spécialiste. L'employeur doit les informer des dangers de manière complète et à temps.",
+    "limites": "Aucune étude n'a évalué l'effet de ces mesures sur le maintien en emploi des soignantes en Suisse.",
+    "references": [
+      {
+        "texte": "Secrétariat d'État à l'économie (SECO). Protection de la maternité, informations pour l'employeur. Page officielle.",
+        "url": "https://www.seco.admin.ch/fr/protection-maternite-employeur",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Secrétariat d'État à l'économie (SECO). Protection de la maternité, informations pour les travailleuses. Page officielle.",
+        "url": "https://www.seco.admin.ch/fr/maternite-travailleuses",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "suivi-equite-personnel",
+      "prevention-represailles",
+      "transparence-mutations-promotions"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "\"J'ai été licenciée après mon congé maternité\"",
+        "media": "RTS",
+        "date": "2021-12-02",
+        "url": "https://www.rts.ch/info/suisse/12684679-jai-ete-licenciee-apres-mon-conge-maternite.html",
+        "constat": "Selon la RTS, plus d'une femme sur dix qui avait un emploi avant l'accouchement n'en a plus après le congé maternité, malgré le souhait de retravailler.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Après l'accouchement, une jeune mère sur sept est évincée du marché du travail",
+        "media": "24 heures",
+        "date": "2026-04-13",
+        "url": "https://www.24heures.ch/maternite-2500-femmes-perdent-leur-emploi-chaque-annee-943488043894",
+        "constat": "Selon 24 heures, de nombreuses femmes sont congédiées ou poussées vers la sortie après le congé maternité. Des expert·e·s demandent des réformes.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Analyser les risques des postes",
+        "qui": "spécialiste de la santé au travail",
+        "comment": "Analyser une fois les postes à risque, selon l'ordonnance, et mettre à jour après chaque changement.",
+        "livrable": "analyse de risques"
+      },
+      {
+        "titre": "Informer dès l'annonce",
+        "qui": "RH et cadre",
+        "comment": "Remettre une fiche d'information dès l'annonce de la grossesse.",
+        "livrable": "fiche d'information"
+      },
+      {
+        "titre": "Adapter le poste",
+        "qui": "cadre",
+        "comment": "Proposer un poste équivalent sans danger ou de jour.",
+        "livrable": "plan d'adaptation"
+      },
+      {
+        "titre": "Suivre les départs",
+        "qui": "ressources humaines",
+        "comment": "Compter les départs et licenciements dans l'année après le congé maternité.",
+        "livrable": "indicateur RH"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "SECO, protection de la maternité pour l'employeur",
+        "type": "guide",
+        "url": "https://www.seco.admin.ch/fr/protection-maternite-employeur",
+        "description": "Obligations de l'employeur, analyse de risques et informations pour les employées.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Ordonnance sur la protection de la maternité (OProMa)",
+        "type": "grille",
+        "url": "https://www.fedlex.admin.ch/eli/cc/2001/159/fr",
+        "description": "Texte légal qui liste les travaux dangereux ou pénibles pour les femmes enceintes.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [],
+    "indicateur_suivi": {
+      "indicateur": "Départs et licenciements dans l'année après le congé maternité",
+      "source": "système RH",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:represailles"
+    },
+    "revisions": []
+  },
+  {
+    "id": "soins-personnes-trans",
+    "titre": "Accueillir les personnes trans et non binaires avec leur prénom et leurs pronoms",
+    "theme": "patients",
+    "probleme": "Des personnes trans et non binaires évitent les soins après des expériences de mépris, d'erreurs de prénom ou de questions déplacées.",
+    "en_pratique": "Prévoir dans le dossier un champ pour le prénom d'usage et les pronoms, distinct du sexe administratif. Demander simplement comment la personne souhaite être appelée. Poser seulement les questions utiles au soin. Adapter l'attribution des chambres avec la personne. Former tout le personnel, accueil compris. Associer des associations de personnes trans à la conception des services.",
+    "pour_qui": [
+      "equipe",
+      "direction",
+      "qualite"
+    ],
+    "declencheurs": [
+      "motif:gender-identity",
+      "motif:gender",
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue systématique en médecine de premier recours trouve une discrimination systémique envers les personnes trans et non binaires, à côté d'expériences positives locales. Une étude qualitative recommande des formulaires et dossiers inclusifs, et des soignant·e·s qui demandent le prénom et les pronoms. Une revue sur les soins infirmiers recommande un langage neutre et le respect du prénom choisi. Selon l'OFSP, les personnes trans et non binaires ont environ trois fois plus souvent des symptômes de dépression.",
+    "limites": "Une revue note que l'on sait peu si les formations améliorent l'expérience vécue par les personnes trans. Les études suisses sont rares.",
+    "references": [
+      {
+        "texte": "Holland D, White LCJ, Pantelic M et al. The experiences of transgender and nonbinary adults in primary care: A systematic review. Eur J Gen Pract. 2024;30(1):2296571. doi 10.1080/13814788.2023.2296571 PMID 38197305",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38197305/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Bindman J, Ngo A, Zamudio-Haas S et al. Health Care Experiences of Patients with Nonbinary Gender Identities. Transgend Health. 2022;7(5):423-429. doi 10.1089/trgh.2021.0029 PMID 36311187",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36311187/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "García-Acosta JM, Castro-Molina FJ, Fernández-Martínez AD et al. Best Nursing Practice: Safe and Inclusive Healthcare Environments for Transgender People: A Systematic Review. Nurs Rep. 2024;14(1):287-302. doi 10.3390/nursrep14010022 PMID 38391067",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38391067/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jecke L, Zepf FD. Delivering transgender-specific knowledge and skills into health and allied health studies and training: a systematic review. Eur Child Adolesc Psychiatry. 2024;33(5):1327-1354. doi 10.1007/s00787-023-02195-8 PMID 37115277",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37115277/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "accueil-lgbtiq",
+      "collecte-donnees-equite",
+      "formation-initiale-equite"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "Transidentité: «Le manque de connaissances peut aboutir à des erreurs médicales»",
+        "media": "Le Temps",
+        "date": "2022-10-04",
+        "url": "https://www.letemps.ch/societe/transidentite-manque-connaissances-aboutir-erreurs-medicales",
+        "constat": "Selon Le Temps, une association et une médecin genevoises décrivent un manque de connaissances des soignant·e·s sur la santé des personnes trans, avec un risque d'erreurs médicales.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Transgender woman Rosie avoids going to hospital when she is in mental health crisis because of discrimination",
+        "media": "ABC News (Australie)",
+        "date": "2023-06-24",
+        "url": "https://www.abc.net.au/news/2023-06-25/transgender-health-discrimination-lack-of-education/102514396",
+        "constat": "Selon ABC, une personne trans ou de genre divers sur deux rapporte une mauvaise expérience chez le médecin ou à l'hôpital.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Adapter le dossier",
+        "qui": "informatique médicale",
+        "comment": "Ajouter le prénom d'usage et les pronoms, visibles en tête du dossier et sur les étiquettes.",
+        "livrable": "dossier adapté"
+      },
+      {
+        "titre": "Former tout le personnel",
+        "qui": "ressources humaines",
+        "comment": "Former l'accueil et les soignant·e·s en 1 à 2 heures avec un module en ligne et une association locale.",
+        "livrable": "formation"
+      },
+      {
+        "titre": "Écrire une règle de chambre",
+        "qui": "direction des soins",
+        "comment": "Décider de la chambre avec la personne.",
+        "livrable": "directive"
+      },
+      {
+        "titre": "Associer des personnes concernées",
+        "qui": "responsable qualité",
+        "comment": "Faire relire les documents par une association de personnes trans.",
+        "livrable": "documents relus"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "WPATH Standards of Care 8",
+        "type": "guide",
+        "url": "https://www.wpath.org/publications/soc",
+        "description": "Recommandations internationales sur la santé des personnes trans et de genre divers.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "National LGBTQIA+ Health Education Center",
+        "type": "formation",
+        "url": "https://www.lgbtqiahealtheducation.org/",
+        "description": "Formations en ligne gratuites et guides pratiques du Fenway Institute.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Études par patient·e·s fictif·ve·s (« audit study »). Des demandes de rendez-vous identiques ne varient que par le nom ou l'identité de genre, pour mesurer la discrimination à l'accès.",
+        "references": [
+          {
+            "texte": "Fumarco L, Harrell BJ, Button P et al. Gender Identity-, Race-, and Ethnicity-Based Discrimination in Access to Mental Health Care. Am J Health Econ. 2024;10(2):182-214. doi 10.1086/728931 PMID 41142655",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41142655/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des dossiers où le prénom d'usage est renseigné quand il est demandé",
+      "source": "dossier patient",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "accueil-lgbtiq",
+    "titre": "Rendre les soins sûrs pour les personnes lesbiennes, gays, bisexuelles et intersexes",
+    "theme": "formation",
+    "probleme": "Des personnes LGBTIQ taisent leur orientation sexuelle par peur d'une mauvaise réaction, ou renoncent à des soins par crainte de discrimination.",
+    "en_pratique": "Former les équipes à la santé des personnes LGBTIQ et à un langage inclusif. Utiliser des formulaires qui ne supposent pas l'hétérosexualité, par exemple partenaire au lieu de mari ou épouse. Afficher une politique de non-discrimination. Recueillir l'orientation sexuelle seulement de manière confidentielle et avec une raison claire. Désigner une personne de référence dans l'établissement.",
+    "pour_qui": [
+      "equipe",
+      "direction",
+      "rh"
+    ],
+    "declencheurs": [
+      "motif:sexual-orientation",
+      "motif:gender-identity",
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue systématique trouve que la peur d'une mauvaise réaction freine la révélation de l'orientation sexuelle, et que la plupart de ces freins sont modifiables. Une revue de 23 études trouve des progrès à court terme des connaissances, des attitudes et des pratiques après une formation. Selon l'OFSP, une partie des personnes LGBT disent avoir vécu des discriminations dans les soins et avoir renoncé à des prestations par crainte et par manque de confiance.",
+    "limites": "Les formations évaluées sont courtes et suivies peu de temps. Aucun modèle de formation ne s'impose.",
+    "references": [
+      {
+        "texte": "Brooks H, Llewellyn CD, Nadarzynski T et al. Sexual orientation disclosure in health care: a systematic review. Br J Gen Pract. 2018;68(668):e187-e196. doi 10.3399/bjgp18X694841 PMID 29378698",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29378698/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Sekoni AO, Gale NK, Manga-Atangana B et al. The effects of educational curricula and training on LGBT-specific health issues for healthcare students and professionals: a mixed-method systematic review. J Int AIDS Soc. 2017;20(1):21624. doi 10.7448/IAS.20.1.21624 PMID 28782330",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28782330/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "McCann E, Brown M. The inclusion of LGBT+ health issues within undergraduate healthcare education and professional training programmes: A systematic review. Nurse Educ Today. 2018;64:204-214. doi 10.1016/j.nedt.2018.02.028 PMID 29510349",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29510349/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). La santé des personnes LGBT. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/la-sante-des-personnes-lgbt",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "soins-personnes-trans",
+      "collecte-donnees-equite",
+      "formation-initiale-equite"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Revoir les formulaires",
+        "qui": "responsable qualité",
+        "comment": "Remplacer mari ou épouse par partenaire et ajouter des options de genre.",
+        "livrable": "formulaires révisés"
+      },
+      {
+        "titre": "Former",
+        "qui": "ressources humaines",
+        "comment": "Former les équipes en 1 heure avec un module en ligne gratuit.",
+        "livrable": "formation"
+      },
+      {
+        "titre": "Afficher une politique",
+        "qui": "direction",
+        "comment": "Afficher une politique de non-discrimination à l'accueil et en ligne.",
+        "livrable": "politique publiée"
+      },
+      {
+        "titre": "Nommer une personne de référence",
+        "qui": "direction",
+        "comment": "Nommer une personne de référence formée pour conseiller les équipes.",
+        "livrable": "nomination"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "National LGBTQIA+ Health Education Center",
+        "type": "formation",
+        "url": "https://www.lgbtqiahealtheducation.org/",
+        "description": "Formations en ligne gratuites et guides pratiques du Fenway Institute.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Do Ask, Do Tell",
+        "type": "guide",
+        "url": "https://www.lgbtqiahealtheducation.org/publication/do-ask-do-tell-talking-to-your-provider-about-being-lgbt/",
+        "description": "Guide du Fenway Institute pour parler de l'orientation sexuelle et de l'identité de genre en consultation.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Santé sexuelle Suisse",
+        "type": "guide",
+        "url": "https://www.sante-sexuelle.ch/",
+        "description": "Fondation suisse pour la santé sexuelle, avec des ressources pour les professionnel·le·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Observation participante (« shadowing »). Un·e membre du personnel ou un·e patient·e partenaire suit une personne pendant tout son parcours et note ce qu'elle vit. Une étude qualitative propose dix principes pour en faire une méthode d'amélioration.",
+        "references": [
+          {
+            "texte": "Goodrich J, Ridge D, Cartwright T. A qualitative study exploring patient shadowing as a method to improve patient-centred care: 10 principles for a new gold standard. Int J Qual Health Care. 2022;34(2):mzac018. doi 10.1093/intqhc/mzac018 PMID 35311958",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35311958/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Expérience des patient·e·s LGBTIQ",
+      "source": "questionnaire avec variables d'orientation et d'identité",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "sante-physique-troubles-psychiques",
+    "titre": "Soigner le corps des personnes avec un trouble psychique",
+    "theme": "patients",
+    "probleme": "Chez les personnes avec un trouble psychique, des symptômes physiques sont souvent attribués au trouble. Le diagnostic et le traitement sont alors retardés.",
+    "en_pratique": "Examiner chaque plainte physique comme chez toute autre personne. Prévoir un bilan de santé physique régulier en psychiatrie. Créer un lien direct entre psychiatrie, urgences et médecine somatique. Suivre par groupe les gestes reçus après un infarctus ou un diabète. Associer des personnes concernées aux formations.",
+    "pour_qui": [
+      "equipe",
+      "qualite",
+      "direction"
+    ],
+    "declencheurs": [
+      "motif:mental-health",
+      "motif:chronic-illness",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Après un syndrome coronarien aigu, les personnes avec un trouble psychique reçoivent 14% moins de gestes de revascularisation, et 47% moins en cas de schizophrénie, avec une mortalité plus élevée de 11%. Une méta-analyse trouve moins de prescriptions pour les maladies cardiovasculaires chez les personnes avec un trouble psychique sévère. Une méta-analyse de 2026 trouve plus de décès et d'hospitalisations chez les personnes diabétiques avec un trouble psychique. Une revue qualitative décrit l'ombrage diagnostique, quand des symptômes physiques sont attribués au trouble psychique. L'OMS a publié des recommandations pour ces soins.",
+    "limites": "Les études montrent des écarts sans prouver qu'une mesure les réduit. La certitude des preuves sur le diabète est faible.",
+    "references": [
+      {
+        "texte": "Mitchell AJ, Lawrence D. Revascularisation and mortality rates following acute coronary syndromes in people with severe mental illness: comparative meta-analysis. Br J Psychiatry. 2011;198(6):434-41. doi 10.1192/bjp.bp.109.076950 PMID 21628705",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21628705/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Mitchell AJ, Lord O, Malone D. Differences in the prescribing of medication for physical disorders in individuals with v. without mental illness: meta-analysis. Br J Psychiatry. 2012;201(6):435-43. doi 10.1192/bjp.bp.111.094532 PMID 23209089",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23209089/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wagner E, Højlund M, Francia L et al. Disparities in diabetes outcomes among individuals with and without mental disorders: a systematic review and meta-analysis. EClinicalMedicine. 2026;102:104366. doi 10.1016/j.eclinm.2026.104366 PMID 43163261",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163261/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Molloy R, Brand G, Munro I et al. Seeing the complete picture: A systematic review of mental health consumer and health professional experiences of diagnostic overshadowing. J Clin Nurs. 2023;32(9-10):1662-1673. doi 10.1111/jocn.16151 PMID 34873769",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34873769/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Gronholm PC, Chowdhary N, Barbui C et al. Prevention and management of physical health conditions in adults with severe mental disorders: WHO recommendations. Int J Ment Health Syst. 2021;15(1):22. doi 10.1186/s13033-021-00444-4 PMID 33658061",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33658061/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "stigmatisation-psychique-soignants",
+      "pairs-aidants-sante-mentale",
+      "langage-dossier-patient"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Faire un bilan somatique systématique",
+        "qui": "médecin de psychiatrie",
+        "comment": "Faire à l'admission en psychiatrie un bilan avec tension, poids, glycémie, lipides et examen clinique. Le répéter chaque année pour les personnes suivies au long cours. Noter le résultat dans le dossier partagé.",
+        "livrable": "protocole de bilan somatique"
+      },
+      {
+        "titre": "Créer une liaison entre psychiatrie et médecine",
+        "qui": "chef·fe·s de service de psychiatrie, urgences et médecine",
+        "comment": "Nommer un·e médecin somaticien·ne de référence pour la psychiatrie, joignable chaque jour. Écrire un circuit d'appel quand une plainte physique apparaît.",
+        "livrable": "convention de liaison"
+      },
+      {
+        "titre": "Former les urgences à l'ombrage diagnostique",
+        "qui": "formation continue avec des personnes concernées",
+        "comment": "Organiser une séance de 1 heure par an aux urgences avec un cas réel anonymisé et un témoignage. Rappeler d'examiner toute plainte physique comme chez une autre personne.",
+        "livrable": "séance annuelle"
+      },
+      {
+        "titre": "Revoir les écarts par groupe",
+        "qui": "responsable qualité",
+        "comment": "Comparer chaque année, sur les données hospitalières, les revascularisations après infarctus et les traitements du diabète entre patient·e·s avec et sans trouble psychique. Présenter le résultat aux deux départements.",
+        "livrable": "rapport annuel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "WHO QualityRights, outils de formation et d'orientation",
+        "type": "formation",
+        "url": "https://www.who.int/publications/i/item/who-qualityrights-guidance-and-training-tools",
+        "description": "Modules de l'OMS sur les droits et le rétablissement en santé mentale.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Observation participante (« shadowing »). Un·e membre du personnel ou un·e patient·e partenaire suit une personne pendant tout son parcours et note ce qu'elle vit. Une étude qualitative propose dix principes pour en faire une méthode d'amélioration.",
+        "references": [
+          {
+            "texte": "Goodrich J, Ridge D, Cartwright T. A qualitative study exploring patient shadowing as a method to improve patient-centred care: 10 principles for a new gold standard. Int J Qual Health Care. 2022;34(2):mzac018. doi 10.1093/intqhc/mzac018 PMID 35311958",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35311958/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Taux de revascularisation après infarctus chez les patient·e·s avec un trouble psychique, comparé aux autres",
+      "source": "données hospitalières",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "stigmatisation-psychique-soignants",
+    "titre": "Réduire la stigmatisation des troubles psychiques chez les soignant·e·s",
+    "theme": "formation",
+    "probleme": "Des préjugés des soignant·e·s envers les personnes avec un trouble psychique nuisent à l'écoute, au diagnostic et à la qualité des soins.",
+    "en_pratique": "Organiser des formations avec un contact direct avec des personnes concernées, qui racontent leur parcours. Combiner ce contact avec un enseignement pratique. Répéter les formations et mesurer les attitudes avant et après. Inclure le personnel des urgences et de la médecine somatique.",
+    "pour_qui": [
+      "equipe",
+      "direction",
+      "rh"
+    ],
+    "declencheurs": [
+      "motif:mental-health",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une méta-analyse en premier recours trouve une baisse de la stigmatisation, plus forte et plus durable avec les interventions fondées sur le contact ou à plusieurs composantes. Une revue d'essais randomisés de 2026 trouve une baisse à court terme des attitudes négatives et une meilleure intention d'agir chez les soignant·e·s, avec une certitude très faible à modérée.",
+    "limites": "Le suivi est court et les mesures sont déclarées par les participant·e·s. L'effet sur les soins reçus n'est pas mesuré.",
+    "references": [
+      {
+        "texte": "Zhamaliyeva L, Ablakimova N, Batyrova A et al. Interventions to Reduce Mental Health Stigma Among Health Care Professionals in Primary Health Care: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health. 2025;22(9):1441. doi 10.3390/ijerph22091441 PMID 41007584",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41007584/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Shan Y, Zhao M, Zhou X et al. Educational interventions to reduce mental health stigma toward patients among healthcare professionals and trainees: a systematic review of randomised controlled trials. Soc Psychiatry Psychiatr Epidemiol. 2026;61(11):2293-2312. doi 10.1007/s00127-026-03197-y PMID 42587128",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42587128/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Molloy R, Brand G, Munro I et al. Seeing the complete picture: A systematic review of mental health consumer and health professional experiences of diagnostic overshadowing. J Clin Nurs. 2023;32(9-10):1662-1673. doi 10.1111/jocn.16151 PMID 34873769",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34873769/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "sante-physique-troubles-psychiques",
+      "pairs-aidants-sante-mentale",
+      "formation-biais-implicites"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "Encore trop de préjugés à l'encontre des maladies mentales",
+        "media": "swissinfo.ch",
+        "date": "2014-11-03",
+        "url": "https://swissinfo.ch/fre/societe/discrimination_encore-trop-de-pr%C3%A9jug%C3%A9s-%C3%A0-l-encontre-des-maladies-mentales/41086818",
+        "constat": "Selon une enquête citée par swissinfo, 38% de la population accepterait d'employer une personne avec un trouble psychique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Mesurer avant la formation",
+        "qui": "responsable de la formation continue",
+        "comment": "Faire remplir l'OMS-HC en 5 minutes par les participant·e·s, de façon anonyme. Utiliser la version allemande validée ou une traduction contrôlée.",
+        "livrable": "score de base"
+      },
+      {
+        "titre": "Former par le contact",
+        "qui": "formateur·rice et pair·e praticien·ne",
+        "comment": "Organiser des séances de 2 heures en groupes de 12 à 20 personnes. Une personne concernée raconte son parcours de soins, puis le groupe travaille sur des situations pratiques.",
+        "livrable": "programme de formation"
+      },
+      {
+        "titre": "Mesurer après",
+        "qui": "responsable de la formation continue",
+        "comment": "Refaire l'OMS-HC à la fin, puis à 3 et 12 mois. Comparer les scores moyens.",
+        "livrable": "rapport d'évaluation"
+      },
+      {
+        "titre": "Étendre aux services somatiques",
+        "qui": "direction des soins",
+        "comment": "Planifier sur 2 ans la formation des urgences, de la médecine et de la chirurgie, en commençant par les urgences.",
+        "livrable": "plan pluriannuel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Opening Minds Scale for Health Care Providers (OMS-HC)",
+        "type": "questionnaire validé",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24758158/",
+        "description": "Échelle de 15 items qui mesure la stigmatisation des troubles psychiques chez les soignant·e·s. Version allemande validée (PMID 34016166).",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "WHO QualityRights, outils de formation et d'orientation",
+        "type": "formation",
+        "url": "https://www.who.int/publications/i/item/who-qualityrights-guidance-and-training-tools",
+        "description": "Modules de l'OMS sur les droits et le rétablissement en santé mentale.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Certificat de pair·e praticien·ne en santé mentale",
+        "type": "formation",
+        "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
+        "description": "Formation romande des pair·e·s praticien·ne·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Formation fondée sur le contact avec des personnes concernées, à l'effet plus fort et plus durable selon une méta-analyse en premier recours.",
+        "references": [
+          {
+            "texte": "Zhamaliyeva L, Ablakimova N, Batyrova A et al. Interventions to Reduce Mental Health Stigma Among Health Care Professionals in Primary Health Care: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health. 2025;22(9):1441. doi 10.3390/ijerph22091441 PMID 41007584",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41007584/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Score moyen OMS-HC avant et après la formation",
+      "source": "questionnaire OMS-HC",
+      "frequence": "à chaque cycle de formation",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "agisme-soins",
+    "titre": "Lutter contre l'âgisme dans les soins",
+    "theme": "formation",
+    "probleme": "Des personnes âgées reçoivent moins de traitements ou sont moins écoutées à cause de leur âge, sans raison médicale.",
+    "en_pratique": "Former les équipes aux réalités du vieillissement, avec des rencontres entre générations. Vérifier que l'âge seul ne sert jamais de critère d'accès à un traitement. Suivre par tranche d'âge les gestes proposés et les plaintes. Associer des personnes âgées aux projets de l'établissement.",
+    "pour_qui": [
+      "equipe",
+      "direction",
+      "qualite",
+      "canton"
+    ],
+    "declencheurs": [
+      "motif:age",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une méta-analyse de 63 études trouve que les interventions contre l'âgisme améliorent les attitudes et les connaissances, surtout quand elles combinent enseignement et contact entre générations. Selon l'OMS, une personne sur deux a des attitudes âgistes, et dans 85% de 149 études l'âge décidait de l'accès à certains traitements. Une revue systématique décrit des discriminations liées à l'âge dans l'accès aux soins.",
+    "limites": "Les effets mesurés portent sur les attitudes. Aucune étude n'a montré un effet sur les soins reçus.",
+    "references": [
+      {
+        "texte": "Burnes D, Sheppard C, Henderson CR et al. Interventions to Reduce Ageism Against Older Adults: A Systematic Review and Meta-Analysis. Am J Public Health. 2019;109(8):e1-e9. doi 10.2105/AJPH.2019.305123 PMID 31219720",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31219720/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Organisation mondiale de la santé. Global report on ageism. 2021.",
+        "url": "https://www.who.int/publications/i/item/9789240016866",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Organisation mondiale de la santé. Ageism is a global challenge, UN. Communiqué du 18 mars 2021.",
+        "url": "https://www.who.int/news/item/18-03-2021-ageism-is-a-global-challenge-un",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Saif-Ur-Rahman KM, Mamun R, Eriksson E et al. Discrimination against the elderly in health-care services: a systematic review. Psychogeriatrics. 2021;21(3):418-429. doi 10.1111/psyg.12670 PMID 33634922",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33634922/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Fernández-Puerta L, Caballero-Bonafé A, de-Moya-Romero JR et al. Ageism and Associated Factors in Healthcare Workers: A Systematic Review. Nurs Rep. 2024;14(4):4039-4059. doi 10.3390/nursrep14040295 PMID 39728656",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39728656/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "formation-initiale-equite",
+      "accessibilite-numerique",
+      "decision-partagee"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "«Il y a eu une forme d'âgisme au début de la pandémie»",
+        "media": "Le Temps",
+        "date": "2023-01-10",
+        "url": "https://www.letemps.ch/suisse/y-une-forme-dagisme-debut-pandemie",
+        "constat": "Selon Le Temps, un médecin-chef signataire d'un rapport sur la pandémie en EMS parle d'âgisme et de problèmes structurels.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Studie: Altersdiskriminierung häufiger als Sexismus und Rassismus",
+        "media": "swissinfo.ch",
+        "date": "2018-12-28",
+        "url": "https://www.swissinfo.ch/ger/studie-altersdiskriminierung-haeufiger-als-sexismus-und-rassismus/44646874",
+        "constat": "Selon une étude européenne citée par swissinfo, 28% des personnes interrogées ont vécu une discrimination liée à l'âge l'année précédente, contre 22% pour le sexisme et 12% pour le racisme.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Former avec contact entre générations",
+        "qui": "formation continue",
+        "comment": "Organiser une formation de 2 à 3 heures qui combine apports sur le vieillissement et rencontre avec des personnes âgées. Inclure des cas où l'âge a servi de critère.",
+        "livrable": "programme de formation"
+      },
+      {
+        "titre": "Revoir les protocoles",
+        "qui": "comité d'éthique clinique",
+        "comment": "Relire en 6 mois les protocoles d'accès aux soins intensifs, à la réadaptation et aux traitements lourds. Retirer l'âge seul comme critère et le remplacer par l'état fonctionnel et la volonté de la personne.",
+        "livrable": "rapport de revue"
+      },
+      {
+        "titre": "Suivre par tranche d'âge",
+        "qui": "responsable qualité",
+        "comment": "Suivre chaque année les gestes proposés, les plaintes et l'expérience des patient·e·s par tranche d'âge.",
+        "livrable": "tableau par âge"
+      },
+      {
+        "titre": "Associer des aîné·e·s",
+        "qui": "direction",
+        "comment": "Inviter 3 à 5 personnes âgées ou associations d'aîné·e·s dans les groupes de projet et de patient·e·s partenaires.",
+        "livrable": "liste des membres"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "OMS, Combatting ageism",
+        "type": "guide",
+        "url": "https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/combatting-ageism",
+        "description": "Page de l'OMS avec le rapport mondial et les stratégies contre l'âgisme.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Interventions qui combinent enseignement et contact entre générations, les plus efficaces sur les attitudes selon une méta-analyse de 63 études.",
+        "references": [
+          {
+            "texte": "Burnes D, Sheppard C, Henderson CR et al. Interventions to Reduce Ageism Against Older Adults: A Systematic Review and Meta-Analysis. Am J Public Health. 2019;109(8):e1-e9. doi 10.2105/AJPH.2019.305123 PMID 31219720",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31219720/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "15 Steps Challenge du NHS. Une petite équipe avec des patient·e·s parcourt un service et note ses premières impressions de sécurité, d'accueil et de respect.",
+        "references": [
+          {
+            "texte": "Callard L, Williams A. The 15 steps challenge: a toolkit for good care. Nurs Manag (Harrow). 2012;19(8):14-8. doi 10.7748/nm2012.12.19.8.14.c9444 PMID 23285787",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23285787/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Plaintes et signalements liés à l'âge",
+      "source": "registre des plaintes",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "revisions": []
+  },
+  {
+    "id": "handicap-intellectuel-autisme",
+    "titre": "Adapter l'accueil des personnes avec un handicap intellectuel ou autistes",
+    "theme": "patients",
+    "probleme": "Les personnes avec un handicap intellectuel ou autistes vivent une communication difficile, des consentements mal recueillis et des soins moins sûrs à l'hôpital.",
+    "en_pratique": "Utiliser une fiche de liaison remplie par la personne et ses proches, avec ses habitudes et sa manière de communiquer. Nommer un·e référent·e handicap qui conseille les équipes. Prévoir un environnement calme et du temps en plus. Expliquer les soins avec des mots simples et des images, et recueillir le consentement de la personne elle-même. Associer les proches et les éducateur·rice·s.",
+    "pour_qui": [
+      "direction",
+      "equipe",
+      "qualite"
+    ],
+    "declencheurs": [
+      "motif:disability",
+      "motif:literacy",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue systématique sur l'hôpital trouve une communication pauvre, des informations mal transmises et des soins peu respectueux. Elle suggère les fiches de liaison et les infirmier·ère·s de liaison. Une revue sur les carnets de santé tenus par la personne trouve plus de discussions sur la santé, sans bénéfice à court terme. Une revue sur le consentement recommande une formation des soignant·e·s et des documents conçus avec les personnes concernées. La HAS recommande un·e référent·e handicap ou une équipe mobile.",
+    "limites": "Les études sont petites et qualitatives. Aucune intervention n'a montré d'effet sur la mortalité évitable.",
+    "references": [
+      {
+        "texte": "McCormick F, Marsh L, Taggart L et al. Experiences of adults with intellectual disabilities accessing acute hospital services: A systematic review of the international evidence. Health Soc Care Community. 2021;29(5):1222-1232. doi 10.1111/hsc.13253 PMID 33316110",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33316110/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Doherty AJ, Atherton H, Boland P et al. Barriers and facilitators to primary health care for people with intellectual disabilities and/or autism: an integrative review. BJGP Open. 2020;4(3):bjgpopen20X101030. doi 10.3399/bjgpopen20X101030 PMID 32605913",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32605913/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Nguyen M, Lennox N, Ware R. Hand-held health records for individuals with intellectual disability: a systematic review. J Intellect Disabil Res. 2014;58(12):1172-8. doi 10.1111/jir.12104 PMID 24289283",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24289283/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Dunn M, Strnadová I, Scully JL et al. Equitable and accessible informed healthcare consent process for people with intellectual disability: a systematic literature review. BMJ Qual Saf. 2024;33(5):328-339. doi 10.1136/bmjqs-2023-016113 PMID 38071590",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38071590/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Haute Autorité de santé (France). Accueil, accompagnement et organisation des soins en établissement de santé pour les personnes en situation de handicap. Synthèse, juillet 2017.",
+        "url": "https://has-sante.fr/upload/docs/application/pdf/2018-04/synthese_guide_handicap.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "accessibilite-handicap",
+      "communication-litteratie",
+      "decision-partagee"
+    ],
+    "exemples": [
+      {
+        "texte": "Une équipe d'un hôpital universitaire genevois, avec une neurologue et une infirmière, suit les patient·e·s avec un handicap mental et utilise une fiche d'admission remplie par les proches.",
+        "url": "https://www.rts.ch/info/sciences-tech/medecine/10349489-les-hug-innovent-pour-les-patients-en-situation-de-handicap-mental.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Les HUG innovent pour les patients en situation de handicap mental",
+        "media": "RTS",
+        "date": "2019-04-08",
+        "url": "https://www.rts.ch/info/sciences-tech/medecine/10349489-les-hug-innovent-pour-les-patients-en-situation-de-handicap-mental.html",
+        "constat": "Selon la RTS, une neurologue et une infirmière suivent les patient·e·s avec un handicap mental et ont créé une fiche d'admission remplie par les proches ou les éducateur·rice·s.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "'Signs of improvement' in data on learning disability deaths",
+        "media": "Nursing Times",
+        "date": "2024-01-18",
+        "url": "https://www.nursingtimes.net/learning-disabilities/sign-of-improvements-in-data-on-learning-disability-deaths-18-01-2024/",
+        "constat": "Selon Nursing Times, les personnes avec un handicap intellectuel en Angleterre sont moins souvent mortes d'une cause évitable en 2022, grâce notamment aux infirmier·ère·s spécialisé·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Adopter une fiche de liaison",
+        "qui": "référent·e handicap avec des proches et éducateur·rice·s",
+        "comment": "Adapter un modèle de passeport hospitalier en langage facile. Le faire remplir avant une admission programmée ou dès l'arrivée aux urgences. Le placer en tête du dossier.",
+        "livrable": "fiche de liaison"
+      },
+      {
+        "titre": "Nommer un·e référent·e handicap",
+        "qui": "direction des soins",
+        "comment": "Nommer un·e infirmier·ère référent·e avec du temps dédié, joignable par toutes les équipes. Le ou la faire intervenir à chaque admission signalée.",
+        "livrable": "nomination et cahier des charges"
+      },
+      {
+        "titre": "Adapter l'accueil",
+        "qui": "équipe de soins",
+        "comment": "Prévoir un lieu calme, un rendez-vous en début de journée et du temps en plus. Laisser un·e proche rester si la personne le souhaite.",
+        "livrable": "procédure d'accueil"
+      },
+      {
+        "titre": "Former avec des personnes concernées",
+        "qui": "formation continue",
+        "comment": "Former les équipes en 1 à 2 heures avec une formation co-animée par des personnes concernées. Inclure le recueil du consentement avec des mots simples et des images.",
+        "livrable": "formation"
+      },
+      {
+        "titre": "Revoir les décès et incidents",
+        "qui": "responsable qualité",
+        "comment": "Revoir chaque décès et incident grave de ces patient·e·s pour chercher une cause évitable.",
+        "livrable": "revue annuelle"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Mencap, guides santé et passeport hospitalier",
+        "type": "modèle",
+        "url": "https://www.mencap.org.uk/advice-and-support/health/health-guides",
+        "description": "Modèles en langage facile, dont un passeport hospitalier pour les personnes avec un handicap intellectuel.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Oliver McGowan Mandatory Training",
+        "type": "formation",
+        "url": "https://www.hee.nhs.uk/our-work/learning-disability/current-projects/oliver-mcgowan-mandatory-training-learning-disability-autism",
+        "description": "Formation obligatoire du NHS sur le handicap intellectuel et l'autisme, co-animée par des personnes concernées.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "HAS, accueil des personnes en situation de handicap en établissement de santé",
+        "type": "guide",
+        "url": "https://has-sante.fr/upload/docs/application/pdf/2018-04/synthese_guide_handicap.pdf",
+        "description": "Synthèse de la HAS avec organisation, référent·e handicap et fiches pratiques.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Formation obligatoire co-animée par des personnes concernées, généralisée par le NHS.",
+        "references": [
+          {
+            "texte": "NHS England. The Oliver McGowan Mandatory Training on Learning Disability and Autism.",
+            "url": "https://www.hee.nhs.uk/our-work/learning-disability/current-projects/oliver-mcgowan-mandatory-training-learning-disability-autism",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des admissions de personnes avec un handicap intellectuel avec une fiche de liaison",
+      "source": "dossier patient",
+      "frequence": "chaque année"
+    },
+    "revisions": []
+  },
+  {
+    "id": "spiritualite-fin-de-vie",
+    "titre": "Respecter les convictions religieuses et spirituelles en fin de vie",
+    "theme": "patients",
+    "probleme": "Des patient·e·s et des familles de convictions minoritaires ne trouvent pas d'accompagnement spirituel adapté, et les décisions de fin de vie se prennent sans tenir compte de leurs valeurs.",
+    "en_pratique": "Demander à chaque patient·e en fin de vie si des convictions comptent pour ses soins. Offrir une aumônerie ouverte à plusieurs religions et aux personnes sans religion. Discuter tôt des directives anticipées, avec un·e interprète si besoin. Prévoir un lieu de recueillement et des règles claires pour les rites autour du décès. Former les équipes à ces échanges.",
+    "pour_qui": [
+      "direction",
+      "equipe"
+    ],
+    "declencheurs": [
+      "motif:religion",
+      "motif:ethnicity",
+      "motif:language",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue européenne de 53 articles décrit des effets positifs de l'accompagnement spirituel en soins palliatifs, avec des preuves faibles. Une revue sur les minorités ethnoculturelles trouve que les programmes de planification anticipée et les aides à la décision augmentent les directives écrites. Une revue américaine montre que la méfiance, les valeurs familiales et la religion influencent la planification anticipée. Une méta-ethnographie décrit le poids de la confiance en la famille et en Dieu chez des personnes âgées de minorités.",
+    "limites": "Les études viennent surtout des États-Unis et du Royaume-Uni. Les effets sur la qualité de la fin de vie restent peu mesurés.",
+    "references": [
+      {
+        "texte": "Gijsberts MHE, Liefbroer AI, Otten R et al. Spiritual Care in Palliative Care: A Systematic Review of the Recent European Literature. Med Sci (Basel). 2019;7(2):25. doi 10.3390/medsci7020025 PMID 30736416",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30736416/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Nayfeh A, Conn LG, Dale C et al. The effect of end-of-life decision-making tools on patient and family-related outcomes of care among ethnocultural minorities: A systematic review. PLoS One. 2022;17(8):e0272436. doi 10.1371/journal.pone.0272436 PMID 35925996",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35925996/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Hong M, Yi EH, Johnson KJ et al. Facilitators and Barriers for Advance Care Planning Among Ethnic and Racial Minorities in the U.S.: A Systematic Review of the Current Literature. J Immigr Minor Health. 2018;20(5):1277-1287. doi 10.1007/s10903-017-0670-9 PMID 29124502",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29124502/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "De Souza J, Gillett K, Froggatt K et al. Perspectives of elders and their adult children of Black and minority ethnic heritage on end-of-life conversations: A meta-ethnography. Palliat Med. 2020;34(2):195-208. doi 10.1177/0269216319887070 PMID 31965907",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31965907/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "soins-culturellement-surs",
+      "decision-partagee",
+      "interpretariat-professionnel"
+    ],
+    "exemples": [],
+    "presse": [
+      {
+        "titre": "Aumônerie musulmane: un besoin de professionnalisation",
+        "media": "Le Courrier",
+        "date": "2025-11-06",
+        "url": "https://lecourrier.ch/2025/11/06/un-besoin-de-professionnalisation/",
+        "constat": "Le Courrier décrit des questions de convictions à l'hôpital, comme le don d'organes ou l'arrêt d'un traitement, et le besoin de professionnaliser l'aumônerie musulmane.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "L'aumônerie musulmane de Zurich remercie pour le soutien des Eglises",
+        "media": "cath.ch",
+        "date": "2026-08-02",
+        "url": "https://cath.ch/newsf/laumonerie-musulmane-de-zurich-remercie-pour-le-soutien-des-eglises-2026-08-02",
+        "constat": "Selon cath.ch, le financement de l'aumônerie musulmane de Zurich a pris fin, sauf pour l'asile. L'Église réformée de Zurich a voté une aide aux communautés non reconnues.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Poser la question des convictions",
+        "qui": "infirmier·ère et médecin",
+        "comment": "Demander à l'entrée en soins palliatifs si des convictions religieuses ou spirituelles comptent pour les soins. Noter la réponse dans le dossier et la revoir quand l'état change.",
+        "livrable": "rubrique du dossier"
+      },
+      {
+        "titre": "Ouvrir l'aumônerie",
+        "qui": "direction",
+        "comment": "Conclure des conventions avec des aumônier·ère·s de plusieurs religions, y compris non reconnues, et avec un accompagnement laïque. Publier la liste des contacts.",
+        "livrable": "conventions"
+      },
+      {
+        "titre": "Planifier tôt",
+        "qui": "médecin traitant ou hospitalier",
+        "comment": "Proposer une discussion sur les directives anticipées dès le diagnostic grave, avec un·e interprète si besoin. Inviter la famille si la personne le souhaite.",
+        "livrable": "directives anticipées"
+      },
+      {
+        "titre": "Prévoir les rites",
+        "qui": "direction des soins",
+        "comment": "Écrire des règles claires pour les rites autour du décès et réserver un lieu de recueillement.",
+        "livrable": "directive"
+      },
+      {
+        "titre": "Former",
+        "qui": "formation continue",
+        "comment": "Former les équipes en 2 heures à parler de spiritualité, avec des aumônier·ère·s.",
+        "livrable": "formation"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "palliative ch",
+        "type": "guide",
+        "url": "https://www.palliative.ch/fr/",
+        "description": "Société suisse de médecine et de soins palliatifs, avec recommandations et groupes de travail.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OFSP, interprétariat communautaire",
+        "type": "guide",
+        "url": "https://www.bag.admin.ch/fr/interpretariat-communautaire",
+        "description": "Page de l'OFSP avec offres de soutien et service national d'interprétariat téléphonique.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Aides à la décision et programmes de planification anticipée adaptés aux minorités, qui augmentent les directives écrites selon une revue.",
+        "references": [
+          {
+            "texte": "Nayfeh A, Conn LG, Dale C et al. The effect of end-of-life decision-making tools on patient and family-related outcomes of care among ethnocultural minorities: A systematic review. PLoS One. 2022;17(8):e0272436. doi 10.1371/journal.pone.0272436 PMID 35925996",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35925996/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des patient·e·s en soins palliatifs dont les convictions et directives sont documentées",
+      "source": "dossier patient",
+      "frequence": "chaque année"
+    },
+    "revisions": []
+  },
+  {
+    "id": "suivi-national-equite",
+    "titre": "Suivre l'équité en santé à l'échelle nationale avec des données ventilées",
+    "theme": "autorites",
+    "probleme": "Les données nationales ne permettent pas de voir les obstacles aux soins selon la situation sociale, le statut de séjour, le genre ou le handicap.",
+    "en_pratique": "Inclure dans les enquêtes et statistiques nationales des variables sociales communes, comme la formation, le revenu, la nationalité, la langue et l'identité de genre. Maintenir l'Enquête suisse sur la santé assez grande pour des analyses par groupe. Publier régulièrement un rapport sur les iniquités. Inclure des indicateurs d'équité dans les programmes nationaux de qualité.",
+    "pour_qui": [
+      "federal",
+      "canton"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:renoncement",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Le rapport 2025 de l'OFSP et de l'Obsan juge la situation des données trop lacunaire pour une image complète des iniquités. Il signale que l'Enquête suisse sur la santé pourrait être réduite en 2027. L'OFSP demande de mieux saisir l'orientation sexuelle et l'identité de genre. Une comparaison de dix pays recommande de ventiler les données de paiement direct par revenu et par état de santé.",
+    "limites": "L'effet d'un meilleur suivi sur l'équité n'a pas été démontré. Il dépend des décisions prises ensuite.",
+    "references": [
+      {
+        "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). La santé des personnes LGBT. Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/la-sante-des-personnes-lgbt",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Obsan, MonAM. Unmet needs for necessary medical or dental services due to lack of financial resources (age 16+). Indicateur en ligne.",
+        "url": "https://ind.obsan.admin.ch/en/indicator/monam/unmet-needs-for-necessary-medical-or-dental-services-due-to-lack-of-financial-resources-age-16",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Rice T, Quentin W, Anell A et al. Revisiting out-of-pocket requirements: trends in spending, financial access barriers, and policy in ten high-income countries. BMC Health Serv Res. 2018;18(1):371. doi 10.1186/s12913-018-3185-8 PMID 29776404",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29776404/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Office fédéral de la santé publique (OFSP). Commission fédérale pour la qualité (CFQ). Page officielle.",
+        "url": "https://www.bag.admin.ch/fr/commission-federale-pour-la-qualite-cfq",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "collecte-donnees-equite",
+      "publication-indicateurs",
+      "reduire-obstacles-financiers"
+    ],
+    "exemples": [],
+    "presse": [],
+    "etapes": [
+      {
+        "titre": "Fixer un jeu de variables commun",
+        "qui": "OFSP avec l'OFS et les cantons",
+        "comment": "Définir 6 à 8 variables sociales communes à toutes les enquêtes et statistiques de santé. S'aligner sur l'Enquête suisse sur la santé.",
+        "livrable": "liste nationale de variables"
+      },
+      {
+        "titre": "Garder des échantillons suffisants",
+        "qui": "OFS",
+        "comment": "Maintenir une taille d'échantillon qui permette des analyses par nationalité, revenu et identité de genre. Surreprésenter les petits groupes si besoin.",
+        "livrable": "plan d'échantillonnage"
+      },
+      {
+        "titre": "Publier un rapport régulier",
+        "qui": "OFSP et Obsan",
+        "comment": "Publier tous les 4 à 5 ans un rapport sur les iniquités de santé, avec les mêmes indicateurs.",
+        "livrable": "rapport national"
+      },
+      {
+        "titre": "Inclure l'équité dans la qualité",
+        "qui": "Commission fédérale pour la qualité",
+        "comment": "Ajouter des indicateurs ventilés aux programmes nationaux de qualité et aux mesures de l'ANQ.",
+        "livrable": "programme qualité"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
+        "type": "logiciel",
+        "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+        "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "ANQ, mesures nationales de la qualité",
+        "type": "questionnaire validé",
+        "url": "https://www.anq.ch/fr/",
+        "description": "Mesures obligatoires de la qualité dans les hôpitaux suisses, dont l'expérience des patient·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Logiciel HEAT de l'OMS, qui présente les écarts entre groupes sous forme de tableaux et graphiques comparables.",
+        "references": [
+          {
+            "texte": "Organisation mondiale de la santé. Health Equity Assessment Toolkit.",
+            "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Nombre d'indicateurs nationaux de santé publiés avec ventilation sociale",
+      "source": "OFSP et Obsan",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "maturite:gouvernance"
+    },
+    "revisions": []
+  }
+]
