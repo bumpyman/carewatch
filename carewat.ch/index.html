@@ -989,7 +989,7 @@ function useVeille() {
 } // notification par courriel, hébergée sur Infomaniak (remplace FormSubmit)
 const VUE_TITRES = {
   'rapports': 'Rapports', 'admin-annuaire': 'Annuaire', 'temoigner': 'Trois façons d’agir', 'evaluer': 'Questionnaire rapide',
-  'etab-home': 'Espace des responsables', 'etab-alertes': 'Alertes et plan d’action', 'etab-rh': 'Ressources humaines', 'etab-gouvernance': 'Rapport de gouvernance', 'referentiel': 'Référentiel des mesures',
+  'etab-home': 'Espace des responsables', 'etab-alertes': 'Alertes et plan d’action', 'etab-rh': 'Ressources humaines', 'etab-gouvernance': 'Rapport de gouvernance', 'observation': 'Observer un établissement', 'referentiel': 'Référentiel des mesures',
   'barometre': 'Résultats du questionnaire', 'etat': 'État du projet', 'maturite': 'Maturité en équité', 'glossaire': 'Glossaire', 'feedback': 'Bug ou avis', 'questions': 'Poser une question', 'admin-questions': 'Questions', 'situations': 'Votre situation', 'aide': 'Trouver de l’aide',
   'patient-home': 'Accueil', 'professional-home': 'Accueil', 'new-report': 'Signaler une discrimination', 'positive-report': 'Retour positif',
   'my-reports': 'Mes témoignages', 'institutions': 'Établissements', 'access-care': 'Accès aux soins', 'directory': 'Annuaire',
@@ -3922,6 +3922,7 @@ function AppShell() {
       { icon: Scale, label: 'Guide juridique', v: 'legal-guide' },
       { icon: AlertTriangle, label: 'PLAFA', v: 'plafa-doc' },
       { icon: FileSearch, label: 'Analyse dossier', v: 'dossier-analysis' },
+      { icon: Eye, label: 'Observer un établissement', v: 'observation' },
       { icon: BookOpen, label: 'Actualités', v: 'news' },
       { icon: MapPin, label: 'Trouver de l’aide', v: 'aide' },
       { icon: HelpCircle, label: 'Aide & Ressources', v: 'help' },
@@ -3953,6 +3954,7 @@ function AppShell() {
       { icon: TrendingUp, label: 'Maturité en équité', v: 'maturite' },
       { icon: BookOpen, label: 'Référentiel des mesures', v: 'referentiel' },
       { icon: FileText, label: 'Rapport de gouvernance', v: 'etab-gouvernance' },
+      { icon: Eye, label: 'Observer un établissement', v: 'observation' },
       { icon: Building, label: 'Établissements', v: 'institutions' },
       { icon: MessageCircle, label: 'Bug ou avis', v: 'feedback' },
     ],
@@ -4026,6 +4028,7 @@ function AppShell() {
       case 'etab-alertes': return <EtabAlertesPage />;
       case 'etab-rh': return <EtabRhPage />;
       case 'etab-gouvernance': return <EtabGouvernancePage />;
+      case 'observation': return <ObservationCitoyenne />;
       case 'referentiel': return <ReferentielPage />;
       case 'questions': return <QuestionsPage />;
       case 'situations': return <SituationsPage />;
@@ -6285,9 +6288,12 @@ const CW_ROLES_ETAB = [
   { id: 'surveillance', ref: 'canton', label: 'Commissions de surveillance', court: 'Professions de la santé et droits des patient·e·s', interet: 'Repérer tôt les établissements et les services où les problèmes se répètent, et vérifier qu’ils y répondent.',
     indicateurs: ['Alertes sans décision après 90 jours', 'Motifs les plus souvent signalés, par établissement', 'Renoncement à déclarer et mesures défavorables après un signalement'],
     outils: [['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Rapport par établissement'], ['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures']] },
-  { id: 'audit', ref: 'canton', label: 'Audit et inspection', court: 'Audit interne et externe, Cour des comptes, inspection cantonale', interet: 'Préparer une visite avec des données continues et vérifiées, puis vérifier sur place.',
+  { id: 'audit', ref: 'canton', label: 'Audit et inspection', court: 'Audit interne et externe, Cour des comptes, inspection cantonale, patient·e·s auditeur·rice·s', interet: 'Préparer une visite avec des données continues et vérifiées, puis vérifier sur place.',
     indicateurs: ['Note d’équité et motifs signalés, sur 12 mois', 'Alertes avec décision, échéance et bilan', 'Écart entre le stade de maturité déclaré et les données mesurées'],
-    outils: [['etab-gouvernance', 'Rapport et grille de contrôle'], ['etab-alertes', 'Alertes par établissement'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
+    outils: [['etab-gouvernance', 'Rapport et grille de contrôle'], ['observation', 'Grille d’observation sur place'], ['etab-alertes', 'Alertes par établissement'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
+  { id: 'citoyen', ref: 'canton', label: 'Patient·e·s, proches et citoyen·ne·s', court: 'Toute personne qui veut vérifier les engagements d’un établissement', interet: 'Observer et vérifier depuis le terrain. Les personnes concernées contrôlent à leur tour les institutions : c’est la sous-veillance.',
+    indicateurs: ['Alertes publiques par établissement et suites données', 'Note d’équité et motifs signalés', 'Stade de maturité déclaré par l’établissement'],
+    outils: [['observation', 'Grille d’observation sur place'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Questions à poser'], ['opendata', 'Données ouvertes']] },
   { id: 'commune', ref: 'canton', label: 'Communes', interet: 'Faciliter l’accès aux soins de la population et soutenir les associations locales.',
     indicateurs: ['Résultats du canton et de la région', 'Renoncement aux soins après une expérience', 'Motifs les plus souvent signalés'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures'], ['opendata', 'Données ouvertes']] },
@@ -6312,20 +6318,36 @@ function FicheMesure({ f, ouverte }) {
   const [o, setO] = useState(!!ouverte);
   const ref = useReferentiel();
   const liees = ref ? ref.fiches : null;
+  const lien = (r, i, cle) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r[cle] || r.texte || r.titre || r.nom}</a> : (r[cle] || r.texte || r.titre || r.nom)}</li>;
+  const Bloc = ({ icone: I, titre, children }) => <section className="pt-3 border-t border-gray-100"><h4 className="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-1.5"><I className="w-4 h-4 text-teal-700" />{titre}</h4>{children}</section>;
+  const etapes = Array.isArray(f.etapes) ? f.etapes : [];
   return (
-    <div className="border border-gray-200 rounded-xl p-3 bg-white">
-      <button className="w-full text-left" aria-expanded={o} onClick={() => setO(!o)}>
+    <div className="border border-gray-200 rounded-xl bg-white overflow-hidden">
+      <button className="w-full text-left p-4 hover:bg-gray-50" aria-expanded={o} onClick={() => setO(!o)}>
         <p className="flex flex-wrap items-center gap-2"><span className="font-semibold text-gray-900">{f.titre}</span><span className={`px-2 py-0.5 rounded text-xs ${CW_NIVEAUX[f.niveau] || 'bg-gray-100 text-gray-700'}`}>{f.niveau}</span></p>
         <p className="text-sm text-gray-600 mt-1">{f.probleme}</p>
+        <p className="text-xs text-teal-700 font-medium mt-2">{o ? 'Fermer la fiche' : 'Voir comment faire'}</p>
       </button>
       {o && (
-        <div className="mt-3 space-y-2 text-sm text-gray-700">
-          <p><strong>En pratique</strong> {f.en_pratique}</p>
-          <p><strong>Pourquoi ce niveau</strong> {f.pourquoi}</p>
-          {f.limites && <p><strong>Limites</strong> {f.limites}</p>}
-          {Array.isArray(f.references) && f.references.length > 0 && <ul className="text-xs text-gray-600 list-disc pl-4">{f.references.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r.texte}</a> : r.texte}</li>)}</ul>}
-          {Array.isArray(f.exemples) && f.exemples.length > 0 && <div><p className="font-semibold">Réalisations</p><ul className="text-xs text-gray-600 list-disc pl-4">{f.exemples.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r.texte}</a> : r.texte}</li>)}</ul></div>}
-          {Array.isArray(f.mesures_liees) && f.mesures_liees.length > 0 && liees && <p className="text-xs text-gray-600"><strong>Va avec</strong> {f.mesures_liees.map(id => (liees.find(x => x.id === id) || {}).titre).filter(Boolean).join(' · ')}</p>}
+        <div className="px-4 pb-4 space-y-3 text-sm text-gray-700">
+          <Bloc icone={ClipboardList} titre="Comment faire">
+            {etapes.length > 0 ? (
+              <ol className="space-y-2">{etapes.map((e, i) => (
+                <li key={i} className="flex gap-3"><span className="w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">{i + 1}</span>
+                  <div><p className="font-medium text-gray-900">{e.titre}{e.qui ? <span className="font-normal text-gray-500"> · {e.qui}</span> : null}</p><p>{e.comment}</p>{e.livrable && <p className="text-xs text-gray-500">Livrable : {e.livrable}</p>}</div></li>))}</ol>
+            ) : <p>{f.en_pratique}</p>}
+          </Bloc>
+          {Array.isArray(f.outils) && f.outils.length > 0 && <Bloc icone={Download} titre="Outils prêts à l’emploi"><ul className="space-y-1">{f.outils.map((t, i) => <li key={i}>{t.url ? <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline font-medium">{t.nom}</a> : <span className="font-medium">{t.nom}</span>}{t.type ? <span className="text-xs text-gray-500"> · {t.type}</span> : null}{t.description ? <span className="block text-xs text-gray-600">{t.description}</span> : null}</li>)}</ul></Bloc>}
+          {Array.isArray(f.innovations) && f.innovations.length > 0 && <Bloc icone={Star} titre="Pour aller plus loin"><ul className="space-y-1.5">{f.innovations.map((t, i) => <li key={i}><span className="font-medium text-gray-900">{t.titre || t.nom}</span> {t.comment || t.description}{t.url ? <> <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline text-xs">source</a></> : null}</li>)}</ul></Bloc>}
+          {f.indicateur_suivi && <Bloc icone={TrendingUp} titre="Comment savoir si ça marche"><p>{typeof f.indicateur_suivi === 'string' ? f.indicateur_suivi : [f.indicateur_suivi.indicateur, f.indicateur_suivi.source, f.indicateur_suivi.frequence].filter(Boolean).join(' · ')}</p></Bloc>}
+          <Bloc icone={BookOpen} titre="Ce que disent les études">
+            <p>{f.pourquoi}</p>
+            {f.limites && <p className="mt-1 text-gray-600"><strong>Limites</strong> {f.limites}</p>}
+            {Array.isArray(f.references) && f.references.length > 0 && <ul className="text-xs text-gray-600 list-disc pl-5 mt-1.5 space-y-0.5">{f.references.map((r, i) => lien(r, i, 'texte'))}</ul>}
+          </Bloc>
+          {Array.isArray(f.exemples) && f.exemples.length > 0 && <Bloc icone={CheckCircle} titre="Réalisations"><ul className="text-sm list-disc pl-5 space-y-0.5">{f.exemples.map((r, i) => lien(r, i, 'texte'))}</ul></Bloc>}
+          {Array.isArray(f.presse) && f.presse.length > 0 && <Bloc icone={FileText} titre="Dans la presse"><ul className="text-sm list-disc pl-5 space-y-0.5">{f.presse.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r.titre}</a> : r.titre}<span className="text-xs text-gray-500"> · {[r.media, r.date].filter(Boolean).join(', ')}</span></li>)}</ul></Bloc>}
+          {Array.isArray(f.mesures_liees) && f.mesures_liees.length > 0 && liees && <p className="text-xs text-gray-600 pt-2"><strong>Va avec</strong> {f.mesures_liees.map(id => (liees.find(x => x.id === id) || {}).titre).filter(Boolean).join(' · ')}</p>}
           {f.revise_le && <p className="text-xs text-gray-500">Revu le {cwDateCourte(f.revise_le)}</p>}
         </div>
       )}
@@ -6349,6 +6371,46 @@ function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures proposées' 
   );
 }
 
+// Recherche en langage naturel : mots vides retirés, racines, synonymes par concept, score pondéré par champ.
+const CW_RECH_VIDES = new Set('a au aux avec ce ces comment dans de des du elle elles en est et etre eux il ils je la le les leur leurs lui ma mais me mes moi mon ne nos notre nous on ou par pas pour qu que qui sa se ses son sont sur ta te tes toi ton tu un une vos votre vous y faire fait font peut peuvent quand tres plus moins comme aussi tout tous toute toutes nos sans entre chez etc'.split(' '));
+const CW_RECH_SYNONYMES = [
+  ['interprete', 'traduction', 'traducteur', 'langue', 'francais', 'allophone', 'comprend', 'migrant', 'migrante'],
+  ['sourd', 'malentendant', 'signes', 'lsf', 'handicap', 'fauteuil', 'accessibilite', 'aveugle', 'malvoyant', 'mobilite', 'autisme', 'deficience'],
+  ['racisme', 'raciste', 'origine', 'couleur', 'peau', 'noir', 'noire', 'racise', 'ethnique', 'xenophobie', 'discrimination'],
+  ['femme', 'genre', 'sexisme', 'trans', 'lgbt', 'orientation', 'grossesse', 'enceinte', 'maternite'],
+  ['douleur', 'antalgique', 'triage', 'urgence', 'urgences', 'attente'],
+  ['plainte', 'reclamation', 'mediation', 'ombudsman', 'recours', 'reponse'],
+  ['signalement', 'signaler', 'alerte', 'lanceur', 'whistleblowing', 'denonciation', 'parler', 'speak'],
+  ['represailles', 'sanction', 'harcelement', 'mobbing', 'intimidation', 'peur', 'crainte'],
+  ['epuisement', 'burnout', 'fatigue', 'stress', 'surcharge', 'qvt', 'bienetre'],
+  ['recrutement', 'embauche', 'promotion', 'mutation', 'carriere', 'nepotisme', 'parente', 'favoritisme'],
+  ['formation', 'former', 'sensibilisation', 'cours', 'atelier', 'simulation', 'biais'],
+  ['gouvernance', 'conseil', 'direction', 'decision', 'responsable', 'pilotage', 'tableau'],
+  ['patient', 'partenaire', 'usager', 'experience', 'association', 'codesign'],
+  ['assurance', 'franchise', 'cout', 'argent', 'pauvrete', 'precarite', 'renoncement', 'papiers', 'asile', 'sejour'],
+  ['age', 'agee', 'vieux', 'senior', 'ems', 'geriatrie', 'agisme'],
+  ['religion', 'voile', 'foi', 'jeune', 'priere', 'spirituel'],
+  ['poids', 'obesite', 'grossophobie'],
+  ['psychiatrie', 'mentale', 'psychique', 'stigmatisation'],
+  ['litteratie', 'comprendre', 'information', 'explication', 'consentement', 'facile'],
+];
+function cwRacine(m) { return m.replace(/(ations|ation|ements|ement|euses|euse|eurs|eur|ites|ite|iques|ique|es|s|e|x)$/, '').slice(0, 7); }
+function cwMots(t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[·’'«»"().,;:!?/-]/g, ' ').split(/\s+/).filter(m => m.length > 1 && !CW_RECH_VIDES.has(m)); }
+function cwRechercheFiches(fiches, q) {
+  const mots = cwMots(q);
+  if (!mots.length) return null;
+  const groupes = mots.map(m => { const r = cwRacine(m); const syn = CW_RECH_SYNONYMES.find(g => g.some(x => cwRacine(x) === r)); return new Set((syn || [m]).map(cwRacine).concat([r])); });
+  const champ = (f, k) => new Set(cwMots(Array.isArray(f[k]) ? f[k].map(x => typeof x === 'string' ? x : Object.values(x || {}).join(' ')).join(' ') : f[k]).map(cwRacine));
+  const poids = [['titre', 4], ['probleme', 3], ['declencheurs', 2], ['en_pratique', 1.5], ['etapes', 1.5], ['innovations', 1], ['pourquoi', 0.5], ['limites', 0.3]];
+  const tab = fiches.map(f => ({ f, cs: poids.map(([k, w]) => [champ(f, k), w]) }));
+  const idf = groupes.map(g => { const df = tab.filter(({ cs }) => cs.some(([c]) => [...g].some(r => c.has(r)))).length; return Math.log(1 + tab.length / (1 + df)); });
+  return tab.map(({ f, cs }) => {
+    let sc = 0, trouves = 0;
+    groupes.forEach((g, i) => { let best = 0; cs.forEach(([c, w]) => { for (const r of g) if (c.has(r)) { best = Math.max(best, w); break; } }); if (best) { sc += best * idf[i]; trouves++; } });
+    return { f, sc: sc * (0.5 + 0.5 * trouves / groupes.length) };
+  }).filter(x => x.sc > 0).sort((a, b) => b.sc - a.sc).map(x => x.f);
+}
+
 function ReferentielPage() {
   const ref = useReferentiel();
   const [role, setRole] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
@@ -6357,7 +6419,8 @@ function ReferentielPage() {
   const fiches = ref ? ref.fiches : [];
   const n = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const roleRef = (CW_ROLES_ETAB.find(r => r.id === role) || {}).ref || role;
-  const l = fiches.filter(f => (!role || (f.pour_qui || []).includes(roleRef)) && (!theme || f.theme === theme) && (!q || n(f.titre + ' ' + f.probleme + ' ' + f.en_pratique).includes(n(q))));
+  const base = fiches.filter(f => (!role || (f.pour_qui || []).includes(roleRef)) && (!theme || f.theme === theme));
+  const l = (q.trim() && cwRechercheFiches(base, q)) || (q.trim() ? [] : base);
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <h2 className="text-xl font-bold mb-1">Référentiel des mesures</h2>
@@ -6366,12 +6429,19 @@ function ReferentielPage() {
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
       {ref && fiches.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Le référentiel est en préparation. Les premières fiches sont en cours de vérification.</p></Card>}
       {fiches.length > 0 && (<>
-        <div className="grid sm:grid-cols-3 gap-3 mb-4">
+        <div className="grid sm:grid-cols-2 gap-3 mb-3">
           <Select label="Rôle" value={role} onChange={setRole} options={[{ value: '', label: 'Tous les rôles' }, ...CW_ROLES_ETAB.map(r => ({ value: r.id, label: r.label }))]} />
           <Select label="Thème" value={theme} onChange={setTheme} options={[{ value: '', label: 'Tous les thèmes' }, ...Object.entries(CW_THEMES_REF).map(([v, l]) => ({ value: v, label: l }))]} />
-          <Input label="Rechercher" value={q} onChange={setQ} placeholder="interprète, recrutement…" />
         </div>
-        <p className="text-sm text-gray-600 mb-3">{l.length === fiches.length ? `${l.length} fiches.` : `${l.length} fiches sur ${fiches.length}.`} {l.length < fiches.length && <button className="underline mr-2" onClick={() => { setRole(''); setTheme(''); setQ(''); }}>Voir toutes les fiches</button>}<a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Comment le référentiel a été construit</a></p>
+        <div className="mb-4">
+          <label htmlFor="cw-ref-q" className="block text-sm font-medium text-gray-700 mb-1">Décrivez votre situation</label>
+          <div className="relative">
+            <Search className="w-5 h-5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <input id="cw-ref-q" type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Par exemple : des patient·e·s sourd·e·s ne comprennent pas les consignes" className="w-full pl-10 pr-3 py-3 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-base" />
+          </div>
+          <p className="text-xs text-gray-500 mt-1">Écrivez avec vos mots. Les fiches les plus proches s’affichent en premier.</p>
+        </div>
+        <p className="text-sm text-gray-600 mb-3">{q.trim() ? `${l.length} fiche${l.length > 1 ? 's' : ''} trouvée${l.length > 1 ? 's' : ''}, de la plus proche à la moins proche.` : l.length === fiches.length ? `${l.length} fiches.` : `${l.length} fiches sur ${fiches.length}.`} {l.length < fiches.length && <button className="underline mr-2" onClick={() => { setRole(''); setTheme(''); setQ(''); }}>Voir toutes les fiches</button>}<a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Comment le référentiel a été construit</a></p>
         <div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div>
         <Card className="p-4 mt-5 bg-gray-50">
           <h3 className="text-sm font-semibold mb-2">Niveaux de preuve</h3>
@@ -6388,11 +6458,12 @@ function ReferentielPage() {
   );
 }
 
-const CW_ROLE_ICONES = { audit: ClipboardList, direction: Building, qualite: ShieldCheck, rh: Users, equipe: Stethoscope, conseil: Briefcase, canton: MapPin, surveillance: Scale, commune: Home, federal: Globe };
-const CW_OUTIL_ICONES = { rapports: BarChart3, 'etab-alertes': AlertTriangle, 'etab-gouvernance': FileText, opendata: Download, referentiel: BookOpen, 'etab-rh': Users, maturite: TrendingUp, methodology: BookOpen, moderation: Lock };
+const CW_ROLE_ICONES = { citoyen: Eye, audit: ClipboardList, direction: Building, qualite: ShieldCheck, rh: Users, equipe: Stethoscope, conseil: Briefcase, canton: MapPin, surveillance: Scale, commune: Home, federal: Globe };
+const CW_OUTIL_ICONES = { observation: Eye, rapports: BarChart3, 'etab-alertes': AlertTriangle, 'etab-gouvernance': FileText, opendata: Download, referentiel: BookOpen, 'etab-rh': Users, maturite: TrendingUp, methodology: BookOpen, moderation: Lock };
 const CW_GROUPES_ROLES = [
   ['Dans l’établissement', ['direction', 'qualite', 'rh', 'equipe', 'conseil']],
   ['Autorités et surveillance', ['canton', 'surveillance', 'audit', 'commune', 'federal']],
+  ['Tout le monde', ['citoyen']],
 ];
 function EtabAccueil() {
   const { setView } = useApp();
@@ -6533,6 +6604,72 @@ const CW_QUESTIONS_CONTROLE = [
     'Qui tranche un désaccord entre responsables, et où cette règle est-elle écrite?',
     'Quelles mesures prises en période de crise sont maintenues, et qui en répond?'] },
 ];
+// Grille d'observation citoyenne : faits observables dans les espaces ouverts au public (inspirée du « 15 Steps Challenge » du NHS).
+const CW_GRILLE_OBSERVATION = [
+  ['Accueil et orientation', ['La signalétique existe en plusieurs langues ou avec des pictogrammes.', 'Le personnel d’accueil se présente et propose son aide.', 'Le temps d’attente est affiché ou annoncé.']],
+  ['Langue et compréhension', ['Une affiche indique comment obtenir un·e interprète.', 'Des documents existent en plusieurs langues ou en langage facile à lire.']],
+  ['Accessibilité', ['L’entrée, les toilettes et les guichets sont accessibles en fauteuil roulant.', 'Une aide pour les personnes sourdes ou malentendantes est signalée.']],
+  ['Droits et plaintes', ['Les droits des patient·e·s sont affichés.', 'La façon de faire une plainte ou de joindre une médiation est affichée.', 'Un moyen de signaler une situation de façon anonyme est indiqué.']],
+  ['Respect et confidentialité', ['À l’accueil, les informations personnelles ne s’entendent pas à côté.', 'Les propos et attitudes observés sont respectueux envers chaque personne.']],
+];
+function ObservationCitoyenne() {
+  const { DB } = useApp();
+  const [etab, setEtab] = useState('');
+  const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
+  const [rep, setRep] = useState({});
+  const [notes, setNotes] = useState('');
+  const inst = DB.institutions.find(i => i.id === etab);
+  const choix = [['oui', 'Oui'], ['non', 'Non'], ['pasvu', 'Pas vu']];
+  const total = CW_GRILLE_OBSERVATION.reduce((n, [, l]) => n + l.length, 0);
+  const faits = Object.keys(rep).length;
+  const telecharger = () => {
+    const lignes = [['Établissement', inst ? inst.fullName : ''], ['Date', date], [], ['Domaine', 'Point observé', 'Réponse']];
+    CW_GRILLE_OBSERVATION.forEach(([d, l]) => l.forEach(x => lignes.push([d, x, (choix.find(c => c[0] === rep[x]) || ['', ''])[1]])));
+    lignes.push([], ['Notes', notes]);
+    const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
+    const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    const el = document.createElement('a'); el.href = u; el.download = 'carewatch_observation_' + (etab || 'etablissement') + '_' + date + '.csv'; el.click(); URL.revokeObjectURL(u);
+  };
+  return (
+    <div className="p-4 md:p-8 max-w-3xl mx-auto">
+      <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Sous-veillance</p>
+      <h2 className="text-2xl font-bold text-gray-900 mb-2">Observer un établissement</h2>
+      <p className="text-gray-700 mb-4">Patient·e, proche, auditeur·rice ou simple citoyen·ne : chacun peut vérifier sur place les engagements d’un établissement. Cette grille dure 20 minutes environ.</p>
+      <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 mb-5">
+        <p className="font-semibold text-amber-900 mb-1">Règles de l’observation</p>
+        <ul className="list-disc pl-5 text-sm text-amber-900 space-y-0.5">
+          <li>Restez dans les espaces ouverts au public : entrée, accueil, salles d’attente, couloirs.</li>
+          <li>Ne photographiez et ne filmez personne. N’interrogez pas les patient·e·s.</li>
+          <li>Notez des faits, jamais de noms.</li>
+          <li>En cas d’urgence ou de danger, prévenez le personnel.</li>
+        </ul>
+      </div>
+      <div className="grid sm:grid-cols-2 gap-3 mb-5">
+        <Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} />
+        <div><label htmlFor="cw-obs-date" className="block text-sm font-medium text-gray-700 mb-1">Date de la visite</label><input id="cw-obs-date" type="date" value={date} onChange={e => setDate(e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200" /></div>
+      </div>
+      <div className="space-y-4">
+        {CW_GRILLE_OBSERVATION.map(([d, l]) => (
+          <section key={d} className="rounded-2xl border border-gray-200 bg-white p-4">
+            <h3 className="font-semibold text-gray-900 mb-2">{d}</h3>
+            <ul className="space-y-3">{l.map(x => (
+              <li key={x}>
+                <p className="text-sm text-gray-800 mb-1.5">{x}</p>
+                <div role="radiogroup" aria-label={x} className="flex flex-wrap gap-2">{choix.map(([v, t]) => (
+                  <button key={v} role="radio" aria-checked={rep[x] === v} onClick={() => setRep({ ...rep, [x]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[x] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
+              </li>))}</ul>
+          </section>
+        ))}
+      </div>
+      <div className="mt-4"><TextArea label="Vos notes (faits observés, sans nom)" value={notes} onChange={setNotes} rows={4} maxLength={2000} /></div>
+      <div className="rounded-2xl border border-gray-200 bg-gray-50 p-4 mt-4 flex flex-col sm:flex-row sm:items-center gap-3">
+        <p className="flex-1 text-sm text-gray-700">{faits} point{faits > 1 ? 's' : ''} sur {total} renseigné{faits > 1 ? 's' : ''}. Envoyez le fichier à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a> pour qu’il compte dans le suivi de l’établissement.</p>
+        <Button size="sm" onClick={telecharger} disabled={!etab}>Télécharger la grille remplie</Button>
+      </div>
+    </div>
+  );
+}
+
 function EtabGouvernancePage() {
   const { DB } = useApp();
   const d = useAlertesPubliques();
