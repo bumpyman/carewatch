@@ -39,8 +39,10 @@
       .items-baseline{align-items:baseline}.list-decimal{list-style-type:decimal}.max-h-\[92vh\]{max-height:92vh}
       .bg-amber-700{background-color:#b45309}
       .bg-teal-700{background-color:#0f766e}.bg-white\/20{background-color:rgba(255,255,255,.2)}.h-9{height:2.25rem}.w-9{width:2.25rem}.leading-snug{line-height:1.375}
-      .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      .top-3{top:.75rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      @media (min-width:640px){.sm\:flex-1{flex:1 1 0%}.sm\:gap-4{gap:1rem}.sm\:mb-0{margin-bottom:0}}
       @media (min-width:768px){.md\:mx-8{margin-left:2rem;margin-right:2rem}}
+      @media (min-width:1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
         * { font-family: system-ui, -apple-system, sans-serif; }
         
         /* ============================================
@@ -6268,19 +6270,19 @@ const CW_RENONCEMENT = { oui: 'Oui', non: 'Non', ne_sait_pas: 'Ne sait pas' };
 // Architecture : docs/Architecture_volet_Etablissements.md
 // ============================================================================
 const CW_ROLES_ETAB = [
-  { id: 'direction', label: 'Direction d’établissement', interet: 'Savoir où sont les problèmes, décider des mesures et suivre leur avancement.',
+  { id: 'direction', label: 'Direction d’établissement', court: 'Direction générale, des soins, médicale', interet: 'Savoir où sont les problèmes, décider des mesures et suivre leur avancement.',
     indicateurs: ['Discrimination vécue, par service et par motif', 'Alertes ouvertes et échéances', 'Réponses données dans les quatorze jours', 'Stade de maturité en équité'],
     outils: [['etab-alertes', 'Alertes et plan d’action'], ['referentiel', 'Référentiel des mesures'], ['maturite', 'Maturité en équité'], ['rapports', 'Indicateurs et comparaisons']] },
-  { id: 'qualite', label: 'Direction des soins, qualité et sécurité', interet: 'Améliorer la qualité et la sécurité des soins reçus par chaque patient·e.',
+  { id: 'qualite', label: 'Direction des soins, qualité et sécurité', court: 'Qualité, sécurité des patient·e·s, gestion des risques', interet: 'Améliorer la qualité et la sécurité des soins reçus par chaque patient·e.',
     indicateurs: ['Discrimination vécue par les patient·e·s', 'Renoncement aux soins après une expérience', 'Partenariat de soins, vu par les patient·e·s et par le personnel', 'Personnel qui renonce à déclarer une erreur'],
     outils: [['etab-alertes', 'Alertes et plan d’action'], ['referentiel', 'Référentiel des mesures'], ['barometre', 'Résultats du questionnaire']] },
-  { id: 'rh', label: 'Ressources humaines, diversité et inclusion', interet: 'Protéger le personnel, prévenir l’épuisement et les représailles, recruter et promouvoir sur des critères écrits.',
+  { id: 'rh', label: 'Ressources humaines, diversité et inclusion', court: 'Ressources humaines, santé au travail, formation', interet: 'Protéger le personnel, prévenir l’épuisement et les représailles, recruter et promouvoir sur des critères écrits.',
     indicateurs: ['Épuisement et leadership vécu', 'Qualité de vie au travail', 'Sécurité pour parler, cadres et équipes séparés', 'Mesures défavorables après un signalement'],
     outils: [['etab-rh', 'Ressources humaines'], ['referentiel', 'Référentiel des mesures'], ['maturite', 'Maturité en équité']] },
-  { id: 'equipe', label: 'Cadres de service et représentation du personnel', interet: 'Suivre la situation de son service et les engagements pris.',
+  { id: 'equipe', label: 'Cadres de service et représentation du personnel', court: 'Cadres de service, infirmier·ère·s chef·fe·s, médecins cadres', interet: 'Suivre la situation de son service et les engagements pris.',
     indicateurs: ['Indicateurs du service', 'Alertes du service et décisions prises', 'Sécurité pour parler dans les équipes'],
     outils: [['etab-alertes', 'Alertes et plan d’action'], ['etab-rh', 'Ressources humaines'], ['referentiel', 'Référentiel des mesures']] },
-  { id: 'conseil', label: 'Conseil d’administration', interet: 'Vérifier que les décisions sont prises, écrites et tenues, et que la culture de l’établissement protège patient·e·s et personnel.',
+  { id: 'conseil', label: 'Conseil d’administration', court: 'Conseil d’administration ou de fondation', interet: 'Vérifier que les décisions sont prises, écrites et tenues, et que la culture de l’établissement protège patient·e·s et personnel.',
     indicateurs: ['Alertes sans décision écrite depuis plus de trois mois', 'Échéances dépassées et alertes rouvertes', 'Stade de maturité déclaré'],
     outils: [['etab-gouvernance', 'Rapport de gouvernance'], ['etab-alertes', 'Alertes par établissement'], ['referentiel', 'Référentiel des mesures']] },
   { id: 'canton', label: 'Autorités cantonales', court: 'Office et département de la santé, cohésion sociale, Conseil d’État', interet: 'Comparer les établissements du canton, suivre leurs engagements et réduire les inégalités.',
@@ -6295,9 +6297,9 @@ const CW_ROLES_ETAB = [
   { id: 'citoyen', ref: 'canton', label: 'Patient·e·s, proches et citoyen·ne·s', court: 'Toute personne qui veut vérifier les engagements d’un établissement', interet: 'Observer et vérifier depuis le terrain. Les personnes concernées contrôlent à leur tour les institutions : c’est la sous-veillance.',
     indicateurs: ['Alertes publiques par établissement et suites données', 'Note d’équité et motifs signalés', 'Stade de maturité déclaré par l’établissement'],
     outils: [['observation', 'Grille d’observation sur place'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Questions à poser'], ['opendata', 'Données ouvertes']] },
-  { id: 'commune', ref: 'canton', label: 'Communes', interet: 'Faciliter l’accès aux soins de la population et soutenir les associations locales.',
-    indicateurs: ['Résultats du canton et de la région', 'Renoncement aux soins après une expérience', 'Motifs les plus souvent signalés'],
-    outils: [['rapports', 'Indicateurs et comparaisons'], ['referentiel', 'Référentiel des mesures'], ['opendata', 'Données ouvertes']] },
+  { id: 'commune', ref: 'canton', label: 'Communes', court: 'Exécutif communal, action sociale, intégration, EMS et soins à domicile', interet: 'Selon le canton, les communes gèrent ou financent des EMS, l’aide et les soins à domicile, l’action sociale et l’intégration. CareWatch les aide à repérer les obstacles aux soins de leurs habitant·e·s et à agir avec les associations locales.',
+    indicateurs: ['Résultats des établissements de la région, dont les EMS', 'Renoncement aux soins après une expérience', 'Motifs les plus souvent signalés', 'Observations citoyennes des établissements proches'],
+    outils: [['rapports', 'Indicateurs et comparaisons'], ['observation', 'Organiser des observations avec les habitant·e·s'], ['referentiel', 'Référentiel des mesures'], ['opendata', 'Données ouvertes']] },
   { id: 'federal', label: 'Autorités et commissions fédérales', court: 'CFQ, CFR, OFSP', interet: 'Disposer d’une mesure systématique et comparable de l’équité des soins, reliée à la qualité des prestations, et suivre les discriminations dans les soins, dont le racisme.',
     indicateurs: ['Indicateurs comparables entre cantons', 'Couverture de la mesure', 'Lien avec les indicateurs de qualité publiés'],
     outils: [['rapports', 'Indicateurs et comparaisons'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
@@ -6424,8 +6426,7 @@ function ReferentielPage() {
   const l = (q.trim() && cwRechercheFiches(base, q)) || (q.trim() ? [] : base);
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <h2 className="text-xl font-bold mb-1">Référentiel des mesures</h2>
-      <p className="text-gray-600 mb-2">Bonnes pratiques et mesures correctives pour l’équité des soins et le climat de travail. Chaque fiche dit comment faire, l’état des preuves et ses limites.</p>
+      <EnteteVolet surtitre="Espace des responsables" titre="Référentiel des mesures" icone={BookOpen}>Bonnes pratiques et mesures correctives pour l’équité des soins et le climat de travail. Chaque fiche dit comment faire, l’état des preuves et ses limites.</EnteteVolet>
       <p className="text-sm text-gray-600 mb-5">Les fiches sont proposées automatiquement dans les alertes et les tableaux de bord. Une veille les revoit chaque mois.{ref && ref.revise_le ? ` Dernière révision le ${cwDateCourte(ref.revise_le)}.` : ''}</p>
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
       {ref && fiches.length === 0 && <Card className="p-5"><p className="text-sm text-gray-600">Le référentiel est en préparation. Les premières fiches sont en cours de vérification.</p></Card>}
@@ -6466,16 +6467,29 @@ const CW_GROUPES_ROLES = [
   ['Autorités et surveillance', ['canton', 'surveillance', 'audit', 'commune', 'federal']],
   ['Tout le monde', ['citoyen']],
 ];
+// En-tête commun des pages : surtitre, titre, phrase courte, icône.
+function EnteteVolet({ surtitre, titre, icone: I, children }) {
+  return (
+    <header className="flex items-start gap-4 mb-6">
+      {I && <span className="w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center flex-shrink-0 shadow-sm"><I className="w-6 h-6" /></span>}
+      <div>
+        {surtitre && <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-0.5">{surtitre}</p>}
+        <h2 className="text-2xl font-bold text-gray-900 leading-tight">{titre}</h2>
+        {children && <p className="text-gray-600 mt-1">{children}</p>}
+      </div>
+    </header>
+  );
+}
+
 function EtabAccueil() {
   const { setView } = useApp();
   const [role, setRoleEtat] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
-  const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} };
+  const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} setTimeout(() => { const el = document.getElementById('cw-fiche-role'); if (el) { el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); el.focus({ preventScroll: true }); } }, 50); };
   const r = CW_ROLES_ETAB.find(x => x.id === role);
   const IconeRole = r ? (CW_ROLE_ICONES[r.id] || Building) : Building;
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Espace des responsables</p>
-      <h2 className="text-2xl font-bold text-gray-900 mb-5">Choisissez votre rôle</h2>
+      <EnteteVolet surtitre="Espace des responsables" titre="Choisissez votre rôle" icone={Building} />
       <div role="radiogroup" aria-label="Votre rôle">
         {CW_GROUPES_ROLES.map(([titre, ids]) => (
           <section key={titre} className="mb-5">
@@ -6491,7 +6505,7 @@ function EtabAccueil() {
         ))}
       </div>
       {r && (
-        <div className="rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden mb-6">
+        <div id="cw-fiche-role" tabIndex={-1} style={{ scrollMarginTop: '1rem' }} className="rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden mb-6 focus:outline-none">
           <div className="bg-teal-700 text-white p-5 flex items-start gap-4">
             <span className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0"><IconeRole className="w-6 h-6" /></span>
             <div><h3 className="text-lg font-bold">{r.label}</h3><p className="text-sm text-teal-50 mt-1">{r.interet}</p></div>
@@ -6535,9 +6549,20 @@ function EtabAlertesPage() {
   const nom = id => { const i = DB.institutions.find(x => x.id === id); return i ? i.fullName : id; };
   const lignes = d && d.liste ? Object.entries(d.liste).sort((a, b) => (b[1].sans_decision_90j - a[1].sans_decision_90j) || (b[1].ouvertes - a[1].ouvertes)) : [];
   return (
-    <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <h2 className="text-xl font-bold mb-4">Alertes et plan d’action</h2>
-      <ol className="grid sm:grid-cols-4 gap-2 mb-5 text-sm">{['Dès 3 témoignages vérifiés sur le même service et le même motif, en 12 mois, le comité d’éthique et de vigilance examine la situation', 'Dès 5, l’établissement reçoit l’alerte et décide d’une mesure', 'Une fonction en répond, avec une date', 'La mesure faite, l’établissement écrit son bilan et clôt l’alerte'].map((t, i) => <li key={t} className="p-3 rounded-xl bg-gray-50 border border-gray-200"><span className="block text-xs text-teal-700 font-semibold">Étape {i + 1}</span>{t}</li>)}</ol>
+    <div className="p-4 md:p-8 max-w-4xl mx-auto">
+      <EnteteVolet surtitre="Espace des responsables" titre="Alertes et plan d’action" icone={AlertTriangle}>Quand plusieurs personnes décrivent le même problème, une alerte s’ouvre et l’établissement doit y répondre.</EnteteVolet>
+      <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+        {[[Users, 'Dès 3 témoignages', 'Même service, même motif, en 12 mois. Le comité d’éthique et de vigilance examine la situation.'],
+          [Bell, 'Dès 5 témoignages', 'L’établissement reçoit l’alerte et décide d’une mesure.'],
+          [Calendar, 'Une fonction responsable', 'Elle porte la mesure, avec une date prévue.'],
+          [CheckCircle, 'Le bilan', 'La mesure faite, l’établissement écrit son bilan et clôt l’alerte.']].map(([I, t, d], i) => (
+          <li key={t} className="relative rounded-2xl border border-gray-200 bg-white p-4">
+            <span className="absolute top-3 right-3 text-xs font-bold text-gray-300">{i + 1}</span>
+            <span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-2"><I className="w-5 h-5" /></span>
+            <p className="font-semibold text-gray-900 text-sm">{t}</p>
+            <p className="text-sm text-gray-600 mt-0.5">{d}</p>
+          </li>))}
+      </ol>
       <details className="mb-4 bg-gray-50 border border-gray-200 rounded-xl p-3 text-sm">
         <summary className="cursor-pointer font-semibold">Les mots de cette page</summary>
         <dl className="mt-2 space-y-1.5">{CW_GLOSSAIRE_TERMES.filter(([t]) => ['Alerte', 'Motif', 'Témoignage vérifié', 'Comité d’éthique et de vigilance', 'Mesure', 'Fonction responsable', 'Bilan de la mesure'].includes(t)).map(([t, d]) => <div key={t}><dt className="inline font-medium">{t}. </dt><dd className="inline text-gray-700">{d}</dd></div>)}</dl>
@@ -6548,6 +6573,10 @@ function EtabAlertesPage() {
         {!d && <p className="text-sm text-gray-500">Chargement…</p>}
         {d && d.absent && <p className="text-sm text-gray-600">Ces chiffres seront publiés après la prochaine mise à jour de la base.</p>}
         {d && d.liste && lignes.length === 0 && <p className="text-sm text-gray-600">Aucune alerte ouverte pour le moment.</p>}
+        {lignes.length > 0 && (
+          <div className="grid grid-cols-3 gap-2 mb-4">{[['Ouvertes', lignes.reduce((n, [, x]) => n + (x.ouvertes || 0), 0), 'text-gray-900'], ['Sans décision depuis 3 mois', lignes.reduce((n, [, x]) => n + (x.sans_decision_90j || 0), 0), 'text-rose-700'], ['Clôturées', lignes.reduce((n, [, x]) => n + (x.cloturees || 0), 0), 'text-teal-700']].map(([l, v, c]) => (
+            <div key={l} className="rounded-xl bg-gray-50 p-3"><p className={`text-2xl font-bold ${c}`}>{v}</p><p className="text-xs text-gray-600">{l}</p></div>))}</div>
+        )}
         {lignes.length > 0 && (
           <div className="overflow-x-auto"><table className="cw-tableau w-full text-sm">
             <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Établissement</th><th className="py-1 pr-3">Ouvertes</th><th className="py-1 pr-3">Sans décision depuis plus de trois mois</th><th className="py-1 pr-3">Clôturées</th></tr></thead>
@@ -6573,9 +6602,10 @@ function EtabAlertesPage() {
 function EtabRhPage() {
   return (
     <div>
-      <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-2xl mx-auto">
-        <h2 className="text-xl font-bold mb-1">Ressources humaines</h2>
-        <p className="text-gray-600 mb-3">Le climat de travail compte pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</p>
+      <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-4xl mx-auto">
+        <EnteteVolet surtitre="Espace des responsables" titre="Ressources humaines" icone={Users}>Le climat de travail compte pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</EnteteVolet>
+        <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-4">{[[Activity, 'Épuisement'], [Users, 'Vécu du leadership'], [Heart, 'Qualité de vie au travail'], [MessageCircle, 'Sécurité pour parler'], [Eye, 'Renoncement à déclarer'], [Shield, 'Mesures défavorables après un signalement']].map(([I, t]) => (
+          <li key={t} className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white p-2.5 text-sm text-gray-800"><I className="w-4 h-4 text-teal-700 flex-shrink-0" />{t}</li>))}</ul>
         <Card className="p-4 mb-2">
           <p className="text-sm text-gray-700">Notre questionnaire rapide à destination du personnel permet de mesurer l’épuisement, le vécu du leadership, la qualité de vie au travail, le sentiment de sécurité pour parler, le taux de renoncement à déclarer et le taux de mesures défavorables mises en place après un signalement. Les cadres et les équipes sont comptés à part. Un groupe de moins de cinq réponses reste masqué.</p>
           <MesuresProposees declencheurs={['indicateur:securite_parler', 'indicateur:renonce_declarer', 'indicateur:represailles', 'indicateur:epuisement', 'indicateur:leadership']} />
@@ -6613,61 +6643,114 @@ const CW_GRILLE_OBSERVATION = [
   ['Droits et plaintes', ['Les droits des patient·e·s sont affichés.', 'La façon de faire une plainte ou de joindre une médiation est affichée.', 'Un moyen de signaler une situation de façon anonyme est indiqué.']],
   ['Respect et confidentialité', ['À l’accueil, les informations personnelles ne s’entendent pas à côté.', 'Les propos et attitudes observés sont respectueux envers chaque personne.']],
 ];
+const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le'], ['responsable', 'Responsable'], ['auditeur', 'Auditeur·rice ou inspecteur·rice'], ['citoyen', 'Citoyen·ne']];
+const cwObsCle = (d, q) => 'd' + d + 'q' + q;
 function ObservationCitoyenne() {
   const { DB } = useApp();
   const [etab, setEtab] = useState('');
   const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
+  const [profil, setProfil] = useState('');
   const [rep, setRep] = useState({});
   const [notes, setNotes] = useState('');
+  const [etat, setEtat] = useState('');
+  const [pub, setPub] = useState(null);
   const inst = DB.institutions.find(i => i.id === etab);
   const choix = [['oui', 'Oui'], ['non', 'Non'], ['pasvu', 'Pas vu']];
   const total = CW_GRILLE_OBSERVATION.reduce((n, [, l]) => n + l.length, 0);
   const faits = Object.keys(rep).length;
+  useEffect(() => { setPub(null); if (!etab || !window.cwDb) return; window.cwDb.rpc('observations_publiques', { p_etab: etab }).then(({ data, error }) => setPub(error ? { absent: true } : data)); }, [etab]);
+  const envoyer = async () => {
+    setEtat('envoi');
+    const { error } = await window.cwDb.rpc('observation_soumettre', { p: { etablissement_id: etab, date_visite: date, profil, reponses: rep, notes } });
+    if (error) setEtat('erreur:' + (error.message || '')); else { setEtat('ok'); setRep({}); setNotes(''); }
+  };
   const telecharger = () => {
     const lignes = [['Établissement', inst ? inst.fullName : ''], ['Date', date], [], ['Domaine', 'Point observé', 'Réponse']];
-    CW_GRILLE_OBSERVATION.forEach(([d, l]) => l.forEach(x => lignes.push([d, x, (choix.find(c => c[0] === rep[x]) || ['', ''])[1]])));
+    CW_GRILLE_OBSERVATION.forEach(([d, l], i) => l.forEach((x, j) => lignes.push([d, x, (choix.find(c => c[0] === rep[cwObsCle(i, j)]) || ['', ''])[1]])));
     lignes.push([], ['Notes', notes]);
     const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
     const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
     const el = document.createElement('a'); el.href = u; el.download = 'carewatch_observation_' + (etab || 'etablissement') + '_' + date + '.csv'; el.click(); URL.revokeObjectURL(u);
   };
+  const pret = etab && profil && faits >= 5;
   return (
-    <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Sous-veillance</p>
-      <h2 className="text-2xl font-bold text-gray-900 mb-2">Observer un établissement</h2>
-      <p className="text-gray-700 mb-4">Patient·e, proche, professionnel·le, responsable, auditeur·rice ou citoyen·ne : chacun peut vérifier sur place les engagements d’un établissement. Comptez 20 minutes environ.</p>
-      <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 mb-5">
-        <p className="font-semibold text-amber-900 mb-1">Règles de l’observation</p>
-        <ul className="list-disc pl-5 text-sm text-amber-900 space-y-0.5">
-          <li>Restez dans les espaces ouverts au public : entrée, accueil, salles d’attente, couloirs.</li>
+    <div className="p-4 md:p-8 max-w-4xl mx-auto">
+      <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, professionnel·le, responsable, auditeur·rice ou citoyen·ne : chacun peut vérifier sur place les engagements d’un établissement. Comptez 20 minutes environ.</EnteteVolet>
+      <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Les espaces ouverts au public : entrée, accueil, salles d’attente.'], [ClipboardList, 'Cochez', 'Oui, Non ou Pas vu, point par point.'], [ShieldCheck, 'Envoyez', 'L’équipe vérifie. Dès 3 observations validées, les résultats sont publiés.']].map(([I, t, d], i) => (
+        <li key={t} className="rounded-2xl border border-gray-200 bg-white p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-2"><I className="w-5 h-5" /></span><p className="font-semibold text-gray-900 text-sm">{i + 1}. {t}</p><p className="text-sm text-gray-600 mt-0.5">{d}</p></li>))}</ol>
+      <details className="rounded-2xl border border-amber-200 bg-amber-50 p-4 mb-5">
+        <summary className="cursor-pointer font-semibold text-amber-900">Règles de l’observation</summary>
+        <ul className="list-disc pl-5 text-sm text-amber-900 space-y-0.5 mt-2">
+          <li>Restez dans les espaces ouverts au public.</li>
           <li>Ne photographiez et ne filmez personne. N’interrogez pas les patient·e·s.</li>
           <li>Notez des faits, jamais de noms.</li>
           <li>En cas d’urgence ou de danger, prévenez le personnel.</li>
         </ul>
+      </details>
+      <div className="grid sm:grid-cols-3 gap-3 mb-5">
+        <Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} />
+        <Select label="Vous êtes" value={profil} onChange={setProfil} options={[{ value: '', label: 'Choisissez' }, ...CW_PROFILS_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
+        <div><label htmlFor="cw-obs-date" className="block text-sm font-medium text-gray-700 mb-1">Date de la visite</label><input id="cw-obs-date" type="date" value={date} max={new Date().toISOString().slice(0, 10)} onChange={e => setDate(e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200" /></div>
       </div>
-      <div className="grid sm:grid-cols-2 gap-3 mb-5">
-        <Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} />
-        <div><label htmlFor="cw-obs-date" className="block text-sm font-medium text-gray-700 mb-1">Date de la visite</label><input id="cw-obs-date" type="date" value={date} onChange={e => setDate(e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200" /></div>
-      </div>
+      {etab && pub && !pub.absent && (
+        <div className="rounded-2xl border border-teal-200 bg-teal-50 p-4 mb-5 text-sm">
+          <p className="font-semibold text-teal-900 mb-1">Déjà observé dans cet établissement</p>
+          {pub.n < 3 ? <p className="text-teal-900">{pub.n} observation{pub.n > 1 ? 's' : ''} validée{pub.n > 1 ? 's' : ''} en 12 mois. Les résultats sont publiés dès 3.</p> : (
+            <ul className="space-y-1">{CW_GRILLE_OBSERVATION.flatMap(([, l], i) => l.map((x, j) => { const v = (pub.points || {})[cwObsCle(i, j)]; if (!v || !(v.oui + v.non)) return null; const pc = Math.round(100 * v.oui / (v.oui + v.non)); return (
+              <li key={x} className="flex items-center gap-3"><span className="w-12 text-right font-semibold text-teal-900">{pc} %</span><span className="flex-1 text-gray-800">{x}</span></li>); })).filter(Boolean)}</ul>)}
+          {pub.n >= 3 && <p className="text-xs text-teal-800 mt-2">Part de « Oui » sur {pub.n} observations validées en 12 mois.</p>}
+        </div>
+      )}
       <div className="space-y-4">
-        {CW_GRILLE_OBSERVATION.map(([d, l]) => (
+        {CW_GRILLE_OBSERVATION.map(([d, l], i) => (
           <section key={d} className="rounded-2xl border border-gray-200 bg-white p-4">
             <h3 className="font-semibold text-gray-900 mb-2">{d}</h3>
-            <ul className="space-y-3">{l.map(x => (
-              <li key={x}>
-                <p className="text-sm text-gray-800 mb-1.5">{x}</p>
-                <div role="radiogroup" aria-label={x} className="flex flex-wrap gap-2">{choix.map(([v, t]) => (
-                  <button key={v} role="radio" aria-checked={rep[x] === v} onClick={() => setRep({ ...rep, [x]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[x] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
-              </li>))}</ul>
+            <ul className="space-y-3">{l.map((x, j) => { const k = cwObsCle(i, j); return (
+              <li key={x} className="sm:flex sm:items-center sm:gap-4">
+                <p className="text-sm text-gray-800 mb-1.5 sm:mb-0 sm:flex-1">{x}</p>
+                <div role="radiogroup" aria-label={x} className="flex gap-2 flex-shrink-0">{choix.map(([v, t]) => (
+                  <button key={v} role="radio" aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
+              </li>); })}</ul>
           </section>
         ))}
       </div>
       <div className="mt-4"><TextArea label="Vos notes (faits observés, sans nom)" value={notes} onChange={setNotes} rows={4} maxLength={2000} /></div>
-      <div className="rounded-2xl border border-gray-200 bg-gray-50 p-4 mt-4 flex flex-col sm:flex-row sm:items-center gap-3">
-        <p className="flex-1 text-sm text-gray-700">{faits} point{faits > 1 ? 's' : ''} sur {total} renseigné{faits > 1 ? 's' : ''}. Envoyez le fichier à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a> pour qu’il compte dans le suivi de l’établissement.</p>
-        <Button size="sm" onClick={telecharger} disabled={!etab}>Télécharger la grille remplie</Button>
+      <div className="rounded-2xl border border-gray-200 bg-gray-50 p-4 mt-4">
+        <div className="flex items-center gap-3 mb-3"><div className="flex-1 h-2 rounded-full bg-gray-200 overflow-hidden"><div className="h-full bg-teal-600" style={{ width: (100 * faits / total) + '%' }} /></div><span className="text-sm text-gray-700">{faits} / {total}</span></div>
+        {etat === 'ok' ? <p className="text-sm text-teal-800 font-medium">Merci. Votre observation est envoyée. L’équipe la vérifie avant de la compter.</p> : (
+          <div className="flex flex-col sm:flex-row gap-2 sm:items-center">
+            <p className="flex-1 text-sm text-gray-600">{pret ? 'Votre observation est prête.' : 'Choisissez l’établissement, votre profil et répondez à 5 points au moins.'}</p>
+            <Button variant="secondary" size="sm" onClick={telecharger} disabled={!etab}>Garder une copie</Button>
+            <Button size="sm" onClick={envoyer} disabled={!pret || etat === 'envoi'}>{etat === 'envoi' ? 'Envoi…' : 'Envoyer l’observation'}</Button>
+          </div>)}
+        {etat.startsWith('erreur:') && <p className="text-sm text-rose-700 mt-2">L’envoi n’a pas abouti. {etat.slice(7)}</p>}
       </div>
     </div>
+  );
+}
+
+function AdminObservations({ signaler }) {
+  const { DB } = useApp();
+  const [l, setL] = useState(null);
+  const nomEtab = id => { const i = (DB.institutions || []).find(x => x.id === id); return i ? i.fullName : id; };
+  const charger = () => window.cwDb.rpc('admin_observations').then(({ data, error }) => { if (error) { signaler('Observations indisponibles : ' + (error.message || '')); setL([]); } else setL(Array.isArray(data) ? data : []); });
+  useEffect(() => { charger(); }, []);
+  const statuer = async (id, st) => { const motif = st === 'rejete' ? (window.prompt('Motif du rejet') || '') : null; const { error } = await window.cwDb.rpc('admin_observation_statut', { p_id: id, p_statut: st, p_motif: motif }); if (error) signaler(error.message); else charger(); };
+  if (!l) return <p className="text-sm text-gray-600">Chargement…</p>;
+  const lib = { a_verifier: ['À vérifier', 'bg-amber-100 text-amber-800'], valide: ['Validée', 'bg-teal-100 text-teal-800'], rejete: ['Rejetée', 'bg-gray-100 text-gray-700'] };
+  return (
+    <Card className="p-4">
+      <h3 className="font-semibold mb-1">Observations citoyennes</h3>
+      <p className="text-sm text-gray-600 mb-3">Validez une observation si elle décrit des faits, sans nom. Les résultats d’un établissement sont publiés dès 3 observations validées.</p>
+      {l.length === 0 ? <p className="text-sm text-gray-600">Aucune observation.</p> : (
+        <ul className="space-y-2">{l.map(o => { const r = o.reponses || {}; const n = k => Object.values(r).filter(v => v === k).length; const [t, c] = lib[o.statut] || [o.statut, '']; return (
+          <li key={o.id} className="rounded-xl border border-gray-200 p-3 text-sm">
+            <p className="flex flex-wrap items-center gap-2"><span className="font-medium">{nomEtab(o.etablissement_id)}</span><span className="text-gray-500">{cwDateCourte(o.date_visite)} · {(CW_PROFILS_OBS.find(x => x[0] === o.profil) || ['', o.profil])[1]}</span><span className={`px-2 py-0.5 rounded text-xs ${c}`}>{t}</span></p>
+            <p className="text-gray-600 mt-1">Oui {n('oui')} · Non {n('non')} · Pas vu {n('pasvu')}</p>
+            {o.notes && <p className="text-gray-800 mt-1 whitespace-pre-wrap">{o.notes}</p>}
+            <div className="flex gap-2 mt-2">{o.statut !== 'valide' && <Button size="sm" onClick={() => statuer(o.id, 'valide')}>Valider</Button>}{o.statut !== 'rejete' && <Button size="sm" variant="secondary" onClick={() => statuer(o.id, 'rejete')}>Rejeter</Button>}</div>
+          </li>); })}</ul>)}
+    </Card>
   );
 }
 
@@ -6683,8 +6766,7 @@ function EtabGouvernancePage() {
   const v = x => (x == null ? '-' : x);
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <h2 className="text-xl font-bold mb-1">Rapport de gouvernance</h2>
-      <p className="text-gray-600 mb-4">Pour le conseil d’administration, les autorités de surveillance, les auditeurs et les auditrices. Il montre le suivi des alertes et donne les questions de contrôle à poser à la direction.</p>
+      <EnteteVolet surtitre="Espace des responsables" titre="Rapport de gouvernance" icone={FileText}>Pour le conseil d’administration, les autorités de surveillance, les auditeurs et les auditrices. Il montre le suivi des alertes et donne les questions de contrôle à poser à la direction.</EnteteVolet>
       <div className="mb-4 cw-sans-impression"><Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>
       {inst && (
         <Card className="p-5 mb-4">
@@ -15075,7 +15157,7 @@ function ModerationPage({ integre }) {
     <>
     {carteCompte}
     <div className="flex flex-wrap gap-1.5 mb-4">
-      {[['tableau', 'Tableau de bord'], ['moderation', 'Modération'], ['questions', 'Questions'], ['alertes', 'Alertes'], ...(estAdmin ? [['referentiels', 'Référentiels'], ['acces', 'Accès et comptes']] : [])].map(([v, l]) => (
+      {[['tableau', 'Tableau de bord'], ['moderation', 'Modération'], ['questions', 'Questions'], ['alertes', 'Alertes'], ['observations', 'Observations'], ...(estAdmin ? [['referentiels', 'Référentiels'], ['acces', 'Accès et comptes']] : [])].map(([v, l]) => (
         <button key={v} onClick={() => setOnglet(v)} className={`px-3 py-1.5 rounded-full text-sm font-medium ${onglet === v ? 'bg-gray-800 text-white' : 'bg-gray-100 text-gray-700'}`}>{l}{v === 'moderation' && tousRecits ? ` · ${tousRecits.filter(r => !['verifie', 'publie', 'rejete', 'retire'].includes(r.statut)).length} à relire` : ''}</button>
       ))}
     </div>
@@ -15084,6 +15166,7 @@ function ModerationPage({ integre }) {
     {estAdmin && onglet === 'acces' && <><AdminAcces signaler={setMsg} dateFr={dateFr} />{carteNda}</>}
     {onglet === 'questions' && <AdminQuestions signaler={setMsg} />}
     {onglet === 'alertes' && <ComiteAlertes signaler={setMsg} />}
+    {onglet === 'observations' && <AdminObservations signaler={setMsg} />}
     {onglet === 'moderation' && (<>
     {!estAdmin && carteNda}
     {panneauModeration}
