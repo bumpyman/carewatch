@@ -1,0 +1,674 @@
+[
+ {
+  "id": "education-sante-culturellement-adaptee",
+  "titre": "Proposer une éducation à la santé adaptée à la langue et à la culture",
+  "theme": "patients",
+  "probleme": "Les programmes d'éducation pour les maladies chroniques sont souvent conçus pour des personnes qui parlent la langue locale. Les personnes migrantes ou allophones en profitent moins et gèrent leur maladie avec moins d'appui.",
+  "en_pratique": "Adapter les séances d'éducation au diabète et aux autres maladies chroniques. Les donner dans la langue de la personne, avec des exemples tirés de son alimentation et de sa vie. Les confier à des soignant·e·s formé·e·s ou à des agent·e·s de santé de la même communauté. Proposer des séances courtes, individuelles ou en petits groupes, près du lieu de vie.",
+  "pour_qui": [
+   "direction",
+   "equipe",
+   "canton"
+  ],
+  "declencheurs": [
+   "motif:language",
+   "motif:nationality",
+   "motif:ethnicity",
+   "motif:literacy",
+   "indicateur:discrimination_vecue"
+  ],
+  "niveau": "Efficace",
+  "pourquoi": "Une revue Cochrane de 33 essais et 7453 participant·e·s porte sur des personnes de minorités ethniques vivant avec un diabète de type 2 dans des pays riches. L'éducation adaptée à la culture abaisse l'hémoglobine glyquée (HbA1c, reflet du sucre dans le sang sur trois mois) de 0,4 point à 3 mois et de 0,5 point à 6 mois, avec une certitude élevée. L'effet reste visible à 24 mois (0,3 point, certitude modérée). Une revue réaliste des essais trouve les meilleurs résultats avec des agent·e·s de santé du même groupe, des aliments locaux et abordables, et un enseignement individuel dans un cadre informel.",
+  "limites": "La revue ne trouve pas d'effet sur la qualité de vie. Les essais viennent surtout des États-Unis et du Royaume-Uni. Aucun essai suisse n'a été trouvé.",
+  "references": [
+   {
+    "texte": "Attridge M, Creamer J, Ramsden M et al. Culturally appropriate health education for people in ethnic minority groups with type 2 diabetes mellitus. Cochrane Database Syst Rev. 2014;2014(9):CD006424. doi 10.1002/14651858.CD006424.pub3 PMID 25188210",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25188210/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Pottie K, Hadi A, Chen J et al. Realist review to understand the efficacy of culturally appropriate diabetes education programmes. Diabet Med. 2013;30(9):1017-25. doi 10.1111/dme.12188 PMID 23534455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23534455/",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "revise_le": "2026-12-11",
+  "mesures_liees": [
+   "agents-sante-communautaires-mediation",
+   "interpretariat-professionnel",
+   "communication-litteratie",
+   "teach-back"
+  ],
+  "exemples": [],
+  "presse": [],
+  "etapes": [
+   {
+    "titre": "Repérer les groupes concernés",
+    "qui": "service qualité",
+    "comment": "Croiser la langue et le pays de naissance avec les maladies chroniques suivies. Choisir une ou deux maladies prioritaires.",
+    "livrable": "liste des groupes prioritaires"
+   },
+   {
+    "titre": "Construire le programme avec les personnes concernées",
+    "qui": "équipe d'éducation thérapeutique",
+    "comment": "Associer des patient·e·s et des agent·e·s de santé de la communauté. Adapter les exemples, les aliments et les supports.",
+    "livrable": "programme adapté"
+   },
+   {
+    "titre": "Former les intervenant·e·s",
+    "qui": "responsable de la formation",
+    "comment": "Former des agent·e·s de santé de la communauté et des soignant·e·s. Prévoir une supervision.",
+    "livrable": "plan de formation"
+   },
+   {
+    "titre": "Organiser les séances",
+    "qui": "équipe d'éducation thérapeutique",
+    "comment": "Proposer des séances courtes, individuelles ou en petits groupes, dans la langue de la personne et près de son lieu de vie.",
+    "livrable": "calendrier des séances"
+   },
+   {
+    "titre": "Suivre les résultats",
+    "qui": "service qualité",
+    "comment": "Comparer l'HbA1c et la participation par langue, avant et après le programme.",
+    "livrable": "rapport annuel"
+   }
+  ],
+  "outils": [
+   {
+    "nom": "migesplus, informations de santé en plusieurs langues",
+    "type": "guide",
+    "url": "https://www.migesplus.ch/fr/",
+    "description": "Plateforme de la Croix-Rouge suisse, soutenue par l'OFSP. Brochures de santé en plusieurs langues et conseils pour concevoir des supports compréhensibles.",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "innovations": [
+   {
+    "texte": "Programmes confiés à des agent·e·s de santé du même groupe, avec des recettes à base d'ingrédients locaux et abordables. La revue réaliste associe ces choix à une meilleure participation et à une baisse de l'HbA1c.",
+    "references": [
+     {
+      "texte": "Pottie K, Hadi A, Chen J et al. Realist review to understand the efficacy of culturally appropriate diabetes education programmes. Diabet Med. 2013;30(9):1017-25. doi 10.1111/dme.12188 PMID 23534455",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23534455/",
+      "verifie_le": "2026-12-11"
+     }
+    ]
+   }
+  ],
+  "indicateur_suivi": {
+   "indicateur": "Part des patient·e·s allophones vivant avec un diabète qui ont suivi un programme adapté",
+   "source": "dossier patient et registre d'éducation thérapeutique",
+   "frequence": "chaque année",
+   "indicateur_carewatch": "indicateur:discrimination_vecue"
+  },
+  "revisions": []
+ },
+ {
+  "id": "rappels-vaccination-depistage",
+  "titre": "Envoyer des rappels et des invitations personnalisées pour la vaccination, le dépistage et les rendez-vous",
+  "theme": "patients",
+  "probleme": "Les personnes à faible revenu, peu scolarisées ou d'origine étrangère participent moins au dépistage et à la vaccination. Elles manquent aussi plus souvent des rendez-vous.",
+  "en_pratique": "Tenir une liste des personnes qui doivent recevoir un vaccin, un dépistage ou un rendez-vous. Leur envoyer un rappel par lettre, SMS ou téléphone, dans leur langue. Proposer une date fixe plutôt qu'une invitation ouverte. Relancer les personnes qui ne répondent pas. Pour le dépistage du cancer du côlon, envoyer le test à domicile.",
+  "pour_qui": [
+   "direction",
+   "qualite",
+   "canton"
+  ],
+  "declencheurs": [
+   "motif:socioeconomic",
+   "motif:language",
+   "motif:nationality",
+   "indicateur:renoncement"
+  ],
+  "niveau": "Efficace",
+  "pourquoi": "Une revue Cochrane de 75 études montre que les rappels et relances augmentent probablement la vaccination de 8 points de pourcentage (55 études, 138'625 participant·e·s, certitude modérée). Les cartes postales, les SMS et les appels automatiques sont efficaces avec une certitude élevée. Une autre revue Cochrane montre que l'invitation augmente la participation au dépistage du cancer du col de l'utérus (risque relatif 1,71, certitude modérée). Une lettre avec un rendez-vous fixé fait mieux qu'une invitation ouverte (1,61, certitude modérée). Une méta-analyse d'essais menés en milieu à faible revenu aux États-Unis trouve que l'envoi du test de dépistage du côlon à domicile double presque la participation (risque relatif 2,20). Une revue Cochrane trouve que les rappels par SMS augmentent la présence aux rendez-vous (certitude modérée).",
+  "limites": "Les revues Cochrane mesurent la participation et non l'écart entre groupes. La revue sur le dépistage note une forte hétérogénéité entre essais. L'effet des rappels sur la santé elle-même n'est pas mesuré.",
+  "references": [
+   {
+    "texte": "Jacobson Vann JC, Jacobson RM, Coyne-Beasley T et al. Patient reminder and recall interventions to improve immunization rates. Cochrane Database Syst Rev. 2018;1(1):CD003941. doi 10.1002/14651858.CD003941.pub3 PMID 29342498",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29342498/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Staley H, Shiraz A, Shreeve N et al. Interventions targeted at women to encourage the uptake of cervical screening. Cochrane Database Syst Rev. 2021;9(9):CD002834. doi 10.1002/14651858.CD002834.pub3 PMID 34694000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34694000/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Rubin L, Okitondo C, Haines L et al. Interventions to increase colorectal cancer screening adherence in low-income settings within the United States: A systematic review and meta-analysis. Prev Med. 2023;172:107522. doi 10.1016/j.ypmed.2023.107522 PMID 37137414",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37137414/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Gurol-Urganci I, de Jongh T, Vodopivec-Jamsek V et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013;2013(12):CD007458. doi 10.1002/14651858.CD007458.pub3 PMID 24310741",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24310741/",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "revise_le": "2026-12-11",
+  "mesures_liees": [
+   "navigation-patients",
+   "agents-sante-communautaires-mediation",
+   "reperage-besoin-linguistique",
+   "autoprelevement-hpv"
+  ],
+  "exemples": [],
+  "presse": [],
+  "etapes": [
+   {
+    "titre": "Constituer la liste des personnes concernées",
+    "qui": "service qualité ou programme cantonal de dépistage",
+    "comment": "Extraire du dossier ou du registre les personnes qui doivent recevoir un vaccin, un dépistage ou un rendez-vous. Noter leur langue.",
+    "livrable": "liste à jour"
+   },
+   {
+    "titre": "Rédiger les messages",
+    "qui": "équipe de communication avec migesplus",
+    "comment": "Écrire des messages courts en langage simple et les traduire dans les langues principales.",
+    "livrable": "modèles de lettres et de SMS"
+   },
+   {
+    "titre": "Envoyer les rappels",
+    "qui": "secrétariat",
+    "comment": "Envoyer une lettre avec une date fixe, puis un SMS quelques jours avant. Pour le côlon, envoyer le test à domicile.",
+    "livrable": "rappels envoyés"
+   },
+   {
+    "titre": "Relancer",
+    "qui": "secrétariat ou agent·e de santé",
+    "comment": "Appeler les personnes sans réponse après quatre semaines, avec un·e interprète si besoin.",
+    "livrable": "liste des relances"
+   },
+   {
+    "titre": "Mesurer par groupe",
+    "qui": "service qualité",
+    "comment": "Comparer la participation par langue, nationalité et quartier, avant et après.",
+    "livrable": "rapport par groupe"
+   }
+  ],
+  "outils": [
+   {
+    "nom": "Swiss Cancer Screening, programmes cantonaux de dépistage",
+    "type": "programme",
+    "url": "https://www.swisscancerscreening.ch/fr/",
+    "description": "Association nationale des programmes cantonaux de dépistage du cancer du sein et du côlon. Liste des programmes par canton.",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "nom": "migesplus, informations de santé en plusieurs langues",
+    "type": "guide",
+    "url": "https://www.migesplus.ch/fr/",
+    "description": "Plateforme de la Croix-Rouge suisse, soutenue par l'OFSP, pour des supports traduits et compréhensibles.",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "innovations": [
+   {
+    "texte": "Envoi du test de dépistage du cancer du côlon directement à domicile, sans attendre une demande. Une méta-analyse d'essais en milieu à faible revenu trouve un risque relatif de 2,20 avec un test immunochimique joint.",
+    "references": [
+     {
+      "texte": "Rubin L, Okitondo C, Haines L et al. Interventions to increase colorectal cancer screening adherence in low-income settings within the United States: A systematic review and meta-analysis. Prev Med. 2023;172:107522. doi 10.1016/j.ypmed.2023.107522 PMID 37137414",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37137414/",
+      "verifie_le": "2026-12-11"
+     }
+    ]
+   },
+   {
+    "texte": "Rappels par SMS, moins chers qu'un appel. La revue Cochrane trouve un effet proche de celui des appels téléphoniques.",
+    "references": [
+     {
+      "texte": "Gurol-Urganci I, de Jongh T, Vodopivec-Jamsek V et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013;2013(12):CD007458. doi 10.1002/14651858.CD007458.pub3 PMID 24310741",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24310741/",
+      "verifie_le": "2026-12-11"
+     }
+    ]
+   }
+  ],
+  "indicateur_suivi": {
+   "indicateur": "Taux de participation au dépistage et à la vaccination par langue et par nationalité",
+   "source": "registre du programme ou dossier patient",
+   "frequence": "chaque année",
+   "indicateur_carewatch": "indicateur:renoncement"
+  },
+  "revisions": []
+ },
+ {
+  "id": "autoprelevement-hpv",
+  "titre": "Proposer l'autoprélèvement HPV aux femmes qui ne se font pas dépister",
+  "theme": "autorites",
+  "probleme": "Une partie des femmes ne vient jamais au dépistage du cancer du col de l'utérus. Les obstacles sont la gêne, la langue, le coût, le temps ou une mauvaise expérience passée.",
+  "en_pratique": "Envoyer un kit d'autoprélèvement à domicile aux femmes qui n'ont pas fait de dépistage depuis longtemps. La femme prélève elle-même un échantillon vaginal, analysé pour le virus HPV (papillomavirus humain, cause de presque tous les cancers du col). Joindre une notice illustrée en plusieurs langues. Proposer aussi le kit lors d'une consultation ou par des agent·e·s de santé de la communauté. Garantir le suivi des résultats positifs.",
+  "pour_qui": [
+   "canton",
+   "federal",
+   "direction"
+  ],
+  "declencheurs": [
+   "motif:socioeconomic",
+   "motif:language",
+   "motif:nationality",
+   "motif:gender",
+   "indicateur:renoncement"
+  ],
+  "niveau": "Probablement efficace",
+  "pourquoi": "Une méta-analyse de 33 essais randomisés trouve que toutes les façons de proposer l'autoprélèvement atteignent mieux les femmes peu dépistées que l'invitation habituelle. L'envoi à toutes les femmes augmente la participation de 13,2 points de pourcentage. L'offre lors d'une consultation l'augmente de 28,1 points. L'envoi sur demande fait moins bien que l'envoi à toutes (moins 8,2 points). Une méta-analyse de 2018 trouve que les tests HPV par PCR sont aussi sensibles sur autoprélèvement que sur prélèvement par un·e soignant·e. L'OMS admet les échantillons prélevés par la femme elle-même pour le test HPV.",
+  "limites": "Les essais varient beaucoup entre eux et les méta-analyses ne notent pas la certitude selon GRADE. La participation au suivi après un test positif est moins étudiée. Aucun essai suisse n'a été trouvé.",
+  "references": [
+   {
+    "texte": "Costa S, Verberckmoes B, Castle PE et al. Offering HPV self-sampling kits: an updated meta-analysis of the effectiveness of strategies to increase participation in cervical cancer screening. Br J Cancer. 2023;128(5):805-813. doi 10.1038/s41416-022-02094-w PMID 36517552",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36517552/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Arbyn M, Smith SB, Temin S et al. Detecting cervical precancer and reaching underscreened women by using HPV testing on self samples: updated meta-analyses. BMJ. 2018;363:k4823. doi 10.1136/bmj.k4823 PMID 30518635",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30518635/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Organisation mondiale de la santé. New recommendations for screening and treatment to prevent cervical cancer. Communiqué du 6 juillet 2021.",
+    "url": "https://www.who.int/news/item/06-07-2021-new-recommendations-for-screening-and-treatment-to-prevent-cervical-cancer",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "revise_le": "2026-12-11",
+  "mesures_liees": [
+   "rappels-vaccination-depistage",
+   "agents-sante-communautaires-mediation",
+   "reduire-obstacles-financiers"
+  ],
+  "exemples": [],
+  "presse": [],
+  "etapes": [
+   {
+    "titre": "Décider du modèle",
+    "qui": "canton avec le programme de dépistage",
+    "comment": "Choisir l'envoi à toutes les femmes non dépistées plutôt que l'envoi sur demande. Choisir un test HPV par PCR.",
+    "livrable": "décision cantonale"
+   },
+   {
+    "titre": "Identifier les femmes concernées",
+    "qui": "programme de dépistage",
+    "comment": "Repérer les femmes sans dépistage connu depuis plusieurs années, en respectant la protection des données.",
+    "livrable": "liste d'envoi"
+   },
+   {
+    "titre": "Préparer le kit",
+    "qui": "programme de dépistage avec migesplus",
+    "comment": "Joindre une notice illustrée en plusieurs langues et une enveloppe de retour gratuite.",
+    "livrable": "kit prêt à l'envoi"
+   },
+   {
+    "titre": "Envoyer et relancer",
+    "qui": "programme de dépistage",
+    "comment": "Envoyer le kit, puis relancer par lettre ou SMS. Proposer le kit aussi en consultation et par des agent·e·s de santé.",
+    "livrable": "envois et relances"
+   },
+   {
+    "titre": "Garantir le suivi",
+    "qui": "gynécologues et médecins de famille",
+    "comment": "Contacter chaque femme avec un test positif et organiser l'examen suivant, avec un·e interprète si besoin.",
+    "livrable": "registre des suivis"
+   }
+  ],
+  "outils": [
+   {
+    "nom": "Swiss Cancer Screening, programmes cantonaux de dépistage",
+    "type": "programme",
+    "url": "https://www.swisscancerscreening.ch/fr/",
+    "description": "Association nationale des programmes cantonaux de dépistage. Point de contact pour intégrer une nouvelle offre.",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "nom": "OMS, recommandations pour le dépistage du cancer du col",
+    "type": "recommandation",
+    "url": "https://www.who.int/news/item/06-07-2021-new-recommendations-for-screening-and-treatment-to-prevent-cervical-cancer",
+    "description": "Recommandations 2021 de l'OMS. Le test HPV est la méthode préférée et l'échantillon peut être prélevé par la femme elle-même.",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "innovations": [
+   {
+    "texte": "Offre du kit par des actions de proximité dans les communautés. La méta-analyse trouve un écart de participation de 39,1 points dans ce scénario, avec une grande incertitude.",
+    "references": [
+     {
+      "texte": "Costa S, Verberckmoes B, Castle PE et al. Offering HPV self-sampling kits: an updated meta-analysis of the effectiveness of strategies to increase participation in cervical cancer screening. Br J Cancer. 2023;128(5):805-813. doi 10.1038/s41416-022-02094-w PMID 36517552",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36517552/",
+      "verifie_le": "2026-12-11"
+     }
+    ]
+   }
+  ],
+  "indicateur_suivi": {
+   "indicateur": "Part des femmes jamais ou rarement dépistées atteintes par l'autoprélèvement, par nationalité",
+   "source": "programme cantonal de dépistage",
+   "frequence": "chaque année",
+   "indicateur_carewatch": "indicateur:renoncement"
+  },
+  "revisions": []
+ },
+ {
+  "id": "soutien-continu-accouchement",
+  "titre": "Garantir un soutien continu pendant le travail et l'accouchement",
+  "theme": "patients",
+  "probleme": "Des femmes accouchent seules pendant de longues heures, sans personne de confiance ni personne qui parle leur langue. Les femmes migrantes et allophones sont plus souvent isolées.",
+  "en_pratique": "Permettre à chaque femme d'être accompagnée par une personne de son choix pendant tout le travail. Proposer une accompagnante formée (doula) aux femmes seules, de préférence de la même langue. Définir son rôle à côté de la sage-femme et de l'interprète. Informer les femmes de ce droit pendant la grossesse.",
+  "pour_qui": [
+   "direction",
+   "equipe",
+   "canton"
+  ],
+  "declencheurs": [
+   "motif:pregnancy",
+   "motif:language",
+   "motif:nationality",
+   "indicateur:discrimination_vecue"
+  ],
+  "niveau": "Probablement efficace",
+  "pourquoi": "Une revue Cochrane de 26 essais et 15'858 femmes montre que le soutien continu pendant le travail augmente les naissances par voie basse spontanées et réduit les césariennes (risque relatif 0,75). Il réduit aussi les sentiments négatifs sur l'accouchement (risque relatif 0,69). La certitude est faible pour ces résultats. La revue ne trouve aucun effet nuisible. Le soutien réduit le plus les césariennes quand il est donné par une doula. L'OMS indique qu'une personne accompagnante améliore les résultats pour les femmes et les nouveau-nés.",
+  "limites": "La certitude est faible, car les femmes et le personnel savaient qui recevait le soutien. Les essais ne mesurent pas l'effet chez les femmes migrantes en particulier. Les doulas communautaires pour les femmes migrantes ont été décrites par des études qualitatives seulement.",
+  "references": [
+   {
+    "texte": "Bohren MA, Hofmeyr GJ, Sakala C et al. Continuous support for women during childbirth. Cochrane Database Syst Rev. 2017;7(7):CD003766. doi 10.1002/14651858.CD003766.pub6 PMID 28681500",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28681500/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Organisation mondiale de la santé. Companion of choice during labour and childbirth for improved quality of care. Evidence-to-action brief WHO/SRH/20.13. 4 septembre 2020.",
+    "url": "https://www.who.int/publications/i/item/WHOSRH2013",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Khaw SM, Homer CSE, Dearnley R et al. A qualitative study on community-based doulas' roles in providing culturally-responsive care to migrant women in Australia. Women Birth. 2023;36(5):e527-e535. doi 10.1016/j.wombi.2023.04.003 PMID 37117124",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37117124/",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "revise_le": "2026-12-11",
+  "mesures_liees": [
+   "soins-maternite-respectueux",
+   "interpretariat-professionnel",
+   "agents-sante-communautaires-mediation"
+  ],
+  "exemples": [],
+  "presse": [],
+  "etapes": [
+   {
+    "titre": "Écrire la règle",
+    "qui": "direction de la maternité",
+    "comment": "Écrire que toute femme peut être accompagnée par une personne de son choix pendant tout le travail, y compris la nuit.",
+    "livrable": "directive de la maternité"
+   },
+   {
+    "titre": "Informer pendant la grossesse",
+    "qui": "sages-femmes",
+    "comment": "Présenter ce droit lors des consultations, dans la langue de la femme.",
+    "livrable": "fiche d'information traduite"
+   },
+   {
+    "titre": "Proposer une accompagnante aux femmes seules",
+    "qui": "sage-femme cheffe",
+    "comment": "Collaborer avec des doulas ou des accompagnantes formées, de préférence de la même langue. Définir leur rôle par écrit.",
+    "livrable": "convention de collaboration"
+   },
+   {
+    "titre": "Former l'équipe",
+    "qui": "responsable de la formation",
+    "comment": "Expliquer le rôle de l'accompagnante et sa place à côté de la sage-femme et de l'interprète.",
+    "livrable": "séance de formation"
+   },
+   {
+    "titre": "Suivre l'expérience",
+    "qui": "service qualité",
+    "comment": "Mesurer la part des femmes accompagnées et leur vécu de l'accouchement, par langue.",
+    "livrable": "rapport annuel"
+   }
+  ],
+  "outils": [
+   {
+    "nom": "OMS, Companion of choice during labour and childbirth",
+    "type": "guide",
+    "url": "https://www.who.int/publications/i/item/WHOSRH2013",
+    "description": "Note de l'OMS de 2020 pour mettre en place l'accompagnement par une personne choisie pendant le travail.",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "innovations": [
+   {
+    "texte": "Doulas communautaires pour les femmes migrantes. Une étude qualitative en Australie décrit leur rôle de soutien continu, de lien culturel et d'aide à la communication avec l'équipe.",
+    "references": [
+     {
+      "texte": "Khaw SM, Homer CSE, Dearnley R et al. A qualitative study on community-based doulas' roles in providing culturally-responsive care to migrant women in Australia. Women Birth. 2023;36(5):e527-e535. doi 10.1016/j.wombi.2023.04.003 PMID 37117124",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37117124/",
+      "verifie_le": "2026-12-11"
+     }
+    ]
+   }
+  ],
+  "indicateur_suivi": {
+   "indicateur": "Part des femmes accompagnées pendant tout le travail, par langue",
+   "source": "dossier obstétrical",
+   "frequence": "chaque année",
+   "indicateur_carewatch": "indicateur:discrimination_vecue"
+  },
+  "revisions": []
+ },
+ {
+  "id": "effectifs-soignants-suffisants",
+  "titre": "Garantir un nombre suffisant d'infirmier·ère·s par patient·e",
+  "theme": "climat",
+  "probleme": "Quand une infirmière ou un infirmier doit s'occuper de trop de patient·e·s, l'épuisement monte et les soins se dégradent. Le personnel a moins de temps pour écouter, expliquer et faire appel à un·e interprète.",
+  "en_pratique": "Fixer un nombre maximal de patient·e·s par infirmier·ère dans chaque service, par équipe de jour et de nuit. Publier les effectifs réels chaque mois. Prévoir une procédure quand le seuil est dépassé. Suivre l'épuisement, les départs et les événements indésirables par service.",
+  "pour_qui": [
+   "direction",
+   "conseil",
+   "canton",
+   "rh"
+  ],
+  "declencheurs": [
+   "indicateur:epuisement",
+   "indicateur:securite_parler",
+   "indicateur:leadership",
+   "alerte:en_retard"
+  ],
+  "niveau": "Probablement efficace",
+  "pourquoi": "Dans le Queensland, en Australie, une loi a fixé un nombre minimal d'infirmier·ère·s par patient·e. Une étude comparant 27 hôpitaux concernés à des hôpitaux témoins trouve une baisse de la mortalité dans les hôpitaux concernés (rapport de cotes 0,89) et une durée de séjour plus courte. Chaque patient·e de moins par infirmier·ère réduit la mortalité et les réadmissions. Les coûts évités dépassent le double du coût du personnel ajouté. Une méta-analyse de 18 études et 183'876 infirmier·ère·s associe un ratio plus élevé à plus d'épuisement et à plus d'intentions de départ. Une étude de 2002 trouve 23 % de risque d'épuisement en plus par patient·e supplémentaire.",
+  "limites": "Les preuves viennent d'études d'observation et d'une étude contrôlée sans tirage au sort. La certitude est donc faible selon GRADE. En Suisse, l'OFSP indique que les données manquent pour calculer une dotation optimale.",
+  "references": [
+   {
+    "texte": "McHugh MD, Aiken LH, Sloane DM et al. Effects of nurse-to-patient ratio legislation on nurse staffing and patient mortality, readmissions, and length of stay: a prospective study in a panel of hospitals. Lancet. 2021;397(10288):1905-1913. doi 10.1016/S0140-6736(21)00768-6 PMID 33989553",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33989553/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Alhazmi WAM, Ibrahim MM, Hakami MSA et al. The Impact of Nurse-to-Patient Ratios on Nurses' Burnout, Job Dissatisfaction, and Intention-to-Leave: A Systematic Review and Meta-Analysis. J Nurs Care Qual. 2026;41(4):379-387. doi 10.1097/NCQ.0000000000000953 PMID 41871130",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41871130/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Aiken LH, Clarke SP, Sloane DM et al. Hospital nurse staffing and patient mortality, nurse burnout, and job dissatisfaction. JAMA. 2002;288(16):1987-93. doi 10.1001/jama.288.16.1987 PMID 12387650",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12387650/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Office fédéral de la santé publique (OFSP). Initiative sur les soins infirmiers, mise en œuvre (art. 117b Cst.). Page officielle.",
+    "url": "https://www.bag.admin.ch/fr/initiative-sur-les-soins-infirmiers-mise-en-uvre-art-117b-cst",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "revise_le": "2026-12-11",
+  "mesures_liees": [
+   "prevention-epuisement",
+   "securite-psychologique",
+   "conseil-supervision-equite",
+   "tableau-bord-equite"
+  ],
+  "exemples": [],
+  "presse": [],
+  "etapes": [
+   {
+    "titre": "Mesurer la situation",
+    "qui": "direction des soins",
+    "comment": "Calculer le nombre de patient·e·s par infirmier·ère pour chaque service et chaque équipe, sur trois mois.",
+    "livrable": "état des lieux"
+   },
+   {
+    "titre": "Fixer des seuils",
+    "qui": "direction des soins avec les équipes",
+    "comment": "Fixer un nombre maximal de patient·e·s par infirmier·ère pour chaque type de service.",
+    "livrable": "règle de dotation"
+   },
+   {
+    "titre": "Prévoir le dépassement",
+    "qui": "direction des soins",
+    "comment": "Écrire qui décide et quoi faire quand le seuil est dépassé, par exemple un renfort ou une limite d'admissions.",
+    "livrable": "procédure de dépassement"
+   },
+   {
+    "titre": "Publier chaque mois",
+    "qui": "direction",
+    "comment": "Présenter au conseil les effectifs réels, les dépassements et les postes vacants.",
+    "livrable": "rapport mensuel au conseil"
+   },
+   {
+    "titre": "Suivre les effets",
+    "qui": "ressources humaines et qualité",
+    "comment": "Suivre par service l'épuisement, les départs et les événements indésirables.",
+    "livrable": "tableau de bord annuel"
+   }
+  ],
+  "outils": [
+   {
+    "nom": "Obsan, monitoring national du personnel soignant",
+    "type": "logiciel",
+    "url": "https://ind.obsan.admin.ch/fr/pflemo",
+    "description": "Indicateurs nationaux sur le personnel soignant, dont la rotation, la satisfaction au travail et la qualité des soins perçue.",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "innovations": [
+   {
+    "texte": "Loi sur les ratios infirmier·ère·s par patient·e du Queensland, évaluée avec des hôpitaux témoins. L'étude estime que les coûts évités dépassent le double du coût du personnel ajouté.",
+    "references": [
+     {
+      "texte": "McHugh MD, Aiken LH, Sloane DM et al. Effects of nurse-to-patient ratio legislation on nurse staffing and patient mortality, readmissions, and length of stay: a prospective study in a panel of hospitals. Lancet. 2021;397(10288):1905-1913. doi 10.1016/S0140-6736(21)00768-6 PMID 33989553",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33989553/",
+      "verifie_le": "2026-12-11"
+     }
+    ]
+   }
+  ],
+  "indicateur_suivi": {
+   "indicateur": "Nombre de patient·e·s par infirmier·ère et part des équipes au-dessus du seuil, par service",
+   "source": "planification des équipes",
+   "frequence": "chaque trimestre",
+   "indicateur_carewatch": "indicateur:epuisement"
+  },
+  "revisions": []
+ },
+ {
+  "id": "safewards-psychiatrie",
+  "titre": "Réduire les conflits et la contrainte en psychiatrie avec le modèle Safewards",
+  "theme": "climat",
+  "probleme": "Dans les unités de psychiatrie, les conflits entre patient·e·s et personnel mènent à des mesures de contrainte, comme l'isolement ou la contention. Ces mesures blessent les patient·e·s et usent le personnel.",
+  "en_pratique": "Mettre en place les dix interventions Safewards dans chaque unité. Par exemple, des règles communes affichées, des mots apaisants, l'annonce soigneuse des mauvaises nouvelles, une réunion d'entraide entre patient·e·s. Former toute l'équipe et désigner une personne référente. Compter les conflits et les mesures de contrainte chaque mois.",
+  "pour_qui": [
+   "direction",
+   "equipe",
+   "qualite"
+  ],
+  "declencheurs": [
+   "motif:mental-health",
+   "indicateur:discrimination_vecue",
+   "indicateur:securite_parler",
+   "indicateur:epuisement"
+  ],
+  "niveau": "Probablement efficace",
+  "pourquoi": "Un essai randomisé par unité dans 31 unités de 15 hôpitaux anglais trouve une baisse de 15 % des conflits et de 23,2 % des mesures de contrainte. Une revue systématique de 14 études trouve des baisses dans la plupart des études. Le personnel et les patient·e·s y décrivent une meilleure ambiance et un sentiment de sécurité plus fort. Une autre revue juge l'effet établi en psychiatrie générale.",
+  "limites": "Un seul essai randomisé existe. Les autres études sont de qualité variable. Une revue conclut que les preuves manquent hors de la psychiatrie générale. Aucune étude ne mesure l'effet selon l'origine ou la langue des patient·e·s.",
+  "references": [
+   {
+    "texte": "Bowers L, James K, Quirk A et al. Reducing conflict and containment rates on acute psychiatric wards: The Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22. doi 10.1016/j.ijnurstu.2015.05.001 PMID 26166187",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26166187/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Ward-Stockham K, Kapp S, Jarden R et al. Effect of Safewards on reducing conflict and containment and the experiences of staff and consumers: A mixed-methods systematic review. Int J Ment Health Nurs. 2022;31(1):199-221. doi 10.1111/inm.12950 PMID 34773348",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34773348/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Finch K, Lawrence D, Williams MO et al. A Systematic Review of the Effectiveness of Safewards: Has Enthusiasm Exceeded Evidence? Issues Ment Health Nurs. 2022;43(2):119-136. doi 10.1080/01612840.2021.1967533 PMID 34534037",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34534037/",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "revise_le": "2026-12-11",
+  "mesures_liees": [
+   "sante-physique-troubles-psychiques",
+   "stigmatisation-psychique-soignants",
+   "prevention-epuisement",
+   "securite-psychologique"
+  ],
+  "exemples": [],
+  "presse": [],
+  "etapes": [
+   {
+    "titre": "Mesurer la situation",
+    "qui": "service qualité",
+    "comment": "Compter sur trois mois les conflits, les isolements et les contentions par unité.",
+    "livrable": "état des lieux"
+   },
+   {
+    "titre": "Former les équipes",
+    "qui": "responsable de la formation",
+    "comment": "Former tout le personnel des unités aux dix interventions Safewards.",
+    "livrable": "plan de formation"
+   },
+   {
+    "titre": "Désigner des référent·e·s",
+    "qui": "direction des soins",
+    "comment": "Nommer une personne référente par unité, avec du temps dédié.",
+    "livrable": "liste des référent·e·s"
+   },
+   {
+    "titre": "Mettre en place les interventions",
+    "qui": "équipes des unités",
+    "comment": "Introduire les interventions une à une, en commençant par les règles communes et les mots apaisants.",
+    "livrable": "plan d'introduction"
+   },
+   {
+    "titre": "Suivre chaque mois",
+    "qui": "service qualité",
+    "comment": "Présenter aux équipes les conflits et les mesures de contrainte, par unité et par langue des patient·e·s.",
+    "livrable": "tableau mensuel"
+   }
+  ],
+  "outils": [
+   {
+    "nom": "Safewards, site du modèle",
+    "type": "guide",
+    "url": "https://www.safewards.net/",
+    "description": "Description du modèle et des dix interventions, pages pour les cadres sur la mise en œuvre et l'évaluation.",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "innovations": [
+   {
+    "texte": "Messages de sortie. Les patient·e·s qui quittent l'unité laissent un message d'encouragement aux personnes qui arrivent.",
+    "references": [
+     {
+      "texte": "Safewards. Site du modèle, liste des interventions.",
+      "url": "https://www.safewards.net/",
+      "verifie_le": "2026-12-11"
+     }
+    ]
+   }
+  ],
+  "indicateur_suivi": {
+   "indicateur": "Nombre de mesures de contrainte pour 100 journées d'hospitalisation, par unité et par langue",
+   "source": "registre des mesures de contrainte",
+   "frequence": "chaque trimestre",
+   "indicateur_carewatch": "indicateur:discrimination_vecue"
+  },
+  "revisions": []
+ }
+]

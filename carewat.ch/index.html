@@ -6484,6 +6484,16 @@ const CW_GROUPES_ROLES = [
   ['Autorités et surveillance', ['canton', 'surveillance', 'audit', 'commune', 'federal']],
   ['Société civile', ['citoyen']],
 ];
+// Groupe repliable : titre, compteur, contenu masqué par défaut.
+function GroupeRepliable({ titre, n, ouvert, children, sousTitre }) {
+  return (
+    <details className="cw-accordeon rounded-2xl border border-gray-200 bg-white mb-2" open={ouvert}>
+      <summary className="flex items-center gap-3 px-4 py-3 cursor-pointer"><span className="flex-1"><span className="font-semibold text-gray-900">{titre}</span>{sousTitre && <span className="block text-xs text-gray-500">{sousTitre}</span>}</span>{n != null && <span className="text-xs font-medium text-gray-600 bg-gray-100 rounded-full px-2 py-0.5">{n}</span>}<ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
+      <div className="px-4 pb-4">{children}</div>
+    </details>
+  );
+}
+
 // Onglets accessibles : un sujet par onglet pour alléger les pages.
 function Onglets({ onglets: o1, options, valeur, onChange }) {
   const onglets = o1 || options;
@@ -7292,8 +7302,7 @@ function TrouverAidePage() {
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <p className="text-sm text-rose-800 bg-rose-50 border border-rose-100 rounded-xl px-3 py-2 mb-4">En cas d’urgence : ambulance 144 · police 117 · La Main Tendue 143.</p>
-      <h2 className="text-2xl font-bold mb-2">Trouver de l’aide</h2>
-      <p className="text-gray-600 mb-5">Organisations qui écoutent, conseillent et accompagnent, par canton. Consultation anonyme.</p>
+      <EnteteVolet titre="Trouver de l’aide" icone={MapPin}>Organisations qui écoutent, conseillent et accompagnent, par canton. Consultation anonyme.</EnteteVolet>
       <Card className="p-4 mb-5 space-y-3">
         <div className="grid sm:grid-cols-2 gap-3">
           <Select label="Canton" value={canton} onChange={setCanton} options={DB.cantons.map(c => ({ value: c, label: DB.cantonNames[c] }))} placeholder="Tous les cantons" />
@@ -7306,11 +7315,10 @@ function TrouverAidePage() {
       </Card>
       {groupes.length === 0 && <Card className="p-6 text-center text-gray-500">Rien ne correspond à ces filtres. Élargissez la recherche, ou <button onClick={() => setView('questions')} className="underline text-teal-700">posez votre question</button>.</Card>}
       {groupes.map(([c, l]) => (
-        <div key={c} className="mb-6">
-          <h3 className="font-semibold text-gray-900 mb-2">{c === 'CH' ? 'Toute la Suisse' : DB.cantonNames[c] || c}</h3>
-          <div className="space-y-2">
+        <GroupeRepliable key={c + canton} titre={c === 'CH' ? 'Toute la Suisse' : DB.cantonNames[c] || c} n={l.length} ouvert={!!canton && c === canton}>
+          <div className="divide-y divide-gray-100">
             {l.map((x, i) => (
-              <Card key={c + i} className="p-4">
+              <div key={c + i} className="py-3">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <p className="font-semibold text-gray-900">{x.nom}</p>
                   <div className="flex flex-wrap gap-1">{x.types.map(t => <span key={t} className="px-2 py-0.5 rounded text-xs bg-gray-100 text-gray-700">{CW_TYPES_AIDE[t] || t}</span>)}</div>
@@ -7322,10 +7330,10 @@ function TrouverAidePage() {
                   {x.email && <a href={'mailto:' + x.email} className="text-teal-700 underline">{x.email}</a>}
                   {x.url && <a href={x.url} target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">{x.url.replace(/^https?:\/\/(www\.)?/, '')}</a>}
                 </div>
-              </Card>
+              </div>
             ))}
           </div>
-        </div>
+        </GroupeRepliable>
       ))}
       <p className="text-xs text-gray-500 mt-4">Liste tenue par l’équipe et ses partenaires ; une organisation manque ou a changé ? <button onClick={() => setView('questions')} className="underline">Dites-le nous</button>.</p>
     </div>

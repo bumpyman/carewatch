@@ -177,3 +177,45 @@ Autorités
 - Le National Guardian's Office ferme le 30 juin 2026. Le lien reste en ligne et devra être revu.
 - Les étapes, durées et effectifs sont des propositions de rédaction fondées sur les guides cités. Elles ne sont pas des normes.
 - Aucune étude ne mesure l'effet d'un responsable de l'équité, d'un audit d'équité ou de règles d'arbitrage sur l'équité des soins reçus.
+
+## Troisième édition, nouvelles fiches (11 décembre 2026)
+
+### Livrable
+
+- `referentiel_v3_ajouts.json`. 30 fiches nouvelles au format complet de la deuxième édition (`presse`, `etapes`, `outils`, `innovations`, `indicateur_suivi`). Ids absents du fichier publié, `mesures_liees` toutes existantes.
+- Lacunes couvertes. Soins aux patient·e·s : douleur des personnes vivant avec une drépanocytose aux urgences, endométriose, infarctus chez les femmes, examens intimes et consentement, violence domestique, santé sexuelle et PrEP, personnes détenues, protection de l'enfance sans biais, adolescent·e·s, sortie d'hôpital des personnes sans abri, addictions, maladies rares, contention en psychiatrie, contention des personnes âgées, maltraitance en EMS, soins palliatifs, dépistage du cancer, téléconsultation, transport, accueil (guichet, téléphone, en ligne). Climat et RH : harcèlement sexuel, violence de patient·e·s envers le personnel, brimades en formation, incivilités et harcèlement moral, personnel formé à l'étranger et intérimaire, horaires, égalité salariale, dotation infirmière. Gouvernance et autorités : achats et sous-traitance, évaluation d'impact sur l'équité des décisions cantonales.
+- Fiche `accueil-premier-soin` ajoutée à la demande du mandant. Elle remplace une fiche prévue sur la diversité dans la recherche clinique, jugée la moins utile pour les établissements.
+- Niveaux : 6 « Probablement efficace », 8 « Preuves mitigées », 13 « Preuves faibles », 3 « Pratique recommandée sans évaluation ». Aucune fiche « Efficace ».
+
+### Sources et requêtes
+
+- PubMed par E-utilities (esearch, efetch, esummary), environ 180 requêtes. Exemples : sickle cell emergency analgesia, endometriosis diagnostic delay, troponin sex-specific threshold, chaperone intimate examination, intimate partner violence screening Cochrane, PrEP migrants Europe, equivalence of care prison, child abuse evaluation racial bias skeletal survey, adolescent confidential care time alone, Pathway homeless hospital discharge, addiction consult service, rare disease diagnostic odyssey, Safewards trial, physical restraints nursing homes Cochrane, elder abuse institutional prevalence, palliative care socioeconomic meta-analysis, HPV self-sampling meta-analysis, telemedicine limited English proficiency, sexual harassment healthcare, de-escalation training, mistreatment medical trainees, incivility nurses CREW, internationally educated nurses, self-scheduling Cochrane, nurse staffing mortality RN4CAST, outsourcing cleaning MRSA, health equity impact assessment, transportation barriers health care, receptionist general practice, confidential registration, simulated patient appointment access.
+- Environ 230 résumés PubMed lus en entier, 161 PMID cités, tous confirmés par esummary. Citations générées depuis les notices efetch, jamais de mémoire. OpenAlex pour 3 articles d'économie.
+- Pages et documents officiels lus : NICE (CG143, NG73, CG89, NG214, NG10), OMS, OFSP, Obsan, Conseil fédéral (rapport sur l'endométriose 2026, rapport sur la maltraitance des personnes âgées 2020), BFEG et SECO, ASSM et FMH, CNPT, Règles Nelson Mandela (UNODC), CCNE (avis 142), ANAES, ANQ, ISFM, ASMAC, swissethics, FDA, canton de Vaud, No One's Listening (2021).
+- Outils : 72 outils cités, pages ouvertes ce jour (guides, questionnaires validés, formations, grilles, logiciels).
+- Presse : 44 articles retenus, ouverts et lus. Médias suisses : RTS, SRF, Le Temps, swissinfo.ch, Blick, Le Courrier, La Télé. Médias étrangers : CBC, WHYY. Articles payants limités au titre et au chapeau.
+- Contrôle par script (`verifier_v2.py` adapté) : JSON valide, 30 fiches, champs dans l'ordre, valeurs autorisées, 4 à 6 étapes, ids uniques, `mesures_liees` connues, expressions interdites absentes, 305 URL distinctes. Toutes répondent 200 ou ont un PMID confirmé, sauf l'article de Blick (403 au script, lu par l'outil de recherche le même jour).
+
+### Établissements nommés
+
+- Hôpitaux universitaires de Genève et CHUV dans la fiche sur l'accueil : réalisations décrites par les établissements publics eux-mêmes (présentation du Service Accueil à la 14e Journée qualité des HUG, poster du Service des urgences du CHUV). Aucun constat négatif.
+- Hôpital pour enfants de Zurich : propos de son chef des urgences rapportés par Blick.
+- Les autres exemples nomment des cantons ou des autorités fédérales.
+
+### Sources écartées et inaccessibles
+
+- Label Hospitalité de l'AP-HP : site protégé par une page anti-robot (CAPTCHA). Non lu, donc non cité. Pas de contournement.
+- CPT, rapport CPT/Inf(93)12 sur les soins en prison (rm.coe.int) : 403. Retiré des références, la fiche s'appuie sur les Règles Nelson Mandela lues ce jour.
+- GMC sur les examens intimes (403), RCOG et ACOG (404), rapport NASEM 2018 sur le harcèlement sexuel (403 et reCAPTCHA), guide OMS 2013 sur la violence (reCAPTCHA), kosek.ch (certificat refusé), orpha.net (anti-robot), canada.ca (délai), Queensland Health et OCDE (403), Tribune de Genève et 24 heures (redirections en boucle). Aucune n'est citée.
+- Le domaine impactsante.ch, ancienne plateforme suisse sur l'évaluation d'impact sur la santé, redirige vers un site de casino. Non cité, à signaler.
+- Revues hors cible ou trop anciennes écartées (population militaire, éducation, protocoles sans résultats).
+
+### Angles morts
+
+- Très peu de données suisses par origine ou par langue pour la contention, la maltraitance, les soins palliatifs, la téléconsultation et l'accueil.
+- Aucune donnée suisse sur le délai d'antalgie des personnes vivant avec une drépanocytose aux urgences, et aucun article de presse suisse lisible sur ce point.
+- Aucune donnée suisse récente sur le harcèlement moral entre soignant·e·s, l'écart salarial dans les hôpitaux ou le renoncement aux soins faute de transport.
+- Le chiffre de 30 à 40% de personnel formé à l'étranger vient de swissinfo.ch, la page Obsan ne donnant les valeurs qu'en graphiques. Le délai de planification de 4 semaines prévu par la LCTSI vient de SRF, son statut parlementaire n'est pas vérifié.
+- Presse vide pour adolescents-soins-confidentiels. Une seule source de presse, étrangère, pour drepanocytose-douleur-urgences et addictions-sans-stigmatisation.
+- Les étapes, durées, fréquences et tailles de groupe sont des propositions de rédaction, sauf quand un guide les donne (30 minutes du NICE pour l'antalgie, module alter ego de 3,5 heures, 10 critères ANAES). Elles devraient être testées avec des établissements.
+- Les fiches ont été rédigées en 6 lots parallèles avec les mêmes consignes, puis contrôlées ensemble. Une relecture d'ensemble par l'équipe CareWatch reste utile pour harmoniser le ton.

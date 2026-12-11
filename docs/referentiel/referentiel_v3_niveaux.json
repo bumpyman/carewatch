@@ -1,0 +1,59 @@
+[
+ {
+  "id": "navigation-patients",
+  "ancien_niveau": "Probablement efficace",
+  "nouveau_niveau": "Efficace",
+  "raison": "La revue Cochrane de 2025 (19 essais, 36'745 participant·e·s) note avec une certitude modérée une baisse des hospitalisations non prévues sur 12 mois (risque relatif 0,87). Elle note avec une certitude élevée plus de rendez-vous ambulatoires à un mois. Ce sont des résultats pour les patient·e·s. La règle du niveau « Efficace » est remplie.",
+  "references": [
+   {
+    "texte": "Pang RK, Shannon B, Collyer T et al. Community care navigation intervention for people who are at risk of unplanned hospital presentations. Cochrane Database Syst Rev. 2025;6(6):CD014713. doi 10.1002/14651858.CD014713.pub2 PMID 40470624",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40470624/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "soins-maternite-respectueux",
+  "ancien_niveau": "Preuves mitigées",
+  "nouveau_niveau": "Probablement efficace",
+  "raison": "Le suivi continu par des sages-femmes, au cœur de la fiche, est prouvé avec une certitude élevée par une revue Cochrane de 15 essais et 17'674 femmes (moins de naissances prématurées, risque relatif 0,76). Les autres composantes, comme le consentement à chaque geste, n'ont pas été évaluées. Selon la règle des fiches composées, le niveau descend d'un cran sous « Efficace ».",
+  "references": [
+   {
+    "texte": "Sandall J, Soltani H, Gates S et al. Midwife-led continuity models versus other models of care for childbearing women. Cochrane Database Syst Rev. 2016;4(4):CD004667. doi 10.1002/14651858.CD004667.pub5 PMID 27121907",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27121907/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "stigmatisation-psychique-soignants",
+  "ancien_niveau": "Preuves mitigées",
+  "nouveau_niveau": "Preuves faibles",
+  "raison": "Les revues citées mesurent les attitudes et les intentions des soignant·e·s, sans résultat pour les patient·e·s. La règle classe ces preuves en « Preuves faibles », comme les fiches sur le poids et l'âgisme, qui reposent sur des preuves du même type.",
+  "references": [
+   {
+    "texte": "Zhamaliyeva L, Ablakimova N, Batyrova A et al. Interventions to Reduce Mental Health Stigma Among Health Care Professionals in Primary Health Care: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health. 2025;22(9):1441. doi 10.3390/ijerph22091441 PMID 41007584",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41007584/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Shan Y, Zhao M, Zhou X et al. Educational interventions to reduce mental health stigma toward patients among healthcare professionals and trainees: a systematic review of randomised controlled trials. Soc Psychiatry Psychiatr Epidemiol. 2026;61(11):2293-2312. doi 10.1007/s00127-026-03197-y PMID 42587128",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42587128/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "partenariat-patient",
+  "ancien_niveau": "Preuves mitigées",
+  "nouveau_niveau": "Preuves faibles",
+  "raison": "La revue citée décrit des changements de documents, de processus ou de gouvernance. Elle ne compare pas des groupes sur des résultats pour les patient·e·s. La règle classe ces preuves en « Preuves faibles ».",
+  "references": [
+   {
+    "texte": "Bombard Y, Baker GR, Orlando E et al. Engaging patients to improve quality of care: a systematic review. Implement Sci. 2018;13(1):98. doi 10.1186/s13012-018-0784-z PMID 30045735",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30045735/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ }
+]
