@@ -4662,10 +4662,10 @@
   "Na fotografai e na filmai nagin. Na dumandai betg ils pazients."
  ],
  "Notez des faits, jamais de noms.": [
-  "Note facts, never names.",
+  "Record facts, never names.",
   "Notieren Sie Fakten, nie Namen.",
-  "Annoti fatti, mai nomi.",
-  "Remartgai fatgs, mai nums."
+  "Annotate fatti, mai nomi.",
+  "Notai fatgs, mai nums."
  ],
  "En cas d’urgence ou de danger, prévenez le personnel.": [
   "In an emergency or danger, alert staff.",
@@ -20020,5 +20020,107 @@
   "Wie wird die Gerechtigkeitsnote berechnet?",
   "Come viene calcolato il punteggio di equità?",
   "Co vegn la nota d’equitad calculada?"
+ ],
+ "Visiteur·euse:": [
+  "Visitor:",
+  "Besucher:in:",
+  "Visitatore o visitatrice:",
+  "Visitader u visitadra:"
+ ],
+ "restez dans les espaces ouverts au public.": [
+  "stay in the areas open to the public.",
+  "bleiben Sie in den öffentlich zugänglichen Bereichen.",
+  "restate negli spazi aperti al pubblico.",
+  "restai en ils spazis averts al public."
+ ],
+ "Patient·e ou proche:": [
+  "Patient or relative:",
+  "Patient:in oder Angehörige:",
+  "Paziente o familiare:",
+  "Pazienta, pazient u confamigliar:"
+ ],
+ "vous pouvez aussi noter votre propre expérience dans la chambre ou en consultation, sans observer les autres patient·e·s.": [
+  "you can also record your own experience in the room or in consultation, without observing other patients.",
+  "Sie können auch Ihre eigene Erfahrung im Zimmer oder in der Sprechstunde festhalten, ohne andere Patient:innen zu beobachten.",
+  "potete anche annotare la vostra esperienza in camera o in consultazione, senza osservare gli altri pazienti.",
+  "Vus pudais er notar Vossa atgna experientscha en la stanza u en la consultaziun, senza observar autras pazientas ed auters pazients."
+ ],
+ "Ne photographiez et ne filmez personne.": [
+  "Do not photograph or film anyone.",
+  "Fotografieren oder filmen Sie niemanden.",
+  "Non fotografate e non filmate nessuno.",
+  "Na fotografai e na filmai nagin."
+ ],
+ "N’interrogez pas les patient·e·s.": [
+  "Do not question patients.",
+  "Befragen Sie keine Patient:innen.",
+  "Non interrogate i pazienti.",
+  "Na dumandai betg las pazientas ed ils pazients."
+ ],
+ "En cas d’urgence ou de danger": [
+  "In an emergency or if there is danger",
+  "Bei einem Notfall oder bei Gefahr",
+  "In caso di urgenza o di pericolo",
+  "En cas d’urgenza u da privel"
+ ],
+ ", prévenez le personnel.": [
+  ", alert the staff.",
+  " informieren Sie das Personal.",
+  ", avvisate il personale.",
+  ", avisai il persunal."
+ ],
+ "Lisez ces règles avant votre visite.": [
+  "Read these rules before your visit.",
+  "Lesen Sie diese Regeln vor Ihrem Besuch.",
+  "Leggete queste regole prima della visita.",
+  "Legiai questas reglas avant Vossa visita."
+ ],
+ "Exportable en tableur Excel.": [
+  "Exportable as an Excel spreadsheet.",
+  "Als Excel-Tabelle exportierbar.",
+  "Esportabile come foglio Excel.",
+  "Exportabel sco tabella Excel."
+ ],
+ "Télécharger le tableau Excel": [
+  "Download the Excel table",
+  "Excel-Tabelle herunterladen",
+  "Scaricare la tabella Excel",
+  "Telechargiar la tabella Excel"
+ ],
+ "Excel": [
+  "Excel",
+  "Excel",
+  "Excel",
+  "Excel"
+ ],
+ "Tout télécharger (Excel)": [
+  "Download all (Excel)",
+  "Alles herunterladen (Excel)",
+  "Scaricare tutto (Excel)",
+  "Telechargiar tut (Excel)"
+ ],
+ "Le fichier Excel contient la liste complète.": [
+  "The Excel file contains the full list.",
+  "Die Excel-Datei enthält die vollständige Liste.",
+  "Il file Excel contiene l’elenco completo.",
+  "La datoteca Excel cuntegna la glista cumpletta."
+ ],
+ "Les fichiers Excel reprennent les tableaux affichés, sous licence CC BY 4.0.": [
+  "The Excel files reproduce the tables shown, under a CC BY 4.0 licence.",
+  "Die Excel-Dateien geben die angezeigten Tabellen wieder, unter der Lizenz CC BY 4.0.",
+  "I file Excel riprendono le tabelle mostrate, con licenza CC BY 4.0.",
+  "Las datotecas Excel reprendan las tabellas mussadas, sut la licenza CC BY 4.0."
+ ],
+ "Télécharger (Excel)": [
+  "Download (Excel)",
+  "Herunterladen (Excel)",
+  "Scaricare (Excel)",
+  "Telechargiar (Excel)"
+ ],
+ "Une personne mal reçue au guichet, au téléphone ou en salle d’attente comprend moins bien et renonce plus souvent aux soins.": [
+  "A person who is poorly received at the desk, on the phone or in the waiting room understands less well and more often forgoes care.",
+  "Wer am Schalter, am Telefon oder im Wartezimmer schlecht empfangen wird, versteht weniger gut und verzichtet häufiger auf Behandlung.",
+  "Una persona accolta male allo sportello, al telefono o in sala d’attesa capisce meno bene e rinuncia più spesso alle cure.",
+  "Ina persuna retschavida mal al biro, al telefon u en la stanza da spetga chapescha mender e renunzia pli savens a las tgiras."
  ]
 }

@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261213a';</script>
+    <script>window.CW_I18N_VERSION = '20261213c';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3393,7 +3393,7 @@ function Landing() {
             <BarChart3 className="w-8 h-8 text-teal-600 flex-shrink-0" />
             <div className="flex-1 min-w-0">
               <p className="font-semibold text-base text-gray-900">Rapports</p>
-              <p className="text-sm text-gray-600">Indicateurs par établissement, service et trimestre. Exportable en format CSV.</p>
+              <p className="text-sm text-gray-600">Indicateurs par établissement, service et trimestre. Exportable en tableur Excel.</p>
             </div>
             <ChevronRight className="w-5 h-5 text-gray-400 flex-shrink-0" />
           </Card>
@@ -6950,12 +6950,11 @@ function ObservationCitoyenne() {
     if (error) setEtat('erreur:' + (error.message || '')); else { setEtat('ok'); setRep({}); setNotes(''); }
   };
   const telecharger = () => {
-    const lignes = [['Établissement', inst ? inst.fullName : ''], ['Lieu', ((CW_LIEUX_OBS.find(x => x[0] === lieu) || ['', ''])[1] + (lieuPrecis ? ', ' + lieuPrecis : ''))], ['Date', date], [], ['Domaine', 'Point observé', 'Réponse']];
-    CW_GRILLE_OBSERVATION.forEach(([d, l], i) => l.forEach((x, j) => lignes.push([d, x, (choix.find(c => c[0] === rep[cwObsCle(i, j)]) || ['', ''])[1]])));
-    lignes.push([], ['Notes', notes]);
-    const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
-    const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
-    const el = document.createElement('a'); el.href = u; el.download = 'carewatch_observation_' + (etab || 'etablissement') + '_' + date + '.csv'; el.click(); URL.revokeObjectURL(u);
+    const lignes = [];
+    CW_GRILLE_OBSERVATION.forEach(([d, l], i) => l.forEach((x, j) => lignes.push([d, CW_OBS_EQUITE.includes(i) ? 'Oui' : '', x, (choix.find(c => c[0] === rep[cwObsCle(i, j)]) || ['', ''])[1]])));
+    cwXlsx('carewatch_observation_' + (etab || 'etablissement') + '_' + date + '.xlsx', [{ nom: 'Observation', titre: 'Grille d’observation des établissements', sousTitre: inst ? inst.fullName : '',
+      infos: [['Établissement', inst ? inst.fullName : ''], ['Lieu', (CW_LIEUX_OBS.find(x => x[0] === lieu) || ['', ''])[1]], ['Service', lieuPrecis], ['Date de la visite', date], ['Notes', notes]],
+      entetes: ['Partie de la grille', 'Équité', 'Point observé', 'Réponse'], largeurs: [30, 9, 70, 14], lignes }]);
   };
   const pret = etab && lieu && profil && faits >= 5;
   const ouvertG = grille.some(([, i]) => i === ouvert) ? ouvert : grille[0][1];
@@ -6967,19 +6966,19 @@ function ObservationCitoyenne() {
         <li key={t} className="cw-etape-obs rounded-2xl border border-gray-200 bg-white p-3 sm:p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0"><I className="w-5 h-5" /></span><span className="block"><span className="block font-semibold text-gray-900 text-sm">{i + 1}. {t}</span><span className="block text-sm text-gray-600 mt-0.5">{d}</span></span></li>))}</ol>
       <section className="rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 mb-5">
         <h3 className="flex items-center gap-2 font-bold text-amber-900"><AlertTriangle className="w-5 h-5 flex-shrink-0" />Conduite à tenir pendant l’observation</h3>
-        <p className="text-sm text-amber-900 mt-1 mb-2">Lisez ces règles avant votre visite. Elles protègent les patient·e·s, le personnel et vous-même.</p>
+        <p className="text-sm text-amber-900 mt-1 mb-2">Lisez ces règles avant votre visite.</p>
         <ul className="list-disc pl-5 text-sm text-amber-900 space-y-0.5 mt-2">
-          <li>Visiteur·euse: restez dans les espaces ouverts au public.</li>
-          <li>Patient·e ou proche: vous pouvez aussi noter votre propre expérience dans la chambre ou en consultation, sans observer les autres patient·e·s.</li>
-          <li>Ne photographiez et ne filmez personne. N’interrogez pas les patient·e·s.</li>
-          <li>Notez des faits, jamais de noms.</li>
-          <li>En cas d’urgence ou de danger, prévenez le personnel.</li>
+          <li><strong>Visiteur·euse:</strong> restez dans les espaces ouverts au public.</li>
+          <li><strong>Patient·e ou proche:</strong> vous pouvez aussi noter votre propre expérience dans la chambre ou en consultation, sans observer les autres patient·e·s.</li>
+          <li><strong>Ne photographiez et ne filmez personne.</strong> N’interrogez pas les patient·e·s.</li>
+          <li><strong>Notez des faits, jamais de noms.</strong></li>
+          <li><strong>En cas d’urgence ou de danger</strong>, prévenez le personnel.</li>
         </ul>
       </section>
       <h2 className="text-lg font-bold text-gray-900 mb-1 mt-6">Pour en savoir plus</h2>
       <p className="text-sm text-gray-700 mb-3">Trois compléments d’information, à ouvrir si vous le souhaitez.</p>
       <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-2">
-        <summary className="cursor-pointer font-semibold text-gray-900">L’accueil est le premier soin<span className="block text-sm font-normal text-gray-600 mt-0.5">Le rôle du guichet, du téléphone et de la salle d’attente dans la qualité des soins.</span></summary>
+        <summary className="cursor-pointer font-semibold text-gray-900">L’accueil est le premier soin<span className="block text-sm font-normal text-gray-600 mt-0.5">Une personne mal reçue au guichet, au téléphone ou en salle d’attente comprend moins bien et renonce plus souvent aux soins.</span></summary>
         <p className="text-sm text-gray-700">La qualité des soins est souvent décidée dès l’arrivée au guichet d’accueil, un premier triage téléphonique, ou le confort et la prise en charge dans la salle d’attente. Par exemple, une personne mal reçue comprendra moins bien, sera moins réceptive, attendra plus longtemps, ou renoncera plus souvent à des soins.</p>
         <p className="text-sm text-gray-700 mt-2">Il est donc important que les agent·e·s d’accueil soient formé·e·s au triage et à l’accueil des patient·e·s. Ils et elles le font souvent sans formation.</p>
         <p className="text-sm text-gray-700 mt-2">Dans la grille d’observation plus bas sur cette page, trois parties portent sur l’accueil: « Accueil au guichet », « Accueil par téléphone et en ligne » et « Attente ».</p>
@@ -7090,12 +7089,12 @@ function EtabGouvernancePage() {
   const v = x => (x == null ? '-' : x);
   const [onglet, setOnglet] = useState('rapport');
   const telechargerGrille = () => {
-              const lignes = [['Établissement', (inst ? inst.fullName : '')], ['Date', new Date().toISOString().slice(0, 10)], ['Alertes ouvertes', a ? a.ouvertes : ''], ['Sans décision depuis plus de trois mois', a ? a.sans_decision_90j : ''], ['Alertes clôturées', a ? a.cloturees : ''], ['Stade de maturité en équité déclaré par l’établissement, sur 6', m ? m.stade_declare : ''], [], ['Domaine', 'Question', 'Où trouver les preuves', 'Réponse de la direction et constat', 'Preuve consultée']];
-              CW_QUESTIONS_CONTROLE.forEach(g => g.q.forEach(x => lignes.push([g.titre, x, g.ou, '', ''])));
-              const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
-              const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
-              const el = document.createElement('a'); el.href = u; el.download = 'carewatch_controle_' + (inst ? inst.id : 'vierge') + '.csv'; el.click(); URL.revokeObjectURL(u);
-              };
+    const lignes = [];
+    CW_QUESTIONS_CONTROLE.forEach(g => g.q.forEach(x => lignes.push([g.titre, x, g.ou, '', ''])));
+    cwXlsx('carewatch_questions_controle_' + (inst ? inst.id : 'vierge') + '.xlsx', [{ nom: 'Questions de contrôle', titre: 'Questions de contrôle à poser à la direction', sousTitre: inst ? inst.fullName : '',
+      infos: [['Établissement', inst ? inst.fullName : ''], ['Date', new Date().toISOString().slice(0, 10)], ['Alertes ouvertes', a ? a.ouvertes : ''], ['Sans décision depuis plus de trois mois', a ? a.sans_decision_90j : ''], ['Alertes clôturées', a ? a.cloturees : ''], ['Stade de maturité en équité déclaré par l’établissement, sur 6', m ? m.stade_declare : '']],
+      entetes: ['Domaine', 'Question', 'Où trouver les preuves', 'Réponse de la direction et constat', 'Preuve consultée'], largeurs: [26, 55, 45, 45, 25], lignes }]);
+  };
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <EnteteVolet titre="Rapport de gouvernance" icone={FileText}>Ces rapports s’adressent aux conseils d’administration, aux autorités de surveillance, aux auditeurs et aux auditrices. Ils montrent les services et les motifs de discrimination les plus souvent signalés, le suivi des alertes et les questions de contrôle à poser à la direction.</EnteteVolet>
@@ -7301,11 +7300,14 @@ function EspaceEtablissement() {
   };
   const exporter = () => {
     if (!tb) return;
-    const l = [['section', 'cle', 'n', 'ressenti', 'positifs', 'epuisement', 'leadership', 'partenariat_patients', 'partenariat_personnel', 'qvt_coherence', 'qvt_ressources', 'qvt_stresseurs', 'coherence_patients']];
-    tb.par_service.forEach(x => l.push(['service', x.service, x.masque ? '<5' : x.n, x.ressenti ?? '', x.positifs ?? '', x.epuisement ?? '', x.leadership ?? '', x.partenariat ?? '', x.partenariat_personnel ?? '', x.qvt_soc ?? '', x.qvt_ress ?? '', x.qvt_stress ?? '', x.sc_pat ?? '']));
-    tb.par_motif.forEach(x => l.push(['motif', x.motif, x.masque ? '<5' : x.n, '', '', '', '', '', '', '', '', '', '']));
-    tb.par_mois.forEach(x => l.push(['mois', x.mois, x.n, x.ressenti ?? '', '', '', '', '', '', '', '', '', '']));
-    cwTelecharger(`carewatch_${tb.etablissement_id}_${new Date().toISOString().slice(0, 10)}.csv`, l.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(';')).join('\n'));
+    const pc = v => v == null ? '' : Math.round(v * 100) / 100;
+    const nomE = ((DB && DB.institutions || []).find(i => i.id === tb.etablissement_id) || {}).fullName || tb.etablissement_id;
+    cwXlsx(`carewatch_${tb.etablissement_id}_${new Date().toISOString().slice(0, 10)}.xlsx`, [
+      { nom: 'Par service', titre: 'Tableau de bord par service', sousTitre: nomE, entetes: ['Service', 'Témoignages', 'Discrimination vécue (0 à 1)', 'Écart à la moyenne (points)', 'Retours positifs', 'Épuisement', 'Leadership', 'Partenariat selon les patient·e·s', 'Partenariat selon le personnel', 'Sens de cohérence au travail', 'Ressources', 'Stresseurs', 'Sens de cohérence des patient·e·s'],
+        lignes: tb.par_service.map(x => [x.service, x.masque ? 'moins de 5' : x.n, pc(x.ressenti), x.ressenti != null && moyRessenti != null ? Math.round((x.ressenti - moyRessenti) * 100) : '', x.positifs ?? '', x.epuisement ?? '', x.leadership ?? '', x.partenariat ?? '', x.partenariat_personnel ?? '', x.qvt_soc ?? '', x.qvt_ress ?? '', x.qvt_stress ?? '', x.sc_pat ?? '']) },
+      { nom: 'Par motif', titre: 'Motifs de discrimination perçus', sousTitre: nomE, entetes: ['Motif', 'Signalements'], largeurs: [50, 16], lignes: tb.par_motif.map(x => [motifLibelle(x.motif), x.masque ? 'moins de 5' : x.n]) },
+      { nom: 'Par mois', titre: 'Évolution par mois', sousTitre: nomE, entetes: ['Mois', 'Témoignages', 'Discrimination vécue (0 à 1)'], largeurs: [16, 16, 26], lignes: tb.par_mois.map(x => [x.mois, x.n, pc(x.ressenti)]) },
+    ]);
   };
   const motifLibelle = (id) => { const o = cwAlerteMotifObs(id); if (o) return o; const g = (typeof discriminationGrounds !== 'undefined' ? discriminationGrounds : []).find(x => x.id === id); return g ? g.label : id; };
   const Tuile = ({ v, l, c }) => <div className="text-center p-4 rounded-2xl bg-gray-50 border border-gray-200"><p className="text-3xl font-extrabold text-gray-800 mb-1">{v}</p><p className="text-sm font-semibold text-gray-800">{l}</p>{c && <p className="text-xs text-gray-500 cw-legende">{c}</p>}</div>;
@@ -7354,7 +7356,7 @@ function EspaceEtablissement() {
       </div>
 
       <Card className="p-4 mb-4">
-        <div className="flex items-center justify-between mb-3"><h3 className="font-semibold">Par service</h3><Button size="sm" variant="secondary" onClick={exporter}>Exporter (CSV)</Button></div>
+        <div className="flex items-center justify-between mb-3"><h3 className="font-semibold">Par service</h3><Button size="sm" variant="secondary" onClick={exporter}>Télécharger le tableau Excel</Button></div>
         {moyRessenti != null && <p className="text-sm text-gray-700 mb-2">Discrimination vécue en moyenne dans les services affichés: {Math.round(moyRessenti * 100)} %. Entre parenthèses, l’écart de chaque service avec cette moyenne. En rouge, les services au-dessus de la moyenne.</p>}
         <div className="overflow-x-auto">
           <table className="cw-tableau w-full text-sm">
@@ -8463,14 +8465,17 @@ function RapportsPage() {
   const exporter = (section) => {
     const l = section ? lignes[section] : [...lignes.etablissements, ...lignes.services, ...lignes.periodes];
     const suffixe = [filtre.canton, filtre.etab, filtre.service, filtre.periode].filter(Boolean).map(v => v.toLowerCase().replace(/[^a-z0-9]+/g, '-')).join('_');
-    cwTelecharger(`carewatch_rapports_${section || 'complet'}${suffixe ? '_' + suffixe : ''}${showDemo ? '_demo' : ''}_${jour}.csv`, cwCsv(l, colonnes));
+    const libCol = { section: 'Section', cle: 'Code', libelle: 'Nom', canton: 'Canton', temoignages: 'Témoignages', signalements: 'Signalements', positifs: 'Retours positifs', enquetes: 'Questionnaires', verifies: 'Vérifiés', discrimination_vecue: 'Discrimination vécue (0 à 1)', note_equite: 'Note d’équité (0 à 100)' };
+    const feuille = (nom, ls) => ({ nom, titre: 'Indicateurs CareWatch · ' + nom, sousTitre: (showDemo ? 'Exemple fictif · ' : '') + ([filtre.canton, filtre.etab, filtre.service, filtre.periode].filter(Boolean).join(', ') || 'Tous les établissements'), entetes: colonnes.filter(c => c !== 'section').map(c => libCol[c] || c), lignes: ls.map(o => colonnes.filter(c => c !== 'section').map(c => typeof o[c] === 'number' ? Math.round(o[c] * 100) / 100 : o[c])) });
+    const fs = section ? [feuille({ etablissements: 'Établissements', services: 'Services', periodes: 'Périodes' }[section] || section, l)] : [feuille('Établissements', lignes.etablissements), feuille('Services', lignes.services), feuille('Périodes', lignes.periodes)];
+    cwXlsx(`carewatch_indicateurs_${section || 'complet'}${suffixe ? '_' + suffixe : ''}${showDemo ? '_demo' : ''}_${jour}.xlsx`, fs);
   };
 
   const Tuile = ({ v, l, c }) => <div className="text-center p-4 rounded-2xl bg-gray-50 border border-gray-200"><p className="text-3xl font-extrabold text-gray-800 mb-1">{v}</p><p className="text-sm font-semibold text-gray-800">{l}</p>{c && <p className="text-xs text-gray-500 cw-legende">{c}</p>}</div>;
   const Entete = ({ titre, section, sousTitre }) => (
     <div className="flex items-center justify-between gap-3 mb-1">
       <div><h3 className="font-semibold">{titre}</h3>{sousTitre && <p className="text-xs text-gray-500">{sousTitre}</p>}</div>
-      <Button size="sm" variant="secondary" icon={FileText} onClick={() => exporter(section)} disabled={!lignes[section].length}>CSV</Button>
+      <Button size="sm" variant="secondary" icon={FileText} onClick={() => exporter(section)} disabled={!lignes[section].length}>Excel</Button>
     </div>
   );
   const Vide = ({ texte }) => <p className="text-sm text-gray-500 py-3">{texte}</p>;
@@ -8480,7 +8485,7 @@ function RapportsPage() {
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <div className="flex items-center gap-2 mb-1"><h2 className="text-xl font-bold">Rapports</h2>{showDemo && <span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">démonstration</span>}</div>
-      <p className="text-gray-600 mb-4">Indicateurs par établissement, service et trimestre. Exportable en format CSV.</p>
+      <p className="text-gray-600 mb-4">Indicateurs par établissement, service et trimestre. Exportable en tableur Excel.</p>
       <Card className="p-4 mb-5 flex items-center gap-4" onClick={() => setView('barometre')}>
         <TrendingUp className="w-7 h-7 text-emerald-600 flex-shrink-0" />
         <div className="flex-1 min-w-0">
@@ -8508,7 +8513,7 @@ function RapportsPage() {
           
           <div className="flex gap-2">
             {filtreActif && <Button size="sm" variant="ghost" onClick={() => setFiltre({ canton: '', etab: '', service: '', periode: '' })}>Réinitialiser</Button>}
-            <Button size="sm" variant="outline" icon={FileText} onClick={() => exporter(null)} disabled={enAttente}>Tout exporter (CSV)</Button>
+            <Button size="sm" variant="outline" icon={FileText} onClick={() => exporter(null)} disabled={enAttente}>Tout télécharger (Excel)</Button>
           </div>
         </div>
       </Card>
@@ -8570,7 +8575,7 @@ function RapportsPage() {
           <>
             <div className="mt-3 mb-4">
               <BarresH lignes={parEtab.slice(0, 12).map(x => ({ cle: x.cle, libelle: x.libelle, valeur: x.n, detail: `${x.signalements} signalements · ${x.positifs} positifs · ${x.enquetes} questionnaire` }))} format={v => `${v} témoignage${v > 1 ? 's' : ''}`} largeurLibelle={200} />
-              {parEtab.length > 12 && <p className="text-xs text-gray-500 mt-2">Seuls les douze établissements avec le plus de témoignages sont affichés. L’export CSV contient la liste complète.</p>}
+              {parEtab.length > 12 && <p className="text-xs text-gray-500 mt-2">Seuls les douze établissements avec le plus de témoignages sont affichés. Le fichier Excel contient la liste complète.</p>}
             </div>
             <div className="overflow-x-auto">
               <table className="cw-tableau w-full text-sm">
@@ -8670,7 +8675,7 @@ function RapportsPage() {
           <li>La discrimination vécue est la moyenne des sept questions du questionnaire, de 0 % (jamais vécue) à 100 % (toujours vécue).</li>
           <li>Note d’équité = 70 × (1 − discrimination vécue) + 30 × part des retours positifs, sur témoignages vérifiés.</li>
           <li>Les totaux par établissement comptent tous les témoignages vérifiés; le détail par service et par période repose sur les fiches publiées avec accord.</li>
-          <li>Les exports CSV reprennent les tableaux affichés, séparés par des points-virgules, sous licence CC BY 4.0.</li>
+          <li>Les fichiers Excel reprennent les tableaux affichés, sous licence CC BY 4.0.</li>
         </ul>
         <div className="flex flex-wrap gap-2 mt-4">
           <Button variant="outline" size="sm" onClick={() => setView('institutions')}>Établissements</Button>
@@ -14138,10 +14143,11 @@ function MaturitePage({ mode, etabFixe }) {
   };
   const exporter = () => {
     const inst = DB.institutions.find(i => i.id === etab);
-    const lignes = [['dimension', 'stade_declare', 'libelle'], ...CW_MATURITE.map(d => [d.titre, niveauxAff[d.id] || 0, CW_MATURITE_STADES[niveauxAff[d.id] || 0]]),
-      ['stade_declare_global', stadeDeclare ?? '', ''], ['plafond_observe', obs.plafond, obs.motif], ['stade_global', stadeGlobal ?? '', ''], ['etablissement', inst ? inst.fullName : '', ''], ['grille_version', CW_MATURITE_VERSION, ''], ['date', new Date().toISOString().slice(0, 10), '']];
-    cwTelecharger(`carewatch_maturite_${new Date().toISOString().slice(0, 10)}.csv`, lignes.map(l => l.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(';')).join('\n'));
+    cwXlsx(`carewatch_maturite_${new Date().toISOString().slice(0, 10)}.xlsx`, [{ nom: 'Maturité en équité', titre: 'Maturité en équité des soins', sousTitre: inst ? inst.fullName : '',
+      infos: [['Établissement', inst ? inst.fullName : ''], ['Stade déclaré', stadeDeclare ?? ''], ['Stade maximal permis par les données CareWatch', obs.plafond], ['Raison', obs.motif], ['Stade retenu', stadeGlobal ?? ''], ['Version de la grille', CW_MATURITE_VERSION]],
+      entetes: ['Dimension', 'Stade (0 à 6)', 'Description du stade'], largeurs: [40, 14, 80], lignes: CW_MATURITE.map(d => [d.titre, niveauxAff[d.id] || 0, CW_MATURITE_STADES[niveauxAff[d.id] || 0]]) }]);
   };
+
   const SelectEtab = () => etabMode ? null : (listePub.length ? <Select label={`Liste des établissements auto-évalués (${listePub.length})`} value={etab} onChange={setEtab} options={listePub.map(i => ({ value: i.etablissement_id, label: i.nom }))} /> : <p className="text-sm text-gray-600">Les autoévaluations publiées apparaîtront ici, en lecture seule.</p>);
   return (
     <div className={etabMode ? '' : 'p-4 md:p-8 max-w-3xl mx-auto'}>
@@ -14206,7 +14212,7 @@ function MaturitePage({ mode, etabFixe }) {
             </div>
             <div className="flex flex-wrap gap-2 mt-4">
               {etabMode && <Button icon={FileText} onClick={publier} disabled={!complet || busyPub}>{busyPub ? 'Publication…' : 'Enregistrer et publier'}</Button>}
-              <Button variant="outline" icon={FileText} onClick={exporter} disabled={!complet}>Télécharger (CSV)</Button>
+              <Button variant="outline" icon={FileText} onClick={exporter} disabled={!complet}>Télécharger (Excel)</Button>
               {etabMode && <Button variant="outline" onClick={() => { if (window.confirm('Effacer les réponses de l’autoévaluation conservées sur cet appareil?')) setNiveaux({}); }}>Effacer</Button>}
             </div>
             {msgPub && <p role="status" className="text-sm text-teal-800 mt-3">{msgPub}</p>}
@@ -14356,7 +14362,7 @@ function EtatProjetPage() {
     ['Note d’équité et niveaux', 'Calculés automatiquement, la même formule pour tous', 'Opérationnel'],
     ['Fiches résumées et données ouvertes', 'Fiches anonymisées, publiées avec l’accord de la personne et téléchargeables au format CSV', 'Opérationnel'],
     ['Droit de réponse des établissements', 'L’établissement répond depuis son compte. La personne voit la réponse, qui figure aussi sur la fiche publiée.', 'En test'],
-    ['Tableau de bord par établissement', 'Indicateurs par service, par motif et par mois, sans récit, téléchargeables au format CSV', 'En test'],
+    ['Tableau de bord par établissement', 'Indicateurs par service, par motif et par mois, sans récit, téléchargeables en tableur Excel', 'En test'],
     ['Rapport annuel aux autorités cantonales', 'Chiffres par canton et par type d’établissement, recommandations', 'Prévu'],
     ['Actualités et veille', 'Annonces de l’équipe et titres relevés automatiquement', 'Opérationnel'],
     ['Maturité en équité des soins', 'Grille en six dimensions et sept stades (0 à 6). L’établissement s’évalue lui-même; les données mesurées par CareWatch limitent le stade qu’il peut atteindre.', 'En test'],
@@ -15531,6 +15537,88 @@ function ModerationPage({ integre }) {
 const CW_SUPABASE_URL = 'https://rujgfxlepfeonpjorlpg.supabase.co';
 const CW_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ1amdmeGxlcGZlb25wam9ybHBnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODgzMTE2NjAsImV4cCI6MjEwMzg4NzY2MH0.koYVDo8tKlzmxzzW6bJJjlEdVwcd3hSTtJ-IQ0JL1JY';
 
+// ============================================
+// Classeur Excel (.xlsx) mis en forme, écrit sans bibliothèque externe.
+// cwXlsx(nomFichier, [{ nom, titre, sousTitre, infos: [[libellé, valeur]], entetes: [...], lignes: [[...]], largeurs: [...] }])
+// Titre, informations, tableau avec en-tête coloré, lignes alternées, texte à la ligne,
+// filtres, en-tête figé, impression en paysage sur une page de large.
+// ============================================
+const cwXlsxCrc = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return (b) => { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = t[(c ^ b[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }; })();
+const cwZip = (fichiers) => {
+  const enc = new TextEncoder(); const morceaux = []; const centrale = []; let pos = 0;
+  const u16 = v => [v & 0xFF, (v >>> 8) & 0xFF], u32 = v => [v & 0xFF, (v >>> 8) & 0xFF, (v >>> 16) & 0xFF, (v >>> 24) & 0xFF];
+  fichiers.forEach(([nom, texte]) => {
+    const n = enc.encode(nom), d = enc.encode(texte), crc = cwXlsxCrc(d);
+    const tete = [...u32(0x04034b50), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(d.length), ...u32(d.length), ...u16(n.length), ...u16(0)];
+    morceaux.push(new Uint8Array(tete), n, d);
+    centrale.push(new Uint8Array([...u32(0x02014b50), ...u16(20), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(d.length), ...u32(d.length), ...u16(n.length), ...u16(0), ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(pos)]), n);
+    pos += tete.length + n.length + d.length;
+  });
+  const tailleC = centrale.reduce((t, x) => t + x.length, 0);
+  const fin = new Uint8Array([...u32(0x06054b50), ...u16(0), ...u16(0), ...u16(fichiers.length), ...u16(fichiers.length), ...u32(tailleC), ...u32(pos), ...u16(0)]);
+  return new Blob([...morceaux, ...centrale, fin], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+};
+const cwXlsx = (nomFichier, feuilles) => {
+  const x = v => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '');
+  const col = i => { let s = ''; i++; while (i > 0) { const m = (i - 1) % 26; s = String.fromCharCode(65 + m) + s; i = Math.floor((i - 1) / 26); } return s; };
+  const cellule = (ref, v, st) => {
+    if (v == null || v === '') return `<c r="${ref}" s="${st}"/>`;
+    if (typeof v === 'number' && isFinite(v)) return `<c r="${ref}" s="${st}"><v>${v}</v></c>`;
+    return `<c r="${ref}" s="${st}" t="inlineStr"><is><t xml:space="preserve">${x(v)}</t></is></c>`;
+  };
+  const noms = feuilles.map((f, i) => (String(f.nom || 'Feuille ' + (i + 1)).replace(/[\[\]:*?\/\\]/g, ' ').slice(0, 31)) || 'Feuille ' + (i + 1));
+  const defNoms = [];
+  const xmlFeuilles = feuilles.map((f, fi) => {
+    const nCol = Math.max(f.entetes ? f.entetes.length : 0, 2);
+    const rangs = []; let r = 0;
+    const ligne = (cells, ht) => { r++; rangs.push(`<row r="${r}"${ht ? ` ht="${ht}" customHeight="1"` : ''}>${cells.map(([c, v, st]) => cellule(col(c) + r, v, st)).join('')}</row>`); };
+    const fusions = [];
+    if (f.titre) { ligne([[0, f.titre, 1]], 24); fusions.push(`A${r}:${col(nCol - 1)}${r}`); }
+    ligne([[0, (f.sousTitre ? f.sousTitre + ' · ' : '') + 'CareWatch · ' + new Date().toLocaleDateString('fr-CH'), 2]]); fusions.push(`A${r}:${col(nCol - 1)}${r}`);
+    if (f.infos && f.infos.length) { r++; rangs.push(`<row r="${r}"/>`); f.infos.forEach(([k, v]) => { ligne([[0, k, 3], [1, v, 7]]); if (nCol > 2) fusions.push(`B${r}:${col(nCol - 1)}${r}`); }); }
+    let enteteLigne = 0, finTableau = 0;
+    if (f.entetes) {
+      r++; rangs.push(`<row r="${r}"/>`);
+      ligne(f.entetes.map((h, i) => [i, h, 4]), 30); enteteLigne = r;
+      (f.lignes || []).forEach((l, k) => ligne(f.entetes.map((h, i) => [i, l[i], k % 2 ? 6 : 5])));
+      finTableau = r;
+    }
+    const largeurs = f.largeurs || (f.entetes || []).map((h, i) => Math.min(60, Math.max(12, String(h).length + 4, ...(f.lignes || []).map(l => Math.min(60, String(l[i] ?? '').length + 2)))));
+    const cols = largeurs.length ? `<cols>${largeurs.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join('')}</cols>` : '';
+    const vue = enteteLigne ? `<sheetViews><sheetView workbookViewId="0"${fi === 0 ? ' tabSelected="1"' : ''}><pane ySplit="${enteteLigne}" topLeftCell="A${enteteLigne + 1}" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>` : `<sheetViews><sheetView workbookViewId="0"${fi === 0 ? ' tabSelected="1"' : ''}/></sheetViews>`;
+    const filtre = enteteLigne && finTableau > enteteLigne ? `A${enteteLigne}:${col(f.entetes.length - 1)}${finTableau}` : '';
+    if (filtre) defNoms.push(`<definedName name="_xlnm._FilterDatabase" localSheetId="${fi}" hidden="1">'${noms[fi].replace(/'/g, "''")}'!$A$${enteteLigne}:$${col(f.entetes.length - 1)}$${finTableau}</definedName>`);
+    if (enteteLigne) defNoms.push(`<definedName name="_xlnm.Print_Titles" localSheetId="${fi}">'${noms[fi].replace(/'/g, "''")}'!$${enteteLigne}:$${enteteLigne}</definedName>`);
+    return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheetPr><pageSetUpPr fitToPage="1"/></sheetPr>${vue}<sheetFormatPr defaultRowHeight="15"/>${cols}<sheetData>${rangs.join('')}</sheetData>${filtre ? `<autoFilter ref="${filtre}"/>` : ''}${fusions.length ? `<mergeCells count="${fusions.length}">${fusions.map(m => `<mergeCell ref="${m}"/>`).join('')}</mergeCells>` : ''}<pageMargins left="0.5" right="0.5" top="0.6" bottom="0.6" header="0.3" footer="0.3"/><pageSetup paperSize="9" orientation="landscape" fitToWidth="1" fitToHeight="0"/></worksheet>`;
+  });
+  const styles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
+<fonts count="5"><font><sz val="11"/><color rgb="FF1F2937"/><name val="Calibri"/><family val="2"/></font><font><b/><sz val="15"/><color rgb="FF115E59"/><name val="Calibri"/><family val="2"/></font><font><i/><sz val="10"/><color rgb="FF6B7280"/><name val="Calibri"/><family val="2"/></font><font><b/><sz val="11"/><color rgb="FF1F2937"/><name val="Calibri"/><family val="2"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/><family val="2"/></font></fonts>
+<fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF115E59"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFF0FDFA"/><bgColor indexed="64"/></patternFill></fill></fills>
+<borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border><border><left style="thin"><color rgb="FFD1D5DB"/></left><right style="thin"><color rgb="FFD1D5DB"/></right><top style="thin"><color rgb="FFD1D5DB"/></top><bottom style="thin"><color rgb="FFD1D5DB"/></bottom><diagonal/></border></borders>
+<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
+<cellXfs count="8"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment vertical="center"/></xf><xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="0" fontId="3" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf numFmtId="0" fontId="4" fillId="2" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="3" borderId="1" xfId="0" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment horizontal="left" vertical="top" wrapText="1"/></xf></cellXfs>
+<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>
+</styleSheet>`;
+  const fichiers = [
+    ['[Content_Types].xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${xmlFeuilles.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`],
+    ['_rels/.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+    ['xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><bookViews><workbookView/></bookViews><sheets>${noms.map((n, i) => `<sheet name="${x(n)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets>${defNoms.length ? `<definedNames>${defNoms.join('')}</definedNames>` : ''}</workbook>`],
+    ['xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${noms.map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${noms.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
+    ['xl/styles.xml', styles],
+    ...xmlFeuilles.map((s, i) => [`xl/worksheets/sheet${i + 1}.xml`, s]),
+  ];
+  const blob = cwZip(fichiers);
+  if (typeof document === 'undefined') return blob;
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url; a.download = nomFichier; document.body.appendChild(a); a.click();
+  setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 500);
+};
 const cwCsv = (lignes, colonnes) => {
   const esc = (v) => { const t = v == null ? '' : (typeof v === 'object' ? JSON.stringify(v) : String(v)); return /[";\n\r]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
   return [colonnes.join(';'), ...lignes.map(l => colonnes.map(c => esc(l[c])).join(';'))].join('\r\n');
