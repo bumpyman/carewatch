@@ -74,6 +74,8 @@ Le volet Établissements est une application autonome, réalisée par une étudi
 | Observatoire vers Établissements | Agrégats par établissement et service (seuils appliqués), alertes de convergence (établissement, service, motif, nombre, date d'ouverture), stade plafond observé, indicateurs du personnel du module E3 | Lecture, compte machine authentifié |
 | Établissements vers Observatoire | Suite donnée à chaque alerte (décision, fonction responsable, échéance, clôture), réponses aux témoignages, stade déclaré | Écriture limitée, compte machine authentifié |
 
+Une alerte de convergence passe d'abord par le comité d'éthique et de vigilance de l'Observatoire. Elle ne parvient à l'établissement qu'après sa décision, pour qu'aucun établissement ne soit mis en cause sur un témoignage isolé ou faux. Dans le prototype, la vérification par l'équipe de modération tient lieu de ce passage.
+
 L'Observatoire reste seul à détenir les témoignages. Il montre aux personnes qui ont témoigné la suite donnée, reçue du volet Établissements. Le public lit les comptes d'alertes par l'interface ouverte de l'Observatoire.
 
 Le prototype carewat.ch montre le volet dans une seule application, pour servir de maquette fonctionnelle.
