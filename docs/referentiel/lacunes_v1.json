@@ -10,7 +10,7 @@
    "teach-back",
    "communication-litteratie",
    "soins-maternite-respectueux",
-   "rappels-vaccination-depistage",
+   "rappels-vaccination-rendez-vous",
    "education-sante-culturellement-adaptee"
   ],
   "mesure_carewatch": "Les témoignages de patient·e·s avec le questionnaire validé DMS (Discrimination in Medical Settings), ventilés par motif, permettent de comparer l'écart entre groupes avant et après une mesure, dans un service qui l'applique et dans un service de comparaison.",
@@ -78,8 +78,7 @@
    "prevention-represailles",
    "prevention-epuisement",
    "culture-juste",
-   "visites-securite-direction",
-   "effectifs-soignants-suffisants"
+   "visites-securite-direction"
   ],
   "mesure_carewatch": "Le questionnaire du personnel sur la sécurité pour parler et les représailles, répété par équipe, sert de mesure de résultat. Il permet de comparer des équipes qui appliquent une mesure à d'autres équipes, dans le temps.",
   "references": [

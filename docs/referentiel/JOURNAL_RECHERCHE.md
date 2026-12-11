@@ -219,3 +219,55 @@ Autorités
 - Presse vide pour adolescents-soins-confidentiels. Une seule source de presse, étrangère, pour drepanocytose-douleur-urgences et addictions-sans-stigmatisation.
 - Les étapes, durées, fréquences et tailles de groupe sont des propositions de rédaction, sauf quand un guide les donne (30 minutes du NICE pour l'antalgie, module alter ego de 3,5 heures, 10 critères ANAES). Elles devraient être testées avec des établissements.
 - Les fiches ont été rédigées en 6 lots parallèles avec les mêmes consignes, puis contrôlées ensemble. Une relecture d'ensemble par l'équipe CareWatch reste utile pour harmoniser le ton.
+
+## Revue des niveaux de preuve (11 décembre 2026)
+
+### Question
+
+Le référentiel publié ne comptait qu'une fiche « Efficace » sur 67. La revue vérifie si ce chiffre reflète l'état des preuves ou un classement trop prudent.
+
+### Règle appliquée
+
+Règle inspirée de GRADE, la méthode internationale qui note la certitude des preuves en quatre degrés (élevée, modérée, faible, très faible).
+
+- « Efficace ». Au moins une revue systématique ou méta-analyse d'essais contrôlés, Cochrane de préférence, montre un effet sur un résultat pour les patient·e·s ou pour le personnel, avec une certitude modérée ou élevée.
+- « Probablement efficace ». Des essais contrôlés aux résultats cohérents, ou une revue avec une certitude faible à modérée sur un résultat pour les patient·e·s ou le personnel.
+- « Preuves mitigées ». Des essais ou des revues sur ces résultats existent, avec des effets contradictoires, nuls ou limités.
+- « Preuves faibles ». Études d'observation, avant-après, qualitatives, d'un autre contexte, ou effets mesurés sur les connaissances et les attitudes seulement.
+- « Pratique recommandée sans évaluation ». Loi, guide ou consensus, sans étude d'effet.
+- Fiche composée. Quand une fiche réunit une composante prouvée et des composantes non évaluées, elle descend d'un cran sous le niveau de la composante prouvée.
+- Sélection du personnel. La validité prédictive mesurée par méta-analyse tient lieu de résultat pour le personnel.
+- Un niveau ne monte que sur une source lue le 11 décembre 2026. Une baisse s'appuie sur les sources déjà citées dans la fiche.
+
+### Résultat
+
+- Répartition avant (67 fiches publiées): Efficace 1, Probablement efficace 8, Preuves mitigées 10, Preuves faibles 30, Sans évaluation 18.
+- Répartition après la revue (67 fiches): Efficace 2, Probablement efficace 8, Preuves mitigées 7, Preuves faibles 32, Sans évaluation 18.
+- Avec les 3 fiches nouvelles de `referentiel_v3_efficaces.json` (70 fiches): Efficace 4, Probablement efficace 9.
+- Quatre changements dans `referentiel_v3_niveaux.json`. navigation-patients monte à « Efficace » (Cochrane 2025, certitude modérée sur les hospitalisations à 12 mois). soins-maternite-respectueux monte à « Probablement efficace » (Cochrane 2016 sur le suivi continu par sage-femme, certitude élevée, fiche composée). stigmatisation-psychique-soignants et partenariat-patient descendent à « Preuves faibles » (attitudes ou processus seulement).
+- Conclusion. Le classement n'était pas trop prudent dans l'ensemble. La plupart des mesures d'équité et de climat n'ont pas d'essai sur un résultat pour les patient·e·s ou le personnel. Deux fiches étaient sous-classées et deux surclassées.
+
+### Fiches nouvelles (`referentiel_v3_efficaces.json`)
+
+- education-sante-culturellement-adaptee, « Efficace ». Cochrane 2014, 33 essais, baisse de l'HbA1c avec une certitude élevée (PMID 25188210).
+- rappels-vaccination-rendez-vous, « Efficace ». Cochrane 2018 sur les rappels de vaccination, certitude modérée à élevée (PMID 29342498). Cochrane 2013 sur les rappels par SMS (PMID 24310741). Le dépistage du cancer est laissé à la fiche depistage-cancer-equitable de l'autre lot.
+- soutien-continu-accouchement, « Probablement efficace ». Cochrane 2017, 26 essais, certitude faible (PMID 28681500).
+- Trois fiches rédigées puis retirées, car l'autre lot du même jour traite les mêmes sujets. Il s'agit de l'autoprélèvement HPV (dans depistage-cancer-equitable), effectifs infirmiers (dotation-soignante-suffisante), Safewards (contention-psychiatrie). Sources lues et utilisables par ces fiches, PMID 36517552, 30518635, 37137414, 34694000 (dépistage), 33989553, 41871130, 12387650 (effectifs), 26166187, 34773348, 34534037 (Safewards).
+- Champ `presse` vide pour les 3 fiches. Aucun article n'a été lu pour ces sujets.
+
+### Lacunes (`lacunes_v1.json`)
+
+Huit lacunes: effet sur les écarts entre groupes, formations sans résultat pour les patient·e·s, harcèlement et agressions envers le personnel, suites des signalements, protocoles standardisés, gouvernance de l'équité, groupes peu étudiés en Suisse, équité des parcours du personnel. Chaque lacune liste les fiches concernées et la mesure CareWatch qui permettrait de l'évaluer.
+
+### Sources lues ce jour pour cette revue
+
+- PubMed par E-utilities, environ 30 requêtes. Exemples: community care navigation Cochrane, midwife-led continuity, continuous support for women during childbirth, culturally appropriate health education ethnic minority diabetes, patient reminder and recall immunization, mobile phone messaging reminders, interventions for prevention of bullying in the workplace, workplace aggression healthcare workers, occupational stress healthcare workers, sexual harassment healthcare workers Cochrane, standardized pain protocol racial disparities, decision aids socially disadvantaged, Discrimination in Medical Settings scale.
+- 29 résumés PubMed lus, dont 12 revues Cochrane (PMID 40470624, 27121907, 20238326, 25188210, 29342498, 34694000, 28681500, 24310741, 28134445, 32898304, 37169364, 42861686). Les citations sont générées depuis les notices.
+- Pages officielles lues: OMS (accompagnement par une personne choisie, 2020, et dépistage du cancer du col, 2021), OFSP (initiative sur les soins infirmiers), Obsan (monitoring du personnel soignant), migesplus, Swiss Cancer Screening, Safewards.
+- Inaccessibles: NICE (403), The Community Guide (erreur réseau). Non cités.
+
+### Angles morts
+
+- Pas de double lecture ni de grille GRADE refaite pour chaque résultat. Les niveaux reprennent la certitude donnée par les revues.
+- Les fiches « Preuves faibles » et « Sans évaluation » n'ont pas toutes fait l'objet d'une nouvelle recherche. Une recherche ciblée a été faite pour l'interprétariat, les protocoles de douleur et de triage et le harcèlement, sans revue nouvelle qui change le niveau.
+- agents-sante-communautaires-mediation reste « Probablement efficace ». La revue Cochrane de 2010 a une certitude modérée pour la vaccination et l'allaitement. La médiation interculturelle suisse, au cœur de la fiche, n'a pas été évaluée.

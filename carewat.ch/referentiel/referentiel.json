@@ -261,7 +261,7 @@
     "indicateur:discrimination_vecue",
     "maturite:gouvernance"
    ],
-   "niveau": "Preuves mitigées",
+   "niveau": "Preuves faibles",
    "pourquoi": "Une revue systématique montre que l'engagement des patient·e·s produit surtout des documents quand il est consultatif, et des changements de processus ou de gouvernance quand il prend la forme de co-conception. Certain·e·s patient·e·s décrivent une implication symbolique quand les décisions étaient déjà prises.",
    "limites": "L'effet sur la qualité des soins elle-même reste peu démontré.",
    "references": [
@@ -293,6 +293,10 @@
     {
      "date": "2026-12-11",
      "note": "Demande du mandant. Montre le passage des témoignages aux changements."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Niveau revu selon une règle inspirée de GRADE : La revue citée décrit des changements de documents, de processus ou de gouvernance. Elle ne compare pas des groupes sur des résultats pour les patient·e·s. La règle classe ces preuves en « Preuves faibles »."
     }
    ],
    "presse": [
@@ -687,7 +691,7 @@
     "motif:nationality",
     "motif:language"
    ],
-   "niveau": "Probablement efficace",
+   "niveau": "Efficace",
    "pourquoi": "Une revue Cochrane de 2025 conclut que la navigation de soins dans la communauté réduit probablement les hospitalisations sur 12 mois et augmente les rendez-vous ambulatoires, avec une certitude modérée à élevée. Elle trouve peu ou pas d'effet sur les passages aux urgences.",
    "limites": "L'effet sur le renoncement aux soins pour raisons financières n'a pas été mesuré directement.",
    "references": [
@@ -703,7 +707,12 @@
     "prems-stratifies"
    ],
    "exemples": [],
-   "revisions": [],
+   "revisions": [
+    {
+     "date": "2026-12-11",
+     "note": "Niveau revu selon une règle inspirée de GRADE : La revue Cochrane de 2025 (19 essais, 36'745 participant·e·s) note avec une certitude modérée une baisse des hospitalisations non prévues sur 12 mois (risque relatif 0,87). Elle note avec une certitude élevée plus de rendez-vous ambulatoires à un mois. Ce sont des résultats pour les patient·e·s. La règle du niveau « Efficace » est remplie."
+    }
+   ],
    "presse": [
     {
      "titre": "Plus les primes augmentent, moins les Genevois se soignent, selon une étude des HUG",
@@ -5470,7 +5479,7 @@
     "motif:ethnicity",
     "indicateur:discrimination_vecue"
    ],
-   "niveau": "Preuves mitigées",
+   "niveau": "Probablement efficace",
    "pourquoi": "Une revue Cochrane trouve que le suivi continu par des sages-femmes réduit les naissances prématurées (risque relatif 0,76) et augmente la satisfaction, sans plus d'effets indésirables. L'OMS recommande des soins de maternité respectueux et un·e accompagnant·e choisi·e. Une revue qualitative sur les pays riches montre que les barrières de langue rendent les soins moins sûrs et isolent les femmes. Une méta-analyse trouve un risque de complications graves qui varie selon le pays d'accueil et la région d'origine des femmes migrantes.",
    "limites": "Une revue de l'AHRQ ne trouve aucune étude sur l'effet de la mise en œuvre de soins respectueux. Les essais sur le suivi continu ne portent pas sur l'équité.",
    "references": [
@@ -5610,7 +5619,12 @@
     "frequence": "chaque année",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-11",
+     "note": "Niveau revu selon une règle inspirée de GRADE : Le suivi continu par des sages-femmes, au cœur de la fiche, est prouvé avec une certitude élevée par une revue Cochrane de 15 essais et 17'674 femmes (moins de naissances prématurées, risque relatif 0,76). Les autres composantes, comme le consentement à chaque geste, n'ont pas été évaluées. Selon la règle des fiches composées, le niveau descend d'un cran sous « Efficace »."
+    }
+   ]
   },
   {
    "id": "protection-grossesse-personnel",
@@ -6096,7 +6110,7 @@
     "motif:mental-health",
     "indicateur:discrimination_vecue"
    ],
-   "niveau": "Preuves mitigées",
+   "niveau": "Preuves faibles",
    "pourquoi": "Une méta-analyse en premier recours trouve une baisse de la stigmatisation, plus forte et plus durable avec les interventions fondées sur le contact ou à plusieurs composantes. Une revue d'essais randomisés de 2026 trouve une baisse à court terme des attitudes négatives et une meilleure intention d'agir chez les soignant·e·s, avec une certitude très faible à modérée.",
    "limites": "Le suivi est court et les mesures sont déclarées par les participant·e·s. L'effet sur les soins reçus n'est pas mesuré.",
    "references": [
@@ -6200,7 +6214,12 @@
     "frequence": "à chaque cycle de formation",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-11",
+     "note": "Niveau revu selon une règle inspirée de GRADE : Les revues citées mesurent les attitudes et les intentions des soignant·e·s, sans résultat pour les patient·e·s. La règle classe ces preuves en « Preuves faibles », comme les fiches sur le poids et l'âgisme, qui reposent sur des preuves du même type."
+    }
+   ]
   },
   {
    "id": "agisme-soins",
@@ -11402,6 +11421,318 @@
     "indicateur": "Part des appels tests et visites tests jugés conformes à la grille, par langue de la personne test",
     "source": "appels tests, visites tests et enquête patient·e·s",
     "frequence": "chaque semestre",
+    "indicateur_carewatch": "indicateur:discrimination_vecue"
+   },
+   "revisions": []
+  },
+  {
+   "id": "education-sante-culturellement-adaptee",
+   "titre": "Proposer une éducation à la santé adaptée à la langue et à la culture",
+   "theme": "patients",
+   "probleme": "Les programmes d'éducation pour les maladies chroniques sont souvent conçus pour des personnes qui parlent la langue locale. Les personnes migrantes ou allophones en profitent moins et gèrent leur maladie avec moins d'appui.",
+   "en_pratique": "Adapter les séances d'éducation au diabète et aux autres maladies chroniques. Les donner dans la langue de la personne, avec des exemples tirés de son alimentation et de sa vie. Les confier à des soignant·e·s formé·e·s ou à des agent·e·s de santé de la même communauté. Proposer des séances courtes, individuelles ou en petits groupes, près du lieu de vie.",
+   "pour_qui": [
+    "direction",
+    "equipe",
+    "canton"
+   ],
+   "declencheurs": [
+    "motif:language",
+    "motif:nationality",
+    "motif:ethnicity",
+    "motif:literacy",
+    "indicateur:discrimination_vecue"
+   ],
+   "niveau": "Efficace",
+   "pourquoi": "Une revue Cochrane de 33 essais et 7453 participant·e·s porte sur des personnes de minorités ethniques vivant avec un diabète de type 2 dans des pays riches. L'éducation adaptée à la culture abaisse l'hémoglobine glyquée (HbA1c, reflet du sucre dans le sang sur trois mois) de 0,4 point à 3 mois et de 0,5 point à 6 mois, avec une certitude élevée. L'effet reste visible à 24 mois (0,3 point, certitude modérée). Une revue réaliste des essais trouve les meilleurs résultats avec des agent·e·s de santé du même groupe, des aliments locaux et abordables, et un enseignement individuel dans un cadre informel.",
+   "limites": "La revue ne trouve pas d'effet sur la qualité de vie. Les essais viennent surtout des États-Unis et du Royaume-Uni. Aucun essai suisse n'a été trouvé.",
+   "references": [
+    {
+     "texte": "Attridge M, Creamer J, Ramsden M et al. Culturally appropriate health education for people in ethnic minority groups with type 2 diabetes mellitus. Cochrane Database Syst Rev. 2014;2014(9):CD006424. doi 10.1002/14651858.CD006424.pub3 PMID 25188210",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25188210/",
+     "verifie_le": "2026-12-11"
+    },
+    {
+     "texte": "Pottie K, Hadi A, Chen J et al. Realist review to understand the efficacy of culturally appropriate diabetes education programmes. Diabet Med. 2013;30(9):1017-25. doi 10.1111/dme.12188 PMID 23534455",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23534455/",
+     "verifie_le": "2026-12-11"
+    }
+   ],
+   "revise_le": "2026-12-11",
+   "mesures_liees": [
+    "agents-sante-communautaires-mediation",
+    "interpretariat-professionnel",
+    "communication-litteratie",
+    "teach-back"
+   ],
+   "exemples": [],
+   "presse": [],
+   "etapes": [
+    {
+     "titre": "Repérer les groupes concernés",
+     "qui": "service qualité",
+     "comment": "Croiser la langue et le pays de naissance avec les maladies chroniques suivies. Choisir une ou deux maladies prioritaires.",
+     "livrable": "liste des groupes prioritaires"
+    },
+    {
+     "titre": "Construire le programme avec les personnes concernées",
+     "qui": "équipe d'éducation thérapeutique",
+     "comment": "Associer des patient·e·s et des agent·e·s de santé de la communauté. Adapter les exemples, les aliments et les supports.",
+     "livrable": "programme adapté"
+    },
+    {
+     "titre": "Former les intervenant·e·s",
+     "qui": "responsable de la formation",
+     "comment": "Former des agent·e·s de santé de la communauté et des soignant·e·s. Prévoir une supervision.",
+     "livrable": "plan de formation"
+    },
+    {
+     "titre": "Organiser les séances",
+     "qui": "équipe d'éducation thérapeutique",
+     "comment": "Proposer des séances courtes, individuelles ou en petits groupes, dans la langue de la personne et près de son lieu de vie.",
+     "livrable": "calendrier des séances"
+    },
+    {
+     "titre": "Suivre les résultats",
+     "qui": "service qualité",
+     "comment": "Comparer l'HbA1c et la participation par langue, avant et après le programme.",
+     "livrable": "rapport annuel"
+    }
+   ],
+   "outils": [
+    {
+     "nom": "migesplus, informations de santé en plusieurs langues",
+     "type": "guide",
+     "url": "https://www.migesplus.ch/fr/",
+     "description": "Plateforme de la Croix-Rouge suisse, soutenue par l'OFSP. Brochures de santé en plusieurs langues et conseils pour concevoir des supports compréhensibles.",
+     "verifie_le": "2026-12-11"
+    }
+   ],
+   "innovations": [
+    {
+     "texte": "Programmes confiés à des agent·e·s de santé du même groupe, avec des recettes à base d'ingrédients locaux et abordables. La revue réaliste associe ces choix à une meilleure participation et à une baisse de l'HbA1c.",
+     "references": [
+      {
+       "texte": "Pottie K, Hadi A, Chen J et al. Realist review to understand the efficacy of culturally appropriate diabetes education programmes. Diabet Med. 2013;30(9):1017-25. doi 10.1111/dme.12188 PMID 23534455",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/23534455/",
+       "verifie_le": "2026-12-11"
+      }
+     ]
+    }
+   ],
+   "indicateur_suivi": {
+    "indicateur": "Part des patient·e·s allophones vivant avec un diabète qui ont suivi un programme adapté",
+    "source": "dossier patient et registre d'éducation thérapeutique",
+    "frequence": "chaque année",
+    "indicateur_carewatch": "indicateur:discrimination_vecue"
+   },
+   "revisions": []
+  },
+  {
+   "id": "rappels-vaccination-rendez-vous",
+   "titre": "Envoyer des rappels pour la vaccination et les rendez-vous, dans la langue de la personne",
+   "theme": "patients",
+   "probleme": "Des vaccins prévus ne sont pas faits et des rendez-vous sont manqués. Les personnes qui ne lisent pas bien la langue locale reçoivent des convocations qu'elles comprennent mal.",
+   "en_pratique": "Tenir une liste des personnes qui doivent recevoir un vaccin ou qui ont un rendez-vous. Leur envoyer un rappel par carte, lettre, SMS ou téléphone, dans leur langue. Relancer par téléphone les personnes qui ne répondent pas, avec un·e interprète si besoin. Comparer la participation par langue et par nationalité.",
+   "pour_qui": [
+    "direction",
+    "qualite",
+    "canton"
+   ],
+   "declencheurs": [
+    "motif:language",
+    "motif:literacy",
+    "motif:nationality",
+    "motif:socioeconomic",
+    "indicateur:renoncement"
+   ],
+   "niveau": "Efficace",
+   "pourquoi": "Une revue Cochrane de 75 études montre que les rappels et relances augmentent probablement la vaccination de 8 points de pourcentage (55 études, 138'625 participant·e·s, certitude modérée). Les cartes postales, les SMS et les appels automatiques sont efficaces avec une certitude élevée. Les appels téléphoniques et les lettres sont probablement efficaces (certitude modérée). Une autre revue Cochrane de 8 essais trouve que les rappels par SMS augmentent la présence aux rendez-vous (risque relatif 1,14, certitude modérée), avec un effet proche des appels téléphoniques.",
+   "limites": "Les revues Cochrane mesurent la participation et non l'écart entre groupes. L'effet des rappels sur la santé elle-même n'est pas mesuré. Aucune étude ne compare des rappels traduits et non traduits.",
+   "references": [
+    {
+     "texte": "Jacobson Vann JC, Jacobson RM, Coyne-Beasley T et al. Patient reminder and recall interventions to improve immunization rates. Cochrane Database Syst Rev. 2018;1(1):CD003941. doi 10.1002/14651858.CD003941.pub3 PMID 29342498",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29342498/",
+     "verifie_le": "2026-12-11"
+    },
+    {
+     "texte": "Gurol-Urganci I, de Jongh T, Vodopivec-Jamsek V et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013;2013(12):CD007458. doi 10.1002/14651858.CD007458.pub3 PMID 24310741",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24310741/",
+     "verifie_le": "2026-12-11"
+    }
+   ],
+   "revise_le": "2026-12-11",
+   "mesures_liees": [
+    "navigation-patients",
+    "agents-sante-communautaires-mediation",
+    "reperage-besoin-linguistique",
+    "communication-litteratie"
+   ],
+   "exemples": [],
+   "presse": [],
+   "etapes": [
+    {
+     "titre": "Constituer la liste des personnes concernées",
+     "qui": "service qualité",
+     "comment": "Extraire du dossier les personnes qui doivent recevoir un vaccin ou qui ont un rendez-vous. Noter leur langue.",
+     "livrable": "liste à jour"
+    },
+    {
+     "titre": "Rédiger les messages",
+     "qui": "équipe de communication avec migesplus",
+     "comment": "Écrire des messages courts en langage simple et les traduire dans les langues principales.",
+     "livrable": "modèles de lettres et de SMS"
+    },
+    {
+     "titre": "Envoyer les rappels",
+     "qui": "secrétariat",
+     "comment": "Envoyer une carte ou une lettre, puis un SMS quelques jours avant la date.",
+     "livrable": "rappels envoyés"
+    },
+    {
+     "titre": "Relancer",
+     "qui": "secrétariat ou agent·e de santé",
+     "comment": "Appeler les personnes sans réponse après quatre semaines, avec un·e interprète si besoin.",
+     "livrable": "liste des relances"
+    },
+    {
+     "titre": "Mesurer par groupe",
+     "qui": "service qualité",
+     "comment": "Comparer la participation par langue, nationalité et quartier, avant et après.",
+     "livrable": "rapport par groupe"
+    }
+   ],
+   "outils": [
+    {
+     "nom": "migesplus, informations de santé en plusieurs langues",
+     "type": "guide",
+     "url": "https://www.migesplus.ch/fr/",
+     "description": "Plateforme de la Croix-Rouge suisse, soutenue par l'OFSP, pour des supports traduits et compréhensibles.",
+     "verifie_le": "2026-12-11"
+    }
+   ],
+   "innovations": [
+    {
+     "texte": "Rappels par SMS, moins chers qu'un appel. La revue Cochrane trouve un effet proche de celui des appels téléphoniques.",
+     "references": [
+      {
+       "texte": "Gurol-Urganci I, de Jongh T, Vodopivec-Jamsek V et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database Syst Rev. 2013;2013(12):CD007458. doi 10.1002/14651858.CD007458.pub3 PMID 24310741",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/24310741/",
+       "verifie_le": "2026-12-11"
+      }
+     ]
+    }
+   ],
+   "indicateur_suivi": {
+    "indicateur": "Taux de vaccination et de rendez-vous manqués, par langue et par nationalité",
+    "source": "dossier patient et agenda",
+    "frequence": "chaque année",
+    "indicateur_carewatch": "indicateur:renoncement"
+   },
+   "revisions": []
+  },
+  {
+   "id": "soutien-continu-accouchement",
+   "titre": "Garantir un soutien continu pendant le travail et l'accouchement",
+   "theme": "patients",
+   "probleme": "Des femmes accouchent seules pendant de longues heures, sans personne de confiance ni personne qui parle leur langue. Les femmes migrantes et allophones sont plus souvent isolées.",
+   "en_pratique": "Permettre à chaque femme d'être accompagnée par une personne de son choix pendant tout le travail. Proposer une accompagnante formée (doula) aux femmes seules, de préférence de la même langue. Définir son rôle à côté de la sage-femme et de l'interprète. Informer les femmes de ce droit pendant la grossesse.",
+   "pour_qui": [
+    "direction",
+    "equipe",
+    "canton"
+   ],
+   "declencheurs": [
+    "motif:pregnancy",
+    "motif:language",
+    "motif:nationality",
+    "indicateur:discrimination_vecue"
+   ],
+   "niveau": "Probablement efficace",
+   "pourquoi": "Une revue Cochrane de 26 essais et 15'858 femmes montre que le soutien continu pendant le travail augmente les naissances par voie basse spontanées et réduit les césariennes (risque relatif 0,75). Il réduit aussi les sentiments négatifs sur l'accouchement (risque relatif 0,69). La certitude est faible pour ces résultats. La revue ne trouve aucun effet nuisible. Le soutien réduit le plus les césariennes quand il est donné par une doula. L'OMS indique qu'une personne accompagnante améliore les résultats pour les femmes et les nouveau-nés.",
+   "limites": "La certitude est faible, car les femmes et le personnel savaient qui recevait le soutien. Les essais ne mesurent pas l'effet chez les femmes migrantes en particulier. Les doulas communautaires pour les femmes migrantes ont été décrites par des études qualitatives seulement.",
+   "references": [
+    {
+     "texte": "Bohren MA, Hofmeyr GJ, Sakala C et al. Continuous support for women during childbirth. Cochrane Database Syst Rev. 2017;7(7):CD003766. doi 10.1002/14651858.CD003766.pub6 PMID 28681500",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28681500/",
+     "verifie_le": "2026-12-11"
+    },
+    {
+     "texte": "Organisation mondiale de la santé. Companion of choice during labour and childbirth for improved quality of care. Evidence-to-action brief WHO/SRH/20.13. 4 septembre 2020.",
+     "url": "https://www.who.int/publications/i/item/WHOSRH2013",
+     "verifie_le": "2026-12-11"
+    },
+    {
+     "texte": "Khaw SM, Homer CSE, Dearnley R et al. A qualitative study on community-based doulas' roles in providing culturally-responsive care to migrant women in Australia. Women Birth. 2023;36(5):e527-e535. doi 10.1016/j.wombi.2023.04.003 PMID 37117124",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37117124/",
+     "verifie_le": "2026-12-11"
+    }
+   ],
+   "revise_le": "2026-12-11",
+   "mesures_liees": [
+    "soins-maternite-respectueux",
+    "interpretariat-professionnel",
+    "agents-sante-communautaires-mediation"
+   ],
+   "exemples": [],
+   "presse": [],
+   "etapes": [
+    {
+     "titre": "Écrire la règle",
+     "qui": "direction de la maternité",
+     "comment": "Écrire que toute femme peut être accompagnée par une personne de son choix pendant tout le travail, y compris la nuit.",
+     "livrable": "directive de la maternité"
+    },
+    {
+     "titre": "Informer pendant la grossesse",
+     "qui": "sages-femmes",
+     "comment": "Présenter ce droit lors des consultations, dans la langue de la femme.",
+     "livrable": "fiche d'information traduite"
+    },
+    {
+     "titre": "Proposer une accompagnante aux femmes seules",
+     "qui": "sage-femme cheffe",
+     "comment": "Collaborer avec des doulas ou des accompagnantes formées, de préférence de la même langue. Définir leur rôle par écrit.",
+     "livrable": "convention de collaboration"
+    },
+    {
+     "titre": "Former l'équipe",
+     "qui": "responsable de la formation",
+     "comment": "Expliquer le rôle de l'accompagnante et sa place à côté de la sage-femme et de l'interprète.",
+     "livrable": "séance de formation"
+    },
+    {
+     "titre": "Suivre l'expérience",
+     "qui": "service qualité",
+     "comment": "Mesurer la part des femmes accompagnées et leur vécu de l'accouchement, par langue.",
+     "livrable": "rapport annuel"
+    }
+   ],
+   "outils": [
+    {
+     "nom": "OMS, Companion of choice during labour and childbirth",
+     "type": "guide",
+     "url": "https://www.who.int/publications/i/item/WHOSRH2013",
+     "description": "Note de l'OMS de 2020 pour mettre en place l'accompagnement par une personne choisie pendant le travail.",
+     "verifie_le": "2026-12-11"
+    }
+   ],
+   "innovations": [
+    {
+     "texte": "Doulas communautaires pour les femmes migrantes. Une étude qualitative en Australie décrit leur rôle de soutien continu, de lien culturel et d'aide à la communication avec l'équipe.",
+     "references": [
+      {
+       "texte": "Khaw SM, Homer CSE, Dearnley R et al. A qualitative study on community-based doulas' roles in providing culturally-responsive care to migrant women in Australia. Women Birth. 2023;36(5):e527-e535. doi 10.1016/j.wombi.2023.04.003 PMID 37117124",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37117124/",
+       "verifie_le": "2026-12-11"
+      }
+     ]
+    }
+   ],
+   "indicateur_suivi": {
+    "indicateur": "Part des femmes accompagnées pendant tout le travail, par langue",
+    "source": "dossier obstétrical",
+    "frequence": "chaque année",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
    "revisions": []

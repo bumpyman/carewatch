@@ -6435,6 +6435,7 @@ function ReferentielPage() {
   const [role, setRole] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
   const [theme, setTheme] = useState('');
   const [q, setQ] = useState('');
+  const [nAff, setNAff] = useState(10);
   const fiches = ref ? ref.fiches : [];
   const n = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const roleRef = (CW_ROLES_ETAB.find(r => r.id === role) || {}).ref || role;
@@ -6461,7 +6462,8 @@ function ReferentielPage() {
           <p className="text-xs text-gray-500 mt-1">Écrivez avec vos mots. Les fiches les plus proches s’affichent en premier.</p>
         </div>
         <p className="text-sm text-gray-600 mb-3">{q.trim() ? `${l.length} fiche${l.length > 1 ? 's' : ''} trouvée${l.length > 1 ? 's' : ''}, de la plus proche à la moins proche.` : l.length === fiches.length ? `${l.length} fiches.` : `${l.length} fiches sur ${fiches.length}.`} {l.length < fiches.length && <button className="underline mr-2" onClick={() => { setRole(''); setTheme(''); setQ(''); }}>Voir toutes les fiches</button>}<a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Construction du référentiel</a></p>
-        <div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div>
+        <div className="space-y-2">{l.slice(0, nAff).map(f => <FicheMesure key={f.id} f={f} />)}</div>
+        {l.length > nAff && <div className="text-center pt-3"><Button variant="outline" onClick={() => setNAff(nAff + 10)}>Afficher 10 fiches de plus ({l.length - nAff} restantes)</Button></div>}
         <Card className="p-4 mt-5 bg-gray-50">
           <h3 className="text-sm font-semibold mb-2">Niveaux de preuve</h3>
           <ul className="space-y-1.5 text-sm">{[
@@ -9455,6 +9457,8 @@ function InstitutionsView() {
   const { showDemo, DB, searchQuery, setSearchQuery, selectedCanton, setSelectedCanton, selectedInstitution, setSelectedInstitution, setView, userType } = useApp();
   const [ratingFilter, setRatingFilter] = useState('');
   const [sortBy, setSortBy] = useState('rating');
+  const [nAff, setNAff] = useState(15);
+  useEffect(() => { setNAff(15); }, [searchQuery, selectedCanton, ratingFilter, sortBy]);
 
   const filtered = DB.institutions.filter(i => {
     const matchSearch = norm(i.fullName).includes(norm(searchQuery)) || norm(i.city).includes(norm(searchQuery));
@@ -9477,11 +9481,9 @@ function InstitutionsView() {
   });
 
   return (
-    <div className="p-4 md:p-8">
+    <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <div className="flex flex-col gap-3 mb-4">
-        <div className="flex items-center justify-between">
-          <h2 className="text-xl font-semibold">Établissements ({filtered.length})</h2>
-        </div>
+        <EnteteVolet titre={`Établissements (${filtered.length})`} icone={Building} />
         <p className="text-sm text-gray-500 flex items-center gap-1.5"><Shield className="w-3.5 h-3.5 text-teal-600" /> Évaluations issues de données regroupées et anonymes.</p>
         <div className="flex flex-wrap gap-2">
           <Select value={selectedCanton} onChange={setSelectedCanton} options={DB.cantons.map(c => ({ value: c, label: DB.cantonNames[c] }))} placeholder="Canton" className="min-w-[8rem] flex-shrink-0" />
@@ -9494,8 +9496,8 @@ function InstitutionsView() {
         </div>
       </div>
       <div className="space-y-2">
-        {filtered.map(i => (
-          <Card key={i.id} className="p-4 flex items-center gap-4" onClick={() => setSelectedInstitution(i)}>
+        {filtered.slice(0, nAff).map(i => (
+          <Card key={i.id} className="px-4 py-3 flex items-center gap-4" onClick={() => setSelectedInstitution(i)}>
             <Building className={`w-5 h-5 text-${DB.ratings[i.rating].color}-500`} />
             <div className="flex-1 min-w-0">
               <p className="font-medium truncate">{i.fullName}</p>
@@ -9504,6 +9506,7 @@ function InstitutionsView() {
             <RatingBadge rating={i.rating} />
           </Card>
         ))}
+        {filtered.length > nAff && <div className="text-center pt-2"><Button variant="outline" onClick={() => setNAff(nAff + 15)}>Afficher 15 de plus ({filtered.length - nAff} restants)</Button></div>}
         {filtered.length === 0 && (
           <Card className="p-8 text-center">
             <Building className="w-12 h-12 mx-auto mb-3 text-gray-400" />
@@ -12459,6 +12462,7 @@ function PeerSupportView() {
 
 function FormationsView() {
   const { setView, userType } = useApp();
+  const [nForm, setNForm] = useState(8);
   const [activeTab, setActiveTab] = useState('catalogue');
   useScrollOnChange(activeTab);
   const [registrations, setRegistrations] = useState([]);
@@ -12602,8 +12606,8 @@ function FormationsView() {
           </div>
 
           <p className="text-sm text-gray-600 mb-3">{filteredFormations.length} formation{filteredFormations.length > 1 ? 's' : ''} sur {formations.length}</p>
-          <div className="space-y-4">
-            {filteredFormations.map(f => {
+          <div className="space-y-3">
+            {filteredFormations.slice(0, nForm).map(f => {
               const isRegistered = registrations.includes(f.id);
               return (
                 <Card key={f.id} className="p-4">
@@ -12624,7 +12628,7 @@ function FormationsView() {
                   <h3 className="font-medium mb-1">{f.title}</h3>
                   {f.theme && <p className="text-xs text-teal-800 mb-1">{CW_ANNUAIRE_THEME_LIBELLE[f.theme]}</p>}
                   <p className="text-sm text-gray-600 mb-2">{f.provider} • {f.duration} • {f.price}</p>
-                  <p className="text-sm text-gray-600 mb-3">{f.desc}</p>
+                  <p className="text-sm text-gray-600 mb-3" style={{ display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{f.desc}</p>
                   <div className="flex items-center justify-between">
                     <span className="text-sm text-gray-500 flex items-center gap-1"><Calendar className="w-3 h-3" /> {f.date}</span>
                     {!isRegistered && f.spotsLeft > 0 && (
@@ -12637,6 +12641,7 @@ function FormationsView() {
                 </Card>
               );
             })}
+            {filteredFormations.length > nForm && <div className="text-center"><Button variant="outline" onClick={() => setNForm(nForm + 8)}>Afficher 8 de plus ({filteredFormations.length - nForm} restantes)</Button></div>}
             {filteredFormations.length === 0 && (
               <Card className="p-8 text-center">
                 <GraduationCap className="w-12 h-12 mx-auto mb-3 text-gray-400" />
