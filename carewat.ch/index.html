@@ -3209,11 +3209,11 @@ function Landing() {
             Les expériences vécues dans les soins, vérifiées et mesurées.
           </p>
           <div className="cwp-hero-actions">
-            <button onClick={() => { setLoginType('patient'); setShowLogin(true); }} className="cwp-hero-btn cwp-hero-btn-clair">
-              <User className="w-5 h-5" /> Je suis patient·e ou proche <ArrowRight className="w-4 h-4" />
-            </button>
             <button onClick={() => { setLoginType('professional'); setShowLogin(true); }} className="cwp-hero-btn cwp-hero-btn-contour">
               <Stethoscope className="w-5 h-5" /> Je suis professionnel·le
+            </button>
+            <button onClick={() => { setLoginType('patient'); setShowLogin(true); }} className="cwp-hero-btn cwp-hero-btn-clair">
+              <User className="w-5 h-5" /> Je suis patient·e ou proche <ArrowRight className="w-4 h-4" />
             </button>
             <button onClick={() => { setUserType('institution'); setView('etab-home'); }} className="cwp-hero-btn cwp-hero-btn-contour">
               <Building className="w-5 h-5" /> Je suis responsable dans une institution
