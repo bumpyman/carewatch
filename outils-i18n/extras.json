@@ -4372,5 +4372,347 @@
   "Kampagne von NHS England (2022)",
   "campagna di NHS England (2022)",
   "campagna da NHS England (2022)"
+ ],
+ "Observer un établissement": [
+  "Observe an institution",
+  "Eine Einrichtung beobachten",
+  "Osservare una struttura",
+  "Observar ina instituziun"
+ ],
+ "Audit interne et externe, Cour des comptes, inspection cantonale, patient·e·s auditeur·rice·s": [
+  "Internal and external audit, Court of Audit, cantonal inspectorate, patient auditors",
+  "Interne und externe Revision, Rechnungshof, kantonale Aufsicht, Patient:innen als Auditor:innen",
+  "Audit interno ed esterno, Corte dei conti, ispettorato cantonale, pazienti auditori",
+  "Audit intern ed extern, Dretgira da cunts, inspecziun chantunala, pazients e pazientas auditurs ed auditoras"
+ ],
+ "Grille d’observation sur place": [
+  "On-site observation grid",
+  "Beobachtungsraster vor Ort",
+  "Griglia di osservazione sul posto",
+  "Grilla d'observaziun sin plaz"
+ ],
+ "Patient·e·s, proches et citoyen·ne·s": [
+  "Patients, relatives and citizens",
+  "Patient:innen, Angehörige und Bürger:innen",
+  "Pazienti, familiari e cittadini",
+  "Pazients e pazientas, confamigliars e burgais e burgaisas"
+ ],
+ "Toute personne qui veut vérifier les engagements d’un établissement": [
+  "Anyone who wants to check an institution's commitments",
+  "Alle, die die Verpflichtungen einer Einrichtung überprüfen möchten",
+  "Chiunque voglia verificare gli impegni di una struttura",
+  "Mintga persuna che less controllar las obligaziuns d'ina instituziun"
+ ],
+ "Observer et vérifier depuis le terrain. Les personnes concernées contrôlent à leur tour les institutions : c’est la sous-veillance.": [
+  "Observe and check on the ground. The people concerned in turn monitor institutions: this is sousveillance.",
+  "Vor Ort beobachten und überprüfen. Die Betroffenen kontrollieren ihrerseits die Einrichtungen: Das ist Sousveillance (Überwachung von unten).",
+  "Osservare e verificare sul campo. Le persone coinvolte controllano a loro volta le strutture: è la sousveillance.",
+  "Observar e controllar sin plaz. Las persunas pertutgadas controllan a lur vegnida las instituziuns: quai è la sousveillance."
+ ],
+ "Alertes publiques par établissement et suites données": [
+  "Public alerts by institution and follow-up",
+  "Öffentliche Warnungen pro Einrichtung und Folgemassnahmen",
+  "Allerte pubbliche per struttura e seguito dato",
+  "Avertiments publics per instituziun e suitas"
+ ],
+ "Note d’équité et motifs signalés": [
+  "Equity score and reported reasons",
+  "Gerechtigkeitsnote und gemeldete Gründe",
+  "Punteggio di equità e motivi segnalati",
+  "Nota d'equitad e motivs annunziads"
+ ],
+ "Stade de maturité déclaré par l’établissement": [
+  "Maturity stage declared by the institution",
+  "Von der Einrichtung angegebene Reifestufe",
+  "Stadio di maturità dichiarato dalla struttura",
+  "Stadi da maturitad declerà da l'instituziun"
+ ],
+ "Questions à poser": [
+  "Questions to ask",
+  "Zu stellende Fragen",
+  "Domande da porre",
+  "Dumondas da far"
+ ],
+ "Voir comment faire": [
+  "See how to",
+  "Anleitung ansehen",
+  "Vedi come fare",
+  "Guardar co far"
+ ],
+ "Comment faire": [
+  "How to do it",
+  "So geht es",
+  "Come fare",
+  "Co far"
+ ],
+ "Livrable :": [
+  "Deliverable:",
+  "Ergebnis:",
+  "Risultato:",
+  "Resultat:"
+ ],
+ "Outils prêts à l’emploi": [
+  "Ready-to-use tools",
+  "Einsatzbereite Werkzeuge",
+  "Strumenti pronti all'uso",
+  "Utensils pronts per l'utilisaziun"
+ ],
+ "Pour aller plus loin": [
+  "To go further",
+  "Zum Weiterlesen",
+  "Per approfondire",
+  "Per ir pli a fund"
+ ],
+ "Comment savoir si ça marche": [
+  "How to tell if it works",
+  "Woran Sie erkennen, ob es wirkt",
+  "Come capire se funziona",
+  "Co savair sch'igl funcziuna"
+ ],
+ "Ce que disent les études": [
+  "What studies say",
+  "Was die Studien sagen",
+  "Cosa dicono gli studi",
+  "Tge che las retschertgas dian"
+ ],
+ "Dans la presse": [
+  "In the press",
+  "In der Presse",
+  "Sulla stampa",
+  "En la pressa"
+ ],
+ "Décrivez votre situation": [
+  "Describe your situation",
+  "Beschreiben Sie Ihre Situation",
+  "Descriva la sua situazione",
+  "Descrivai Vossa situaziun"
+ ],
+ "Par exemple : des patient·e·s sourd·e·s ne comprennent pas les consignes": [
+  "For example: deaf patients do not understand the instructions",
+  "Zum Beispiel: Gehörlose Patient:innen verstehen die Anweisungen nicht",
+  "Ad esempio: i pazienti sordi non capiscono le istruzioni",
+  "Per exempel: pazients e pazientas surds e surdas na chapeschan betg las instrucziuns"
+ ],
+ "Écrivez avec vos mots. Les fiches les plus proches s’affichent en premier.": [
+  "Write in your own words. The closest matching sheets appear first.",
+  "Schreiben Sie in Ihren eigenen Worten. Die passendsten Merkblätter erscheinen zuerst.",
+  "Scriva con parole sue. Le schede più pertinenti compaiono per prime.",
+  "Scrivai cun Voss agens pleds. Las fieschas las pli adattadas cumparan per l'emprim."
+ ],
+ "Tout le monde": [
+  "Everyone",
+  "Alle",
+  "Tutti",
+  "Tuts"
+ ],
+ "Accueil et orientation": [
+  "Reception and guidance",
+  "Empfang und Orientierung",
+  "Accoglienza e orientamento",
+  "Retschavida ed orientaziun"
+ ],
+ "La signalétique existe en plusieurs langues ou avec des pictogrammes.": [
+  "Signage is available in several languages or with pictograms.",
+  "Die Beschilderung gibt es in mehreren Sprachen oder mit Piktogrammen.",
+  "La segnaletica esiste in più lingue o con pittogrammi.",
+  "La signalisaziun exista en pliras linguas u cun pictogrammas."
+ ],
+ "Le personnel d’accueil se présente et propose son aide.": [
+  "Reception staff introduce themselves and offer help.",
+  "Das Empfangspersonal stellt sich vor und bietet Hilfe an.",
+  "Il personale dell'accoglienza si presenta e offre aiuto.",
+  "Il persunal da retschavida sa preschenta ed porscha agid."
+ ],
+ "Le temps d’attente est affiché ou annoncé.": [
+  "The waiting time is displayed or announced.",
+  "Die Wartezeit wird angezeigt oder angesagt.",
+  "Il tempo di attesa è indicato o annunciato.",
+  "Il temp d'spetga vegn mussà u annunzià."
+ ],
+ "Langue et compréhension": [
+  "Language and understanding",
+  "Sprache und Verständnis",
+  "Lingua e comprensione",
+  "Lingua e chapientscha"
+ ],
+ "Une affiche indique comment obtenir un·e interprète.": [
+  "A poster explains how to get an interpreter.",
+  "Ein Plakat zeigt, wie man eine:n Dolmetscher:in erhält.",
+  "Un cartello indica come ottenere un interprete.",
+  "In plakat mussa co obtegnair in interpret u ina interpreta."
+ ],
+ "Des documents existent en plusieurs langues ou en langage facile à lire.": [
+  "Documents are available in several languages or in easy-to-read language.",
+  "Es gibt Dokumente in mehreren Sprachen oder in Leichter Sprache.",
+  "Esistono documenti in più lingue o in linguaggio facile da leggere.",
+  "I dat documents en pliras linguas u en lingua simpla da leger."
+ ],
+ "Accessibilité": [
+  "Accessibility",
+  "Zugänglichkeit",
+  "Accessibilità",
+  "Accessibilitad"
+ ],
+ "L’entrée, les toilettes et les guichets sont accessibles en fauteuil roulant.": [
+  "The entrance, toilets and counters are wheelchair accessible.",
+  "Eingang, Toiletten und Schalter sind mit dem Rollstuhl zugänglich.",
+  "L'ingresso, i servizi igienici e gli sportelli sono accessibili in sedia a rotelle.",
+  "L'entrada, las tualettas ed ils sportels èn accessibels cun sutga da rodas."
+ ],
+ "Une aide pour les personnes sourdes ou malentendantes est signalée.": [
+  "Help for deaf or hard-of-hearing people is indicated.",
+  "Eine Hilfe für gehörlose oder schwerhörige Personen ist ausgeschildert.",
+  "È segnalato un aiuto per le persone sorde o con problemi di udito.",
+  "In agid per persunas surdas u cun audiziun reducida è inditgà."
+ ],
+ "Droits et plaintes": [
+  "Rights and complaints",
+  "Rechte und Beschwerden",
+  "Diritti e reclami",
+  "Dretgs e reclamaziuns"
+ ],
+ "Les droits des patient·e·s sont affichés.": [
+  "Patients' rights are displayed.",
+  "Die Rechte der Patient:innen sind ausgehängt.",
+  "I diritti dei pazienti sono esposti.",
+  "Ils dretgs dals pazients e da las pazientas èn exponids."
+ ],
+ "La façon de faire une plainte ou de joindre une médiation est affichée.": [
+  "How to make a complaint or contact a mediation service is displayed.",
+  "Wie man eine Beschwerde einreicht oder die Mediation erreicht, ist ausgehängt.",
+  "Come presentare un reclamo o contattare una mediazione è indicato.",
+  "Co far ina reclamaziun u contactar ina mediaziun è inditgà."
+ ],
+ "Un moyen de signaler une situation de façon anonyme est indiqué.": [
+  "A way to report a situation anonymously is indicated.",
+  "Eine Möglichkeit, eine Situation anonym zu melden, ist angegeben.",
+  "È indicato un modo per segnalare una situazione in forma anonima.",
+  "Ina pussaivladad da annunziar ina situaziun anonimamain è inditgada."
+ ],
+ "Respect et confidentialité": [
+  "Respect and confidentiality",
+  "Respekt und Vertraulichkeit",
+  "Rispetto e riservatezza",
+  "Respect e confidenzialitad"
+ ],
+ "À l’accueil, les informations personnelles ne s’entendent pas à côté.": [
+  "At reception, personal information cannot be overheard.",
+  "Am Empfang sind persönliche Angaben nebenan nicht zu hören.",
+  "All'accoglienza, le informazioni personali non si sentono dalle persone vicine.",
+  "A la retschavida na po insatgi betg dudir las infurmaziuns persunalas."
+ ],
+ "Les propos et attitudes observés sont respectueux envers chaque personne.": [
+  "The words and attitudes observed are respectful towards each person.",
+  "Die beobachteten Äusserungen und Haltungen sind gegenüber jeder Person respektvoll.",
+  "Le parole e gli atteggiamenti osservati sono rispettosi verso ogni persona.",
+  "Las pleds e las attitudas observadas èn respectuosas envers mintga persuna."
+ ],
+ "Pas vu": [
+  "Not seen",
+  "Nicht gesehen",
+  "Non visto",
+  "Betg vis"
+ ],
+ "Date": [
+  "Date",
+  "Datum",
+  "Data",
+  "Data"
+ ],
+ "Point observé": [
+  "Point observed",
+  "Beobachteter Punkt",
+  "Punto osservato",
+  "Punct observà"
+ ],
+ "Notes": [
+  "Notes",
+  "Notizen",
+  "Note",
+  "Annotaziuns"
+ ],
+ "Sous-veillance": [
+  "Sousveillance",
+  "Sousveillance (Überwachung von unten)",
+  "Sousveillance",
+  "Sousveillance"
+ ],
+ "Patient·e, proche, auditeur·rice ou simple citoyen·ne : chacun peut vérifier sur place les engagements d’un établissement. Cette grille dure 20 minutes environ.": [
+  "Patient, relative, auditor or simple citizen: anyone can check an institution's commitments on site. This grid takes about 20 minutes.",
+  "Ob Patient:in, Angehörige, Auditor:in oder einfach Bürger:in: Alle können vor Ort die Verpflichtungen einer Einrichtung überprüfen. Dieses Raster dauert etwa 20 Minuten.",
+  "Paziente, familiare, auditore o semplice cittadino: chiunque può verificare sul posto gli impegni di una struttura. Questa griglia richiede circa 20 minuti.",
+  "Pazient u pazienta, confamigliar, auditur u simpel burgais: mintgin po controllar sin plaz las obligaziuns d'ina instituziun. Questa grilla dura var 20 minutas."
+ ],
+ "Règles de l’observation": [
+  "Rules for observing",
+  "Regeln für die Beobachtung",
+  "Regole dell'osservazione",
+  "Reglas da l'observaziun"
+ ],
+ "Restez dans les espaces ouverts au public : entrée, accueil, salles d’attente, couloirs.": [
+  "Stay in areas open to the public: entrance, reception, waiting rooms, corridors.",
+  "Bleiben Sie in den öffentlich zugänglichen Bereichen: Eingang, Empfang, Wartezimmer, Gänge.",
+  "Restate negli spazi aperti al pubblico: ingresso, accoglienza, sale d'attesa, corridoi.",
+  "Restai en las zonas avertas al public: entrada, retschavida, salas d'spetga, corridors."
+ ],
+ "Ne photographiez et ne filmez personne. N’interrogez pas les patient·e·s.": [
+  "Do not photograph or film anyone. Do not question patients.",
+  "Fotografieren und filmen Sie niemanden. Befragen Sie keine Patient:innen.",
+  "Non fotografi né filmi nessuno. Non interroghi i pazienti.",
+  "Na fotografai e na filmai nagin. Na dumandai betg ils pazients."
+ ],
+ "Notez des faits, jamais de noms.": [
+  "Note facts, never names.",
+  "Notieren Sie Fakten, nie Namen.",
+  "Annoti fatti, mai nomi.",
+  "Remartgai fatgs, mai nums."
+ ],
+ "En cas d’urgence ou de danger, prévenez le personnel.": [
+  "In an emergency or danger, alert staff.",
+  "Bei einem Notfall oder Gefahr informieren Sie das Personal.",
+  "In caso di urgenza o pericolo, avvisi il personale.",
+  "En cas d'urgenza u prievel, avisai il persunal."
+ ],
+ "Date de la visite": [
+  "Date of visit",
+  "Datum des Besuchs",
+  "Data della visita",
+  "Data da la visita"
+ ],
+ "Vos notes (faits observés, sans nom)": [
+  "Your notes (facts observed, no names)",
+  "Ihre Notizen (beobachtete Fakten, ohne Namen)",
+  "Le sue note (fatti osservati, senza nomi)",
+  "Vossas annotaziuns (fatgs observads, senza nums)"
+ ],
+ "renseigné": [
+  "filled in",
+  "ausgefüllt",
+  "compilato",
+  "emplenì"
+ ],
+ ". Envoyez le fichier à": [
+  ". Send the file to",
+  ". Senden Sie die Datei an",
+  ". Invii il file a",
+  ". Trametai la datoteca a"
+ ],
+ "pour qu’il compte dans le suivi de l’établissement.": [
+  "so that it counts in the institution's follow-up.",
+  "damit sie in der Nachverfolgung der Einrichtung zählt.",
+  "affinché sia conteggiato nel monitoraggio della struttura.",
+  "uschia che quai vegn resguardà en la survegliada da l'instituziun."
+ ],
+ "Télécharger la grille remplie": [
+  "Download the completed grid",
+  "Ausgefülltes Raster herunterladen",
+  "Scarica la griglia compilata",
+  "Telechargiar la grilla emplenida"
+ ],
+ "Respect": [
+  "Respect",
+  "Respekt",
+  "Rispetto",
+  "Respect"
  ]
 }
