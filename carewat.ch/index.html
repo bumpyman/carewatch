@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211k';</script>
+    <script>window.CW_I18N_VERSION = '20261211l';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6618,34 +6618,57 @@ function EtabRhPage() {
 
 // Questions de contrôle, regroupées sur le modèle des « quality statements » de la Care Quality Commission (Angleterre).
 const CW_QUESTIONS_CONTROLE = [
-  { titre: 'Écouter les personnes et leur répondre', ou: 'Réponses aux témoignages, délais, plaintes', q: [
-    'Les personnes qui signalent reçoivent-elles une réponse, et dans quel délai?',
-    'Quelles pratiques ont changé cette année à la suite d’un témoignage ou d’une plainte?'] },
-  { titre: 'Équité des expériences', ou: 'Note d’équité par motif et par service, renoncement aux soins', q: [
+  { titre: 'Écouter les personnes et leur répondre', ou: 'Registre des plaintes et des réponses, délais de réponse, témoignages CareWatch et réponses de l’établissement, procès-verbaux de la commission des plaintes ou de médiation', q: [
+    'Combien de plaintes et de témoignages l’établissement a-t-il reçus cette année, par service et par motif?',
+    'Les personnes qui signalent reçoivent-elles une réponse écrite, et dans quel délai médian?',
+    'Une plainte peut-elle être déposée dans une autre langue, oralement, ou par un·e proche?',
+    'Comment les plaintes pour discrimination sont-elles repérées et comptées à part?',
+    'Quelles pratiques ont changé cette année à la suite d’un témoignage ou d’une plainte? Montrez un exemple documenté.'] },
+  { titre: 'Accueil et accès', ou: 'Observations citoyennes CareWatch, temps d’attente au guichet et au téléphone, recours aux interprètes, plan de formation des agent·e·s d’accueil', q: [
+    'Les agent·e·s d’accueil et des admissions sont-ils formé·e·s à l’accueil des personnes allophones, handicapées ou en détresse?',
+    'Combien d’heures d’interprétariat professionnel ont été utilisées, par service, et combien de demandes sont restées sans réponse?',
+    'Comment la confidentialité est-elle garantie aux guichets et en salle d’attente?',
+    'Des observations du terrain, par des patient·e·s ou des citoyen·ne·s, sont-elles organisées, et quels constats en ont été tirés?'] },
+  { titre: 'Équité des expériences', ou: 'Note d’équité CareWatch par motif et par service, enquêtes de satisfaction ventilées, données de renoncement aux soins, indicateurs ANQ', q: [
     'Quels groupes rapportent une moins bonne expérience, et dans quels services?',
-    'Quelles mesures visent ces groupes, avec quel résultat?'] },
-  { titre: 'Liberté de s’exprimer', ou: 'Questionnaire rapide du personnel', q: [
+    'Les enquêtes de satisfaction sont-elles analysées selon la langue, l’origine, le genre, l’âge ou le handicap?',
+    'Le traitement de la douleur et le triage aux urgences sont-ils comparés entre groupes de patient·e·s?',
+    'Quelles mesures visent les écarts constatés, avec quelle échéance et quel résultat mesuré?'] },
+  { titre: 'Liberté de s’exprimer', ou: 'Questionnaire rapide du personnel, rapports du ou de la personne de confiance, registre des signalements internes, dossiers de mesures défavorables', q: [
     'Le personnel se sent-il en sécurité pour déclarer une erreur? Les cadres et les équipes répondent-ils de la même façon?',
+    'Existe-t-il un canal de signalement anonyme, indépendant de la hiérarchie directe?',
+    'Combien de signalements internes ont été reçus, et combien ont donné lieu à une mesure?',
     'Des personnes ont-elles subi une mesure défavorable après un signalement? Comment l’établissement le vérifie-t-il?'] },
-  { titre: 'Égalité et inclusion du personnel', ou: 'Règlements RH, décisions de recrutement et de promotion', q: [
+  { titre: 'Égalité et inclusion du personnel', ou: 'Règlements RH, décisions de recrutement et de promotion, statistiques du personnel par fonction, registre des conflits d’intérêts', q: [
     'Sur quels critères écrits les recrutements, les mutations et les responsabilités supplémentaires sont-ils décidés?',
-    'Qui vérifie l’absence de liens de parenté ou de conflits d’intérêts dans ces décisions?'] },
-  { titre: 'Gouvernance et suivi', ou: 'Alertes, registre des décisions, procès-verbaux', q: [
+    'Qui vérifie l’absence de liens de parenté ou de conflits d’intérêts dans ces décisions?',
+    'La part du personnel d’origine étrangère ou racisé est-elle connue par niveau hiérarchique?',
+    'Comment le personnel victime de racisme de la part de patient·e·s ou de collègues est-il soutenu?'] },
+  { titre: 'Gouvernance et suivi', ou: 'Alertes CareWatch et leur suivi, registre des décisions, procès-verbaux du conseil et de la direction, rapport annuel', q: [
     'Pour chaque alerte ouverte, quelle décision a été prise, par quelle fonction, avec quelle échéance?',
+    'Le conseil reçoit-il au moins une fois par an un rapport sur l’équité des soins et le climat de travail?',
     'Qui tranche un désaccord entre responsables, et où cette règle est-elle écrite?',
     'Quelles mesures prises en période de crise sont maintenues, et qui en répond?'] },
 ];
 // Grille d'observation citoyenne : faits observables dans les espaces ouverts au public (inspirée du « 15 Steps Challenge » du NHS).
 const CW_GRILLE_OBSERVATION = [
-  ['Accueil et orientation', ['La signalétique existe en plusieurs langues ou avec des pictogrammes.', 'Le personnel d’accueil se présente et propose son aide.', 'Le temps d’attente est affiché ou annoncé.']],
-  ['Langue et compréhension', ['Une affiche indique comment obtenir un·e interprète.', 'Des documents existent en plusieurs langues ou en langage facile à lire.']],
-  ['Accessibilité', ['L’entrée, les toilettes et les guichets sont accessibles en fauteuil roulant.', 'Une aide pour les personnes sourdes ou malentendantes est signalée.']],
-  ['Droits et plaintes', ['Les droits des patient·e·s sont affichés.', 'La façon de faire une plainte ou de joindre une médiation est affichée.', 'Un moyen de signaler une situation de façon anonyme est indiqué.']],
-  ['Respect et confidentialité', ['À l’accueil, les informations personnelles ne s’entendent pas à côté.', 'Les propos et attitudes observés sont respectueux envers chaque personne.']],
-  ['Pendant vos soins', ['Les soignant·e·s se présentent par leur nom et leur fonction.', 'On vous explique les soins avec des mots compris, avec un·e interprète si besoin.', 'On demande votre accord avant un examen ou un soin.', 'Votre intimité est respectée : porte ou rideau fermé, corps couvert.', 'Votre douleur est prise au sérieux et réévaluée.', 'Vos questions et celles de vos proches reçoivent une réponse.']],
+  ['Arriver et s’orienter', ['Le site internet indique l’adresse, les accès en transports publics et les horaires.', 'Les places de stationnement pour personnes handicapées sont proches de l’entrée.', 'L’entrée principale est facile à trouver depuis la rue.', 'Un plan ou une borne d’orientation se trouve près de l’entrée.', 'Les panneaux sont lisibles : grands caractères, bon contraste.', 'Les panneaux utilisent des pictogrammes ou plusieurs langues.', 'Le chemin vers les urgences est signalé clairement.', 'On peut demander son chemin à une personne de l’établissement.']],
+  ['Accueil au guichet', ['Une personne est présente à l’accueil ou un moyen d’appel est indiqué.', 'L’attente au guichet dure moins de 5 minutes.', 'La personne d’accueil lève les yeux, vous regarde et vous salue dès votre arrivée.', 'Elle se présente ou porte un badge lisible avec son prénom et sa fonction.', 'Elle sourit ou montre de l’intérêt, même en période chargée.', 'Elle propose son aide sans qu’on la demande.', 'Elle parle de la même façon à chaque personne, quelle que soit son apparence, son accent ou sa langue.', 'Les personnes qui ne parlent pas français reçoivent une solution : interprète, collègue, outil de traduction.', 'Elle explique clairement la suite : où aller, combien de temps, qui vous recevra.', 'Elle garde son calme face à une personne inquiète ou en colère.', 'Une personne en détresse est orientée tout de suite vers un·e soignant·e.', 'Le guichet a une partie basse pour les personnes en fauteuil roulant.']],
+  ['Accueil par téléphone et en ligne', ['Le numéro principal répond en moins de 2 minutes.', 'La personne au téléphone se présente et donne le nom du service.', 'On peut obtenir un rendez-vous ou une information sans être transféré·e plus de deux fois.', 'Une solution est proposée aux personnes qui ne parlent pas français.', 'Le site internet indique comment joindre le service sans téléphone : courriel, formulaire, SMS.', 'Le site internet existe en plusieurs langues ou en langage facile.']],
+  ['Attente', ['Le temps d’attente prévu est affiché ou annoncé.', 'On informe les personnes quand l’attente s’allonge.', 'Il y a assez de sièges, dont certains avec accoudoirs.', 'Un espace est prévu pour les enfants ou les poussettes.', 'L’eau potable et les toilettes sont accessibles.', 'L’appel des patient·e·s se fait aussi par écran ou par numéro, pas seulement à voix haute.', 'Une personne en détresse ou en douleur visible est vue rapidement par le personnel.']],
+  ['Langue et compréhension', ['Une affiche indique comment obtenir un·e interprète, et que c’est gratuit.', 'Les affiches importantes existent en plusieurs langues.', 'Des documents existent en langage facile à lire (FALC).', 'Les formulaires d’admission existent en plusieurs langues.', 'Le personnel évite de faire traduire par des enfants ou des proches.', 'Le personnel vérifie que l’information a été comprise, par exemple en demandant de la reformuler.', 'Les explications évitent le jargon médical.']],
+  ['Accessibilité et handicap', ['L’entrée est accessible sans marche, avec une porte automatique ou facile à ouvrir.', 'Les ascenseurs ont des boutons en relief et une annonce vocale.', 'Des toilettes accessibles en fauteuil roulant existent à chaque étage visité.', 'Des fauteuils roulants sont à disposition à l’entrée.', 'Une boucle magnétique ou une aide pour les personnes malentendantes est signalée.', 'On peut joindre l’établissement autrement que par téléphone : SMS, courriel, formulaire.', 'Des bandes de guidage ou des contrastes au sol aident les personnes malvoyantes.', 'Un endroit calme existe pour les personnes autistes ou anxieuses.', 'Les chiens d’assistance sont acceptés, et c’est indiqué.']],
+  ['Droits, plaintes et signalement', ['Les droits des patient·e·s sont affichés.', 'La façon de faire une plainte est affichée.', 'Les coordonnées d’une médiation ou d’un organe indépendant sont affichées.', 'Un moyen de signaler une situation de façon anonyme est indiqué.', 'Une affiche dit que le racisme et les discriminations ne sont pas tolérés.', 'Une affiche indique comment donner son avis sur les soins.', 'Le personnel sait vous dire où faire une plainte quand vous le demandez.']],
+  ['Respect, dignité et non-discrimination', ['Le personnel vouvoie les adultes et utilise leur nom.', 'Le personnel demande comment la personne souhaite être appelée.', 'Aucune remarque sur l’origine, la religion, le poids, l’âge ou le handicap n’est entendue.', 'Aucune blague ou moquerie sur des patient·e·s n’est entendue.', 'Les personnes âgées ou handicapées sont interrogées directement, pas seulement leurs proches.', 'Les images et affiches montrent des personnes variées.', 'Un lieu de recueillement ou de culte est indiqué.', 'Les repas proposés tiennent compte des régimes religieux et alimentaires.']],
+  ['Confidentialité', ['À l’accueil, les informations personnelles ne s’entendent pas à côté.', 'Un espace à part existe pour parler de sujets personnels.', 'Aucun écran ou dossier avec des noms n’est visible par le public.', 'Les conversations entre soignant·e·s sur des patient·e·s ne s’entendent pas dans les couloirs.', 'Les patient·e·s en blouse ou en lit dans les couloirs sont couvert·e·s.']],
+  ['Environnement', ['Les sols, sièges et toilettes sont propres.', 'Du désinfectant pour les mains est disponible et rempli.', 'Le lieu est calme : peu de bruit d’alarmes ou d’appels.', 'L’éclairage est suffisant.', 'Les couloirs sont dégagés.', 'Les issues de secours sont signalées et libres.', 'La température est agréable.']],
+  ['Personnel et organisation', ['Le personnel semble disponible et peu pressé.', 'Le personnel se parle avec respect.', 'Le personnel répond aux sonnettes ou aux appels dans un délai raisonnable.', 'Un tableau indique les responsables du service ou de l’équipe du jour.', 'Les heures de visite et les règles pour les proches sont affichées.', 'Des résultats de qualité ou de satisfaction sont affichés.']],
+  ['Pendant vos soins', ['Les soignant·e·s se présentent par leur nom et leur fonction.', 'On vous explique les soins avec des mots compris, avec un·e interprète si besoin.', 'On demande votre accord avant un examen ou un soin.', 'Votre intimité est respectée : porte ou rideau fermé, corps couvert.', 'On frappe avant d’entrer.', 'Votre douleur est demandée, prise au sérieux et réévaluée.', 'On vous laisse le temps de poser vos questions.', 'Vos questions et celles de vos proches reçoivent une réponse.', 'On vous propose un·e interprète professionnel·le si vous ne parlez pas bien français.', 'On vous demande vos préférences : alimentation, religion, façon de vous adresser.', 'La sonnette est à portée de main et une réponse arrive.', 'Vous savez qui est votre médecin ou votre soignant·e de référence.']],
+  ['Sortie et suite', ['On vous explique vos médicaments et leurs effets.', 'Vous recevez un document écrit sur la suite des soins.', 'On vous dit qui appeler en cas de problème après la sortie.', 'Vos proches aidant·e·s sont informé·e·s s’ils ou elles vous aident.', 'On vérifie que vous pouvez rentrer chez vous en sécurité.', 'On vous demande votre avis sur votre séjour.']],
 ];
 // Domaines réservés aux personnes soignées et à leurs proches (index dans la grille).
-const CW_OBS_SOINS = 5;
+const CW_OBS_SOINS = CW_GRILLE_OBSERVATION.map(([d], i) => ['Pendant vos soins', 'Sortie et suite'].includes(d) ? i : -1).filter(i => i >= 0);
+const CW_LIEUX_OBS = [['accueil_principal', 'Accueil principal'], ['urgences', 'Urgences'], ['admission', 'Bureau des admissions'], ['maternite', 'Maternité et salle d’accouchement'], ['pediatrie', 'Pédiatrie'], ['consultation', 'Consultation ambulatoire'], ['hospitalisation', 'Unité d’hospitalisation'], ['soins_intensifs', 'Soins intensifs'], ['psychiatrie', 'Psychiatrie'], ['geriatrie', 'Gériatrie ou réadaptation'], ['ems', 'EMS ou long séjour'], ['imagerie', 'Imagerie ou laboratoire'], ['bloc', 'Chirurgie ambulatoire'], ['cafeteria', 'Cafétéria, boutique, espaces communs'], ['autre', 'Autre lieu']];
 const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le'], ['responsable', 'Responsable'], ['auditeur', 'Auditeur·rice ou inspecteur·rice'], ['citoyen', 'Citoyen·ne']];
 const cwObsCle = (d, q) => 'd' + d + 'q' + q;
 function ObservationCitoyenne() {
@@ -6653,6 +6676,9 @@ function ObservationCitoyenne() {
   const [etab, setEtab] = useState('');
   const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
   const [profil, setProfil] = useState('');
+  const [lieu, setLieu] = useState('');
+  const [lieuPrecis, setLieuPrecis] = useState('');
+  const [ouvert, setOuvert] = useState(0);
   const [rep, setRep] = useState({});
   const [notes, setNotes] = useState('');
   const [etat, setEtat] = useState('');
@@ -6660,30 +6686,41 @@ function ObservationCitoyenne() {
   const inst = DB.institutions.find(i => i.id === etab);
   const choix = [['oui', 'Oui'], ['non', 'Non'], ['pasvu', 'Pas vu']];
   const soins = profil === 'patient' || profil === 'proche';
-  const grille = CW_GRILLE_OBSERVATION.map((g, i) => [g, i]).filter(([, i]) => soins || i !== CW_OBS_SOINS);
+  const grille = CW_GRILLE_OBSERVATION.map((g, i) => [g, i]).filter(([, i]) => soins || !CW_OBS_SOINS.includes(i));
   const total = grille.reduce((n, [[, l]]) => n + l.length, 0);
-  const faits = Object.keys(rep).filter(k => soins || !k.startsWith('d' + CW_OBS_SOINS)).length;
+  const horsSoins = k => !CW_OBS_SOINS.includes(+k.slice(1, k.indexOf('q')));
+  const faits = Object.keys(rep).filter(k => soins || horsSoins(k)).length;
   useEffect(() => { setPub(null); if (!etab || !window.cwDb) return; window.cwDb.rpc('observations_publiques', { p_etab: etab }).then(({ data, error }) => setPub(error ? { absent: true } : data)); }, [etab]);
   const envoyer = async () => {
     setEtat('envoi');
-    const r = Object.fromEntries(Object.entries(rep).filter(([k]) => soins || !k.startsWith('d' + CW_OBS_SOINS)));
-    const { error } = await window.cwDb.rpc('observation_soumettre', { p: { etablissement_id: etab, date_visite: date, profil, reponses: r, notes } });
+    const r = Object.fromEntries(Object.entries(rep).filter(([k]) => soins || horsSoins(k)));
+    const { error } = await window.cwDb.rpc('observation_soumettre', { p: { etablissement_id: etab, lieu, lieu_precis: lieuPrecis, date_visite: date, profil, reponses: r, notes } });
     if (error) setEtat('erreur:' + (error.message || '')); else { setEtat('ok'); setRep({}); setNotes(''); }
   };
   const telecharger = () => {
-    const lignes = [['Établissement', inst ? inst.fullName : ''], ['Date', date], [], ['Domaine', 'Point observé', 'Réponse']];
+    const lignes = [['Établissement', inst ? inst.fullName : ''], ['Lieu', ((CW_LIEUX_OBS.find(x => x[0] === lieu) || ['', ''])[1] + (lieuPrecis ? ', ' + lieuPrecis : ''))], ['Date', date], [], ['Domaine', 'Point observé', 'Réponse']];
     CW_GRILLE_OBSERVATION.forEach(([d, l], i) => l.forEach((x, j) => lignes.push([d, x, (choix.find(c => c[0] === rep[cwObsCle(i, j)]) || ['', ''])[1]])));
     lignes.push([], ['Notes', notes]);
     const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
     const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
     const el = document.createElement('a'); el.href = u; el.download = 'carewatch_observation_' + (etab || 'etablissement') + '_' + date + '.csv'; el.click(); URL.revokeObjectURL(u);
   };
-  const pret = etab && profil && faits >= 5;
+  const pret = etab && lieu && profil && faits >= 5;
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Une observation nécessite 20 minutes environ.</EnteteVolet>
+      <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Une observation complète nécessite environ une heure. Vous pouvez remplir une partie seulement.</EnteteVolet>
       <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Les espaces ouverts au public. En chambre ou en consultation si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Oui, Non ou Pas vu, point par point.'], [ShieldCheck, 'Envoyez', 'L’équipe vérifie. Dès 3 observations validées, les résultats sont publiés.']].map(([I, t, d], i) => (
         <li key={t} className="rounded-2xl border border-gray-200 bg-white p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-2"><I className="w-5 h-5" /></span><p className="font-semibold text-gray-900 text-sm">{i + 1}. {t}</p><p className="text-sm text-gray-600 mt-0.5">{d}</p></li>))}</ol>
+      <div className="rounded-2xl border border-teal-200 bg-white p-4 mb-3">
+        <p className="font-semibold text-gray-900 mb-1">L’accueil est le premier soin</p>
+        <p className="text-sm text-gray-700">Le guichet, le téléphone et la salle d’attente décident souvent de la suite : une personne mal reçue comprend moins bien, attend plus, ou renonce. Les agent·e·s d’accueil trient déjà des patient·e·s, souvent sans formation pour le faire. La grille consacre deux parties à l’accueil.</p>
+        <ul className="text-xs text-gray-600 list-disc pl-5 mt-2 space-y-0.5">
+          <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/23561784/" target="_blank" rel="noopener noreferrer">Hammond et al., British Journal of General Practice, 2013</a> : les réceptionnistes priorisent des patient·e·s avec peu de temps, d’information et de formation.</li>
+          <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/39438046/" target="_blank" rel="noopener noreferrer">Ban et al., British Journal of General Practice, 2025</a> : revue de 29 études ; elle recommande de mieux former et professionnaliser ces fonctions.</li>
+          <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/38961015/" target="_blank" rel="noopener noreferrer">Journal of General Internal Medicine, 2024</a> : l’expérience téléphonique des patient·e·s qui ne parlent pas la langue locale.</li>
+          <li><a className="underline" href="https://www.aphp.fr/patient-public/label-hospitalite/label-hospitalite-la-methodologie" target="_blank" rel="noopener noreferrer">Label Hospitalité de l’AP-HP</a> et <a className="underline" href="https://www.chuv.ch/fileadmin/sites/dso/documents/dso-congres-asi-accueillir-aux-urgences-poster.pdf" target="_blank" rel="noopener noreferrer">CHUV, accueillir aux urgences</a>.</li>
+        </ul>
+      </div>
       <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
         <summary className="cursor-pointer font-semibold text-gray-900">Sur quoi repose cette démarche</summary>
         <ul className="text-sm text-gray-700 space-y-2 mt-2">
@@ -6710,26 +6747,44 @@ function ObservationCitoyenne() {
         <Select label="Vous êtes" value={profil} onChange={setProfil} options={[{ value: '', label: 'Choisissez' }, ...CW_PROFILS_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
         <div><label htmlFor="cw-obs-date" className="block text-sm font-medium text-gray-700 mb-1">Date de la visite</label><input id="cw-obs-date" type="date" value={date} max={new Date().toISOString().slice(0, 10)} onChange={e => setDate(e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200" /></div>
       </div>
+      <div className="grid sm:grid-cols-2 gap-3 mb-5">
+        <Select label="Lieu observé" value={lieu} onChange={setLieu} options={[{ value: '', label: 'Choisissez' }, ...CW_LIEUX_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
+        <Input label="Précision (bâtiment, étage, service)" value={lieuPrecis} onChange={v => setLieuPrecis(v.slice(0, 120))} placeholder="Par exemple : bâtiment B, 2e étage" />
+      </div>
+      <p className="text-xs text-gray-500 -mt-3 mb-5">Une grille par lieu. Deux accueils d’un même hôpital peuvent fonctionner très différemment.</p>
       {etab && pub && !pub.absent && (
         <div className="rounded-2xl border border-teal-200 bg-teal-50 p-4 mb-5 text-sm">
           <p className="font-semibold text-teal-900 mb-1">Déjà observé dans cet établissement</p>
-          {pub.n < 3 ? <p className="text-teal-900">{pub.n} observation{pub.n > 1 ? 's' : ''} validée{pub.n > 1 ? 's' : ''} en 12 mois. Les résultats sont publiés dès 3.</p> : (
-            <ul className="space-y-1">{CW_GRILLE_OBSERVATION.flatMap(([, l], i) => l.map((x, j) => { const v = (pub.points || {})[cwObsCle(i, j)]; if (!v || !(v.oui + v.non)) return null; const pc = Math.round(100 * v.oui / (v.oui + v.non)); return (
-              <li key={x} className="flex items-center gap-3"><span className="w-12 text-right font-semibold text-teal-900">{pc} %</span><span className="flex-1 text-gray-800">{x}</span></li>); })).filter(Boolean)}</ul>)}
-          {pub.n >= 3 && <p className="text-xs text-teal-800 mt-2">Part de « Oui » sur {pub.n} observations validées en 12 mois.</p>}
+          {!pub.n ? <p className="text-teal-900">Aucune observation validée en 12 mois. Les résultats d’un lieu sont publiés dès 3 observations.</p> : Object.entries(pub.lieux || {}).map(([lx, v]) => (
+            <div key={lx} className="mt-2">
+              <p className="font-medium text-teal-900">{(CW_LIEUX_OBS.find(x => x[0] === lx) || ['', lx])[1]} · {v.n} observation{v.n > 1 ? 's' : ''}</p>
+              {v.n < 3 ? <p className="text-teal-800 text-xs">Publié dès 3 observations validées.</p> : (
+                <ul className="space-y-0.5 mt-1">{CW_GRILLE_OBSERVATION.flatMap(([, l], i) => l.map((x, j) => { const w = (v.points || {})[cwObsCle(i, j)]; if (!w || !(w.oui + w.non)) return null; const pc = Math.round(100 * w.oui / (w.oui + w.non)); return (
+                  <li key={x} className="flex items-center gap-3"><span className={`w-12 text-right font-semibold ${pc < 50 ? 'text-rose-700' : 'text-teal-900'}`}>{pc} %</span><span className="flex-1 text-gray-800">{x}</span></li>); })).filter(Boolean)}</ul>)}
+            </div>))}
+          {pub.n > 0 && <p className="text-xs text-teal-800 mt-2">Part de « Oui » parmi les réponses Oui ou Non, sur 12 mois.</p>}
         </div>
       )}
       <div className="space-y-4">
         {grille.map(([[d, l], i]) => (
-          <section key={d} className={`rounded-2xl border p-4 ${i === CW_OBS_SOINS ? 'border-teal-200 bg-teal-50' : 'border-gray-200 bg-white'}`}>
-            <h3 className="font-semibold text-gray-900 mb-2">{d}</h3>
-            {i === CW_OBS_SOINS && <p className="text-sm text-gray-600 mb-3">Pour les patient·e·s et les proches, dans la chambre ou en consultation. Notez seulement vos propres soins. Si vous avez vécu une discrimination, <button className="underline" onClick={() => setView('new-report')}>témoignez</button>.</p>}
+          <section key={d} className={`rounded-2xl border ${CW_OBS_SOINS.includes(i) ? 'border-teal-200 bg-teal-50' : 'border-gray-200 bg-white'}`}>
+            {(() => { const n = l.filter((x, j) => rep[cwObsCle(i, j)]).length; return (
+            <button className="w-full flex items-center gap-3 p-4 text-left" aria-expanded={ouvert === i} onClick={() => setOuvert(ouvert === i ? -1 : i)}>
+              <span className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0 ${n === l.length ? 'bg-teal-600 text-white' : 'bg-gray-100 text-gray-700'}`}>{n === l.length ? <Check className="w-4 h-4" /> : i + 1}</span>
+              <span className="flex-1 font-semibold text-gray-900">{d}</span>
+              <span className="text-xs text-gray-500">{n} / {l.length}</span>
+              <ChevronDown className={`w-4 h-4 text-gray-500 transition-transform ${ouvert === i ? 'rotate-180' : ''}`} />
+            </button>); })()}
+            {ouvert === i && <div className="px-4 pb-4">
+            {i === CW_OBS_SOINS[0] && <p className="text-sm text-gray-600 mb-3">Pour les patient·e·s et les proches, dans la chambre ou en consultation. Notez seulement vos propres soins. Si vous avez vécu une discrimination, <button className="underline" onClick={() => setView('new-report')}>témoignez</button>.</p>}
             <ul className="space-y-3">{l.map((x, j) => { const k = cwObsCle(i, j); return (
               <li key={x} className="sm:flex sm:items-center sm:gap-4">
                 <p className="text-sm text-gray-800 mb-1.5 sm:mb-0 sm:flex-1">{x}</p>
                 <div role="radiogroup" aria-label={x} className="flex gap-2 flex-shrink-0">{choix.map(([v, t]) => (
                   <button key={v} role="radio" aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
               </li>); })}</ul>
+            {(() => { const suiv = grille.find(([, x]) => x > i); return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => setOuvert(suiv[1])}>Partie suivante : {suiv[0][0]}</Button> : null; })()}
+            </div>}
           </section>
         ))}
       </div>
@@ -6738,7 +6793,7 @@ function ObservationCitoyenne() {
         <div className="flex items-center gap-3 mb-3"><div className="flex-1 h-2 rounded-full bg-gray-200 overflow-hidden"><div className="h-full bg-teal-600" style={{ width: (100 * faits / total) + '%' }} /></div><span className="text-sm text-gray-700">{faits} / {total}</span></div>
         {etat === 'ok' ? <p className="text-sm text-teal-800 font-medium">Merci. Votre observation est envoyée. L’équipe la vérifie avant de la compter.</p> : (
           <div className="flex flex-col sm:flex-row gap-2 sm:items-center">
-            <p className="flex-1 text-sm text-gray-600">{pret ? 'Votre observation est prête.' : 'Choisissez l’établissement, votre profil et répondez à 5 points au moins.'}</p>
+            <p className="flex-1 text-sm text-gray-600">{pret ? 'Votre observation est prête.' : 'Choisissez l’établissement, le lieu, votre profil et répondez à 5 points au moins.'}</p>
             <Button variant="secondary" size="sm" onClick={telecharger} disabled={!etab}>Garder une copie</Button>
             <Button size="sm" onClick={envoyer} disabled={!pret || etat === 'envoi'}>{etat === 'envoi' ? 'Envoi…' : 'Envoyer l’observation'}</Button>
           </div>)}
@@ -6774,7 +6829,7 @@ function AdminObservations({ signaler }) {
 }
 
 function EtabGouvernancePage() {
-  const { DB } = useApp();
+  const { DB, setView } = useApp();
   const d = useAlertesPubliques();
   const [mat, setMat] = useState([]);
   const [etab, setEtab] = useState('');
@@ -6783,9 +6838,16 @@ function EtabGouvernancePage() {
   const a = d && d.liste && etab ? (d.liste[etab] || { ouvertes: 0, sans_decision_90j: 0, cloturees: 0 }) : null;
   const m = mat.find(x => x.etablissement_id === etab);
   const v = x => (x == null ? '-' : x);
+  const telechargerGrille = () => {
+              const lignes = [['Établissement', (inst ? inst.fullName : '')], ['Date', new Date().toISOString().slice(0, 10)], ['Alertes ouvertes', a ? a.ouvertes : ''], ['Sans décision depuis plus de trois mois', a ? a.sans_decision_90j : ''], ['Alertes clôturées', a ? a.cloturees : ''], ['Stade de maturité déclaré, sur 6', m ? m.stade_declare : ''], [], ['Domaine', 'Question', 'Où trouver les preuves', 'Réponse de la direction et constat', 'Preuve consultée']];
+              CW_QUESTIONS_CONTROLE.forEach(g => g.q.forEach(x => lignes.push([g.titre, x, g.ou, '', ''])));
+              const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
+              const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+              const el = document.createElement('a'); el.href = u; el.download = 'carewatch_controle_' + (inst ? inst.id : 'vierge') + '.csv'; el.click(); URL.revokeObjectURL(u);
+              };
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <EnteteVolet surtitre="Espace des responsables" titre="Rapport de gouvernance" icone={FileText}>Pour le conseil d’administration, les autorités de surveillance, les auditeurs et les auditrices. Il montre le suivi des alertes et donne les questions de contrôle à poser à la direction.</EnteteVolet>
+      <EnteteVolet surtitre="Espace des responsables" titre="Rapport de gouvernance" icone={FileText}>Ces rapports sont à destination des conseils d’administration, des autorités de surveillance, des auditeurs et des auditrices. Ils montrent comment sont suivies les alertes et met à disposition les questions de contrôle à poser à la direction.</EnteteVolet>
       <div className="mb-4 cw-sans-impression"><Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>
       {inst && (
         <Card className="p-5 mb-4">
@@ -6805,27 +6867,44 @@ function EtabGouvernancePage() {
             </div>))}</div>
           <div className="flex flex-wrap gap-2 cw-sans-impression">
             <Button size="sm" onClick={() => window.print()}>Télécharger le rapport (PDF)</Button>
-            <Button size="sm" variant="outline" onClick={() => {
-              const lignes = [['Établissement', inst.fullName], ['Date', new Date().toISOString().slice(0, 10)], ['Alertes ouvertes', a ? a.ouvertes : ''], ['Sans décision depuis plus de trois mois', a ? a.sans_decision_90j : ''], ['Alertes clôturées', a ? a.cloturees : ''], ['Stade de maturité déclaré, sur 6', m ? m.stade_declare : ''], [], ['Domaine', 'Question', 'Où trouver les preuves', 'Réponse de la direction']];
-              CW_QUESTIONS_CONTROLE.forEach(g => g.q.forEach(x => lignes.push([g.titre, x, g.ou, ''])));
-              const csv = '\ufeff' + lignes.map(l => l.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\r\n');
-              const u = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
-              const el = document.createElement('a'); el.href = u; el.download = 'carewatch_controle_' + inst.id + '.csv'; el.click(); URL.revokeObjectURL(u);
-            }}>Grille de contrôle (Excel)</Button>
+            <Button size="sm" variant="outline" onClick={() => telechargerGrille()}>Grille de contrôle (Excel)</Button>
           </div>
         </Card>
       )}
       <Card className="p-5 mb-5 cw-sans-impression">
         <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Audit et inspection</p>
-        <h3 className="font-semibold text-gray-900 mb-3">CareWatch complète l’audit</h3>
-        <div className="grid sm:grid-cols-3 gap-3">
-          {[
-            [Calendar, 'Avant la visite', 'Les données montrent où regarder : services, motifs, alertes sans décision.'],
-            [Search, 'Pendant la visite', 'La grille de contrôle guide les entretiens. L’auditeur vérifie les preuves sur place.'],
-            [TrendingUp, 'Après la visite', 'Les mesures décidées entrent dans le suivi des alertes. Leur effet se voit mois après mois.'],
-          ].map(([I, t, d]) => <div key={t} className="rounded-xl bg-gray-50 border border-gray-200 p-3"><I className="w-5 h-5 text-teal-700 mb-1" /><p className="text-sm font-semibold text-gray-900">{t}</p><p className="text-sm text-gray-700">{d}</p></div>)}
-        </div>
-        <p className="text-sm text-gray-700 mt-3">Méthode publique, code ouvert, données ouvertes. Un audit ponctuel donne une photo, CareWatch donne le film.</p>
+        <h3 className="font-semibold text-gray-900 mb-1">Préparer, mener et suivre un audit avec CareWatch</h3>
+        <p className="text-sm text-gray-700 mb-4">Un audit ou une inspection observe un établissement pendant quelques jours. Les témoignages, les alertes et les observations de CareWatch couvrent toute l’année. Les services d’audit interne, la Cour des comptes, les inspections cantonales et les commissions de surveillance peuvent s’en servir à trois moments.</p>
+        <ol className="space-y-3">
+          <li className="rounded-xl bg-gray-50 border border-gray-200 p-4">
+            <p className="flex items-center gap-2 font-semibold text-gray-900"><Calendar className="w-5 h-5 text-teal-700" />1. Avant la visite : choisir où regarder</p>
+            <ul className="list-disc pl-5 text-sm text-gray-700 mt-1 space-y-0.5">
+              <li>Listez les alertes de l’établissement : nombre d’alertes ouvertes, alertes sans décision depuis plus de 3 mois, alertes clôturées.</li>
+              <li>Comparez sa note d’équité et les motifs les plus signalés avec ceux d’établissements semblables.</li>
+              <li>Téléchargez les données ouvertes pour votre propre analyse.</li>
+            </ul>
+            <div className="flex flex-wrap gap-2 mt-2"><Button size="sm" variant="outline" onClick={() => setView('etab-alertes')}>Alertes par établissement</Button><Button size="sm" variant="outline" onClick={() => setView('rapports')}>Indicateurs et comparaisons</Button><Button size="sm" variant="outline" onClick={() => setView('opendata')}>Données ouvertes</Button></div>
+          </li>
+          <li className="rounded-xl bg-gray-50 border border-gray-200 p-4">
+            <p className="flex items-center gap-2 font-semibold text-gray-900"><Search className="w-5 h-5 text-teal-700" />2. Pendant la visite : poser les bonnes questions et vérifier les preuves</p>
+            <ul className="list-disc pl-5 text-sm text-gray-700 mt-1 space-y-0.5">
+              <li>La grille de contrôle contient {CW_QUESTIONS_CONTROLE.reduce((n, g) => n + g.q.length, 0)} questions en {CW_QUESTIONS_CONTROLE.length} domaines : {CW_QUESTIONS_CONTROLE.map(g => g.titre.toLowerCase()).join(', ')}.</li>
+              <li>Pour chaque domaine, elle indique les documents à demander : registre des plaintes, procès-verbaux, statistiques du personnel, plan de formation.</li>
+              <li>Le fichier Excel a une colonne pour vos constats et une pour la preuve consultée.</li>
+              <li>Pour les lieux, utilisez la grille d’observation : accueil, langue, accessibilité, confidentialité, droits.</li>
+            </ul>
+            <div className="flex flex-wrap gap-2 mt-2"><Button size="sm" variant="outline" onClick={() => telechargerGrille()}>Télécharger la grille de contrôle (Excel)</Button><Button size="sm" variant="outline" onClick={() => setView('observation')}>Grille d’observation</Button></div>
+          </li>
+          <li className="rounded-xl bg-gray-50 border border-gray-200 p-4">
+            <p className="flex items-center gap-2 font-semibold text-gray-900"><TrendingUp className="w-5 h-5 text-teal-700" />3. Après la visite : vérifier que les mesures tiennent</p>
+            <ul className="list-disc pl-5 text-sm text-gray-700 mt-1 space-y-0.5">
+              <li>Chaque recommandation devient une mesure, avec une fonction responsable et une date prévue.</li>
+              <li>Le rapport de gouvernance de l’établissement montre ensuite chaque mois les alertes ouvertes, closes et leur bilan.</li>
+              <li>Le référentiel des mesures propose, pour chaque problème, des mesures documentées avec leurs étapes.</li>
+            </ul>
+            <div className="flex flex-wrap gap-2 mt-2"><Button size="sm" variant="outline" onClick={() => setView('referentiel')}>Référentiel des mesures</Button></div>
+          </li>
+        </ol>
       </Card>
       <Card className="p-5 mb-5 cw-sans-impression">
         <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-1">Exemple en Angleterre</p>

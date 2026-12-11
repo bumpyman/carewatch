@@ -4726,5 +4726,497 @@
   "Merkblatt schliessen",
   "Chiudere la scheda",
   "Serrar il fegl"
+ ],
+ "Direction générale, des soins, médicale": [
+  "General, nursing and medical management",
+  "Generalleitung, Pflegedirektion, medizinische Leitung",
+  "Direzione generale, delle cure e medica",
+  "Direcziun generala, da la tgira e medicala"
+ ],
+ "Qualité, sécurité des patient·e·s, gestion des risques": [
+  "Quality, patient safety, risk management",
+  "Qualität, Patientensicherheit, Risikomanagement",
+  "Qualità, sicurezza dei pazienti, gestione dei rischi",
+  "Qualitad, segirezza dals pazients e da las pazientas, gestiun dals riscs"
+ ],
+ "Ressources humaines, santé au travail, formation": [
+  "Human resources, occupational health, training",
+  "Personalwesen, Arbeitsgesundheit, Weiterbildung",
+  "Risorse umane, salute sul lavoro, formazione",
+  "Resursas umanas, sanadad al plaz da lavur, scolaziun"
+ ],
+ "Cadres de service, infirmier·ère·s chef·fe·s, médecins cadres": [
+  "Department managers, head nurses, senior physicians",
+  "Abteilungsleitungen, Pflegeleitungen, Leitende Ärztinnen und Ärzte",
+  "Responsabili di reparto, caposala, medici dirigenti",
+  "Manaders da partiziun, mastralas e mastrals da tgira, medis manaders"
+ ],
+ "Conseil d’administration ou de fondation": [
+  "Board of directors or foundation board",
+  "Verwaltungsrat oder Stiftungsrat",
+  "Consiglio di amministrazione o di fondazione",
+  "Cussegl d’administraziun u da fundaziun"
+ ],
+ "Grille d’observation": [
+  "Observation grid",
+  "Beobachtungsraster",
+  "Griglia di osservazione",
+  "Raster d’observaziun"
+ ],
+ "Observer sur place et vérifier les engagements d’un établissement. Cette pratique s’appelle la sous-veillance. Le NHS anglais l’organise avec des patient·e·s (15 Steps Challenge, PLACE). Les sources sont sur la page Observer un établissement.": [
+  "Observe on site and check an institution’s commitments. This practice is called sousveillance. The English NHS organises it with patients (15 Steps Challenge, PLACE). The sources are on the Observe an institution page.",
+  "Vor Ort beobachten und die Zusagen einer Einrichtung überprüfen. Diese Praxis heisst Sousveillance. Der englische NHS organisiert sie gemeinsam mit Patient:innen (15 Steps Challenge, PLACE). Die Quellen finden Sie auf der Seite «Eine Einrichtung beobachten».",
+  "Osservare sul posto e verificare gli impegni di una struttura. Questa pratica si chiama sousveillance. Il NHS inglese la organizza con i pazienti (15 Steps Challenge, PLACE). Le fonti si trovano nella pagina «Osservare una struttura».",
+  "Observar sin plaz e controllar las empromissiuns d’ina instituziun. Questa pratica sa numna sousveillance. Il NHS englais l’organisescha cun pazients e pazientas (15 Steps Challenge, PLACE). Las funtaunas datti sin la pagina «Observar ina instituziun»."
+ ],
+ "Exécutif communal, action sociale, intégration, EMS et soins à domicile": [
+  "Municipal executive, social action, integration, nursing homes and home care",
+  "Gemeinderat, Sozialwesen, Integration, Pflegeheime und Spitex",
+  "Esecutivo comunale, azione sociale, integrazione, case di cura e cure a domicilio",
+  "Executiva communala, agid social, integraziun, chasas da tgira e tgira a chasa"
+ ],
+ "Selon le canton, les communes gèrent ou financent des EMS, l’aide et les soins à domicile, l’action sociale et l’intégration. CareWatch les aide à repérer les obstacles aux soins de leurs habitant·e·s et à agir avec les associations locales.": [
+  "Depending on the canton, municipalities run or fund nursing homes, home help and care, social action and integration. CareWatch helps them spot the obstacles to care faced by their residents and act with local associations.",
+  "Je nach Kanton führen oder finanzieren die Gemeinden Pflegeheime, Hilfe und Pflege zu Hause, Sozialwesen und Integration. CareWatch hilft ihnen, Hindernisse beim Zugang zur Versorgung für ihre Einwohner:innen zu erkennen und gemeinsam mit lokalen Vereinen zu handeln.",
+  "A seconda del cantone, i comuni gestiscono o finanziano case di cura, aiuto e cure a domicilio, azione sociale e integrazione. CareWatch li aiuta a individuare gli ostacoli alle cure per i loro abitanti e ad agire con le associazioni locali.",
+  "Tenor il chantun gestiunan u finanzian las vischnancas chasas da tgira, agid e tgira a chasa, agid social ed integraziun. CareWatch las agiuta ad identifitgar ils impediments en la tgira per lur abitantas ed abitants ed ad agir cun las associaziuns localas."
+ ],
+ "Résultats des établissements de la région, dont les EMS": [
+  "Results for institutions in the region, including nursing homes",
+  "Ergebnisse der Einrichtungen in der Region, auch der Pflegeheime",
+  "Risultati delle strutture della regione, comprese le case di cura",
+  "Resultats da las instituziuns da la regiun, er da las chasas da tgira"
+ ],
+ "Observations citoyennes des établissements proches": [
+  "Citizen observations of nearby institutions",
+  "Bürgerbeobachtungen der Einrichtungen in der Nähe",
+  "Osservazioni dei cittadini sulle strutture vicine",
+  "Observaziuns da la populaziun davart las instituziuns datiers"
+ ],
+ "Organiser des observations avec les habitant·e·s": [
+  "Organise observations with residents",
+  "Beobachtungen gemeinsam mit den Einwohner:innen organisieren",
+  "Organizzare osservazioni con gli abitanti",
+  "Organisar observaziuns cun las abitantas e cun ils abitants"
+ ],
+ "Quand plusieurs personnes décrivent le même problème, une alerte s’ouvre et l’établissement doit y répondre.": [
+  "When several people describe the same problem, an alert is opened and the institution must respond.",
+  "Wenn mehrere Personen dasselbe Problem schildern, wird eine Warnung eröffnet, und die Einrichtung muss darauf antworten.",
+  "Quando più persone descrivono lo stesso problema, si apre un’allerta e la struttura deve rispondere.",
+  "Cura che pliras persunas descrivan il medem problem, vegn avert in avertiment e l’instituziun sto respunder."
+ ],
+ "Dès 3 témoignages": [
+  "From 3 accounts",
+  "Ab 3 Erfahrungsberichten",
+  "Da 3 testimonianze",
+  "Dad 3 perditgas"
+ ],
+ "Même service, même motif, en 12 mois. Le comité d’éthique et de vigilance examine la situation.": [
+  "Same department, same reason, within 12 months. The ethics and vigilance committee reviews the situation.",
+  "Dieselbe Abteilung, derselbe Grund, innerhalb von 12 Monaten. Das Ethik- und Wachsamkeitskomitee prüft die Situation.",
+  "Stesso reparto, stesso motivo, entro 12 mesi. Il comitato etico e di vigilanza esamina la situazione.",
+  "Medema partiziun, medem motiv, entaifer 12 mais. Il comitat etic e da vigilanza examinescha la situaziun."
+ ],
+ "Dès 5 témoignages": [
+  "From 5 accounts",
+  "Ab 5 Erfahrungsberichten",
+  "Da 5 testimonianze",
+  "Dad 5 perditgas"
+ ],
+ "L’établissement reçoit l’alerte et décide d’une mesure.": [
+  "The institution receives the alert and decides on a measure.",
+  "Die Einrichtung erhält die Warnung und entscheidet über eine Massnahme.",
+  "La struttura riceve l’allerta e decide una misura.",
+  "L’instituziun survegn l’avertiment e decida ina mesira."
+ ],
+ "Une fonction responsable": [
+  "A responsible person",
+  "Eine verantwortliche Funktion",
+  "Una funzione responsabile",
+  "Ina funcziun responsabla"
+ ],
+ "Elle porte la mesure, avec une date prévue.": [
+  "It carries the measure, with a planned date.",
+  "Sie trägt die Massnahme, mit einem geplanten Datum.",
+  "Porta la misura, con una data prevista.",
+  "Ella porta la mesira, cun ina data prevista."
+ ],
+ "Le bilan": [
+  "The review",
+  "Die Bilanz",
+  "Il bilancio",
+  "Il bilantsch"
+ ],
+ "La mesure faite, l’établissement écrit son bilan et clôt l’alerte.": [
+  "Once the measure is done, the institution writes its review and closes the alert.",
+  "Ist die Massnahme umgesetzt, schreibt die Einrichtung ihre Bilanz und schliesst die Warnung.",
+  "Attuata la misura, la struttura scrive il proprio bilancio e chiude l’allerta.",
+  "Cura che la mesira è realisada, scriva l’instituziun ses bilantsch e serra l’avertiment."
+ ],
+ "Sans décision depuis 3 mois": [
+  "No decision for 3 months",
+  "Seit 3 Monaten ohne Entscheid",
+  "Senza decisione da 3 mesi",
+  "Senza decisiun daspö 3 mais"
+ ],
+ "Vécu du leadership": [
+  "Experience of leadership",
+  "Erleben der Führung",
+  "Esperienza della leadership",
+  "Experientscha da la direcziun"
+ ],
+ "Renoncement à déclarer": [
+  "Not reporting incidents",
+  "Verzicht auf Meldungen",
+  "Rinuncia a segnalare",
+  "Renunzia ad annunziar"
+ ],
+ "Responsable": [
+  "Responsible person",
+  "Verantwortliche Person",
+  "Responsabile",
+  "Persuna responsabla"
+ ],
+ "Auditeur·rice ou inspecteur·rice": [
+  "Auditor or inspector",
+  "Auditor:in oder Inspektor:in",
+  "Revisore o ispettore",
+  "Auditur/Auditura u inspectur/inspectura"
+ ],
+ "Citoyen·ne": [
+  "Citizen",
+  "Bürger:in",
+  "Cittadino/a",
+  "Burgais/Burgaisa"
+ ],
+ "Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Une observation nécessite 20 minutes environ.": [
+  "Patient, relative, auditor or any citizen: anyone can check an institution’s commitments on site. An observation takes about 20 minutes.",
+  "Patient:in, Angehörige, Auditor:in oder einfach Bürger:in: Alle können die Zusagen einer Einrichtung vor Ort überprüfen. Eine Beobachtung dauert etwa 20 Minuten.",
+  "Paziente, familiare, revisore o semplice cittadino/a: chiunque può verificare sul posto gli impegni di una struttura. Un’osservazione richiede circa 20 minuti.",
+  "Pazient/Pazienta, famigliar, auditur/auditura u simpel burgais/simpla burgaisa: scadin po controllar sin plaz las empromissiuns d’ina instituziun. Ina observaziun dura var 20 minutas."
+ ],
+ "Visitez": [
+  "Visit",
+  "Besuchen Sie",
+  "Visitate",
+  "Visitai"
+ ],
+ "Les espaces ouverts au public : entrée, accueil, salles d’attente.": [
+  "The areas open to the public: entrance, reception, waiting rooms.",
+  "Die öffentlich zugänglichen Bereiche: Eingang, Empfang, Wartezimmer.",
+  "Gli spazi aperti al pubblico: ingresso, accoglienza, sale d’attesa.",
+  "Ils spazis averts al public: entrada, retschaviment, stivas d’spetga."
+ ],
+ "Cochez": [
+  "Tick",
+  "Kreuzen Sie an",
+  "Spuntate",
+  "Marcai"
+ ],
+ "Oui, Non ou Pas vu, point par point.": [
+  "Yes, No or Not seen, point by point.",
+  "Ja, Nein oder Nicht gesehen, Punkt für Punkt.",
+  "Sì, No o Non visto, punto per punto.",
+  "Gea, Na u Betg vis, punct per punct."
+ ],
+ "Envoyez": [
+  "Send",
+  "Senden Sie",
+  "Inviate",
+  "Trametteit"
+ ],
+ "L’équipe vérifie. Dès 3 observations validées, les résultats sont publiés.": [
+  "The team checks it. Once 3 observations are validated, the results are published.",
+  "Das Team prüft sie. Ab 3 bestätigten Beobachtungen werden die Ergebnisse veröffentlicht.",
+  "Il team verifica. Con 3 osservazioni convalidate, i risultati vengono pubblicati.",
+  "Il team controlla. Cun 3 observaziuns validadas vegnan ils resultats publitgads."
+ ],
+ "Sur quoi repose cette démarche": [
+  "What this approach is based on",
+  "Worauf dieses Vorgehen beruht",
+  "Su che cosa si basa questo approccio",
+  "Sin tge che questa metoda sa basa"
+ ],
+ "Un concept étudié.": [
+  "A studied concept.",
+  "Ein erforschtes Konzept.",
+  "Un concetto studiato.",
+  "Ina idea examinada."
+ ],
+ "La sous-veillance désigne l’observation des institutions par les personnes qu’elles servent. Le terme vient de Mann, Nolan et Wellman (2003).": [
+  "Sousveillance means the observation of institutions by the people they serve. The term comes from Mann, Nolan and Wellman (2003).",
+  "Sousveillance bezeichnet die Beobachtung von Institutionen durch die Menschen, denen sie dienen. Der Begriff stammt von Mann, Nolan und Wellman (2003).",
+  "La sousveillance indica l’osservazione delle istituzioni da parte delle persone che esse servono. Il termine risale a Mann, Nolan e Wellman (2003).",
+  "Sousveillance designescha l’observaziun d’instituziuns da las persunas che ellas servan. Il term deriva da Mann, Nolan e Wellman (2003)."
+ ],
+ "Article, Surveillance & Society": [
+  "Article, Surveillance & Society",
+  "Artikel, Surveillance & Society",
+  "Articolo, Surveillance & Society",
+  "Artitgel, Surveillance & Society"
+ ],
+ "Une pratique officielle en Angleterre.": [
+  "An official practice in England.",
+  "Eine offizielle Praxis in England.",
+  "Una pratica ufficiale in Inghilterra.",
+  "Ina pratica uffiziala en Engalterra."
+ ],
+ "Le NHS utilise le « 15 Steps Challenge » : une petite équipe, avec des patient·e·s, note ses premières impressions en entrant dans un service.": [
+  "The NHS uses the “15 Steps Challenge”: a small team, with patients, notes its first impressions on entering a ward.",
+  "Der NHS nutzt die «15 Steps Challenge»: Ein kleines Team hält gemeinsam mit Patient:innen seine ersten Eindrücke beim Betreten einer Abteilung fest.",
+  "Il NHS utilizza il «15 Steps Challenge»: un piccolo gruppo, con dei pazienti, annota le prime impressioni entrando in un reparto.",
+  "Il NHS utilisescha il «15 Steps Challenge»: in pitschen team nota cun pazients e pazientas las emprimas impressiuns cura ch’el entra en ina partiziun."
+ ],
+ "Guide NHS England": [
+  "NHS England guide",
+  "Leitfaden von NHS England",
+  "Guida NHS England",
+  "Guid dal NHS England"
+ ],
+ "Des patient·e·s évaluateur·rice·s.": [
+  "Patient assessors.",
+  "Patient:innen als Bewertende.",
+  "Pazienti valutatori.",
+  "Pazients e pazientas sco valitaders e valitadras."
+ ],
+ "Chaque année, les hôpitaux anglais sont évalués par des équipes composées au moins pour moitié de patient·e·s (PLACE).": [
+  "Every year, English hospitals are assessed by teams made up at least half of patients (PLACE).",
+  "Jedes Jahr werden die englischen Spitäler von Teams bewertet, die mindestens zur Hälfte aus Patient:innen bestehen (PLACE).",
+  "Ogni anno gli ospedali inglesi sono valutati da gruppi composti almeno per metà da pazienti (PLACE).",
+  "Mintg’onn vegnan ils ospitals englais valitads da teams che consistan almain per la mesadad da pazients e pazientas (PLACE)."
+ ],
+ "Résultats 2025, gov.uk": [
+  "2025 results, gov.uk",
+  "Ergebnisse 2025, gov.uk",
+  "Risultati 2025, gov.uk",
+  "Resultats 2025, gov.uk"
+ ],
+ "Un droit inscrit dans la loi anglaise.": [
+  "A right written into English law.",
+  "Ein im englischen Recht verankertes Recht.",
+  "Un diritto sancito dalla legge inglese.",
+  "In dretg ancorà en la lescha englaisa."
+ ],
+ "Les représentant·e·s de Healthwatch peuvent entrer dans les lieux de soins et observer les activités, sauf atteinte aux soins, à l’intimité ou à la dignité.": [
+  "Healthwatch representatives can enter care settings and observe activities, unless this would harm care, privacy or dignity.",
+  "Vertreter:innen von Healthwatch dürfen Orte der Versorgung betreten und Abläufe beobachten, ausser die Versorgung, die Privatsphäre oder die Würde würden dadurch beeinträchtigt.",
+  "I rappresentanti di Healthwatch possono entrare nei luoghi di cura e osservare le attività, salvo pregiudizio per le cure, l’intimità o la dignità.",
+  "Las represchentantas ed ils represchentants da Healthwatch pon entrar en locs da tgira ed observar las activitads, uschenavant che la tgira, la sfera privata u la dignitad na vegnan betg disturbadas."
+ ],
+ "Règlement 2013, art. 11": [
+  "Regulations 2013, s. 11",
+  "Verordnung 2013, Art. 11",
+  "Regolamento 2013, art. 11",
+  "Reglament 2013, art. 11"
+ ],
+ "Utile à la qualité.": [
+  "Useful for quality.",
+  "Nützlich für die Qualität.",
+  "Utile per la qualità.",
+  "Util per la qualitad."
+ ],
+ "Une revue de la littérature montre l’intérêt d’impliquer patient·e·s et public au-delà de la consultation symbolique.": [
+  "A literature review shows the value of involving patients and the public beyond tokenistic consultation.",
+  "Eine Literaturübersicht zeigt den Nutzen, Patient:innen und die Öffentlichkeit über eine bloss symbolische Konsultation hinaus einzubeziehen.",
+  "Una rassegna della letteratura mostra l’utilità di coinvolgere pazienti e pubblico oltre la consultazione simbolica.",
+  "In survetg da la litteratura mussa l’avantatg da includer pazients e pazientas ed il public sur la consultaziun simbolica ora."
+ ],
+ "Ocloo et Matthews, BMJ Quality & Safety, 2016": [
+  "Ocloo and Matthews, BMJ Quality & Safety, 2016",
+  "Ocloo und Matthews, BMJ Quality & Safety, 2016",
+  "Ocloo e Matthews, BMJ Quality & Safety, 2016",
+  "Ocloo e Matthews, BMJ Quality & Safety, 2016"
+ ],
+ "Légal en Suisse.": [
+  "Legal in Switzerland.",
+  "In der Schweiz erlaubt.",
+  "Legale in Svizzera.",
+  "Lubì en Svizra."
+ ],
+ "Observer un espace ouvert au public est permis. Photographier ou filmer une personne sans son accord peut porter atteinte à sa personnalité.": [
+  "Observing a space open to the public is allowed. Photographing or filming a person without their consent may infringe their personality rights.",
+  "Das Beobachten eines öffentlich zugänglichen Raums ist erlaubt. Eine Person ohne ihre Einwilligung zu fotografieren oder zu filmen kann ihre Persönlichkeit verletzen.",
+  "Osservare uno spazio aperto al pubblico è consentito. Fotografare o filmare una persona senza il suo consenso può ledere la sua personalità.",
+  "Observar in spazi avert al public è lubì. Fotografar u filmar ina persuna senza ses consentiment po violar sia persunalitad."
+ ],
+ "Code civil, art. 28": [
+  "Civil Code, art. 28",
+  "Zivilgesetzbuch, Art. 28",
+  "Codice civile, art. 28",
+  "Cudesch civil, art. 28"
+ ],
+ "L’établissement reste libre de demander à un·e visiteur·euse de quitter un lieu.": [
+  "The institution remains free to ask a visitor to leave a place.",
+  "Die Einrichtung kann Besucher:innen weiterhin auffordern, einen Ort zu verlassen.",
+  "La struttura resta libera di chiedere a un visitatore o a una visitatrice di lasciare un luogo.",
+  "L’instituziun resta libra da dumandar a in visitader u ad ina visitadra da bandunar in lieu."
+ ],
+ "Restez dans les espaces ouverts au public.": [
+  "Stay in the areas open to the public.",
+  "Bleiben Sie in den öffentlich zugänglichen Bereichen.",
+  "Restate negli spazi aperti al pubblico.",
+  "Restai en ils spazis averts al public."
+ ],
+ "Choisissez": [
+  "Choose",
+  "Wählen Sie",
+  "Scegliete",
+  "Tscherni"
+ ],
+ "Vous êtes": [
+  "You are",
+  "Sie sind",
+  "Siete",
+  "Vus essas"
+ ],
+ "Déjà observé dans cet établissement": [
+  "Already observed in this institution",
+  "In dieser Einrichtung bereits beobachtet",
+  "Già osservato in questa struttura",
+  "Gia observà en questa instituziun"
+ ],
+ "validée": [
+  "validated",
+  "bestätigt",
+  "convalidata",
+  "validada"
+ ],
+ "en 12 mois. Les résultats sont publiés dès 3.": [
+  "within 12 months. Results are published from 3.",
+  "innerhalb von 12 Monaten. Die Ergebnisse werden ab 3 veröffentlicht.",
+  "entro 12 mesi. I risultati sono pubblicati da 3.",
+  "entaifer 12 mais. Ils resultats vegnan publitgads a partir da 3."
+ ],
+ "Part de « Oui » sur": [
+  "Share of “Yes” out of",
+  "Anteil «Ja» von",
+  "Quota di «Sì» su",
+  "Part da «Gea» sin"
+ ],
+ "observations validées en 12 mois.": [
+  "validated observations within 12 months.",
+  "bestätigten Beobachtungen innerhalb von 12 Monaten.",
+  "osservazioni convalidate entro 12 mesi.",
+  "observaziuns validadas entaifer 12 mais."
+ ],
+ "Merci. Votre observation est envoyée. L’équipe la vérifie avant de la compter.": [
+  "Thank you. Your observation has been sent. The team checks it before counting it.",
+  "Danke. Ihre Beobachtung wurde gesendet. Das Team prüft sie, bevor sie gezählt wird.",
+  "Grazie. La Sua osservazione è stata inviata. Il team la verifica prima di conteggiarla.",
+  "Grazia fich. Vossa observaziun è vegnida trametta. Il team til controlla avant ch’ella vegn cundada."
+ ],
+ "Votre observation est prête.": [
+  "Your observation is ready.",
+  "Ihre Beobachtung ist bereit.",
+  "La Sua osservazione è pronta.",
+  "Vossa observaziun è parada."
+ ],
+ "Choisissez l’établissement, votre profil et répondez à 5 points au moins.": [
+  "Choose the institution, your profile and answer at least 5 points.",
+  "Wählen Sie die Einrichtung, Ihr Profil und beantworten Sie mindestens 5 Punkte.",
+  "Scegliete la struttura e il Suo profilo e rispondete ad almeno 5 punti.",
+  "Tscherni l’instituziun e Voss profil e respunds ad almain 5 puncts."
+ ],
+ "Garder une copie": [
+  "Keep a copy",
+  "Kopie behalten",
+  "Conservare una copia",
+  "Tegnair ina copia"
+ ],
+ "Envoyer l’observation": [
+  "Send the observation",
+  "Beobachtung senden",
+  "Inviare l’osservazione",
+  "Trametter l’observaziun"
+ ],
+ "L’envoi n’a pas abouti.": [
+  "Sending failed.",
+  "Das Senden hat nicht geklappt.",
+  "L’invio non è riuscito.",
+  "La trametta n’è betg reussida."
+ ],
+ "Observations indisponibles :": [
+  "Observations unavailable:",
+  "Beobachtungen nicht verfügbar:",
+  "Osservazioni non disponibili:",
+  "Observaziuns betg disponiblas:"
+ ],
+ "Motif du rejet": [
+  "Reason for rejection",
+  "Grund der Ablehnung",
+  "Motivo del rifiuto",
+  "Motiv da la refusa"
+ ],
+ "À vérifier": [
+  "To check",
+  "Zu prüfen",
+  "Da verificare",
+  "Da controllar"
+ ],
+ "Validée": [
+  "Validated",
+  "Bestätigt",
+  "Convalidata",
+  "Validada"
+ ],
+ "Rejetée": [
+  "Rejected",
+  "Abgelehnt",
+  "Rifiutata",
+  "Refusada"
+ ],
+ "Observations citoyennes": [
+  "Citizen observations",
+  "Bürgerbeobachtungen",
+  "Osservazioni dei cittadini",
+  "Observaziuns da la populaziun"
+ ],
+ "Validez une observation si elle décrit des faits, sans nom. Les résultats d’un établissement sont publiés dès 3 observations validées.": [
+  "Validate an observation if it describes facts, with no names. An institution’s results are published from 3 validated observations.",
+  "Bestätigen Sie eine Beobachtung, wenn sie Tatsachen ohne Namen beschreibt. Die Ergebnisse einer Einrichtung werden ab 3 bestätigten Beobachtungen veröffentlicht.",
+  "Convalidate un’osservazione se descrive fatti, senza nomi. I risultati di una struttura sono pubblicati da 3 osservazioni convalidate.",
+  "Validai ina observaziun sch’ella descriva fatgs, senza nums. Ils resultats d’ina instituziun vegnan publitgads a partir da 3 observaziuns validadas."
+ ],
+ "Aucune observation.": [
+  "No observations.",
+  "Keine Beobachtungen.",
+  "Nessuna osservazione.",
+  "Naginas observaziuns."
+ ],
+ "Oui": [
+  "Yes",
+  "Ja",
+  "Sì",
+  "Gea"
+ ],
+ "· Non": [
+  "· No",
+  "· Nein",
+  "· No",
+  "· Na"
+ ],
+ "· Pas vu": [
+  "· Not seen",
+  "· Nicht gesehen",
+  "· Non visto",
+  "· Betg vis"
+ ],
+ "Cadres": [
+  "Managers",
+  "Führungskräfte",
+  "Quadri",
+  "Cader"
+ ],
+ "Code": [
+  "Code",
+  "Code",
+  "Codice",
+  "Code"
+ ],
+ "Observations": [
+  "Observations",
+  "Beobachtungen",
+  "Osservazioni",
+  "Observaziuns"
  ]
 }
