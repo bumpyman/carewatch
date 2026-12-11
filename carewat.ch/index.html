@@ -45,7 +45,8 @@
       .cw-menu-logo{color:#f6f1e7;border-bottom:1px solid rgba(239,226,189,.15)}
       .cw-menu-logo:hover{background:rgba(255,255,255,.05)}
       .cw-menu-espace{color:#efe2bd;opacity:.85;padding-top:.75rem}
-      .cw-menu-item{color:#d3e6e2;min-height:44px}
+      .cw-menu-item{color:#d3e6e2;min-height:40px}
+      .cw-menu-groupe{color:#9cc3bc;letter-spacing:.06em}
       .cw-menu-item:hover{background:rgba(255,255,255,.08);color:#fff}
       .cw-menu-actif,.cw-menu-actif:hover{background:#efe2bd;color:#0b2523;font-weight:600}
       .cw-menu-pied{border-top:1px solid rgba(239,226,189,.15)}
@@ -3927,50 +3928,50 @@ function AppShell() {
   const menus = {
     patient: [
       { icon: Home, label: 'Accueil', v: 'patient-home' },
-      { icon: Plus, label: 'Signaler une discrimination', v: 'new-report' },
-      { icon: BarChart3, label: 'Résultats du questionnaire', v: 'barometre' },
-      { icon: BarChart3, label: 'Rapports', v: 'rapports' },
+      { g: 'Agir', icon: Plus, label: 'Signaler une discrimination', v: 'new-report' },
       { icon: ClipboardList, label: 'Mes témoignages', v: 'my-reports' },
-      { icon: Building, label: 'Établissements', v: 'institutions' },
-      { icon: Users, label: 'Votre situation', v: 'situations' },
+      { icon: Eye, label: 'Observer un établissement', v: 'observation' },
       { icon: HelpCircle, label: 'Poser une question', v: 'questions' },
-      { icon: Stethoscope, label: 'Accès aux soins', v: 'access-care' },
-      { icon: Users, label: 'Annuaire', v: 'directory' },
+      { g: 'Vos droits', icon: Users, label: 'Votre situation', v: 'situations' },
       { icon: Scale, label: 'Guide juridique', v: 'legal-guide' },
       { icon: AlertTriangle, label: 'PLAFA', v: 'plafa-doc' },
       { icon: FileSearch, label: 'Analyse dossier', v: 'dossier-analysis' },
-      { icon: Eye, label: 'Observer un établissement', v: 'observation' },
+      { g: 'Trouver', icon: MapPin, label: 'Trouver de l’aide', v: 'aide' },
+      { icon: Stethoscope, label: 'Accès aux soins', v: 'access-care' },
+      { icon: Users, label: 'Annuaire', v: 'directory' },
+      { icon: Building, label: 'Établissements', v: 'institutions' },
+      { g: 'S’informer', icon: BarChart3, label: 'Résultats du questionnaire', v: 'barometre' },
+      { icon: BarChart3, label: 'Rapports', v: 'rapports' },
       { icon: BookOpen, label: 'Actualités', v: 'news' },
-      { icon: MapPin, label: 'Trouver de l’aide', v: 'aide' },
       { icon: HelpCircle, label: 'Aide & Ressources', v: 'help' },
       { icon: MessageCircle, label: 'Bug ou avis', v: 'feedback' },
     ],
     professional: [
       { icon: Home, label: 'Accueil', v: 'professional-home' },
-      { icon: Plus, label: 'Signaler une discrimination', v: 'new-report' },
+      { g: 'Agir', icon: Plus, label: 'Signaler une discrimination', v: 'new-report' },
       { icon: ClipboardList, label: 'Mes témoignages', v: 'my-reports' },
-      { icon: Users, label: 'Pair-aidance', v: 'peer-support' },
-      { icon: GraduationCap, label: 'Formations', v: 'formations' },
-      { icon: BarChart3, label: 'Résultats du questionnaire', v: 'barometre' },
-      { icon: BarChart3, label: 'Rapports', v: 'rapports' },
-      { icon: Building, label: 'Établissements', v: 'institutions' },
-      { icon: Users, label: 'Votre situation', v: 'situations' },
+      { icon: Eye, label: 'Observer un établissement', v: 'observation' },
       { icon: HelpCircle, label: 'Poser une question', v: 'questions' },
+      { g: 'Se former, s’entraider', icon: GraduationCap, label: 'Formations', v: 'formations' },
+      { icon: Users, label: 'Pair-aidance', v: 'peer-support' },
+      { g: 'Trouver', icon: MapPin, label: 'Trouver de l’aide', v: 'aide' },
+      { icon: Users, label: 'Votre situation', v: 'situations' },
       { icon: Stethoscope, label: 'Accès aux soins', v: 'access-care' },
       { icon: Users, label: 'Annuaire', v: 'directory' },
-      { icon: Eye, label: 'Observer un établissement', v: 'observation' },
+      { icon: Building, label: 'Établissements', v: 'institutions' },
+      { g: 'S’informer', icon: BarChart3, label: 'Résultats du questionnaire', v: 'barometre' },
+      { icon: BarChart3, label: 'Rapports', v: 'rapports' },
       { icon: BookOpen, label: 'Actualités', v: 'news' },
-      { icon: MapPin, label: 'Trouver de l’aide', v: 'aide' },
       { icon: HelpCircle, label: 'Aide', v: 'help' },
       { icon: MessageCircle, label: 'Bug ou avis', v: 'feedback' },
     ],
     institution: [
       { icon: Home, label: 'Accueil', v: 'etab-home' },
-      { icon: BarChart3, label: 'Indicateurs', v: 'rapports' },
+      { g: 'Mesurer', icon: BarChart3, label: 'Indicateurs', v: 'rapports' },
       { icon: AlertTriangle, label: 'Alertes et plan d’action', v: 'etab-alertes' },
       { icon: Users, label: 'Ressources humaines', v: 'etab-rh' },
       { icon: TrendingUp, label: 'Maturité en équité', v: 'maturite' },
-      { icon: BookOpen, label: 'Référentiel des mesures', v: 'referentiel' },
+      { g: 'Agir et contrôler', icon: BookOpen, label: 'Référentiel des mesures', v: 'referentiel' },
       { icon: FileText, label: 'Rapport de gouvernance', v: 'etab-gouvernance' },
       { icon: Eye, label: 'Observer un établissement', v: 'observation' },
       { icon: Building, label: 'Établissements', v: 'institutions' },
@@ -4073,13 +4074,14 @@ function AppShell() {
           {sidebarOpen && <span className="font-bold">CareWatch™</span>}
         </button>
         {sidebarOpen && <p className="cw-menu-espace px-5 pb-2 text-xs font-semibold uppercase tracking-wide">{userType === 'institution' ? 'Espace des responsables' : userType === 'professional' ? 'Espace professionnel' : userType === 'patient' ? 'Espace patient·e·s et proches' : 'Administration'}</p>}
-        <nav aria-label="Navigation principale" className="flex-1 p-2 space-y-1 overflow-y-auto">
-          {items.map(i => (
-            <button key={i.v} aria-current={view === i.v ? 'page' : undefined} aria-label={i.label} onClick={() => setView(i.v)} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-colors ${view === i.v ? 'cw-menu-actif' : ''}`}>
+        <nav aria-label="Navigation principale" className="flex-1 p-2 space-y-0.5 overflow-y-auto">
+          {items.map(i => (<React.Fragment key={i.v}>
+            {i.g && sidebarOpen && <p className="cw-menu-groupe px-3 pt-3 pb-1 text-xs font-semibold uppercase tracking-wide">{i.g}</p>}
+            <button aria-current={view === i.v ? 'page' : undefined} aria-label={i.label} onClick={() => setView(i.v)} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-colors ${view === i.v ? 'cw-menu-actif' : ''}`}>
               <i.icon className="w-5 h-5 flex-shrink-0" />
               {sidebarOpen && <span className="text-sm text-left leading-snug">{i.label}</span>}
             </button>
-          ))}
+          </React.Fragment>))}
         </nav>
         <div className="cw-menu-pied p-2 space-y-1 flex-shrink-0">
           <button onClick={handleLogout} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl ${adminReel ? 'text-rose-300' : ''}`} title={adminReel ? 'Se déconnecter' : 'Changer d’espace : patient·e ou professionnel·le'}>
