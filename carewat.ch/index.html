@@ -6861,12 +6861,12 @@ const CW_GRILLE_OBSERVATION = [
 const CW_OBS_SOINS = CW_GRILLE_OBSERVATION.map(([d], i) => ['Pendant vos soins', 'Sortie et suite'].includes(d) ? i : -1).filter(i => i >= 0);
 const CW_LIEUX_OBS = [['accueil_principal', 'Accueil principal'], ['urgences', 'Urgences'], ['admission', 'Bureau des admissions'], ['maternite', 'Maternité et salle d’accouchement'], ['pediatrie', 'Pédiatrie'], ['consultation', 'Consultation ambulatoire'], ['hospitalisation', 'Unité d’hospitalisation'], ['soins_intensifs', 'Soins intensifs'], ['psychiatrie', 'Psychiatrie'], ['geriatrie', 'Gériatrie ou réadaptation'], ['ems', 'EMS ou long séjour'], ['imagerie', 'Imagerie ou laboratoire'], ['bloc', 'Chirurgie ambulatoire'], ['cafeteria', 'Cafétéria, boutique, espaces communs'], ['autre', 'Autre lieu']];
 const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le'], ['responsable', 'Responsable'], ['auditeur', 'Auditeur·rice ou inspecteur·rice'], ['citoyen', 'Citoyen·ne']];
-// Équité : les quatre parties qui mesurent directement l’équité de l’accueil, et qui est désavantagé quand une partie fait défaut.
-const CW_OBS_EQUITE = CW_GRILLE_OBSERVATION.map(([d], i) => ['Langue et compréhension', 'Accessibilité et handicap', 'Respect, dignité et non-discrimination', 'Droits, plaintes et signalement'].includes(d) ? i : -1).filter(i => i >= 0);
-// Points d’équité hors de ces quatre parties: handicap, langue, lisibilité, âge, religion, accès sans téléphone.
+// Équité : les trois parties qui mesurent directement l’équité de l’accueil, et qui est désavantagé quand une partie fait défaut.
+const CW_OBS_EQUITE = CW_GRILLE_OBSERVATION.map(([d], i) => ['Langue et compréhension', 'Accessibilité et handicap', 'Respect, dignité et non-discrimination'].includes(d) ? i : -1).filter(i => i >= 0);
+// Points d’équité hors de ces trois parties: handicap, langue, lisibilité, âge, familles, religion, accès sans téléphone, recours indépendant et anonyme, refus du racisme.
 const CW_OBS_EQUITE_POINTS = new Set([
   ...CW_GRILLE_OBSERVATION.flatMap(([, l], i) => CW_OBS_EQUITE.includes(i) ? l.map((x, j) => 'd' + i + 'q' + j) : []),
-  'd0q1', 'd0q4', 'd0q5', 'd1q6', 'd1q7', 'd1q11', 'd2q3', 'd2q4', 'd2q5', 'd3q2', 'd3q3', 'd3q5', 'd11q1', 'd11q8', 'd11q9',
+  'd0q1', 'd0q4', 'd0q5', 'd1q6', 'd1q7', 'd1q11', 'd2q3', 'd2q4', 'd2q5', 'd3q2', 'd3q3', 'd3q5', 'd6q2', 'd6q3', 'd6q4', 'd11q1', 'd11q8', 'd11q9',
 ]);
 const CW_OBS_QUI = {
   'Arriver et s’orienter': 'les personnes qui lisent mal le français, les personnes malvoyantes et celles qui viennent pour la première fois.',
