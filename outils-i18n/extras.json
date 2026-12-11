@@ -19306,5 +19306,65 @@
   "Lesen Sie diese Regeln vor Ihrem Besuch. Sie schützen die Patient:innen, das Personal und Sie selbst.",
   "Leggete queste regole prima della visita. Proteggono i pazienti, il personale e voi stessi.",
   "Legiai questas reglas avant Vossa visita. Ellas protegian las pazientas e ils pazients, il persunal e Vus sezza."
+ ],
+ "Quel établissement?": [
+  "Which institution?",
+  "Welche Einrichtung?",
+  "Quale struttura?",
+  "Tge instituziun?"
+ ],
+ "Dans quel canton se situe l’établissement?": [
+  "In which canton is the institution?",
+  "In welchem Kanton liegt die Einrichtung?",
+  "In quale cantone si trova la struttura?",
+  "En tge chantun sa chatta l’instituziun?"
+ ],
+ "Quel établissement évaluez-vous?": [
+  "Which institution are you assessing?",
+  "Welche Einrichtung beurteilen Sie?",
+  "Quale struttura state valutando?",
+  "Tge instituziun evaluais Vus?"
+ ],
+ "Quel établissement voulez-vous consulter?": [
+  "Which institution do you want to look at?",
+  "Welche Einrichtung möchten Sie ansehen?",
+  "Quale struttura volete consultare?",
+  "Tge instituziun vulais Vus consultar?"
+ ],
+ "Qui êtes-vous?": [
+  "Who are you?",
+  "Wer sind Sie?",
+  "Chi siete?",
+  "Tgi essas Vus?"
+ ],
+ "Quel jour avez-vous fait la visite?": [
+  "On what day did you visit?",
+  "An welchem Tag waren Sie vor Ort?",
+  "In che giorno avete fatto la visita?",
+  "En tge di avais Vus fatg la visita?"
+ ],
+ "Quel lieu de l’établissement avez-vous observé?": [
+  "Which part of the institution did you observe?",
+  "Welchen Ort der Einrichtung haben Sie beobachtet?",
+  "Quale luogo della struttura avete osservato?",
+  "Tge lieu da l’instituziun avais Vus observà?"
+ ],
+ "Où exactement? (bâtiment, étage, service)": [
+  "Where exactly? (building, floor, department)",
+  "Wo genau? (Gebäude, Stockwerk, Dienst)",
+  "Dove esattamente? (edificio, piano, reparto)",
+  "Nua exactamain? (edifizi, plaun, servetsch)"
+ ],
+ "Où exactement dans l’établissement? (facultatif)": [
+  "Where exactly in the institution? (optional)",
+  "Wo genau in der Einrichtung? (freiwillig)",
+  "Dove esattamente nella struttura? (facoltativo)",
+  "Nua exactamain en l’instituziun? (facultativ)"
+ ],
+ "Par exemple: bâtiment B, 2e étage, urgences": [
+  "For example: building B, 2nd floor, emergency department",
+  "Zum Beispiel: Gebäude B, 2. Stock, Notfall",
+  "Per esempio: edificio B, 2° piano, pronto soccorso",
+  "Per exempel: edifizi B, 2. plaun, urgenza"
  ]
 }

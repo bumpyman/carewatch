@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212r';</script>
+    <script>window.CW_I18N_VERSION = '20261212t';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6587,7 +6587,7 @@ const CW_GROUPES_ROLES = [
 ];
 // Groupe repliable : titre, compteur, contenu masqué par défaut.
 // Choix d'un établissement : filtre par canton et recherche en tapant (nom ou ville).
-function ChoixEtablissement({ value, onChange, label = 'Établissement', liste }) {
+function ChoixEtablissement({ value, onChange, label = 'Quel établissement?', labelCanton = 'Dans quel canton se situe l’établissement?', liste }) {
   const { DB } = useApp();
   const tous = liste || DB.institutions;
   const [canton, setCanton] = useState('');
@@ -6596,7 +6596,7 @@ function ChoixEtablissement({ value, onChange, label = 'Établissement', liste }
   const groups = (canton ? [canton] : cantons).map(c => ({ cat: c, items: l.filter(i => i.canton === c).sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.city && !i.fullName.includes(i.city) ? `${i.fullName} (${i.city})` : i.fullName })) })).filter(g => g.items.length);
   return (
     <div className="grid sm:grid-cols-3 gap-2">
-      <Select label="Canton" value={canton} onChange={v => { setCanton(v); const i = tous.find(x => x.id === value); if (v && i && i.canton !== v) onChange(''); }} placeholder="Tous les cantons" options={[{ value: '', label: 'Tous les cantons' }, ...cantons.map(c => ({ value: c, label: c }))]} />
+      <Select label={labelCanton} value={canton} onChange={v => { setCanton(v); const i = tous.find(x => x.id === value); if (v && i && i.canton !== v) onChange(''); }} placeholder="Tous les cantons" options={[{ value: '', label: 'Tous les cantons' }, ...cantons.map(c => ({ value: c, label: c }))]} />
       <SearchableSelect className="sm:col-span-2" label={label} value={value} onChange={onChange} groups={groups} placeholder="Tapez un nom ou une ville" />
     </div>
   );
@@ -6930,14 +6930,14 @@ function ObservationCitoyenne() {
         </ul>
       </details>
       <h2 className="text-lg font-bold text-gray-900 mb-3 mt-6">Votre observation</h2>
-      <div className="mb-3"><ChoixEtablissement value={etab} onChange={setEtab} /></div>
+      <div className="mb-3"><ChoixEtablissement value={etab} onChange={setEtab} label="Quel établissement évaluez-vous?" /></div>
       <div className="grid sm:grid-cols-2 gap-3 mb-5">
-        <Select label="Vous êtes" value={profil} onChange={setProfil} options={[{ value: '', label: 'Choisissez' }, ...CW_PROFILS_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
-        <div><label htmlFor="cw-obs-date" className="block text-sm font-medium text-gray-700 mb-1">Date de la visite</label><input id="cw-obs-date" type="date" value={date} max={new Date().toISOString().slice(0, 10)} onChange={e => setDate(e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200" /></div>
+        <Select label="Qui êtes-vous?" value={profil} onChange={setProfil} options={[{ value: '', label: 'Choisissez' }, ...CW_PROFILS_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
+        <div><label htmlFor="cw-obs-date" className="block text-sm font-semibold text-gray-800 mb-2">Quel jour avez-vous fait la visite?</label><input id="cw-obs-date" type="date" value={date} max={new Date().toISOString().slice(0, 10)} onChange={e => setDate(e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200" /></div>
       </div>
       <div className="grid sm:grid-cols-2 gap-3 mb-5">
-        <Select label="Lieu observé" value={lieu} onChange={setLieu} options={[{ value: '', label: 'Choisissez' }, ...CW_LIEUX_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
-        <Input label="Précision (bâtiment, étage, service)" value={lieuPrecis} onChange={v => setLieuPrecis(v.slice(0, 120))} placeholder="Par exemple: bâtiment B, 2e étage" />
+        <Select label="Quel lieu de l’établissement avez-vous observé?" value={lieu} onChange={setLieu} options={[{ value: '', label: 'Choisissez' }, ...CW_LIEUX_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
+        <Input label="Où exactement dans l’établissement? (facultatif)" value={lieuPrecis} onChange={v => setLieuPrecis(v.slice(0, 120))} placeholder="Par exemple: bâtiment B, 2e étage, urgences" />
       </div>
       <p className="text-xs text-gray-500 -mt-3 mb-5">Remplissez une grille par lieu visité, par exemple une pour l’accueil des urgences et une pour l’accueil de la maternité. Deux accueils d’un même hôpital peuvent fonctionner très différemment.</p>
       {etab && pub && !pub.absent && (
@@ -7035,7 +7035,7 @@ function EtabGouvernancePage() {
       <EnteteVolet titre="Rapport de gouvernance" icone={FileText}>Ces rapports s’adressent aux conseils d’administration, aux autorités de surveillance, aux auditeurs et aux auditrices. Ils montrent comment les alertes sont suivies et donnent les questions de contrôle à poser à la direction.</EnteteVolet>
       <Onglets valeur={onglet} onChange={setOnglet} onglets={[['rapport', 'Rapport d’un établissement', FileText], ['questions', 'Questions de contrôle', ClipboardList], ['audit', 'Mener un audit', Search], ['exemple', 'Exemple anglais', BookOpen]]} />
       {onglet === 'rapport' && (<>
-      <div className="mb-4 cw-sans-impression"><ChoixEtablissement value={etab} onChange={setEtab} /></div>
+      <div className="mb-4 cw-sans-impression"><ChoixEtablissement value={etab} onChange={setEtab} label="Quel établissement voulez-vous consulter?" /></div>
         {!inst && <p className="text-sm text-gray-600">Choisissez un établissement pour afficher son rapport.</p>}
         {inst && (
           <Card className="p-5 mb-4">
