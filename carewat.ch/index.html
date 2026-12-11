@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212o';</script>
+    <script>window.CW_I18N_VERSION = '20261212p';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -61,6 +61,7 @@
       .cw-pastilles{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.cw-pastilles > button{white-space:nowrap;flex-shrink:0}
       @media (min-width:640px){.cw-etape-obs{display:block}.cw-etape-obs > span:first-child{margin-bottom:.5rem}.cw-pastilles{flex-wrap:wrap;overflow:visible}}
       @media (min-width:640px){.sm\:col-span-2{grid-column:span 2/span 2}}
+      .cw-cases>*{min-width:0;overflow-wrap:anywhere;hyphens:auto}
       .cw-onglets{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.cw-onglets>button{flex-shrink:0}.cw-onglets::-webkit-scrollbar{display:none}
       .cw-accordeon > summary{list-style:none}.cw-accordeon > summary::-webkit-details-marker{display:none}
       .cw-accordeon[open] .cw-accordeon-fleche{transform:rotate(180deg)}
@@ -2192,7 +2193,7 @@ const NDA_SECTIONS = [
     'Le présent accord encadre l’accès à la version alpha fermée de la plateforme CareWatch™ (carewat.ch), développée et exploitée par la Haute école de gestion de Genève (HEG-Genève, HES-SO), avec Unisanté pour l’épidémiologie et la recherche. L’accès est personnel, accordé sur invitation, à des fins d’essai et de retour d’expérience.',
   ]},
   { t: '2. Informations confidentielles', p: [
-    'Sont confidentiels : la plateforme et ses fonctionnalités, son apparence et ses textes, les indicateurs et résultats affichés, les témoignages ou fiches consultables, les codes d’invitation, les échanges avec l’équipe et tout défaut constaté.',
+    'Sont confidentiels: la plateforme et ses fonctionnalités, son apparence et ses textes, les indicateurs et résultats affichés, les témoignages ou fiches consultables, les codes d’invitation, les échanges avec l’équipe et tout défaut constaté.',
     'Ne sont pas confidentielles les informations que l’équipe a elle-même rendues publiques, notamment sur le site public et dans ses communications officielles.',
   ]},
   { t: '3. Engagements de la personne invitée', p: [
@@ -2209,10 +2210,10 @@ const NDA_SECTIONS = [
     'L’accord prend effet à la signature et court jusqu’au lancement public de la plateforme, puis pendant deux ans pour les informations qui n’auront pas été rendues publiques.',
   ]},
   { t: '6. Données enregistrées au titre du présent accord', p: [
-    'Nom, organisation, adresse e-mail, code d’invitation, date et heure, version de l’accord, identification du navigateur et empreinte technique non réversible de la connexion. Ces données servent uniquement à établir l’existence de l’accord et à contacter la personne au sujet de la phase alpha. Elles sont conservées cinq ans après la fin de la phase alpha. Responsable : HEG-Genève, contact@carewat.ch.',
+    'Nom, organisation, adresse e-mail, code d’invitation, date et heure, version de l’accord, identification du navigateur et empreinte technique non réversible de la connexion. Ces données servent uniquement à établir l’existence de l’accord et à contacter la personne au sujet de la phase alpha. Elles sont conservées cinq ans après la fin de la phase alpha. Responsable: HEG-Genève, contact@carewat.ch.',
   ]},
   { t: '7. Signature électronique', p: [
-    'En cochant la case prévue et en cliquant sur « Signer et accéder », la personne invitée manifeste son accord. Cette signature électronique simple vaut acceptation du présent accord au sens des art. 1 ss du Code des obligations ; l’enregistrement décrit au point 6 en constitue la preuve.',
+    'En cochant la case prévue et en cliquant sur « Signer et accéder », la personne invitée manifeste son accord. Cette signature électronique simple vaut acceptation du présent accord au sens des art. 1 ss du Code des obligations; l’enregistrement décrit au point 6 en constitue la preuve.',
   ]},
   { t: '8. Droit applicable et for', p: [
     'Droit suisse. For à Genève, sous réserve de dispositions impératives contraires.',
@@ -2249,11 +2250,11 @@ function NdaGate({ invitation, onSigne }) {
           : 'La signature n’a pas pu être enregistrée. Réessayez dans un instant ou écrivez à contact@carewat.ch.');
         return;
       }
-      // Copie de l'accord envoyée depuis le serveur Infomaniak : à la personne, et à l'équipe
+      // Copie de l'accord envoyée depuis le serveur Infomaniak: à la personne, et à l'équipe
       try {
         await fetch(CW_NOTIFIER_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({ _mode: 'nda', email: email.trim(), nom: nom.trim(), organisation: organisation.trim(), code: invitation.code, version: CW_NDA_VERSION, signe_le: data.signe_le, id: data.id }) });
-      } catch (e) { console.error('Copie NDA non envoyée :', e); }
+      } catch (e) { console.error('Copie NDA non envoyée:', e); }
       onSigne(data);
     } catch (e) { setBusy(false); setMsg('La signature n’a pas pu être enregistrée. Réessayez dans un instant.'); }
   };
@@ -2264,7 +2265,7 @@ function NdaGate({ invitation, onSigne }) {
       <div className="max-w-2xl w-full">
         <div className="flex justify-center mb-3"><Logo size="xl" /></div>
         <h1 className="text-2xl font-extrabold text-gray-900 text-center mb-1">Accord de confidentialité</h1>
-        <p className="text-sm text-gray-600 text-center mb-5">Version de test CareWatch™ {CW_VERSION} · version de l’accord du {CW_NDA_VERSION}{invitation && invitation.attribue_a ? ` · invitation : ${invitation.attribue_a}` : ''}</p>
+        <p className="text-sm text-gray-600 text-center mb-5">Version de test CareWatch™ {CW_VERSION} · version de l’accord du {CW_NDA_VERSION}{invitation && invitation.attribue_a ? ` · invitation: ${invitation.attribue_a}` : ''}</p>
         <Card className="p-5 mb-4">
           <div onScroll={surDefilement} style={{ paddingRight: 8, maxHeight: '46vh', overflowY: 'auto' }}>
             {NDA_SECTIONS.map(s => (
@@ -6475,7 +6476,7 @@ function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures recommandée
   if (!l.length) return null;
   return (
     <section className="mt-6">
-      <h3 className="flex items-center gap-2 text-lg font-bold text-gray-900"><BookOpen className="w-5 h-5 text-teal-700" />{titre}</h3>
+      <h3 className="flex items-start gap-2 text-lg font-bold text-gray-900"><BookOpen className="w-5 h-5 text-teal-700 flex-shrink-0 mt-1" />{titre}</h3>
       {contexte && <p className="text-sm text-gray-700 mt-1">{contexte}</p>}
       <div className="space-y-2 mt-3">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div>
       <button onClick={() => setView('referentiel')} className="mt-2 text-sm text-teal-800 underline">Toutes les mesures du référentiel</button>
@@ -6741,7 +6742,7 @@ function EtabAlertesPage() {
         {d && d.absent && <p className="text-sm text-gray-600">Ces chiffres seront publiés après la prochaine mise à jour de la base.</p>}
         {d && d.liste && lignes.length === 0 && <p className="text-sm text-gray-600">Aucune alerte ouverte pour le moment.</p>}
         {lignes.length > 0 && (
-          <div className="grid grid-cols-3 gap-2 mb-4">{[['Ouvertes', lignes.reduce((n, [, x]) => n + (x.ouvertes || 0), 0), 'text-gray-900'], ['Sans décision écrite depuis plus de 3 mois', lignes.reduce((n, [, x]) => n + (x.sans_decision_90j || 0), 0), 'text-rose-700'], ['Clôturées', lignes.reduce((n, [, x]) => n + (x.cloturees || 0), 0), 'text-teal-700']].map(([l, v, c]) => (
+          <div className="cw-cases grid grid-cols-3 gap-2 mb-4">{[['Ouvertes', lignes.reduce((n, [, x]) => n + (x.ouvertes || 0), 0), 'text-gray-900'], ['Sans décision écrite depuis plus de 3 mois', lignes.reduce((n, [, x]) => n + (x.sans_decision_90j || 0), 0), 'text-rose-700'], ['Clôturées', lignes.reduce((n, [, x]) => n + (x.cloturees || 0), 0), 'text-teal-700']].map(([l, v, c]) => (
             <div key={l} className="rounded-xl bg-gray-50 p-3"><p className={`text-2xl font-bold ${c}`}>{v}</p><p className="text-xs text-gray-600">{l}</p></div>))}</div>
         )}
         {lignes.length > 0 && (
@@ -6947,7 +6948,7 @@ function ObservationCitoyenne() {
           {pub.n > 0 && <p className="text-xs text-teal-800 mt-2">Pour chaque point: part des réponses « Oui » parmi les réponses Oui et Non, sur les 12 derniers mois.</p>}
         </div>
       )}
-      <div className="cw-pastilles flex gap-1.5 mb-3" role="tablist" aria-label="Parties de la grille d’observation">
+      <div id="cw-obs-parties" style={{ scrollMarginTop: 16 }} className="cw-pastilles flex gap-1.5 mb-3" role="tablist" aria-label="Parties de la grille d’observation">
         {grille.map(([[d, l], i]) => { const n = l.filter((x, j) => rep[cwObsCle(i, j)]).length; const actif = ouvertG === i; return (
           <button key={d} role="tab" aria-selected={actif} onClick={() => setOuvert(i)} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm border ${actif ? 'cw-menu-actif border-transparent' : n === l.length ? 'bg-teal-50 border-teal-200 text-teal-900' : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>
             {n === l.length ? <Check className="w-3.5 h-3.5" /> : null}{d}<span className="text-xs opacity-70">{n}/{l.length}</span>
@@ -6963,7 +6964,7 @@ function ObservationCitoyenne() {
                 <div role="radiogroup" aria-label={x} className="flex gap-2 flex-shrink-0">{choix.map(([v, t]) => (
                   <button key={v} role="radio" aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
               </li>); })}</ul>
-            {(() => { const suiv = grille.find(([, x]) => x > i); return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => setOuvert(suiv[1])}>Partie suivante: {suiv[0][0]}</Button> : null; })()}
+            {(() => { const suiv = grille.find(([, x]) => x > i); return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => { setOuvert(suiv[1]); setTimeout(() => { const el = document.getElementById('cw-obs-parties'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); }}>Partie suivante: {suiv[0][0]}</Button> : null; })()}
         </section>
       ))}
       <div className="mt-4"><TextArea label="Vos notes: décrivez les faits observés, sans citer de nom" value={notes} onChange={setNotes} rows={4} maxLength={2000} /></div>
@@ -7961,7 +7962,7 @@ function BarometreExperience({ mode, lectureInit, roleInit, integre }) {
       {onglet === 'repondre' && etape === 0 && (
         <Card className="p-4 mb-4">
           <p className="text-sm font-medium text-gray-700 mb-2">Vous répondez en tant que</p>
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
             {[['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le']].map(([v, l]) => <button key={v} onClick={() => setD({ ...d, role: v, dms: {}, epuisement: null, leadership: null, part: {}, qvt: {}, res: {} })} className={`p-3 rounded-xl border text-sm font-semibold ${d.role === v ? 'bg-teal-50 border-teal-500 text-teal-800' : 'bg-white border-gray-200 text-gray-700'}`}>{l}</button>)}
           </div>
         </Card>
@@ -8759,7 +8760,7 @@ function PositiveReport() {
             ) : (
             <div>
               <label className="block text-sm font-semibold text-gray-800 mb-2">Vous êtes:</label>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 {[
                   { id: 'patient', label: 'Patient·e', icon: User },
                   { id: 'proche', label: 'Proche', icon: Users },
@@ -11234,20 +11235,20 @@ function LegalGuide() {
     const descStr = lastReport?.description || '[Décrivez ici les faits de manière factuelle]';
     const groundsStr = lastGroundLabels.length > 0 ? lastGroundLabels.join(', ') : '[motifs perçus]';
     const impactStr = lastReport?.impact || '[Décrivez les conséquences sur votre santé et votre parcours de soins]';
-    const codeRef = lastReport?.code ? `\nRéférence CareWatch™ : ${lastReport.code}` : '';
+    const codeRef = lastReport?.code ? `\nRéférence CareWatch™: ${lastReport.code}` : '';
 
     const templates = {
-      interne: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${instName}\nÀ l\u2019attention de la Direction\n${addrs.direction.split('\n').slice(2).join('\n')}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet : Réclamation, traitement discriminatoire perçu\n${codeRef}\n\nMadame, Monsieur,\n\nJe me permets de vous écrire afin de porter à votre connaissance des faits survenus le ${dateIncident} au sein de votre établissement, dans le service ${serviceStr}.\n\n1. EXPOSÉ DES FAITS\n\n${descStr}\n\n2. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de : ${groundsStr}.\n\nJe précise qu\u2019il s\u2019agit de mon ressenti en tant que patient·e. Je souhaite que ces faits soient examinés, sans porter d\u2019accusation.\n\n3. CONSÉQUENCES\n\n${impactStr}\n\n4. DEMANDES\n\nJe vous demande :\n- de prendre connaissance de cette réclamation et de l\u2019enregistrer conformément à votre procédure interne de gestion des plaintes ;\n- de me fournir une réponse écrite dans un délai de 30 jours ;\n- de prendre les mesures nécessaires pour éviter que de tels faits ne se reproduisent.\n\nJe me réserve le droit de saisir les autorités compétentes si cette réclamation ne devait pas recevoir de suite satisfaisante.\n\nJe vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes :\n- Résumé de signalement CareWatch™ (le cas échéant)\n- [Autres pièces justificatives]`,
+      interne: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${instName}\nÀ l\u2019attention de la Direction\n${addrs.direction.split('\n').slice(2).join('\n')}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Réclamation, traitement discriminatoire perçu\n${codeRef}\n\nMadame, Monsieur,\n\nJe me permets de vous écrire afin de porter à votre connaissance des faits survenus le ${dateIncident} au sein de votre établissement, dans le service ${serviceStr}.\n\n1. EXPOSÉ DES FAITS\n\n${descStr}\n\n2. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de: ${groundsStr}.\n\nJe précise qu\u2019il s\u2019agit de mon ressenti en tant que patient·e. Je souhaite que ces faits soient examinés, sans porter d\u2019accusation.\n\n3. CONSÉQUENCES\n\n${impactStr}\n\n4. DEMANDES\n\nJe vous demande:\n- de prendre connaissance de cette réclamation et de l\u2019enregistrer conformément à votre procédure interne de gestion des plaintes;\n- de me fournir une réponse écrite dans un délai de 30 jours;\n- de prendre les mesures nécessaires pour éviter que de tels faits ne se reproduisent.\n\nJe me réserve le droit de saisir les autorités compétentes si cette réclamation ne devait pas recevoir de suite satisfaisante.\n\nJe vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Résumé de signalement CareWatch™ (le cas échéant)\n- [Autres pièces justificatives]`,
 
-      medcantonal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.medecin}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet : Signalement de dysfonctionnement, discrimination vécue dans les soins\n${codeRef}\n\nMonsieur le Médecin cantonal,\nMadame la Médecin cantonale,\n\nConformément aux dispositions de la loi cantonale sur la santé, je souhaite porter à votre connaissance les faits suivants.\n\n1. ÉTABLISSEMENT CONCERNÉ\n\n${instName}\nService : ${serviceStr}\nCanton : ${lastCantonLabel || '[Canton]'}\n\n2. FAITS\n\nLe ${dateIncident}, j\u2019ai vécu la situation suivante :\n\n${descStr}\n\n3. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de : ${groundsStr}.\n\nIl s\u2019agit de mon ressenti. Sans formuler d\u2019accusation, je signale une situation qui me paraît contraire aux droits des patient·e·s tels que garantis par la loi cantonale sur la santé.\n\n4. CONSÉQUENCES SUR MA PRISE EN CHARGE\n\n${impactStr}\n\n5. DÉMARCHES PRÉALABLES\n\n[Indiquez si vous avez déjà contacté l\u2019établissement, un médiateur, ou si c\u2019est votre première démarche.]\n\n6. DEMANDES\n\nJe vous demande :\n- d\u2019examiner ce signalement ;\n- de prendre, le cas échéant, les mesures administratives appropriées ;\n- de m\u2019informer de la suite donnée à ce signalement.\n\nJe reste à votre disposition pour tout complément d\u2019information.\n\nJe vous prie d\u2019agréer, Monsieur le Médecin cantonal / Madame la Médecin cantonale, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes :\n- Résumé de signalement CareWatch™ (le cas échéant)\n- Copie de la réclamation interne et de la réponse de l\u2019établissement (le cas échéant)\n- [Autres pièces justificatives]`,
+      medcantonal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.medecin}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Signalement de dysfonctionnement, discrimination vécue dans les soins\n${codeRef}\n\nMonsieur le Médecin cantonal,\nMadame la Médecin cantonale,\n\nConformément aux dispositions de la loi cantonale sur la santé, je souhaite porter à votre connaissance les faits suivants.\n\n1. ÉTABLISSEMENT CONCERNÉ\n\n${instName}\nService: ${serviceStr}\nCanton: ${lastCantonLabel || '[Canton]'}\n\n2. FAITS\n\nLe ${dateIncident}, j\u2019ai vécu la situation suivante:\n\n${descStr}\n\n3. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de: ${groundsStr}.\n\nIl s\u2019agit de mon ressenti. Sans formuler d\u2019accusation, je signale une situation qui me paraît contraire aux droits des patient·e·s tels que garantis par la loi cantonale sur la santé.\n\n4. CONSÉQUENCES SUR MA PRISE EN CHARGE\n\n${impactStr}\n\n5. DÉMARCHES PRÉALABLES\n\n[Indiquez si vous avez déjà contacté l\u2019établissement, un médiateur, ou si c\u2019est votre première démarche.]\n\n6. DEMANDES\n\nJe vous demande:\n- d\u2019examiner ce signalement;\n- de prendre, le cas échéant, les mesures administratives appropriées;\n- de m\u2019informer de la suite donnée à ce signalement.\n\nJe reste à votre disposition pour tout complément d\u2019information.\n\nJe vous prie d\u2019agréer, Monsieur le Médecin cantonal / Madame la Médecin cantonale, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Résumé de signalement CareWatch™ (le cas échéant)\n- Copie de la réclamation interne et de la réponse de l\u2019établissement (le cas échéant)\n- [Autres pièces justificatives]`,
 
-      penal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.parquet}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet : Plainte pénale pour [discrimination raciale (art. 261bis CP) / injure (art. 177 CP) / contrainte (art. 181 CP), adaptez selon votre cas]\n${codeRef}\n\nMonsieur le Procureur,\nMadame la Procureure,\n\nPar la présente, je dépose plainte pénale contre :\n\n- [Nom du/de la professionnel·le si connu] et/ou\n- Inconnu·e(s) au sein de ${instName}, service ${serviceStr}\n\npour les infractions suivantes : [précisez les articles applicables].\n\n1. FAITS\n\nLe ${dateIncident}, dans le service ${serviceStr} de ${instName} :\n\n${descStr}\n\n2. QUALIFICATION PÉNALE\n\n[Adaptez selon votre situation :]\n- Art. 261bis CP (discrimination raciale) si propos ou actes discriminatoires fondés sur l\u2019appartenance raciale, ethnique ou religieuse, tenus devant des tiers\n- Art. 177 CP (injure) si propos méprisants\n- Art. 181 CP (contrainte) si vous avez été contraint·e d\u2019accepter ou de refuser un acte contre votre volonté\n- Art. 312 CP (abus d\u2019autorité) si l\u2019auteur est un fonctionnaire public\n\n3. PREUVES\n\n- Signalement CareWatch™${lastReport?.code ? ' n° ' + lastReport.code : ''} (plateforme de veille en équité des soins)\n- [Témoins : noms et coordonnées]\n- [Documents médicaux]\n- [Photos, captures d\u2019écran]\n- [Autres]\n\n4. CONSTITUTION DE PARTIE PLAIGNANTE\n\nJe me constitue partie plaignante au sens de l\u2019art. 118 CPP et demande à être informé·e de toute décision relative à cette procédure.\n\n5. CONSÉQUENCES\n\n${impactStr}\n\nJe me réserve le droit de compléter cette plainte par des éléments supplémentaires.\n\nJe vous prie d\u2019agréer, Monsieur le Procureur / Madame la Procureure, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes :\n- [Liste des pièces]`,
+      penal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.parquet}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Plainte pénale pour [discrimination raciale (art. 261bis CP) / injure (art. 177 CP) / contrainte (art. 181 CP), adaptez selon votre cas]\n${codeRef}\n\nMonsieur le Procureur,\nMadame la Procureure,\n\nPar la présente, je dépose plainte pénale contre:\n\n- [Nom du/de la professionnel·le si connu] et/ou\n- Inconnu·e(s) au sein de ${instName}, service ${serviceStr}\n\npour les infractions suivantes: [précisez les articles applicables].\n\n1. FAITS\n\nLe ${dateIncident}, dans le service ${serviceStr} de ${instName}:\n\n${descStr}\n\n2. QUALIFICATION PÉNALE\n\n[Adaptez selon votre situation:]\n- Art. 261bis CP (discrimination raciale) si propos ou actes discriminatoires fondés sur l\u2019appartenance raciale, ethnique ou religieuse, tenus devant des tiers\n- Art. 177 CP (injure) si propos méprisants\n- Art. 181 CP (contrainte) si vous avez été contraint·e d\u2019accepter ou de refuser un acte contre votre volonté\n- Art. 312 CP (abus d\u2019autorité) si l\u2019auteur est un fonctionnaire public\n\n3. PREUVES\n\n- Signalement CareWatch™${lastReport?.code? ' n° ' + lastReport.code: ''} (plateforme de veille en équité des soins)\n- [Témoins: noms et coordonnées]\n- [Documents médicaux]\n- [Photos, captures d\u2019écran]\n- [Autres]\n\n4. CONSTITUTION DE PARTIE PLAIGNANTE\n\nJe me constitue partie plaignante au sens de l\u2019art. 118 CPP et demande à être informé·e de toute décision relative à cette procédure.\n\n5. CONSÉQUENCES\n\n${impactStr}\n\nJe me réserve le droit de compléter cette plainte par des éléments supplémentaires.\n\nJe vous prie d\u2019agréer, Monsieur le Procureur / Madame la Procureure, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- [Liste des pièces]`,
 
-      mediation: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.mediation}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet : Demande de médiation\n${codeRef}\n\nMadame, Monsieur,\n\nJe souhaite recourir à vos services de médiation suite à une situation vécue le ${dateIncident} au sein de ${instName} (service ${serviceStr}).\n\n1. RÉSUMÉ DE LA SITUATION\n\n${descStr}\n\n2. MON RESSENTI\n\nJ\u2019ai perçu un traitement différencié possiblement lié à : ${groundsStr}.\n\n3. MES ATTENTES ENVERS LA MÉDIATION\n\n- Être entendu·e et que mon vécu soit pris en compte\n- Comprendre les faits du point de vue de l\u2019institution\n- Trouver un terrain d\u2019entente et, si possible, des garanties pour la suite de ma prise en charge\n\nJe reste à votre disposition pour un premier entretien.\n\nJe vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}`,
+      mediation: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.mediation}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Demande de médiation\n${codeRef}\n\nMadame, Monsieur,\n\nJe souhaite recourir à vos services de médiation suite à une situation vécue le ${dateIncident} au sein de ${instName} (service ${serviceStr}).\n\n1. RÉSUMÉ DE LA SITUATION\n\n${descStr}\n\n2. MON RESSENTI\n\nJ\u2019ai perçu un traitement différencié possiblement lié à: ${groundsStr}.\n\n3. MES ATTENTES ENVERS LA MÉDIATION\n\n- Être entendu·e et que mon vécu soit pris en compte\n- Comprendre les faits du point de vue de l\u2019institution\n- Trouver un terrain d\u2019entente et, si possible, des garanties pour la suite de ma prise en charge\n\nJe reste à votre disposition pour un premier entretien.\n\nJe vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}`,
 
-      dossier: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${instName}\nService des archives médicales\n[Adresse de l\u2019établissement]\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nEnvoi recommandé\n\nObjet : Demande d\u2019accès à mon dossier médical\n(art. 25 LPD ; art. 40 let. f LPMéd ; loi cantonale sur la santé)\n\nMadame, Monsieur,\n\nConformément à la loi fédérale sur la protection des données (nLPD, art. 25) et aux dispositions cantonales applicables, je vous demande par la présente de me transmettre une copie complète de mon dossier médical.\n\nIdentification :\n- Nom, prénom : ${expediteur}\n- Date de naissance : [Votre date de naissance]\n- Numéro de patient (si connu) : [N° patient]\n- Période concernée : [du ... au ...]\n- Service(s) concerné(s) : ${serviceStr}\n\nJe souhaite recevoir :\n☐ L\u2019intégralité du dossier médical (notes médicales, résultats d\u2019examens, imagerie, protocoles opératoires, courriers, rapports)\n☐ Les notes infirmières et transmissions\n☐ Les prescriptions et ordonnances\n☐ Tout autre document me concernant\n\nFormat souhaité : [copie papier / format électronique sécurisé]\n\nConformément à la loi, je vous rappelle que :\n- Vous disposez d\u2019un délai de 30 jours pour répondre à cette demande ;\n- Le droit d\u2019accès ne peut être refusé que dans des cas très limités et motivés ;\n- En cas de refus, je me réserve le droit de saisir le Préposé cantonal à la protection des données.\n\nJe vous remercie de votre diligence et vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}\n\nAnnexe : copie d\u2019une pièce d\u2019identité`,
+      dossier: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${instName}\nService des archives médicales\n[Adresse de l\u2019établissement]\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nEnvoi recommandé\n\nObjet: Demande d\u2019accès à mon dossier médical\n(art. 25 LPD; art. 40 let. f LPMéd; loi cantonale sur la santé)\n\nMadame, Monsieur,\n\nConformément à la loi fédérale sur la protection des données (nLPD, art. 25) et aux dispositions cantonales applicables, je vous demande par la présente de me transmettre une copie complète de mon dossier médical.\n\nIdentification:\n- Nom, prénom: ${expediteur}\n- Date de naissance: [Votre date de naissance]\n- Numéro de patient (si connu): [N° patient]\n- Période concernée: [du ... au ...]\n- Service(s) concerné(s): ${serviceStr}\n\nJe souhaite recevoir:\n☐ L\u2019intégralité du dossier médical (notes médicales, résultats d\u2019examens, imagerie, protocoles opératoires, courriers, rapports)\n☐ Les notes infirmières et transmissions\n☐ Les prescriptions et ordonnances\n☐ Tout autre document me concernant\n\nFormat souhaité: [copie papier / format électronique sécurisé]\n\nConformément à la loi, je vous rappelle que:\n- Vous disposez d\u2019un délai de 30 jours pour répondre à cette demande;\n- Le droit d\u2019accès ne peut être refusé que dans des cas très limités et motivés;\n- En cas de refus, je me réserve le droit de saisir le Préposé cantonal à la protection des données.\n\nJe vous remercie de votre diligence et vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}\n\nAnnexe: copie d\u2019une pièce d\u2019identité`,
 
-      plafa: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n\nTribunal de protection de l\u2019adulte et de l\u2019enfant\n${canton === 'GE' ? 'Rue des Glacis-de-Rive 6\n1207 Genève' : canton === 'VD' ? 'Justice de paix du district de [votre district]\n[Adresse]' : '[Tribunal compétent de votre canton]'}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nPar la voie la plus rapide, URGENT\n\nObjet : Recours contre une décision de placement à des fins d\u2019assistance (PLAFA)\n(art. 439 CC, délai de 10 jours)\n\nMadame la Présidente / Monsieur le Président,\n\nPar la présente, je forme recours contre la décision de placement à des fins d\u2019assistance me concernant, rendue le [DATE DE LA DÉCISION] par [NOM DU MÉDECIN / DE L\u2019AUTORITÉ].\n\n1. RECEVABILITÉ\n\nLe présent recours est formé dans le délai de 10 jours prévu par l\u2019art. 439 CC.\n- Date de la décision : [DATE]\n- Date de notification : [DATE]\n- Date du présent recours : ${dateStr}\n\n2. CONCLUSIONS\n\nJe conclus :\n- principalement, à la levée immédiate du placement ;\n- subsidiairement, à l\u2019octroi de l\u2019effet suspensif et à mon audition personnelle.\n\n3. MOTIFS\n\n[Exposez les raisons pour lesquelles le placement n\u2019est pas ou plus justifié :]\n- Les conditions de l\u2019art. 426 CC ne sont pas (plus) remplies\n- [Mon état de santé ne justifie pas une privation de liberté]\n- [Des mesures moins restrictives sont possibles (traitement ambulatoire, aide à domicile)]\n- [Le principe de proportionnalité n\u2019est pas respecté]\n- [Autres motifs]\n\n4. DEMANDES ADDITIONNELLES\n\n- Je demande à être entendu·e personnellement (art. 450e CC)\n- Je demande la désignation d\u2019un·e avocat·e d\u2019office si nécessaire\n- Je demande que le tribunal statue dans les 5 jours ouvrables (art. 450e al. 3 CC)\n\n5. DOCUMENTATION PRÉALABLE\n\n[Si vous avez des directives anticipées, un journal CareWatch™, des attestations :]\n- Directives anticipées datées du [DATE]\n- Journal CareWatch™ (pièce jointe)\n- [Autres documents]\n\nJe vous prie d\u2019agréer, Madame la Présidente / Monsieur le Président, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes :\n- Copie de la décision de placement contestée\n- [Directives anticipées]\n- [Certificats médicaux]\n- [Journal CareWatch™]`,
+      plafa: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n\nTribunal de protection de l\u2019adulte et de l\u2019enfant\n${canton === 'GE'? 'Rue des Glacis-de-Rive 6\n1207 Genève': canton === 'VD'? 'Justice de paix du district de [votre district]\n[Adresse]': '[Tribunal compétent de votre canton]'}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nPar la voie la plus rapide, URGENT\n\nObjet: Recours contre une décision de placement à des fins d\u2019assistance (PLAFA)\n(art. 439 CC, délai de 10 jours)\n\nMadame la Présidente / Monsieur le Président,\n\nPar la présente, je forme recours contre la décision de placement à des fins d\u2019assistance me concernant, rendue le [DATE DE LA DÉCISION] par [NOM DU MÉDECIN / DE L\u2019AUTORITÉ].\n\n1. RECEVABILITÉ\n\nLe présent recours est formé dans le délai de 10 jours prévu par l\u2019art. 439 CC.\n- Date de la décision: [DATE]\n- Date de notification: [DATE]\n- Date du présent recours: ${dateStr}\n\n2. CONCLUSIONS\n\nJe conclus:\n- principalement, à la levée immédiate du placement;\n- subsidiairement, à l\u2019octroi de l\u2019effet suspensif et à mon audition personnelle.\n\n3. MOTIFS\n\n[Exposez les raisons pour lesquelles le placement n\u2019est pas ou plus justifié:]\n- Les conditions de l\u2019art. 426 CC ne sont pas (plus) remplies\n- [Mon état de santé ne justifie pas une privation de liberté]\n- [Des mesures moins restrictives sont possibles (traitement ambulatoire, aide à domicile)]\n- [Le principe de proportionnalité n\u2019est pas respecté]\n- [Autres motifs]\n\n4. DEMANDES ADDITIONNELLES\n\n- Je demande à être entendu·e personnellement (art. 450e CC)\n- Je demande la désignation d\u2019un·e avocat·e d\u2019office si nécessaire\n- Je demande que le tribunal statue dans les 5 jours ouvrables (art. 450e al. 3 CC)\n\n5. DOCUMENTATION PRÉALABLE\n\n[Si vous avez des directives anticipées, un journal CareWatch™, des attestations:]\n- Directives anticipées datées du [DATE]\n- Journal CareWatch™ (pièce jointe)\n- [Autres documents]\n\nJe vous prie d\u2019agréer, Madame la Présidente / Monsieur le Président, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Copie de la décision de placement contestée\n- [Directives anticipées]\n- [Certificats médicaux]\n- [Journal CareWatch™]`,
     };
 
     return templates[type] || '';
@@ -11259,7 +11260,7 @@ function LegalGuide() {
     { id: 'medcantonal', label: 'Plainte au médecin cantonal', icon: Stethoscope, desc: 'Signalement formel au médecin cantonal, qui peut ouvrir une enquête administrative.' },
     { id: 'penal', label: 'Plainte pénale', icon: Scale, desc: 'Dépôt de plainte au Ministère public. Réservé aux cas graves (art. 261bis, 177, 181, 312 CP).' },
     { id: 'dossier', label: 'Demande d\u2019accès au dossier médical', icon: FileText, desc: 'Exercez votre droit d\u2019accès (art. 25 nLPD). L\u2019établissement a 30 jours pour répondre.' },
-    { id: 'plafa', label: 'Opposition à un placement à des fins d’assistance (PLAFA)', icon: Shield, desc: 'Recours contre un placement à des fins d\u2019assistance. Délai impératif : 10 jours.' },
+    { id: 'plafa', label: 'Opposition à un placement à des fins d’assistance (PLAFA)', icon: Shield, desc: 'Recours contre un placement à des fins d\u2019assistance. Délai impératif: 10 jours.' },
   ];
 
   const toggle = (id) => setExpandedSection(expandedSection === id ? null : id);
@@ -11270,7 +11271,7 @@ function LegalGuide() {
   // =====================
 
   const patientRights = [
-    { id: 'soins', title: 'Droit à des soins équitables', icon: Heart, articles: ['Art. 8 Cst. (égalité)', 'Art. 41 al. 1 let. b Cst.', 'LAMal art. 25 ss'], content: 'Toute personne a droit à des soins de qualité, sans discrimination fondée sur l\'origine, la couleur de peau, la religion, le statut socio-économique, l\'orientation sexuelle ou le genre.', practical: 'Si vous constatez un traitement différencié, documentez-le factuellement : heure, lieu, service, comportement observé. Comparez avec le traitement d\'autres patient·e·s si possible.', delai: null },
+    { id: 'soins', title: 'Droit à des soins équitables', icon: Heart, articles: ['Art. 8 Cst. (égalité)', 'Art. 41 al. 1 let. b Cst.', 'LAMal art. 25 ss'], content: 'Toute personne a droit à des soins de qualité, sans discrimination fondée sur l\'origine, la couleur de peau, la religion, le statut socio-économique, l\'orientation sexuelle ou le genre.', practical: 'Si vous constatez un traitement différencié, documentez-le factuellement: heure, lieu, service, comportement observé. Comparez avec le traitement d\'autres patient·e·s si possible.', delai: null },
     { id: 'dignite', title: 'Droit au respect de la dignité', icon: Shield, articles: ['Art. 7 Cst.', 'Art. 3 CEDH', 'Art. 28 CC'], content: 'La dignité humaine est inviolable. Elle doit être respectée et protégée dans tout cadre de soins. Cela inclut le respect de l\'intimité, de la pudeur, et des convictions personnelles.', practical: 'Les remarques dégradantes, les attitudes condescendantes, ou le manque de respect de votre intimité sont des atteintes à la dignité documentables.', delai: null },
     { id: 'information', title: 'Droit à l\'information', icon: Info, articles: ['Art. 10 CC', 'LPMéd art. 40 let. b-c'], content: 'Vous avez le droit d\'être informé·e de manière claire et compréhensible sur votre état de santé, les diagnostics, les traitements proposés, leurs risques et alternatives, ainsi que les coûts prévisibles.', practical: 'Si l’information vous est refusée ou donnée de manière incompréhensible, par exemple sans interprète alors que vous en aviez besoin, ce droit n’est pas respecté. Demandez une explication écrite.', delai: null },
     { id: 'consentement', title: 'Droit au consentement éclairé', icon: CheckCircle, articles: ['Art. 10 al. 2 Cst.', 'CC art. 16, 17', 'ATF 117 Ib 197'], content: 'Aucun acte médical ne peut être pratiqué sans votre consentement libre et éclairé. Vous devez avoir reçu toutes les informations nécessaires pour décider. Le consentement doit être renouvelé pour chaque acte.', practical: 'Un consentement obtenu sous pression, sans information suffisante, ou dans une langue que vous ne comprenez pas n\'est pas valable. Refusez de signer si vous ne comprenez pas.', delai: null },
@@ -11287,20 +11288,20 @@ function LegalGuide() {
       { ref: 'Art. 35 al. 3 Cst.', title: 'Obligation des autorités', text: 'Les autorités veillent à ce que les droits fondamentaux soient aussi réalisés dans les relations qui lient les particuliers entre eux.', application: 'Cet article oblige l’État à protéger activement contre la discrimination, y compris dans le secteur privé de la santé.' },
     ]},
     { id: 'penal', cat: 'Droit pénal', articles: [
-      { ref: 'Art. 261bis CP', title: 'Discrimination raciale', text: 'Quiconque, publiquement, incite à la haine ou à la discrimination envers une personne ou un groupe de personnes en raison de leur appartenance raciale, ethnique ou religieuse; quiconque propage publiquement une idéologie visant à rabaisser ou dénigrer de manière systématique ces personnes...', application: 'Condition de publicité : les propos doivent avoir été tenus devant des tiers (salle d\'attente, couloir, accueil). Les propos en tête-à-tête sont plus difficiles à poursuivre sous cet article. Ils peuvent relever de l\'atteinte à la personnalité (art. 28 CC).' },
-      { ref: 'Art. 173-177 CP', title: 'Diffamation, calomnie, injure', text: 'Protection de l\'honneur. La diffamation (art. 173) suppose l\'allégation de faits; la calomnie (art. 174) vise les allégations fausses connues comme telles; l\'injure (art. 177) est un jugement de valeur méprisant.', application: 'IMPORTANT pour CareWatch™ : un signalement factuel et véridique n\'est pas diffamatoire. La preuve de la vérité (art. 173 ch. 2 CP) est un moyen de défense. Le signalement via CareWatch™ est anonymisé et ne constitue pas une "publication" au sens pénal.' },
+      { ref: 'Art. 261bis CP', title: 'Discrimination raciale', text: 'Quiconque, publiquement, incite à la haine ou à la discrimination envers une personne ou un groupe de personnes en raison de leur appartenance raciale, ethnique ou religieuse; quiconque propage publiquement une idéologie visant à rabaisser ou dénigrer de manière systématique ces personnes...', application: 'Condition de publicité: les propos doivent avoir été tenus devant des tiers (salle d\'attente, couloir, accueil). Les propos en tête-à-tête sont plus difficiles à poursuivre sous cet article. Ils peuvent relever de l\'atteinte à la personnalité (art. 28 CC).' },
+      { ref: 'Art. 173-177 CP', title: 'Diffamation, calomnie, injure', text: 'Protection de l\'honneur. La diffamation (art. 173) suppose l\'allégation de faits; la calomnie (art. 174) vise les allégations fausses connues comme telles; l\'injure (art. 177) est un jugement de valeur méprisant.', application: 'IMPORTANT pour CareWatch™: un signalement factuel et véridique n\'est pas diffamatoire. La preuve de la vérité (art. 173 ch. 2 CP) est un moyen de défense. Le signalement via CareWatch™ est anonymisé et ne constitue pas une "publication" au sens pénal.' },
       { ref: 'Art. 181 CP', title: 'Contrainte', text: 'Quiconque, en usant de violence envers une personne ou en la menaçant d\'un dommage sérieux, ou en l\'entravant de quelque autre manière dans sa liberté d\'action, l\'oblige à faire, à ne pas faire ou à laisser faire un acte.', application: 'Applicable si un·e soignant·e vous contraint à accepter un traitement, ou si un·e supérieur·e vous empêche de signaler une discrimination.' },
       { ref: 'Art. 312 CP', title: 'Abus d\'autorité', text: 'Les membres d\'une autorité et les fonctionnaires qui, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite, ou dans le dessein de nuire à autrui, auront abusé des pouvoirs de leur charge, seront punis.', application: 'Applicable aux médecins hospitaliers publics qui abusent de leur pouvoir (PLAFA injustifié, traitement discriminatoire systématique, falsification de dossier).' },
     ]},
     { id: 'civil', cat: 'Droit civil', articles: [
       { ref: 'Art. 28 CC', title: 'Protection de la personnalité', text: 'Celui qui subit une atteinte illicite à sa personnalité peut agir en justice pour sa protection. L\'atteinte est illicite, à moins qu\'elle ne soit justifiée par le consentement de la victime, par un intérêt prépondérant privé ou public, ou par la loi.', application: 'C’est la principale voie civile contre la discrimination. Elle permet de demander la cessation de l’atteinte, la constatation de son caractère illicite et la réparation du dommage, tort moral compris. Il n’est pas nécessaire de prouver une infraction pénale.' },
-      { ref: 'Art. 28a CC', title: 'Actions possibles', text: 'Le demandeur peut requérir du juge : qu\'il interdise l\'atteinte, si elle est imminente; qu\'il la fasse cesser, si elle dure encore; qu\'il en constate le caractère illicite, si le trouble qu\'elle a créé subsiste.', application: 'Ces trois actions peuvent être combinées. La constatation du caractère illicite compte même si l’atteinte a cessé: elle peut servir de base à une demande de dommages-intérêts.' },
+      { ref: 'Art. 28a CC', title: 'Actions possibles', text: 'Le demandeur peut requérir du juge: qu\'il interdise l\'atteinte, si elle est imminente; qu\'il la fasse cesser, si elle dure encore; qu\'il en constate le caractère illicite, si le trouble qu\'elle a créé subsiste.', application: 'Ces trois actions peuvent être combinées. La constatation du caractère illicite compte même si l’atteinte a cessé: elle peut servir de base à une demande de dommages-intérêts.' },
       { ref: 'Art. 49 CO', title: 'Réparation du tort moral', text: 'Celui qui subit une atteinte illicite à sa personnalité a droit à une somme d\'argent à titre de réparation morale, pour autant que la gravité de l\'atteinte le justifie et que l\'auteur ne lui ait pas donné satisfaction autrement.', application: 'Cet article permet d’obtenir une somme d’argent pour la souffrance morale causée par la discrimination. Le montant dépend de la gravité et de la durée de l’atteinte. Les tribunaux suisses accordent en général des montants modestes.' },
     ]},
     { id: 'travail', cat: 'Droit du travail (professionnel·le·s)', articles: [
       { ref: 'Art. 328 CO', title: 'Devoir de protection de l\'employeur', text: 'L\'employeur protège et respecte, dans les rapports de travail, la personnalité du travailleur. Il prend les mesures nécessaires pour protéger sa vie, sa santé et son intégrité personnelle.', application: 'L’hôpital ou la clinique doit protéger ses employé·e·s contre la discrimination, y compris celle qui vient de patient·e·s. Si l’employeur ne le fait pas, sa responsabilité est engagée.' },
       { ref: 'Art. 336 al. 1 CO', title: 'Licenciement abusif', text: 'Le congé est abusif lorsqu\'il est donné pour une raison inhérente à la personnalité de l\'autre partie.', application: 'Un licenciement qui suit un signalement de discrimination peut être jugé abusif. L’indemnité peut aller jusqu’à six mois de salaire.' },
-      { ref: 'Art. 10 LPers', title: 'Protection dans la fonction publique', text: 'Cette règle protège les membres de la fonction publique qui signalent de bonne foi un dysfonctionnement.', application: 'Pour les employé·e·s du secteur public (HUG, CHUV, hôpitaux cantonaux) : le signalement de discriminations est protégé par la loi sur le personnel.' },
+      { ref: 'Art. 10 LPers', title: 'Protection dans la fonction publique', text: 'Cette règle protège les membres de la fonction publique qui signalent de bonne foi un dysfonctionnement.', application: 'Pour les employé·e·s du secteur public (HUG, CHUV, hôpitaux cantonaux): le signalement de discriminations est protégé par la loi sur le personnel.' },
     ]},
     { id: 'international', cat: 'Droit international', articles: [
       { ref: 'Art. 14 CEDH', title: 'Interdiction de la discrimination', text: 'La jouissance des droits et libertés reconnus dans la Convention doit être assurée, sans distinction aucune, fondée notamment sur le sexe, la race, la couleur, la langue, la religion, les opinions politiques...', application: 'Cet article peut être invoqué devant la Cour européenne des droits de l’homme (CourEDH), une fois toutes les voies de recours suisses épuisées. Il renforce les arguments tirés de la Constitution.' },
@@ -11410,8 +11411,8 @@ function LegalGuide() {
   };
 
   const proofStrategies = [
-    { title: 'Journal CareWatch™ horodaté', strength: 'Fort', desc: 'Vos entrées sont datées et portent une empreinte numérique unique. Ensemble, elles forment un faisceau d’indices. Plus les entrées sont régulières, plus le journal est crédible.', tips: ['Écrivez régulièrement, pas seulement lors des incidents', 'Soyez factuel·le : "Le Dr X m\'a dit Y" plutôt que "Le Dr X est raciste"', 'Notez l\'heure, le lieu, les personnes présentes', 'Exportez régulièrement votre journal'] },
-    { title: 'Les sept questions (DMS)', strength: 'Fort', desc: 'Ce questionnaire, appelé DMS (Discrimination in Medical Settings), est validé scientifiquement. Vos réponses mesurent votre expérience. Elles n’accusent personne.', tips: ['Répondez honnêtement à chaque question', 'Le DMS mesure une expérience subjective : il n\'y a pas de "mauvaise" réponse', 'Le score obtenu à ce questionnaire décrit votre ressenti. Il ne peut pas être qualifié de diffamatoire.'] },
+    { title: 'Journal CareWatch™ horodaté', strength: 'Fort', desc: 'Vos entrées sont datées et portent une empreinte numérique unique. Ensemble, elles forment un faisceau d’indices. Plus les entrées sont régulières, plus le journal est crédible.', tips: ['Écrivez régulièrement, pas seulement lors des incidents', 'Soyez factuel·le: "Le Dr X m\'a dit Y" plutôt que "Le Dr X est raciste"', 'Notez l\'heure, le lieu, les personnes présentes', 'Exportez régulièrement votre journal'] },
+    { title: 'Les sept questions (DMS)', strength: 'Fort', desc: 'Ce questionnaire, appelé DMS (Discrimination in Medical Settings), est validé scientifiquement. Vos réponses mesurent votre expérience. Elles n’accusent personne.', tips: ['Répondez honnêtement à chaque question', 'Le DMS mesure une expérience subjective: il n\'y a pas de "mauvaise" réponse', 'Le score obtenu à ce questionnaire décrit votre ressenti. Il ne peut pas être qualifié de diffamatoire.'] },
     { title: 'Témoins', strength: 'Très fort', desc: 'Le témoignage de tiers (proches, autres patient·e·s, professionnel·le·s) est considéré comme une preuve directe par les tribunaux.', tips: ['Notez les noms et coordonnées des témoins potentiels', 'Demandez-leur s\'ils accepteraient de témoigner', 'Les témoignages écrits (attestations) ont une force probante moindre que les témoignages oraux'] },
     { title: 'Enregistrements', strength: 'Variable', desc: 'En Suisse, vous pouvez légalement enregistrer une conversation à laquelle vous participez (art. 179ter CP a contrario). En revanche, enregistrer en secret une conversation entre d’autres personnes est punissable.', tips: ['Vous pouvez enregistrer une conversation à laquelle vous participez', 'N\'enregistrez JAMAIS une conversation entre tiers', 'Si possible, prévenez la personne que vous enregistrez la conversation', 'Un enregistrement peut être écarté comme preuve illicite'] },
     { title: 'Documents écrits', strength: 'Fort', desc: 'Courriers, emails, rapports médicaux, factures, notes de sortie. Tout document écrit a une forte valeur probante.', tips: ['Conservez tous les documents médicaux', 'Faites vos demandes par écrit (courrier recommandé)', 'Gardez les accusés de réception', 'Photographiez les documents qu\'on refuse de vous remettre'] },
@@ -11437,9 +11438,9 @@ function LegalGuide() {
           </div>
           <div>
             <h2 className="text-xl font-bold text-gray-900 mb-1">Guide juridique</h2>
-      <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 mb-4 text-sm text-amber-900"><span className="font-semibold">Version de test.</span> Les modèles de courriers sont en relecture par des juristes partenaires. Vérifiez les délais et les adresses avant tout envoi ; en cas de doute, adressez-vous au Centre LAVI de votre canton.</div>
+      <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 mb-4 text-sm text-amber-900"><span className="font-semibold">Version de test.</span> Les modèles de courriers sont en relecture par des juristes partenaires. Vérifiez les délais et les adresses avant tout envoi; en cas de doute, adressez-vous au Centre LAVI de votre canton.</div>
             <p className="text-sm text-gray-600">Vos droits, le cadre légal, les voies de recours et les délais en cas de discrimination dans les soins en Suisse</p>
-            <p className="text-sm text-indigo-600 mt-2 bg-indigo-100 px-3 py-1 rounded-lg inline-block"><strong>Avertissement :</strong> Ce guide est informatif. Pour une situation concrète, consultez un·e avocat·e.</p>
+            <p className="text-sm text-indigo-600 mt-2 bg-indigo-100 px-3 py-1 rounded-lg inline-block"><strong>Avertissement:</strong> Ce guide est informatif. Pour une situation concrète, consultez un·e avocat·e.</p>
             <p className="text-sm text-teal-700 mt-1 bg-teal-50 px-3 py-1 rounded-lg inline-block"><Shield className="w-3.5 h-3.5 inline mr-1" /> Consulter ce guide est anonyme, aucune trace n'est conservée.</p>
           </div>
         </div>
@@ -11456,7 +11457,7 @@ function LegalGuide() {
           { id: 'preuves', label: 'Preuves et défense', icon: ShieldCheck },
           { id: 'contacts', label: 'Contacts', icon: Phone },
         ].map(tab => (
-          <button key={tab.id} onClick={() => setActiveTab(tab.id)} className={`px-4 py-2.5 rounded-lg font-semibold text-sm flex items-center gap-2 whitespace-nowrap ${activeTab === tab.id ? 'bg-indigo-100 text-indigo-700' : 'bg-gray-100 text-gray-600'}`}>
+          <button key={tab.id} onClick={() => setActiveTab(tab.id)} className={`px-4 py-2.5 rounded-lg font-semibold text-sm flex items-center gap-2 whitespace-nowrap ${activeTab === tab.id? 'bg-indigo-100 text-indigo-700': 'bg-gray-100 text-gray-600'}`}>
             <tab.icon className="w-4 h-4" />{tab.label}
           </button>
         ))}
@@ -11481,7 +11482,7 @@ function LegalGuide() {
                       {right.articles.map(a => <span key={a} className="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-600 text-xs">{a}</span>)}
                     </div>
                   </div>
-                  <ChevronDown className={`w-5 h-5 text-gray-400 transition-transform ${expandedSection === right.id ? 'rotate-180' : ''}`} />
+                  <ChevronDown className={`w-5 h-5 text-gray-400 transition-transform ${expandedSection === right.id? 'rotate-180': ''}`} />
                 </div>
               </button>
               {expandedSection === right.id && (
@@ -11525,7 +11526,7 @@ function LegalGuide() {
                           </div>
                           <p className="text-sm text-gray-500 line-clamp-1">{art.text.slice(0, 120)}...</p>
                         </div>
-                        <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${expandedArticle === art.ref ? 'rotate-180' : ''}`} />
+                        <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${expandedArticle === art.ref? 'rotate-180': ''}`} />
                       </div>
                     </button>
                     {expandedArticle === art.ref && (
@@ -11553,7 +11554,7 @@ function LegalGuide() {
         <div className="space-y-4">
           <Card className="p-4 bg-indigo-50 border-indigo-100">
             <p className="text-sm text-indigo-800">
-              <strong>Stratégie :</strong> Les voies de recours ne sont pas exclusives. Vous pouvez en cumuler plusieurs. Commencez généralement par la réclamation interne ou la médiation avant les voies judiciaires.
+              <strong>Stratégie:</strong> Les voies de recours ne sont pas exclusives. Vous pouvez en cumuler plusieurs. Commencez généralement par la réclamation interne ou la médiation avant les voies judiciaires.
             </p>
           </Card>
 
@@ -11573,7 +11574,7 @@ function LegalGuide() {
                       <span className="px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs">Durée : {r.duration}</span>
                     </div>
                   </div>
-                  <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${expandedSection === r.id ? 'rotate-180' : ''}`} />
+                  <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${expandedSection === r.id? 'rotate-180': ''}`} />
                 </div>
               </button>
               {expandedSection === r.id && (
@@ -11701,7 +11702,7 @@ function LegalGuide() {
                 <p className="text-sm text-gray-500 mb-2">Le canton choisi détermine à qui le courrier est adressé</p>
                 <div className="flex flex-wrap gap-1.5">
                   {Object.entries(DB.cantonNames).map(([code, name]) => (
-                    <button key={code} onClick={() => setSelectedCanton(code)} className={`px-3 py-1.5 rounded-lg text-sm font-medium border transition-colors ${selectedCanton === code ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-indigo-50 hover:border-indigo-300'}`}>
+                    <button key={code} onClick={() => setSelectedCanton(code)} className={`px-3 py-1.5 rounded-lg text-sm font-medium border transition-colors ${selectedCanton === code? 'bg-indigo-600 text-white border-indigo-600': 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-indigo-50 hover:border-indigo-300'}`}>
                       {name}
                     </button>
                   ))}
@@ -11739,21 +11740,21 @@ function LegalGuide() {
                 <Card key={dt.id} className="overflow-hidden">
                   <button onClick={() => setDocType(isOpen ? null : dt.id)} className="w-full p-4 text-left hover:bg-gray-50 transition-colors">
                     <div className="flex items-start gap-3">
-                      <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${dt.id === 'plafa' ? 'bg-rose-50' : dt.id === 'penal' ? 'bg-amber-50' : 'bg-indigo-50'}`}>
-                        <dt.icon className={`w-5 h-5 ${dt.id === 'plafa' ? 'text-rose-600' : dt.id === 'penal' ? 'text-amber-600' : 'text-indigo-600'}`} />
+                      <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${dt.id === 'plafa'? 'bg-rose-50': dt.id === 'penal'? 'bg-amber-50': 'bg-indigo-50'}`}>
+                        <dt.icon className={`w-5 h-5 ${dt.id === 'plafa'? 'text-rose-600': dt.id === 'penal'? 'text-amber-600': 'text-indigo-600'}`} />
                       </div>
                       <div className="flex-1">
                         <h3 className="font-medium text-gray-900">{dt.label}</h3>
                         <p className="text-sm text-gray-600 mt-0.5">{dt.desc}</p>
                       </div>
-                      <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                      <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${isOpen? 'rotate-180': ''}`} />
                     </div>
                   </button>
                   {isOpen && (
                     <div className="px-4 pb-4 border-t">
                       <div className="mt-3 mb-3">
                         <div className="flex items-center gap-2 mb-2">
-                          <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${lastReport ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-500'}`}>
+                          <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${lastReport? 'bg-emerald-100 text-emerald-700': 'bg-gray-100 text-gray-500'}`}>
                             {lastReport ? `Pré-rempli avec ${lastReport.code}` : 'Modèle vierge'}
                           </span>
                           <span className="text-sm text-gray-500">Canton : {DB.cantonNames?.[selectedCanton] || 'Genève'}</span>
@@ -11799,11 +11800,11 @@ function LegalGuide() {
                       <div>
                         <div className="flex items-center gap-2 mb-1">
                           <h4 className="font-medium">{ps.title}</h4>
-                          <span className={`px-2 py-0.5 rounded text-xs ${ps.strength === 'Très fort' ? 'bg-emerald-100 text-emerald-700' : ps.strength === 'Fort' ? 'bg-teal-100 text-teal-700' : ps.strength === 'Variable' ? 'bg-amber-100 text-amber-700' : 'bg-gray-100 text-gray-600'}`}>{ps.strength}</span>
+                          <span className={`px-2 py-0.5 rounded text-xs ${ps.strength === 'Très fort'? 'bg-emerald-100 text-emerald-700': ps.strength === 'Fort'? 'bg-teal-100 text-teal-700': ps.strength === 'Variable'? 'bg-amber-100 text-amber-700': 'bg-gray-100 text-gray-600'}`}>{ps.strength}</span>
                         </div>
                         <p className="text-sm text-gray-600">{ps.desc.slice(0, 100)}...</p>
                       </div>
-                      <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${expandedSection === 'proof-' + ps.title ? 'rotate-180' : ''}`} />
+                      <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${expandedSection === 'proof-' + ps.title? 'rotate-180': ''}`} />
                     </div>
                   </button>
                   {expandedSection === 'proof-' + ps.title && (
@@ -11833,7 +11834,7 @@ function LegalGuide() {
             </h3>
             <Card className="p-4 bg-rose-50 border-rose-100 mb-3">
               <p className="text-sm text-rose-800">
-                <strong>Le risque :</strong> la personne mise en cause peut porter plainte contre vous pour diffamation (art. 173 CP). Les tribunaux exigent une preuve de la vérité « totale, parfaite, indiscutable, complète et liée aux imputations dans toute leur portée ». C’est une exigence très élevée. Voici comment CareWatch™ vous protège.
+                <strong>Le risque:</strong> la personne mise en cause peut porter plainte contre vous pour diffamation (art. 173 CP). Les tribunaux exigent une preuve de la vérité « totale, parfaite, indiscutable, complète et liée aux imputations dans toute leur portée ». C’est une exigence très élevée. Voici comment CareWatch™ vous protège.
               </p>
             </Card>
             <div className="space-y-3">
@@ -11841,8 +11842,8 @@ function LegalGuide() {
                 <Card key={i} className="p-4">
                   <h4 className="font-medium text-gray-900 mb-1">{d.title}</h4>
                   <p className="text-sm text-gray-700 mb-2">{d.desc}</p>
-                  <div className={`px-3 py-2 rounded-lg text-xs ${d.difficulty.includes('Très exigeant') ? 'bg-rose-50 text-rose-700' : d.difficulty.includes('Plus accessible') || d.difficulty.includes('Solide') || d.difficulty.includes('Protection') ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}`}>
-                    <strong>Niveau de protection :</strong> {d.difficulty}
+                  <div className={`px-3 py-2 rounded-lg text-xs ${d.difficulty.includes('Très exigeant')? 'bg-rose-50 text-rose-700': d.difficulty.includes('Plus accessible') || d.difficulty.includes('Solide') || d.difficulty.includes('Protection')? 'bg-emerald-50 text-emerald-700': 'bg-amber-50 text-amber-700'}`}>
+                    <strong>Niveau de protection:</strong> {d.difficulty}
                   </div>
                 </Card>
               ))}
@@ -11875,7 +11876,7 @@ function LegalGuide() {
               Face à un abus de pouvoir médical
             </h3>
             <Card className="p-4 border-rose-200">
-              <p className="text-sm text-gray-700 mb-3">Un·e médecin qui invente ou exagère un diagnostic pour justifier un PLAFA, une hospitalisation forcée, ou pour discréditer un·e patient·e commet potentiellement plusieurs infractions :</p>
+              <p className="text-sm text-gray-700 mb-3">Un·e médecin qui invente ou exagère un diagnostic pour justifier un PLAFA, une hospitalisation forcée, ou pour discréditer un·e patient·e commet potentiellement plusieurs infractions:</p>
               <div className="space-y-2 mb-3">
                 {[
                   { art: 'Art. 312 CP', desc: 'Abus d\'autorité, si médecin dans un hôpital public' },
@@ -11920,7 +11921,7 @@ function LegalGuide() {
                 const contact = cantonalContacts[selectedCanton][item.key];
                 if (!contact) return null;
                 return (
-                  <Card key={item.key} className={`p-4 ${item.priority ? 'border-2 border-rose-200 bg-rose-50' : ''}`}>
+                  <Card key={item.key} className={`p-4 ${item.priority? 'border-2 border-rose-200 bg-rose-50': ''}`}>
                     <div className="flex items-start gap-3">
                       <div className={`w-10 h-10 rounded-xl bg-${item.color}-100 flex items-center justify-center flex-shrink-0`}>
                         <item.icon className={`w-5 h-5 text-${item.color}-600`} />
@@ -15578,17 +15579,17 @@ function OpenDataPage({ integre }) {
 const PRIVACY_MAJ = '2 septembre 2026';
 
 const PRIVACY_SECTIONS = [
-  { title: '1. Qui est responsable du traitement ?', body: [
-    'CareWatch™ est une plateforme participative indépendante, sans but lucratif, actif en Suisse romande. Le responsable du traitement au sens de la loi fédérale sur la protection des données (nLPD) est : [nom de l’entité ou de la personne responsable], [adresse postale]. Pour toute question relative à vos données : contact@carewat.ch.',
-    'Cette politique s’applique au site carewat.ch et à ses sous-pages. Si un terme technique vous échappe, écrivez-nous : nous répondons en langage clair.',
+  { title: '1. Qui est responsable du traitement?', body: [
+    'CareWatch™ est une plateforme participative indépendante, sans but lucratif, actif en Suisse romande. Le responsable du traitement au sens de la loi fédérale sur la protection des données (nLPD) est: [nom de l’entité ou de la personne responsable], [adresse postale]. Pour toute question relative à vos données: contact@carewat.ch.',
+    'Cette politique s’applique au site carewat.ch et à ses sous-pages. Si un terme technique vous échappe, écrivez-nous: nous répondons en langage clair.',
   ]},
-  { title: '2. Notre principe : le minimum de données', body: [
+  { title: '2. Notre principe: le minimum de données', body: [
     'Aucun compte n’est nécessaire. Nous ne demandons ni nom, ni prénom, ni date de naissance, ni numéro de téléphone. Le code postal saisi au début d’un signalement sert uniquement à vérifier, dans votre navigateur, la cohérence géographique avec l’établissement. Seul le résultat de cette vérification (« cohérent », « incohérent » ou « non vérifiable ») est transmis, jamais le code postal lui-même.',
     'Nous n’utilisons aucun cookie de suivi, aucun outil de mesure d’audience tiers et aucune publicité.',
   ]},
   { title: '3. Données enregistrées lors d’un signalement ou d’un retour positif', body: [
-    'Les champs que vous remplissez : rôle (patient·e, proche, témoin, professionnel·le), tranche d’âge si vous la donnez, canton, établissement, service, période ou date approximative, type d’incident, motifs perçus, votre récit, son impact, vos réponses au questionnaire de sept questions et le score qui en découle, ainsi que vos réponses aux cases « Votre situation » et « Suivi ».',
-    'Des éléments techniques : un numéro de signalement (CW-année-numéro), la date d’envoi, et l’empreinte cryptographique (hachage) de votre code personnel. Le code personnel lui-même n’est jamais stocké : il vous est affiché une seule fois et nous ne pouvons pas le retrouver pour vous.',
+    'Les champs que vous remplissez: rôle (patient·e, proche, témoin, professionnel·le), tranche d’âge si vous la donnez, canton, établissement, service, période ou date approximative, type d’incident, motifs perçus, votre récit, son impact, vos réponses au questionnaire de sept questions et le score qui en découle, ainsi que vos réponses aux cases « Votre situation » et « Suivi ».',
+    'Des éléments techniques: un numéro de signalement (CW-année-numéro), la date d’envoi, et l’empreinte cryptographique (hachage) de votre code personnel. Le code personnel lui-même n’est jamais stocké: il vous est affiché une seule fois et nous ne pouvons pas le retrouver pour vous.',
     'Votre récit peut contenir des données sensibles au sens de l’art. 5 let. c nLPD, notamment des données sur la santé. Vous en gardez la maîtrise et pouvez les faire effacer à tout moment (section 8).',
   ]},
   { title: '4. Données non stockées dans la base', body: [
@@ -15597,36 +15598,36 @@ const PRIVACY_SECTIONS = [
     'Les pièces jointes (photos, documents) ajoutées au formulaire ne sont pas enregistrées dans la base des signalements.',
   ]},
   { title: '5. Pourquoi nous traitons ces données et sur quelle base', body: [
-    'Finalités : documenter les expériences d’équité dans les soins, produire des chiffres d’ensemble anonymes par canton, type d’établissement et service, permettre à l’établissement concerné d’exercer un droit de réponse sur des éléments dépersonnalisés et, si vous l’acceptez expressément, alimenter la recherche, la sensibilisation et la formation.',
-    'Base : votre consentement, exprimé par l’envoi volontaire du formulaire après acceptation de la charte, et, pour chaque usage facultatif (résultats par e-mail, recontact, publication d’une fiche résumée, usage de données anonymisées à des fins de recherche, de sensibilisation et de formation, lecture du texte complet par l’équipe), par la case que vous cochez. Chaque case peut être décochée plus tard (section 8). Les traitements respectent les principes de licéité, de bonne foi, de proportionnalité et de finalité de l’art. 6 nLPD.',
+    'Finalités: documenter les expériences d’équité dans les soins, produire des chiffres d’ensemble anonymes par canton, type d’établissement et service, permettre à l’établissement concerné d’exercer un droit de réponse sur des éléments dépersonnalisés et, si vous l’acceptez expressément, alimenter la recherche, la sensibilisation et la formation.',
+    'Base: votre consentement, exprimé par l’envoi volontaire du formulaire après acceptation de la charte, et, pour chaque usage facultatif (résultats par e-mail, recontact, publication d’une fiche résumée, usage de données anonymisées à des fins de recherche, de sensibilisation et de formation, lecture du texte complet par l’équipe), par la case que vous cochez. Chaque case peut être décochée plus tard (section 8). Les traitements respectent les principes de licéité, de bonne foi, de proportionnalité et de finalité de l’art. 6 nLPD.',
   ]},
   { title: '6. Protection contre les abus', body: [
     'Pour empêcher l’envoi automatisé de faux signalements, la base applique des limites de fréquence. Une limite globale compte les envois sur l’ensemble du site, sans aucune donnée personnelle. Une seconde limite calcule, au moment de l’envoi, une empreinte non réversible (hachage salé) de l’adresse IP. Cette empreinte n’est pas reliée au signalement, n’est pas conservée au-delà de 24 heures, et l’adresse IP en clair n’est jamais écrite dans la base.',
     'Un envoi refusé par ces limites n’est pas enregistré en base. La notification par courriel à l’équipe reste possible et l’écran de confirmation vous l’indique.',
   ]},
   { title: '7. Où sont les données et qui y accède', body: [
-    'Site web : hébergé par Infomaniak Network SA, Genève (Suisse).',
-    'Base de données des signalements : Supabase, projet hébergé à Zurich (Suisse, centre de données AWS eu-central-2). Supabase Inc. (États-Unis) fournit le service et agit comme sous-traitant, lié par un contrat de traitement des données. Les requêtes transitent par un réseau de distribution (Cloudflare) qui peut journaliser temporairement des métadonnées techniques, dont l’adresse IP, à des fins de sécurité.',
-    'Notification à l’équipe : le contenu du signalement et, le cas échéant, votre adresse e-mail sont acheminés vers contact@carewat.ch par un courriel émis depuis l’hébergement Infomaniak du site, en Suisse. Aucun service tiers hors de Suisse n’intervient dans cette notification.',
-    'Accès humain : uniquement les membres de l’équipe CareWatch™ chargés de la modération, tenus au secret par contrat. Les établissements ne reçoivent que des éléments dépersonnalisés et regroupés, jamais votre récit. Nous ne vendons ni ne louons aucune donnée.',
+    'Site web: hébergé par Infomaniak Network SA, Genève (Suisse).',
+    'Base de données des signalements: Supabase, projet hébergé à Zurich (Suisse, centre de données AWS eu-central-2). Supabase Inc. (États-Unis) fournit le service et agit comme sous-traitant, lié par un contrat de traitement des données. Les requêtes transitent par un réseau de distribution (Cloudflare) qui peut journaliser temporairement des métadonnées techniques, dont l’adresse IP, à des fins de sécurité.',
+    'Notification à l’équipe: le contenu du signalement et, le cas échéant, votre adresse e-mail sont acheminés vers contact@carewat.ch par un courriel émis depuis l’hébergement Infomaniak du site, en Suisse. Aucun service tiers hors de Suisse n’intervient dans cette notification.',
+    'Accès humain: uniquement les membres de l’équipe CareWatch™ chargés de la modération, tenus au secret par contrat. Les établissements ne reçoivent que des éléments dépersonnalisés et regroupés, jamais votre récit. Nous ne vendons ni ne louons aucune donnée.',
   ]},
   { title: '8. Vos droits, et comment les exercer sans compte', body: [
-    'Avec le numéro de signalement et le code personnel reçus à la fin de l’envoi, vous pouvez à tout moment, dans « Mes témoignages » puis « Gérer mon signalement » : consulter l’état de votre signalement, modifier chacune de vos autorisations, ou le retirer. Le retrait efface immédiatement le récit, l’impact, les réponses au questionnaire et les motifs. Seuls le numéro, le statut « retiré » et la date subsistent, comme trace de la suppression.',
-    'Sans numéro ni code, nous ne pouvons pas retrouver votre signalement, car nous ne savons pas qui vous êtes. C’est la contrepartie de l’anonymat : conservez-les.',
+    'Avec le numéro de signalement et le code personnel reçus à la fin de l’envoi, vous pouvez à tout moment, dans « Mes témoignages » puis « Gérer mon signalement »: consulter l’état de votre signalement, modifier chacune de vos autorisations, ou le retirer. Le retrait efface immédiatement le récit, l’impact, les réponses au questionnaire et les motifs. Seuls le numéro, le statut « retiré » et la date subsistent, comme trace de la suppression.',
+    'Sans numéro ni code, nous ne pouvons pas retrouver votre signalement, car nous ne savons pas qui vous êtes. C’est la contrepartie de l’anonymat: conservez-les.',
     'Vous disposez par ailleurs des droits d’accès (art. 25 nLPD), de rectification et d’effacement (art. 32 nLPD), de retrait de votre consentement et d’opposition. Écrivez à contact@carewat.ch. En cas de désaccord, vous pouvez saisir le Préposé fédéral à la protection des données et à la transparence (PFPDT), Feldeggweg 1, 3003 Berne.',
   ]},
   { title: '9. Durées de conservation', body: [
-    'Signalements : jusqu’à votre retrait. Sans retrait, le récit intégral est conservé au plus [durée à fixer, par exemple 5 ans] après l’envoi, puis seuls les éléments agrégés et dépersonnalisés sont gardés.',
-    'Journal des opérations (numéro, action, date) : [durée à fixer, par exemple 2 ans].',
-    'Empreintes de limitation de fréquence : 24 heures au plus.',
-    'Courriels de notification reçus par l’équipe : [durée à fixer], puis suppression.',
+    'Signalements: jusqu’à votre retrait. Sans retrait, le récit intégral est conservé au plus [durée à fixer, par exemple 5 ans] après l’envoi, puis seuls les éléments agrégés et dépersonnalisés sont gardés.',
+    'Journal des opérations (numéro, action, date): [durée à fixer, par exemple 2 ans].',
+    'Empreintes de limitation de fréquence: 24 heures au plus.',
+    'Courriels de notification reçus par l’équipe: [durée à fixer], puis suppression.',
   ]},
   { title: '10. Sécurité', body: [
-    'Communications chiffrées (HTTPS). Le code personnel est stocké uniquement sous forme de hachage. La base n’est pas accessible directement depuis le navigateur : seules des fonctions contrôlées, qui vérifient le numéro et le code, peuvent lire ou modifier un signalement. La clé publique présente dans le site ne donne aucun accès direct aux données.',
+    'Communications chiffrées (HTTPS). Le code personnel est stocké uniquement sous forme de hachage. La base n’est pas accessible directement depuis le navigateur: seules des fonctions contrôlées, qui vérifient le numéro et le code, peuvent lire ou modifier un signalement. La clé publique présente dans le site ne donne aucun accès direct aux données.',
   ]},
   { title: '11. Données stockées dans votre navigateur', body: [
-    'Le site n’utilise aucun cookie. Il peut conserver localement, sur votre appareil uniquement : votre accès alpha (pour ne pas redemander le code d’invitation), vos préférences d’affichage (par exemple l’affichage des données de démonstration) et la liste de vos témoignages avec leur numéro, sans pièces jointes, pour l’écran « Mes témoignages ». Ces informations ne nous sont pas transmises et disparaissent si vous effacez les données du site dans votre navigateur. Un bandeau vous en informe à la première visite et vous permet de choisir « Ne rien mémoriser » : dans ce cas, rien n’est écrit sur votre appareil au-delà de la session en cours.',
-    'Votre code personnel n’est jamais mémorisé par le site, même sur votre appareil : notez-le. Chaque entrée de la liste peut être retirée de l’appareil d’un clic, sans effet sur le signalement lui-même.',
+    'Le site n’utilise aucun cookie. Il peut conserver localement, sur votre appareil uniquement: votre accès alpha (pour ne pas redemander le code d’invitation), vos préférences d’affichage (par exemple l’affichage des données de démonstration) et la liste de vos témoignages avec leur numéro, sans pièces jointes, pour l’écran « Mes témoignages ». Ces informations ne nous sont pas transmises et disparaissent si vous effacez les données du site dans votre navigateur. Un bandeau vous en informe à la première visite et vous permet de choisir « Ne rien mémoriser »: dans ce cas, rien n’est écrit sur votre appareil au-delà de la session en cours.',
+    'Votre code personnel n’est jamais mémorisé par le site, même sur votre appareil: notez-le. Chaque entrée de la liste peut être retirée de l’appareil d’un clic, sans effet sur le signalement lui-même.',
     'Les membres de l’équipe qui se connectent à l’espace de modération ont une session d’authentification conservée dans leur navigateur (jeton Supabase), protégée par mot de passe et second facteur. Cela ne concerne pas les personnes qui témoignent.',
   ]},
   { title: '12. Données de démonstration', body: [
@@ -15634,9 +15635,9 @@ const PRIVACY_SECTIONS = [
   ]},
   { title: '12c. Annuaire participatif', body: [
     'Toute personne peut recommander un·e soignant·e ou un cabinet. La fiche contient le nom, la spécialité, la ville, le canton, les langues, un lien vers une source publique si la personne qui recommande le fournit, et les critères cochés. Les critères décrivent l’accueil que reçoivent les patient·e·s tout au long de la consultation (premier contact, communication, respect de la personne, décision et suivi) et l’attention portée aux discriminations (racisme, religions, orientation sexuelle, identité de genre, handicap, entre autres). Les informations personnelles du ou de la soignant·e sur sa religion, son orientation ou son origine restent hors des fiches, et l’équipe retire toute fiche qui en contient. Les fiches ne contiennent pas de texte libre. Le numéro de téléphone proposé est conservé et s’affiche après le contrôle de l’équipe.',
-    'La fiche est publiée dès le dépôt avec la mention « En attente de vérification ». Après contrôle de l’existence de la personne et de la source, l’équipe la marque « Validé par l’équipe ». Une formation à l’accueil ou aux discriminations peut être signalée sur une fiche, avec son thème, son organisme et son année ; elle s’affiche « signalée » tant que l’équipe n’a pas vu d’attestation, puis « attestée ». Une recommandation exprime l’expérience de personnes qui ont consulté ; elle ne certifie pas la qualité des soins.',
-    'La personne qui recommande reste anonyme : son adresse IP et son identité ne sont pas enregistrées. Pour éviter les doublons, une empreinte technique non réversible, propre à chaque fiche et impossible à relier d’une fiche à l’autre, est conservée avec la recommandation.',
-    'La personne concernée demande le retrait de sa fiche avec le lien « Cette fiche me concerne ou contient une erreur » : la fiche est masquée immédiatement et l’équipe contrôle la demande. Elle peut aussi demander la correction d’une information. Les fiches sont conservées jusqu’au retrait ou à la suppression par l’équipe.',
+    'La fiche est publiée dès le dépôt avec la mention « En attente de vérification ». Après contrôle de l’existence de la personne et de la source, l’équipe la marque « Validé par l’équipe ». Une formation à l’accueil ou aux discriminations peut être signalée sur une fiche, avec son thème, son organisme et son année; elle s’affiche « signalée » tant que l’équipe n’a pas vu d’attestation, puis « attestée ». Une recommandation exprime l’expérience de personnes qui ont consulté; elle ne certifie pas la qualité des soins.',
+    'La personne qui recommande reste anonyme: son adresse IP et son identité ne sont pas enregistrées. Pour éviter les doublons, une empreinte technique non réversible, propre à chaque fiche et impossible à relier d’une fiche à l’autre, est conservée avec la recommandation.',
+    'La personne concernée demande le retrait de sa fiche avec le lien « Cette fiche me concerne ou contient une erreur »: la fiche est masquée immédiatement et l’équipe contrôle la demande. Elle peut aussi demander la correction d’une information. Les fiches sont conservées jusqu’au retrait ou à la suppression par l’équipe.',
   ]},
   { title: '12b. Phase alpha fermée et accord de confidentialité', body: [
     'Pendant la phase alpha, l’accès au site se fait sur invitation. À la première entrée, la personne invitée lit et signe électroniquement un accord de confidentialité. Nous enregistrons alors son nom, son organisation, son adresse e-mail, son code d’invitation, la date, la version de l’accord, l’identification de son navigateur et une empreinte technique non réversible de sa connexion, uniquement pour établir l’existence de l’accord et la contacter au sujet de la phase alpha. Ces données sont conservées cinq ans après la fin de la phase alpha et ne sont jamais reliées aux témoignages.',
@@ -15650,13 +15651,13 @@ const PRIVACY_SECTIONS = [
 ];
 
 const LEGAL_SECTIONS = [
-  { title: 'Éditeur', body: ['CareWatch™, [forme juridique et adresse postale], contact@carewat.ch. Responsable de la publication : [nom].'] },
-  { title: 'Hébergement', body: ['Site : Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève. Base de données : Supabase (voir la section 7 de la politique de confidentialité).'] },
-  { title: 'Nature du service', body: ['CareWatch™ recueille des témoignages d’expérience de soins et publie des chiffres d’ensemble. Il ne constitue ni un service d’urgence, ni un conseil médical ou juridique, ni une autorité de plainte. En cas d’urgence, composez le 144 (urgences médicales) ou le 117 (police). Pour une écoute, le 143 (La Main Tendue) ; pour toute violence subie, le 142 (ligne nationale d’aide aux victimes, gratuite et confidentielle, 24h/24).'] },
+  { title: 'Éditeur', body: ['CareWatch™, [forme juridique et adresse postale], contact@carewat.ch. Responsable de la publication: [nom].'] },
+  { title: 'Hébergement', body: ['Site: Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève. Base de données: Supabase (voir la section 7 de la politique de confidentialité).'] },
+  { title: 'Nature du service', body: ['CareWatch™ recueille des témoignages d’expérience de soins et publie des chiffres d’ensemble. Il ne constitue ni un service d’urgence, ni un conseil médical ou juridique, ni une autorité de plainte. En cas d’urgence, composez le 144 (urgences médicales) ou le 117 (police). Pour une écoute, le 143 (La Main Tendue); pour toute violence subie, le 142 (ligne nationale d’aide aux victimes, gratuite et confidentielle, 24h/24).'] },
   { title: 'Modération et droit de réponse', body: ['Chaque témoignage peut être lu par l’équipe dans les 72 heures. Les éléments permettant d’identifier une personne tierce sont retirés ou généralisés avant toute agrégation. L’établissement concerné peut apporter son point de vue sur des éléments dépersonnalisés. Un signalement délibérément faux peut engager la responsabilité de son auteur·e (art. 173 ss CP).'] },
-  { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY 4.0 : réutilisation libre, y compris commerciale, avec attribution.'] },
+  { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY 4.0: réutilisation libre, y compris commerciale, avec attribution.'] },
   { title: 'Responsabilité', body: ['Les témoignages reflètent le vécu de leurs auteur·e·s. CareWatch™ n’en garantit pas l’exactitude factuelle et n’en tire aucune accusation individuelle. Les évaluations d’établissement affichées pendant la phase alpha sont des données de démonstration.'] },
-  { title: 'Droit applicable et for', body: ['Droit suisse. For : [siège de l’entité].'] },
+  { title: 'Droit applicable et for', body: ['Droit suisse. For: [siège de l’entité].'] },
 ];
 
 function PrivacyPage() {
