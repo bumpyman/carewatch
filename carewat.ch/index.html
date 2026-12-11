@@ -6587,7 +6587,7 @@ function EtabAlertesPage() {
           </li>))}
       </ol>
       <details className="mb-4 bg-gray-50 border border-gray-200 rounded-xl p-3 text-sm">
-        <summary className="cursor-pointer font-semibold">Les mots de cette page</summary>
+        <summary className="cursor-pointer font-semibold">Lexique</summary>
         <dl className="mt-2 space-y-1.5">{CW_GLOSSAIRE_TERMES.filter(([t]) => ['Alerte', 'Motif', 'Témoignage vérifié', 'Comité d’éthique et de vigilance', 'Mesure', 'Fonction responsable', 'Bilan de la mesure'].includes(t)).map(([t, d]) => <div key={t}><dt className="inline font-medium">{t}. </dt><dd className="inline text-gray-700">{d}</dd></div>)}</dl>
       </details>
       <Card className="p-4 mb-4">
