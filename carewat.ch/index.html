@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212g';</script>
+    <script>window.CW_I18N_VERSION = '20261212j';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -60,7 +60,7 @@
       .cw-etape-obs{display:flex;gap:.75rem;align-items:flex-start}
       .cw-pastilles{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.cw-pastilles > button{white-space:nowrap;flex-shrink:0}
       @media (min-width:640px){.cw-etape-obs{display:block}.cw-etape-obs > span:first-child{margin-bottom:.5rem}.cw-pastilles{flex-wrap:wrap;overflow:visible}}
-      .cw-onglets{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.cw-onglets::-webkit-scrollbar{display:none}
+      .cw-onglets{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.cw-onglets>button{flex-shrink:0}.cw-onglets::-webkit-scrollbar{display:none}
       .cw-accordeon > summary{list-style:none}.cw-accordeon > summary::-webkit-details-marker{display:none}
       .cw-accordeon[open] .cw-accordeon-fleche{transform:rotate(180deg)}
       .cw-impression-seule{display:none}
@@ -108,6 +108,9 @@
           .cw-tableau td[data-label]::before { content: attr(data-label) " : "; color: #6b7280; font-size: 0.8125rem; }
           .cw-tableau td[colspan] { padding: 0.75rem 0 !important; }
           .cw-legende { display: none; }
+          .cw-onglets { flex-wrap: wrap; gap: 6px; border-bottom: 0 !important; overflow: visible !important; }
+          .cw-onglets > button { flex-shrink: 0; margin: 0 !important; padding: 6px 12px !important; border: 1px solid #d1d5db !important; border-radius: 9999px; background: #fff; }
+          .cw-onglets > button[aria-selected=true] { background: #115e59; color: #fff !important; border-color: #115e59 !important; }
           .cw-soutiens > * { flex-basis: calc(33.333% - 16px) !important; height: 48px !important; }
           .cw-defile { max-height: none !important; overflow-y: visible !important; }
           .cw-detail { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; }
@@ -6540,6 +6543,17 @@ function ReferentielPage() {
       {vue === 'problemes' && fiches.length > 0 && <ProblemesDocumentes fiches={fiches} />}
       {vue === 'lacunes' && fiches.length > 0 && <LacunesRecherche fiches={fiches} />}
       {vue === 'mesures' && fiches.length > 0 && (<>
+        <details className="cw-accordeon rounded-2xl border-2 border-teal-200 bg-teal-50 p-4 mb-4">
+          <summary className="cursor-pointer flex items-center gap-3"><BookOpen className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1"><span className="block font-semibold text-gray-900">Que veulent dire les niveaux de preuve?</span><span className="block text-sm text-gray-700">Cliquez pour lire l’explication de chaque niveau, d’« Efficace » à « Pratique recommandée sans évaluation ».</span></span><ChevronDown className="w-5 h-5 text-teal-700 cw-accordeon-fleche flex-shrink-0" /></summary>
+          <ul className="space-y-1.5 text-sm mt-3">{[
+            ['Efficace', 'Plusieurs essais contrôlés, résumés dans une revue systématique, montrent un effet sur les patient·e·s ou le personnel.'],
+            ['Probablement efficace', 'Des essais vont dans le même sens, avec des incertitudes.'],
+            ['Preuves mitigées', 'Les études se contredisent.'],
+            ['Preuves faibles', 'Peu d’études, sans groupe de comparaison, ou un effet mesuré seulement sur les connaissances et les attitudes.'],
+            ['Pratique recommandée sans évaluation', 'Des organismes reconnus la recommandent. Aucune étude n’a mesuré son effet.'],
+          ].map(([n, d]) => <li key={n} className="flex flex-wrap items-baseline gap-2"><span className={`px-2 py-0.5 rounded text-xs font-medium ${CW_NIVEAUX[n] || 'bg-gray-100 text-gray-700'}`}>{n}</span><span className="text-gray-700">{d}</span></li>)}</ul>
+          <p className="text-xs text-gray-600 mt-2">Règle de classement inspirée de la méthode GRADE, utilisée par l’OMS et Cochrane.</p>
+        </details>
         <div className="grid sm:grid-cols-2 gap-3 mb-3">
           <Select label="Rôle" value={role} onChange={setRole} options={[{ value: '', label: 'Tous les rôles' }, ...CW_ROLES_ETAB.map(r => ({ value: r.id, label: r.label }))]} />
           <Select label="Thème" value={theme} onChange={setTheme} options={[{ value: '', label: 'Tous les thèmes' }, ...Object.entries(CW_THEMES_REF).map(([v, l]) => ({ value: v, label: l }))]} />
@@ -6555,17 +6569,6 @@ function ReferentielPage() {
         <p className="text-sm text-gray-600 mb-3">{q.trim() ? `${l.length} fiche${l.length > 1 ? 's' : ''} trouvée${l.length > 1 ? 's' : ''}, de la plus proche à la moins proche.` : l.length === fiches.length ? `${l.length} fiches.` : `${l.length} fiches sur ${fiches.length}.`} {l.length < fiches.length && <button className="underline mr-2" onClick={() => { setRole(''); setTheme(''); setQ(''); }}>Voir toutes les fiches</button>}<a className="underline" href="https://github.com/bumpyman/carewatch/blob/main/docs/referentiel/JOURNAL_RECHERCHE.md" target="_blank" rel="noopener noreferrer">Construction du référentiel</a></p>
         <div className="space-y-2">{l.slice(0, nAff).map(f => <FicheMesure key={f.id} f={f} />)}</div>
         {l.length > nAff && <div className="text-center pt-3"><Button variant="outline" onClick={() => setNAff(nAff + 6)}>Afficher 6 fiches de plus ({l.length - nAff} restantes)</Button></div>}
-        <details className="cw-accordeon rounded-2xl border border-gray-200 bg-white p-4 mt-5">
-          <summary className="cursor-pointer text-sm font-semibold">Niveaux de preuve</summary>
-          <ul className="space-y-1.5 text-sm mt-3">{[
-            ['Efficace', 'Plusieurs essais contrôlés, résumés dans une revue systématique, montrent un effet sur les patient·e·s ou le personnel.'],
-            ['Probablement efficace', 'Des essais vont dans le même sens, avec des incertitudes.'],
-            ['Preuves mitigées', 'Les études se contredisent.'],
-            ['Preuves faibles', 'Peu d’études, sans groupe de comparaison, ou un effet mesuré seulement sur les connaissances et les attitudes.'],
-            ['Pratique recommandée sans évaluation', 'Des organismes reconnus la recommandent. Aucune étude n’a mesuré son effet.'],
-          ].map(([n, d]) => <li key={n} className="flex flex-wrap items-baseline gap-2"><span className={`px-2 py-0.5 rounded text-xs font-medium ${CW_NIVEAUX[n] || 'bg-gray-100 text-gray-700'}`}>{n}</span><span className="text-gray-700">{d}</span></li>)}</ul>
-          <p className="text-xs text-gray-600 mt-2">Règle de classement inspirée de la méthode GRADE, utilisée par l’OMS et Cochrane.</p>
-        </details>
       </>)}
     </div>
   );
@@ -6721,15 +6724,16 @@ function EtabAlertesPage() {
       <Card className="p-4 mb-4">
         <h3 className="font-semibold mb-1">Qui voit quoi</h3>
         <p className="text-sm text-gray-700 mb-3">Le détail d’une alerte reste réservé. Chaque personne voit seulement ce dont elle a besoin pour agir.</p>
-        <table className="w-full text-sm">
-          <thead><tr className="text-left text-gray-600 border-b border-gray-200"><th className="py-2 pr-3 font-medium">Qui</th><th className="py-2 pr-3 font-medium">Voit</th><th className="py-2 font-medium">À partir de</th></tr></thead>
-          <tbody className="text-gray-800">{[
-            ['Comité d’éthique et de vigilance', 'Chaque alerte', '3 témoignages'],
-            ['Établissement', 'Le service, le motif et le nombre de témoignages. Il inscrit la décision et le suivi.', '5 témoignages'],
-            ['Personnes qui ont témoigné', 'La décision, la date prévue et le bilan', 'La décision'],
-            ['Public', 'Les totaux de ce tableau (alertes ouvertes, sans décision, clôturées)', 'Toujours'],
-          ].map(([q, v, d]) => <tr key={q} className="border-b border-gray-100 align-top"><td className="py-2 pr-3 font-medium">{q}</td><td className="py-2 pr-3">{v}</td><td className="py-2 whitespace-nowrap">{d}</td></tr>)}</tbody>
-        </table>
+        <ul className="space-y-2">{[
+            ['Comité d’éthique et de vigilance', 'Voit chaque alerte dès le troisième témoignage.'],
+            ['Établissement', 'Voit le service, le motif et le nombre de témoignages dès le cinquième témoignage. Il y inscrit la décision et le suivi.'],
+            ['Personnes qui ont témoigné', 'Voient la décision, la date prévue et le bilan dès qu’une décision est prise.'],
+            ['Public', 'Voit en tout temps le nombre d’alertes ouvertes, sans décision et clôturées.'],
+          ].map(([q, v]) => (
+          <li key={q} className="rounded-xl border border-gray-200 bg-white p-3 text-sm text-gray-800">
+            <p className="font-semibold text-gray-900">{q}</p>
+            <p className="mt-0.5">{v}</p>
+          </li>))}</ul>
         <Button size="sm" className="mt-3" onClick={() => setView('moderation')}>Se connecter avec un compte établissement</Button>
       </Card>
       <MesuresProposees declencheurs={['alerte:sans_decision', 'alerte:en_retard', 'alerte:rouverte']} titre="Quelques mesures à mettre en place pour favoriser le suivi d’un signalement" contexte="Chaque fiche donne la marche à suivre et l’état des preuves." />

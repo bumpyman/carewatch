@@ -12682,5 +12682,41 @@
   "Freiheit, einen Fehler ohne Angst zu melden, bewertet von 0 bis 10. Je höher, desto besser. Gemessen mit drei Fragen nach Edmondson (1999).",
   "Libertà di segnalare un errore senza timore, valutata da 0 a 10. Più il punteggio è alto, meglio è. Misurata con tre domande adattate da Edmondson (1999).",
   "Libertad d’annunziar in sbagl senza tema, valitada da 0 fin 10. Pli auta la nota, pli bun. Mesirada cun trais dumondas adattadas tenor Edmondson (1999)."
+ ],
+ "Voit chaque alerte dès le troisième témoignage.": [
+  "Sees every alert from the third testimony onwards.",
+  "Sieht jede Warnung ab dem dritten Erfahrungsbericht.",
+  "Vede ogni allerta a partire dalla terza testimonianza.",
+  "Vesa mintga alerta a partir dal terz testimoni."
+ ],
+ "Voit le service, le motif et le nombre de témoignages dès le cinquième témoignage. Il y inscrit la décision et le suivi.": [
+  "Sees the department, the ground and the number of testimonies from the fifth testimony onwards. It records the decision and the follow-up there.",
+  "Sieht ab dem fünften Erfahrungsbericht den Dienst, den Grund und die Anzahl Berichte. Sie trägt dort den Entscheid und die Nachverfolgung ein.",
+  "Vede il reparto, il motivo e il numero di testimonianze a partire dalla quinta testimonianza. Vi inserisce la decisione e il seguito.",
+  "Vesa il servetsch, il motiv ed il dumber da testimonis a partir dal tschintgavel testimoni. Ella inscriva là la decisiun e la suonda."
+ ],
+ "Voient la décision, la date prévue et le bilan dès qu’une décision est prise.": [
+  "See the decision, the planned date and the review as soon as a decision is made.",
+  "Sehen den Entscheid, das geplante Datum und die Bilanz, sobald entschieden ist.",
+  "Vedono la decisione, la data prevista e il bilancio non appena viene presa una decisione.",
+  "Vesan la decisiun, la data planisada ed il bilanz uschespert ch’ina decisiun è prendida."
+ ],
+ "Voit en tout temps le nombre d’alertes ouvertes, sans décision et clôturées.": [
+  "Sees at any time the number of open alerts, alerts without a decision and closed alerts.",
+  "Sieht jederzeit die Zahl der offenen, unentschiedenen und abgeschlossenen Warnungen.",
+  "Vede in ogni momento il numero di allerte aperte, senza decisione e chiuse.",
+  "Vesa en mintga mument il dumber d’alertas avertas, senza decisiun e serradas."
+ ],
+ "Que veulent dire les niveaux de preuve?": [
+  "What do the levels of evidence mean?",
+  "Was bedeuten die Evidenzstufen?",
+  "Che cosa significano i livelli di prova?",
+  "Tge muntan ils nivels da cumprova?"
+ ],
+ "Cliquez pour lire l’explication de chaque niveau, d’« Efficace » à « Pratique recommandée sans évaluation ».": [
+  "Click to read the explanation of each level, from “Effective” to “Recommended practice, not evaluated”.",
+  "Klicken Sie, um die Erklärung jeder Stufe zu lesen, von «Wirksam» bis «Empfohlene Praxis ohne Bewertung».",
+  "Cliccate per leggere la spiegazione di ogni livello, da «Efficace» a «Pratica raccomandata senza valutazione».",
+  "Cliccai per leger l’explicaziun da mintga nivel, dad «Efficazi» fin «Pratica recumandada senza evaluaziun»."
  ]
 }
