@@ -4434,10 +4434,10 @@
   "Dumondas da far"
  ],
  "Voir comment faire": [
-  "See how to",
-  "Anleitung ansehen",
-  "Vedi come fare",
-  "Guardar co far"
+  "See how to do it",
+  "So geht es",
+  "Vedere come fare",
+  "Vesair co far"
  ],
  "Comment faire": [
   "How to do it",
@@ -4453,39 +4453,39 @@
  ],
  "Outils prêts à l’emploi": [
   "Ready-to-use tools",
-  "Einsatzbereite Werkzeuge",
-  "Strumenti pronti all'uso",
-  "Utensils pronts per l'utilisaziun"
+  "Sofort einsetzbare Hilfsmittel",
+  "Strumenti pronti all’uso",
+  "Utensils pronts per l’utilisaziun"
  ],
  "Pour aller plus loin": [
-  "To go further",
-  "Zum Weiterlesen",
-  "Per approfondire",
-  "Per ir pli a fund"
+  "Going further",
+  "Weiterführend",
+  "Per andare oltre",
+  "Per ir pli lunsch"
  ],
  "Comment savoir si ça marche": [
-  "How to tell if it works",
-  "Woran Sie erkennen, ob es wirkt",
-  "Come capire se funziona",
-  "Co savair sch'igl funcziuna"
+  "How to know if it works",
+  "Woran man erkennt, ob es wirkt",
+  "Come sapere se funziona",
+  "Co savair sch’i funcziuna"
  ],
  "Ce que disent les études": [
   "What studies say",
-  "Was die Studien sagen",
+  "Was Studien zeigen",
   "Cosa dicono gli studi",
-  "Tge che las retschertgas dian"
+  "Tge che studis din"
  ],
  "Dans la presse": [
   "In the press",
   "In der Presse",
-  "Sulla stampa",
+  "Nella stampa",
   "En la pressa"
  ],
  "Décrivez votre situation": [
   "Describe your situation",
   "Beschreiben Sie Ihre Situation",
   "Descriva la sua situazione",
-  "Descrivai Vossa situaziun"
+  "Descrivai vossa situaziun"
  ],
  "Par exemple : des patient·e·s sourd·e·s ne comprennent pas les consignes": [
   "For example: deaf patients do not understand the instructions",
@@ -4494,10 +4494,10 @@
   "Per exempel: pazients e pazientas surds e surdas na chapeschan betg las instrucziuns"
  ],
  "Écrivez avec vos mots. Les fiches les plus proches s’affichent en premier.": [
-  "Write in your own words. The closest matching sheets appear first.",
-  "Schreiben Sie in Ihren eigenen Worten. Die passendsten Merkblätter erscheinen zuerst.",
-  "Scriva con parole sue. Le schede più pertinenti compaiono per prime.",
-  "Scrivai cun Voss agens pleds. Las fieschas las pli adattadas cumparan per l'emprim."
+  "Write in your own words. The closest sheets appear first.",
+  "Schreiben Sie in Ihren Worten. Die passendsten Merkblätter erscheinen zuerst.",
+  "Scriva con parole sue. Le schede più vicine appaiono per prime.",
+  "Scrivai cun voss agens pleds. Ils fegls ils pli sumegliants cumparan l’emprim."
  ],
  "Tout le monde": [
   "Everyone",
@@ -4714,5 +4714,17 @@
   "Respekt",
   "Rispetto",
   "Respect"
+ ],
+ "Patient·e, proche, professionnel·le, responsable, auditeur·rice ou citoyen·ne : chacun peut vérifier sur place les engagements d’un établissement. Comptez 20 minutes environ.": [
+  "Patient, relative, professional, manager, auditor or citizen: anyone can check an institution’s commitments on site. Allow about 20 minutes.",
+  "Patient:in, Angehörige, Fachperson, Verantwortliche, Prüfer:in oder Bürger:in: Alle können die Zusagen einer Einrichtung vor Ort überprüfen. Rechnen Sie mit etwa 20 Minuten.",
+  "Paziente, familiare, professionista, responsabile, auditor o cittadino: chiunque può verificare sul posto gli impegni di una struttura. Calcoli circa 20 minuti.",
+  "Paziente, parent, professiunala u professiunal, responsabla u responsabel, auditura u auditur u citadina u citadin: mintgin po controllar sin plaz ils engaschaments d’ina instituziun. Quintai cun var 20 minutas."
+ ],
+ "Fermer la fiche": [
+  "Close the sheet",
+  "Merkblatt schliessen",
+  "Chiudere la scheda",
+  "Serrar il fegl"
  ]
 }
