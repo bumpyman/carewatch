@@ -57,6 +57,9 @@
       main#contenu.flex-1 :focus-visible{outline:3px solid #0d9488;outline-offset:2px}
       main#contenu.flex-1 button,main#contenu.flex-1 [role=radio]{min-height:36px}
       main#contenu.flex-1 p,main#contenu.flex-1 li,main#contenu.flex-1 dd{text-wrap:pretty}
+      .cw-etape-obs{display:flex;gap:.75rem;align-items:flex-start}
+      .cw-pastilles{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.cw-pastilles > button{white-space:nowrap;flex-shrink:0}
+      @media (min-width:640px){.cw-etape-obs{display:block}.cw-etape-obs > span:first-child{margin-bottom:.5rem}.cw-pastilles{flex-wrap:wrap;overflow:visible}}
       .cw-accordeon > summary{list-style:none}.cw-accordeon > summary::-webkit-details-marker{display:none}
       .cw-accordeon[open] .cw-accordeon-fleche{transform:rotate(180deg)}
       .cw-impression-seule{display:none}
@@ -6809,8 +6812,8 @@ function ObservationCitoyenne() {
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Une observation complète nécessite environ une heure. Vous pouvez remplir une partie seulement.</EnteteVolet>
       <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Les espaces ouverts au public. En chambre ou en consultation si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Oui, Non ou Pas vu, point par point.'], [ShieldCheck, 'Envoyez', 'L’équipe vérifie. Dès 3 observations validées, les résultats sont publiés.']].map(([I, t, d], i) => (
-        <li key={t} className="rounded-2xl border border-gray-200 bg-white p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-2"><I className="w-5 h-5" /></span><p className="font-semibold text-gray-900 text-sm">{i + 1}. {t}</p><p className="text-sm text-gray-600 mt-0.5">{d}</p></li>))}</ol>
-      <details className="cw-accordeon rounded-2xl border border-gray-200 bg-white p-4 mb-3">
+        <li key={t} className="cw-etape-obs rounded-2xl border border-gray-200 bg-white p-3 sm:p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0"><I className="w-5 h-5" /></span><span className="block"><span className="block font-semibold text-gray-900 text-sm">{i + 1}. {t}</span><span className="block text-sm text-gray-600 mt-0.5">{d}</span></span></li>))}</ol>
+      <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
         <summary className="cursor-pointer font-semibold text-gray-900">L’accueil est le premier soin</summary>
         <p className="text-sm text-gray-700">Le guichet, le téléphone et la salle d’attente décident souvent de la suite : une personne mal reçue comprend moins bien, attend plus, ou renonce. Les agent·e·s d’accueil trient déjà des patient·e·s, souvent sans formation pour le faire. La grille consacre deux parties à l’accueil.</p>
         <ul className="text-xs text-gray-600 list-disc pl-5 mt-2 space-y-0.5">
@@ -6864,7 +6867,7 @@ function ObservationCitoyenne() {
           {pub.n > 0 && <p className="text-xs text-teal-800 mt-2">Part de « Oui » parmi les réponses Oui ou Non, sur 12 mois.</p>}
         </div>
       )}
-      <div className="flex flex-wrap gap-1.5 mb-3" role="tablist" aria-label="Parties de la grille">
+      <div className="cw-pastilles flex gap-1.5 mb-3" role="tablist" aria-label="Parties de la grille">
         {grille.map(([[d, l], i]) => { const n = l.filter((x, j) => rep[cwObsCle(i, j)]).length; const actif = ouvertG === i; return (
           <button key={d} role="tab" aria-selected={actif} onClick={() => setOuvert(i)} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm border ${actif ? 'cw-menu-actif border-transparent' : n === l.length ? 'bg-teal-50 border-teal-200 text-teal-900' : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>
             {n === l.length ? <Check className="w-3.5 h-3.5" /> : null}{d}<span className="text-xs opacity-70">{n}/{l.length}</span>
