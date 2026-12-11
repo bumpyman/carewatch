@@ -3988,5 +3988,233 @@
   "Die Einrichtung sieht die Warnung ab 5 Erfahrungsberichten, mit Abteilung, Grund und Anzahl, und trägt das weitere Vorgehen ein.",
   "L’istituto vede l’allerta da 5 testimonianze, con servizio, motivo e numero, e inserisce il seguito.",
   "L’instituziun vesa l’alarm a partir da 5 perditgas, cun servetsch, motiv e dumber, ed endatescha la cuntinuaziun."
+ ],
+ "Questions": [
+  "Questions",
+  "Fragen",
+  "Domande",
+  "Dumondas"
+ ],
+ "Questionnaire": [
+  "Questionnaire",
+  "Fragebogen",
+  "Questionario",
+  "Questiunari"
+ ],
+ "Autorités": [
+  "Authorities",
+  "Behörden",
+  "Autorità",
+  "Autoritads"
+ ],
+ "Dans l’établissement": [
+  "In the institution",
+  "In der Einrichtung",
+  "Nella struttura",
+  "En l’instituziun"
+ ],
+ "Autorités et surveillance": [
+  "Authorities and oversight",
+  "Behörden und Aufsicht",
+  "Autorità e vigilanza",
+  "Autoritads e surveglianza"
+ ],
+ "Service par service, avec le droit de réponse. Accès sur demande à": [
+  "Department by department, with the right of reply. Access on request at",
+  "Abteilung für Abteilung, mit dem Recht auf Gegendarstellung. Zugang auf Anfrage unter",
+  "Reparto per reparto, con il diritto di replica. Accesso su richiesta a",
+  "Partiziun per partiziun, cun il dretg da replica. Access sin dumonda tar"
+ ],
+ "Accès aux informations": [
+  "Access to information",
+  "Zugang zu Informationen",
+  "Accesso alle informazioni",
+  "Access a las infurmaziuns"
+ ],
+ "Écouter les personnes et leur répondre": [
+  "Listening to people and replying to them",
+  "Den Menschen zuhören und ihnen antworten",
+  "Ascoltare le persone e rispondere loro",
+  "Dar ura a las persunas e respunder ad ellas"
+ ],
+ "Réponses aux témoignages, délais, plaintes": [
+  "Replies to accounts, deadlines, complaints",
+  "Antworten auf Erfahrungsberichte, Fristen, Beschwerden",
+  "Risposte alle testimonianze, tempi, reclami",
+  "Respostas a perditgas, termins, recurs"
+ ],
+ "Les personnes qui signalent reçoivent-elles une réponse, et dans quel délai?": [
+  "Do people who report receive a reply, and within what time?",
+  "Erhalten Personen, die etwas melden, eine Antwort, und innerhalb welcher Frist?",
+  "Le persone che segnalano ricevono una risposta, e in quanto tempo?",
+  "Survegnan las persunas che annunzian ina resposta, ed en tge termin?"
+ ],
+ "Quelles pratiques ont changé cette année à la suite d’un témoignage ou d’une plainte?": [
+  "Which practices have changed this year following an account or a complaint?",
+  "Welche Abläufe haben sich dieses Jahr aufgrund eines Erfahrungsberichts oder einer Beschwerde geändert?",
+  "Quali pratiche sono cambiate quest’anno in seguito a una testimonianza o a un reclamo?",
+  "Tge pratitgas èn sa midadas quest onn sin basa d’ina perditga u d’in recurs?"
+ ],
+ "Équité des expériences": [
+  "Equity of experiences",
+  "Gerechtigkeit der Erfahrungen",
+  "Equità delle esperienze",
+  "Equitad da las experientschas"
+ ],
+ "Note d’équité par motif et par service, renoncement aux soins": [
+  "Equity score by reason and by department, forgoing care",
+  "Gerechtigkeitsnote nach Grund und nach Abteilung, Verzicht auf Behandlung",
+  "Punteggio di equità per motivo e per reparto, rinuncia alle cure",
+  "Nota d’equitad tenor motiv e tenor partiziun, desistenza da la tgira"
+ ],
+ "Quels groupes rapportent une moins bonne expérience, et dans quels services?": [
+  "Which groups report a poorer experience, and in which departments?",
+  "Welche Gruppen berichten von einer schlechteren Erfahrung, und in welchen Abteilungen?",
+  "Quali gruppi riferiscono un’esperienza peggiore, e in quali reparti?",
+  "Tge gruppas rapportan ina experientscha pli mala, ed en tge partiziuns?"
+ ],
+ "Quelles mesures visent ces groupes, avec quel résultat?": [
+  "Which measures target these groups, and with what result?",
+  "Welche Massnahmen richten sich an diese Gruppen, und mit welchem Ergebnis?",
+  "Quali misure riguardano questi gruppi, e con quale risultato?",
+  "Tge mesiras pigliar en mira questas gruppas, ed cun tge resultat?"
+ ],
+ "Liberté de s’exprimer": [
+  "Freedom to speak up",
+  "Freiheit, sich zu äussern",
+  "Libertà di esprimersi",
+  "Libertad da s’exprimer"
+ ],
+ "Questionnaire rapide du personnel": [
+  "Quick staff questionnaire",
+  "Kurzfragebogen für das Personal",
+  "Questionario rapido del personale",
+  "Questiunari curt dal persunal"
+ ],
+ "Le personnel se sent-il en sécurité pour déclarer une erreur? Les cadres et les équipes répondent-ils de la même façon?": [
+  "Does staff feel safe to report an error? Do managers and teams answer in the same way?",
+  "Fühlt sich das Personal sicher, einen Fehler zu melden? Antworten Führungskräfte und Teams gleich?",
+  "Il personale si sente al sicuro nel segnalare un errore? I quadri e le équipe rispondono allo stesso modo?",
+  "Sa sent il persunal segir da declarar in sbagl? Respundan ils chaders e las equipas la medema moda?"
+ ],
+ "Des personnes ont-elles subi une mesure défavorable après un signalement? Comment l’établissement le vérifie-t-il?": [
+  "Have people suffered an unfavourable measure after a report? How does the institution check this?",
+  "Haben Personen nach einer Meldung eine nachteilige Massnahme erlitten? Wie überprüft die Einrichtung das?",
+  "Alcune persone hanno subito una misura sfavorevole dopo una segnalazione? Come lo verifica la struttura?",
+  "Han persunas suffrì ina mesira nunfavuraivla suenter in’annunzia? Co controlla l’instituziun quai?"
+ ],
+ "Égalité et inclusion du personnel": [
+  "Equality and inclusion of staff",
+  "Gleichstellung und Inklusion des Personals",
+  "Uguaglianza e inclusione del personale",
+  "Egualitad ed inclusiun dal persunal"
+ ],
+ "Règlements RH, décisions de recrutement et de promotion": [
+  "HR regulations, recruitment and promotion decisions",
+  "Personalreglemente, Entscheide zu Anstellung und Beförderung",
+  "Regolamenti del personale, decisioni di assunzione e promozione",
+  "Reglaments dal persunal, decisiuns davart engaschaments e promoziuns"
+ ],
+ "Sur quels critères écrits les recrutements, les mutations et les responsabilités supplémentaires sont-ils décidés?": [
+  "On what written criteria are recruitments, transfers and additional responsibilities decided?",
+  "Nach welchen schriftlichen Kriterien wird über Anstellungen, Versetzungen und zusätzliche Verantwortung entschieden?",
+  "Su quali criteri scritti si decidono le assunzioni, i trasferimenti e le responsabilità aggiuntive?",
+  "Sin basa da tge criteris scrits vegnan decidids engaschaments, midadas e responsabladads supplementaras?"
+ ],
+ "Qui vérifie l’absence de liens de parenté ou de conflits d’intérêts dans ces décisions?": [
+  "Who checks that there are no family ties or conflicts of interest in these decisions?",
+  "Wer prüft, dass bei diesen Entscheiden keine Verwandtschaftsverhältnisse oder Interessenkonflikte vorliegen?",
+  "Chi verifica l’assenza di legami di parentela o di conflitti di interesse in queste decisioni?",
+  "Tgi controllescha ch’i na dat nagins ligams da parentella u conflicts d’interess en questas decisiuns?"
+ ],
+ "Gouvernance et suivi": [
+  "Governance and follow-up",
+  "Führung und Nachverfolgung",
+  "Governance e monitoraggio",
+  "Guvernanza e suandanza"
+ ],
+ "Alertes, registre des décisions, procès-verbaux": [
+  "Alerts, decision register, minutes",
+  "Warnungen, Entscheidregister, Protokolle",
+  "Allerte, registro delle decisioni, verbali",
+  "Avertiments, register da decisiuns, protocols"
+ ],
+ "Pour chaque alerte ouverte, quelle décision a été prise, par quelle fonction, avec quelle échéance?": [
+  "For each open alert, what decision was taken, by which function, with what deadline?",
+  "Welche Entscheidung wurde für jede offene Warnung getroffen, von welcher Funktion, mit welcher Frist?",
+  "Per ogni allerta aperta, quale decisione è stata presa, da quale funzione, con quale scadenza?",
+  "Per mintga avertiment avert, tge decisiun è vegnida fatga, da tge funcziun, cun tge termin?"
+ ],
+ "Qui tranche un désaccord entre responsables, et où cette règle est-elle écrite?": [
+  "Who settles a disagreement between managers, and where is this rule written down?",
+  "Wer entscheidet bei Uneinigkeit zwischen Verantwortlichen, und wo ist diese Regel festgehalten?",
+  "Chi decide in caso di disaccordo tra i responsabili, e dove è scritta questa regola?",
+  "Tgi decida en cas da dissens tranter ils responsabels, ed iu è scritta questa regla?"
+ ],
+ "Quelles mesures prises en période de crise sont maintenues, et qui en répond?": [
+  "Which measures taken during a crisis are being kept, and who answers for them?",
+  "Welche in einer Krisenzeit getroffenen Massnahmen bleiben bestehen, und wer verantwortet sie?",
+  "Quali misure prese in periodo di crisi sono mantenute, e chi ne risponde?",
+  "Tge mesiras pigliadas en temps da crisa vegnan mantegnidas, e tgi respunda per ellas?"
+ ],
+ "Pour le conseil d’administration, les autorités de surveillance, les auditeurs et les auditrices. Il montre le suivi des alertes et donne les questions de contrôle à poser à la direction.": [
+  "For the board of directors, supervisory authorities and auditors. It shows how alerts are followed up and gives the control questions to put to management.",
+  "Für den Verwaltungsrat, die Aufsichtsbehörden und die Revisor:innen. Er zeigt die Nachverfolgung der Warnungen und liefert die Kontrollfragen an die Leitung.",
+  "Per il consiglio di amministrazione, le autorità di vigilanza e i revisori e le revisore. Mostra il monitoraggio delle allerte e fornisce le domande di controllo da porre alla direzione.",
+  "Per il cussegl administrativ, las autoritads da surveglianza e las revisuras ed ils revisurs. Quai mussa la suandanza dals avertiments e dat las dumondas da controlla da far a la direcziun."
+ ],
+ "Questions de contrôle": [
+  "Control questions",
+  "Kontrollfragen",
+  "Domande di controllo",
+  "Dumondas da controlla"
+ ],
+ "Le conseil d’administration ou l’autorité les pose à la direction. Chaque groupe indique où trouver les preuves.": [
+  "The board of directors or the authority puts them to management. Each group indicates where to find the evidence.",
+  "Der Verwaltungsrat oder die Behörde stellt sie der Leitung. Jede Gruppe gibt an, wo die Belege zu finden sind.",
+  "Il consiglio di amministrazione o l’autorità le pone alla direzione. Ogni gruppo indica dove trovare le prove.",
+  "Il cussegl administrativ u l’autoritad las fa a la direcziun. Mintga gruppa inditgescha iu chattar las empermischuns."
+ ],
+ "Où trouver les preuves": [
+  "Where to find the evidence",
+  "Wo die Belege zu finden sind",
+  "Dove trovare le prove",
+  "Iu chattar las empermischuns"
+ ],
+ "Télécharger le rapport (PDF)": [
+  "Download the report (PDF)",
+  "Bericht herunterladen (PDF)",
+  "Scaricare il rapporto (PDF)",
+  "Telechargiar il rapport (PDF)"
+ ],
+ "Domaine": [
+  "Area",
+  "Bereich",
+  "Ambito",
+  "Domena"
+ ],
+ "Question": [
+  "Question",
+  "Frage",
+  "Domanda",
+  "Dumonda"
+ ],
+ "Réponse de la direction": [
+  "Management’s reply",
+  "Antwort der Leitung",
+  "Risposta della direzione",
+  "Resposta da la direcziun"
+ ],
+ "Grille de contrôle (Excel)": [
+  "Control grid (Excel)",
+  "Kontrollraster (Excel)",
+  "Griglia di controllo (Excel)",
+  "Grilla da controlla (Excel)"
+ ],
+ "Note d’équité": [
+  "Equity score",
+  "Gerechtigkeitsnote",
+  "Punteggio di equità",
+  "Nota d’equitad"
  ]
 }
