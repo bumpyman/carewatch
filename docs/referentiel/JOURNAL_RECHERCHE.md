@@ -142,3 +142,38 @@ Autorités
 - Les étapes, durées et fréquences des champs `etapes` sont des propositions de rédaction fondées sur les guides cités. Elles ne sont pas des normes et devraient être testées avec des établissements.
 - Données suisses par motif (poids, handicap intellectuel, âgisme dans les soins) très rares.
 - Fiche protection-grossesse-personnel sans innovation documentée.
+
+## Troisième passage, enrichissement (11 décembre 2026)
+
+### Livrable
+
+- `referentiel_v3_enrichies.json`. 10 fiches complètes, prêtes à remplacer les anciennes : formation-biais-implicites, securite-psychologique, culture-juste, responsable-equite, conseil-supervision-equite, tableau-bord-equite, audit-equite, regles-arbitrage-desaccords, perennisation-mesures, exigences-equite-contrats.
+- Champs ajoutés à chaque fiche : `etapes` (5 ou 6), `outils`, `innovations` (1 à 3), `indicateur_suivi`, `presse`, et une entrée `revisions` datée du 11 décembre 2026. Id, titres, thèmes et niveaux inchangés.
+- Références ajoutées dans 9 fiches, phrases ajoutées au champ `pourquoi` dans 6 fiches, exemples ajoutés dans 6 fiches.
+
+### Sources et requêtes
+
+- PubMed par E-utilities, environ 30 requêtes. Exemples : Schwartz Rounds evaluation, Freedom to Speak Up Guardian, Workforce Race Equality Standard, implicit bias training systematic review, health equity officer hospital, in situ simulation latent safety threats, safety huddle systematic review, second victim peer support, health equity dashboard, sustainability of healthcare programs, health equity adjustment value-based purchasing, conflict management framework.
+- 24 notices PubMed nouvelles lues (résumé complet) et citées. Les citations sont reprises de esummary pour éviter toute erreur d'auteur.
+- Sources officielles lues : CFQ (recommandation sur la leadership, juin 2025, et communiqué du 29 septembre 2025), Conseil fédéral (convention de qualité, 22 mai 2024), H+ (page de la convention de qualité), BFEG (Logib et obligation d'analyse salariale vérifiée), CFR (communiqué TANGRAM n° 50, 6 novembre 2026), Direction de la santé du canton de Zurich (5 mai 2026), Grand Conseil de Genève (QUE 2257-A, réponse du Conseil d'État du 19 novembre 2025), rapport BDO sur la gouvernance de l'Hôpital Riviera-Chablais mandaté par Vaud et le Valais (21 août 2020), fiche des CMS sur la règle IPPS 2026.
+- Outils ouverts et lus : Schwartz Center, Point of Care Foundation, IHI (gouvernance de la qualité par les conseils, Joy in Work), National Guardian's Office, Logib, PSAT et CSAT, boîte à outils EBCD de Picker, fiche RACI de l'Université McGill, Project Implicit.
+- Presse lue : SRF (USZ, 5 mai 2026 ; culture de l'erreur, 29 août 2020), swissinfo.ch (Obsan, 18 décembre 2025 ; Lausanne, 2021 et 2024), The Conversation (2024), CBS News (2022), AHA News (2025).
+
+### Établissements nommés
+
+- Hôpital universitaire de Zurich : constat du canton de Zurich et de SRF.
+- Hôpitaux universitaires de Genève : constat du Conseil d'État genevois. Les communiqués des HUG et l'article du Temps (403) ne sont pas cités.
+- Hôpital Riviera-Chablais : constat de l'audit mandaté par les cantons de Vaud et du Valais, publié par l'État de Vaud.
+
+### Sources inaccessibles
+
+- Refusées à l'outil (403) : Le Temps, Becker's Hospital Review, Mississippi Today, Stateline, Worcester Business Journal, Fierce Healthcare, nurse.org, AHRQ (TeamSTEPPS, SOPS), Joint Commission, OCDE, Mersey Care. Pas de contournement.
+- Pages NHS England (15 Steps Challenge, WRES, modèle de pérennité) : réponse 202 sans contenu. Le 15 Steps Challenge et le WRES sont cités par PubMed.
+- Pages qui répondent 403 au script de contrôle et ont été lues par l'outil de recherche : admin.ch (communiqués), patientensicherheit.ch, liens doi déjà présents.
+
+### Angles morts
+
+- Pas d'article de presse lisible pour responsable-equite et regles-arbitrage-desaccords. Le champ `presse` y reste vide.
+- Le National Guardian's Office ferme le 30 juin 2026. Le lien reste en ligne et devra être revu.
+- Les étapes, durées et effectifs sont des propositions de rédaction fondées sur les guides cités. Elles ne sont pas des normes.
+- Aucune étude ne mesure l'effet d'un responsable de l'équité, d'un audit d'équité ou de règles d'arbitrage sur l'équité des soins reçus.

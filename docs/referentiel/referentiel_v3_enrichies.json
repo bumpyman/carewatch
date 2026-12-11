@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "formation-biais-implicites",
+    "titre": "Former aux biais implicites avec des attentes réalistes",
+    "theme": "formation",
+    "probleme": "Les établissements misent sur des formations aux biais implicites pour corriger des comportements discriminatoires.",
+    "en_pratique": "Utiliser la formation pour faire connaître les biais et les procédures de l'établissement, sans en attendre un changement durable des comportements. L'associer à des mesures structurelles comme les protocoles standardisés, les audits stratifiés et les critères écrits. Mesurer les résultats pour les patient·e·s plutôt que la satisfaction des participant·e·s.",
+    "pour_qui": [
+      "rh",
+      "qualite",
+      "direction"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "motif:ethnicity",
+      "motif:gender",
+      "motif:weight",
+      "motif:age"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Un essai de 9 interventions auprès de 6321 participant·e·s montre une baisse immédiate des biais implicites, qui disparaît après quelques heures à quelques jours. Une méta-analyse trouve des effets faibles sur les mesures implicites et des changements de comportement négligeables. Une revue systématique appelle à la prudence et soutient plutôt des changements structurels. Une revue de 77 études de 2024 trouve des formations souvent données en une seule journée, d'environ 343 minutes en moyenne, sans validité démontrée.",
+    "limites": "Ces études portent surtout sur des étudiant·e·s et des tâches de laboratoire.",
+    "references": [
+      {
+        "texte": "Lai CK, Skinner AL, Cooley E et al. Reducing implicit racial preferences: II. Intervention effectiveness across time. J Exp Psychol Gen. 2016;145(8):1001-16. doi 10.1037/xge0000179 PMID 27454041",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27454041/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Forscher PS, Lai CK, Axt JR et al. A meta-analysis of procedures to change implicit measures. J Pers Soc Psychol. 2019;117(3):522-559. doi 10.1037/pspa0000160 PMID 31192631",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31192631/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "FitzGerald C, Martin A, Berner D et al. Interventions designed to reduce implicit prejudices and implicit stereotypes in real world contexts: a systematic review. BMC Psychol. 2019;7(1):29. doi 10.1186/s40359-019-0299-7 PMID 31097028",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31097028/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Hagiwara N, Duffy C, Cyrus J et al. The nature and validity of implicit bias training for health care providers and trainees: A systematic review. Sci Adv. 2024;10(33):eado5957. doi 10.1126/sciadv.ado5957 PMID 39141723",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39141723/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale contre le racisme (CFR). Racisme et santé : héritage historique et réalités contemporaines. Communiqué sur la revue TANGRAM n° 50, 6 novembre 2026.",
+        "url": "https://www.admin.ch/fr/newnsb/AooFR8a2mDmH",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "triage-douleur-equitable",
+      "recrutement-structure",
+      "formation-antiracisme"
+    ],
+    "exemples": [],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout d'une revue systématique de 2024 et du communiqué de la CFR."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Fixer le but et la mesure",
+        "qui": "responsable qualité avec les RH",
+        "comment": "Écrire en une page le but de la formation. Choisir 2 ou 3 indicateurs de soins par groupe, par exemple le délai d'antalgie par langue ou les plaintes pour discrimination. Mesurer la situation de départ sur les 6 derniers mois.",
+        "livrable": "fiche d'objectifs et mesure de départ"
+      },
+      {
+        "titre": "Construire le module avec des cas réels",
+        "qui": "formateur·rice·s et 2 ou 3 patient·e·s partenaires",
+        "comment": "Partir de 4 à 6 cas cliniques réels et anonymisés du service. Demander pour chaque cas si la décision aurait changé pour une personne d'un autre sexe, d'une autre origine ou d'un autre âge. Prévoir 2 heures plutôt qu'une journée isolée.",
+        "livrable": "module de 2 heures"
+      },
+      {
+        "titre": "Former par petits groupes et répéter",
+        "qui": "cadres de service",
+        "comment": "Réunir des groupes de 8 à 12 personnes de plusieurs métiers. Ajouter un rappel de 30 minutes en colloque tous les 6 mois, avec un cas récent du service.",
+        "livrable": "calendrier sur 2 ans"
+      },
+      {
+        "titre": "Relier chaque session à une procédure",
+        "qui": "responsable qualité",
+        "comment": "Présenter dans chaque session un protocole standardisé du service, par exemple pour la douleur ou le triage, et le canal de signalement. Choisir avec chaque équipe 1 décision à standardiser dans l'année.",
+        "livrable": "liste des protocoles à créer ou à revoir"
+      },
+      {
+        "titre": "Évaluer sur les résultats des patient·e·s",
+        "qui": "équipe qualité et données",
+        "comment": "Comparer les indicateurs par groupe 6 et 12 mois après. Ne pas juger la formation sur la satisfaction des participant·e·s ou sur un score de test implicite.",
+        "livrable": "rapport à 12 mois"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Project Implicit",
+        "type": "test en ligne",
+        "url": "https://implicit.harvard.edu/implicit/",
+        "description": "Tests d'association implicite gratuits, proposés par un projet de recherche lié à l'Université Harvard. Utiles pour ouvrir la discussion. À ne pas utiliser pour évaluer une personne.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Revue TANGRAM n° 50, Racisme et santé",
+        "type": "revue",
+        "url": "https://www.admin.ch/fr/newnsb/AooFR8a2mDmH",
+        "description": "Numéro de la Commission fédérale contre le racisme consacré au racisme dans la santé en Suisse. Il appelle à renforcer la formation, la documentation des discriminations et la prévention.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Remplacer une partie du jugement individuel par un protocole standardisé. Après un protocole de récupération rapide après césarienne, les écarts de douleur entre groupes ne sont plus observés en mouvement aux jours 1 et 2.",
+        "references": [
+          {
+            "texte": "Felder L, Cao CD, Konys C et al. Enhanced Recovery after Surgery Protocol to Improve Racial and Ethnic Disparities in Postcesarean Pain Management. Am J Perinatol. 2022;39(13):1375-1382. doi 10.1055/a-1799-5582 PMID 35292948",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35292948/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Former sur des cas cliniques réels en demandant comment le diagnostic aurait changé pour une personne de l'autre sexe. L'Université de Lausanne a lancé ce programme pilote en 2019.",
+        "references": [
+          {
+            "texte": "swissinfo.ch. Une université suisse s'attaque aux préjugés sexistes dans les facultés de médecine. 20 octobre 2021.",
+            "url": "https://swissinfo.ch/fre/une-universit%C3%A9-suisse-s-attaque-aux-pr%C3%A9jug%C3%A9s-sexistes-dans-les-facult%C3%A9s-de-m%C3%A9decine/47042672",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Écart entre groupes sur un indicateur de soins ciblé, par exemple le délai d'antalgie selon la langue",
+      "source": "dossier patient",
+      "frequence": "chaque semestre",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "presse": [
+      {
+        "titre": "Do implicit bias trainings on race improve health care? Not yet – but incorporating the latest science can help hospitals treat all patients equitably",
+        "media": "The Conversation",
+        "date": "2024-04-24",
+        "url": "https://theconversation.com/do-implicit-bias-trainings-on-race-improve-health-care-not-yet-but-incorporating-the-latest-science-can-help-hospitals-treat-all-patients-equitably-226289",
+        "constat": "Selon les responsables de la revue de 77 études, la plupart des formations tiennent en une session d'environ 5,5 heures. Elles demandent de les juger sur les résultats des patient·e·s.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Une université suisse s'attaque aux préjugés sexistes dans les facultés de médecine",
+        "media": "swissinfo.ch",
+        "date": "2021-10-20",
+        "url": "https://swissinfo.ch/fre/une-universit%C3%A9-suisse-s-attaque-aux-pr%C3%A9jug%C3%A9s-sexistes-dans-les-facult%C3%A9s-de-m%C3%A9decine/47042672",
+        "constat": "Selon l'article, une étude pilote lausannoise de 2017 montre que des étudiant·e·s attribuent plus souvent les symptômes des patientes à des causes psychologiques.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "A Lausanne, réflexion sur le racisme dans le domaine de la santé",
+        "media": "swissinfo.ch (Keystone-ATS)",
+        "date": "2024-03-19",
+        "url": "https://www.swissinfo.ch/fre/a-lausanne,-r%C3%A9flexion-sur-le-racisme-dans-le-domaine-de-la-sant%C3%A9/73790815",
+        "constat": "La Ville de Lausanne consacre sa semaine contre le racisme à la santé. Le délégué à l'intégration décrit un racisme souvent indirect ou inconscient dans les soins.",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "securite-psychologique",
+    "titre": "Construire la sécurité psychologique des équipes",
+    "theme": "climat",
+    "probleme": "Des membres d'équipe se taisent sur des erreurs ou des comportements inacceptables par peur d'être jugé·e·s.",
+    "en_pratique": "Former les cadres à poser des questions ouvertes, à remercier les personnes qui signalent un problème et à reconnaître leurs propres erreurs. Inclure la sécurité psychologique dans les entretiens annuels des cadres. Mesurer le climat chaque année par équipe et discuter les résultats avec elle.",
+    "pour_qui": [
+      "direction",
+      "equipe",
+      "rh"
+    ],
+    "declencheurs": [
+      "indicateur:securite_parler",
+      "indicateur:renonce_declarer",
+      "indicateur:leadership",
+      "indicateur:epuisement"
+    ],
+    "niveau": "Preuves mitigées",
+    "pourquoi": "Une étude fondatrice de 51 équipes associe la sécurité psychologique aux comportements d'apprentissage. Une revue en santé identifie le soutien des cadres et la qualité des relations comme facteurs clés. Une revue des interventions trouve des résultats inconstants, limités par l'absence de mesures objectives.",
+    "limites": "Les interventions purement éducatives changent peu des habitudes de silence bien ancrées.",
+    "references": [
+      {
+        "texte": "Edmondson A. Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly. 1999;44(2):350-383. doi 10.2307/2666999 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.2307/2666999",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "O'donovan R, Mcauliffe E. A systematic review of factors that enable psychological safety in healthcare teams. Int J Qual Health Care. 2020;32(4):240-250. doi 10.1093/intqhc/mzaa025 PMID 32232323",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32232323/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "O'Donovan R, McAuliffe E. A systematic review exploring the content and outcomes of interventions to improve psychological safety, speaking up and voice behaviour. BMC Health Serv Res. 2020;20(1):101. doi 10.1186/s12913-020-4931-2 PMID 32041595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32041595/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Taylor C, Xyrichis A, Leamy MC et al. Can Schwartz Center Rounds support healthcare staff with emotional challenges at work, and how do they compare with other interventions aimed at providing similar support? A systematic review and scoping reviews. BMJ Open. 2018;8(10):e024254. doi 10.1136/bmjopen-2018-024254 PMID 30341142",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30341142/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Franklin BJ, Gandhi TK, Bates DW et al. Impact of multidisciplinary team huddles on patient safety: a systematic review and proposed taxonomy. BMJ Qual Saf. 2020;29(10):1-2. doi 10.1136/bmjqs-2019-009911 PMID 32265256",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32265256/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale pour la qualité (CFQ). Renforcer la leadership pour la qualité dans le système de santé suisse. Recommandation. Berne, juin 2025.",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "programme-speak-up",
+      "culture-juste",
+      "visites-securite-direction"
+    ],
+    "exemples": [],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Mesurer le climat de départ",
+        "qui": "RH et équipe qualité",
+        "comment": "Diffuser un questionnaire anonyme de 7 questions sur la sécurité psychologique, par équipe. Prévoir 10 minutes pour y répondre. Publier un résultat seulement pour les équipes d'au moins 10 réponses.",
+        "livrable": "résultats par équipe"
+      },
+      {
+        "titre": "Restituer les résultats à chaque équipe",
+        "qui": "cadre de l'équipe avec un·e animateur·rice externe",
+        "comment": "Organiser une séance de 60 minutes dans le mois qui suit. Laisser l'équipe choisir 1 ou 2 actions. Noter les actions avec un·e responsable et une date.",
+        "livrable": "plan d'action de l'équipe"
+      },
+      {
+        "titre": "Former les cadres aux gestes de base",
+        "qui": "RH et formation continue",
+        "comment": "Atelier d'une demi-journée avec jeux de rôle. Poser des questions ouvertes, remercier la personne qui signale, parler de ses propres erreurs. Suivi en binôme pendant 3 mois.",
+        "livrable": "cadres formé·e·s et suivi en binôme"
+      },
+      {
+        "titre": "Tenir un briefing quotidien de sécurité",
+        "qui": "cadres de proximité",
+        "comment": "Réunir l'équipe 10 à 15 minutes chaque jour à heure fixe, avec chaque métier présent. Demander quel risque guette la journée. Noter les points ouverts sur un tableau visible.",
+        "livrable": "tableau des points ouverts"
+      },
+      {
+        "titre": "Ouvrir un espace de parole mensuel",
+        "qui": "2 animateur·rice·s formé·e·s",
+        "comment": "Organiser une heure par mois, ouverte à tout le personnel, sur le modèle des Schwartz Rounds. 3 ou 4 collègues racontent une situation vécue. Personne n'est obligé de parler.",
+        "livrable": "programme annuel des séances"
+      },
+      {
+        "titre": "Refaire la mesure chaque année",
+        "qui": "RH",
+        "comment": "Répéter le questionnaire au même moment de l'année. Intégrer le résultat de l'équipe et les actions menées dans l'entretien annuel du cadre.",
+        "livrable": "comparaison annuelle par équipe"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Schwartz Rounds",
+        "type": "programme",
+        "url": "https://www.theschwartzcenter.org/programs/schwartz-rounds/",
+        "description": "Programme du Schwartz Center. Séances animées par des personnes formées, où le personnel parle de la dimension émotionnelle du travail. Plus de 700 organisations l'utilisent selon le centre.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Point of Care Foundation, Schwartz Rounds",
+        "type": "guide",
+        "url": "https://www.pointofcarefoundation.org.uk/our-work/schwartz-rounds/",
+        "description": "Organisation qui soutient les Schwartz Rounds au Royaume-Uni et en Irlande depuis 2009. Guide d'organisation et évaluation publiée en 2018.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "IHI Framework for Improving Joy in Work",
+        "type": "guide",
+        "url": "https://www.ihi.org/library/white-papers/ihi-framework-improving-joy-work",
+        "description": "Guide de l'Institute for Healthcare Improvement (2017). Il commence par demander aux équipes quelles choses comptent pour elles. Téléchargement après un formulaire.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "CFQ, Renforcer la leadership pour la qualité",
+        "type": "recommandation",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "description": "Recommandation fédérale de 2025. Elle demande une culture où l'on parle ouvertement des erreurs, à commencer par les cadres.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Schwartz Rounds. Un espace mensuel ouvert à tout le personnel, sans obligation de parler. Les participant·e·s décrivent plus d'empathie et de meilleures relations d'équipe. Les études restent de qualité faible à moyenne.",
+        "references": [
+          {
+            "texte": "Taylor C, Xyrichis A, Leamy MC et al. Can Schwartz Center Rounds support healthcare staff with emotional challenges at work, and how do they compare with other interventions aimed at providing similar support? A systematic review and scoping reviews. BMJ Open. 2018;8(10):e024254. doi 10.1136/bmjopen-2018-024254 PMID 30341142",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30341142/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Maben J, Taylor C, Reynolds E et al. Realist evaluation of Schwartz rounds® for enhancing the delivery of compassionate healthcare: understanding how they work, for whom, and in what contexts. BMC Health Serv Res. 2021;21(1):709. doi 10.1186/s12913-021-06483-4 PMID 34275468",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34275468/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Simulation in situ dans le service réel. Elle révèle des risques latents, souvent de matériel et de travail d'équipe. Un pilote italien de 2026 l'intègre à l'analyse des événements graves et rapporte plus de sécurité psychologique perçue.",
+        "references": [
+          {
+            "texte": "Grace MA, O'Malley R. Using In Situ Simulation to Identify Latent Safety Threats in Emergency Medicine: A Systematic Review. Simul Healthc. 2024;19(4):243-253. doi 10.1097/SIH.0000000000000748 PMID 37725494",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37725494/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Silvagni D, Spada S, Berveglieri V et al. Sim-SEA: Integrating Significant Event Audit and In Situ Simulation to Support Patient Safety Learning and Organizational Change-A Prospective Single-Center Pilot Study in Pediatric Emergency Care. Healthcare (Basel). 2026;14(21). doi 10.3390/healthcare14213810 PMID 43028830",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43028830/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Briefings quotidiens de sécurité en équipe pluriprofessionnelle. Sur 12 études avec des tests statistiques complets, 11 rapportent une amélioration d'au moins un résultat. Les plans d'étude sont surtout avant-après.",
+        "references": [
+          {
+            "texte": "Franklin BJ, Gandhi TK, Bates DW et al. Impact of multidisciplinary team huddles on patient safety: a systematic review and proposed taxonomy. BMJ Qual Saf. 2020;29(10):1-2. doi 10.1136/bmjqs-2019-009911 PMID 32265256",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32265256/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Score moyen de sécurité psychologique par équipe et part des équipes en progrès",
+      "source": "questionnaire au personnel",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "indicateur:securite_parler"
+    },
+    "presse": [
+      {
+        "titre": "Patientensicherheit im Fokus - Fehlende Fehlerkultur in vielen Schweizer Spitälern",
+        "media": "SRF",
+        "date": "2020-08-29",
+        "url": "https://www.srf.ch/news/schweiz/patientensicherheit-im-fokus-fehlende-fehlerkultur-in-vielen-schweizer-spitaelern",
+        "constat": "Selon SRF, les erreurs restent un tabou dans de nombreux hôpitaux suisses. Moins de la moitié des hôpitaux utilisent le système volontaire de déclaration CIRS.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Skandal in USZ-Herzklinik - Problematische Eingriffe und Todesfälle: Bericht belegt Vorwürfe",
+        "media": "SRF",
+        "date": "2026-05-05",
+        "url": "https://www.srf.ch/news/schweiz/neuer-untersuchungsbericht-unispital-zuerich-bestaetigt-schwere-fehler-in-der-herzchirurgie",
+        "constat": "Selon SRF, un médecin lanceur d'alerte a informé les autorités et les médias en 2020. L'Hôpital universitaire de Zurich prévoit un système de signalement des abus.",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "culture-juste",
+    "titre": "Instaurer une culture juste après une erreur",
+    "theme": "climat",
+    "probleme": "Des collaborateur·rice·s ne déclarent plus leurs erreurs par crainte de sanctions.",
+    "en_pratique": "Adopter une procédure écrite qui distingue l'erreur humaine, le comportement à risque et la faute délibérée. Analyser d'abord les causes liées au système et soutenir les personnes impliquées. Associer les RH, la qualité et les partenaires sociaux à la procédure. Suivre le nombre de déclarations et les sanctions prononcées.",
+    "pour_qui": [
+      "direction",
+      "rh",
+      "qualite",
+      "federal"
+    ],
+    "declencheurs": [
+      "indicateur:renonce_declarer",
+      "indicateur:represailles",
+      "indicateur:securite_parler",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue de la portée de 2026 recense des interventions de culture juste et restauratrice et appelle à de meilleures méthodes d'évaluation. Une étude dans un trust du NHS décrit, après le passage à une culture juste et restauratrice, moins de suspensions et de licenciements et plus de déclarations d'événements. La Commission fédérale pour la qualité recommande de protéger les systèmes de déclaration des erreurs.",
+    "limites": "Les données d'effet viennent surtout d'études avant-après sans groupe témoin.",
+    "references": [
+      {
+        "texte": "Brown K, Danby G, D'Souza N et al. Just culture and restorative just culture in healthcare settings: a scoping review of interventions, activities, factors and outcomes. BMC Health Serv Res. 2026;26(1). doi 10.1186/s12913-026-14095-z PMID 41612347",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41612347/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kaur M, De Boer RJ, Oates A, Rafferty J, Dekker S. Restorative Just Culture: a Study of the Practical and Economic Effects of Implementing Restorative Justice in an NHS Trust. MATEC Web of Conferences. 2019;273:01007. doi 10.1051/matecconf/201927301007 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.1051/matecconf/201927301007",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale pour la qualité (CFQ). Promotion de la culture juste dans le système de santé suisse. Recommandation. Berne, juin 2025.",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/dRz2-CuI5zRj/Empfehlungen_Just-Culture_EQK_FR.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Fondation Sécurité des patients Suisse. Just Culture. Page officielle.",
+        "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Ong TSK, Goh CN, Tan EKYE et al. Second Victim Syndrome Among Healthcare Professionals: A Systematic Review of Interventions and Outcomes. J Healthc Leadersh. 2025;17:225-239. doi 10.2147/JHL.S526565 PMID 40485771",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40485771/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Schrøder K, Bovil T, Jørgensen JS et al. Evaluation of'the Buddy Study', a peer support program for second victims in healthcare: a survey in two Danish hospital departments. BMC Health Serv Res. 2022;22(1):566. doi 10.1186/s12913-022-07973-9 PMID 35477365",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35477365/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "securite-psychologique",
+      "canal-signalement-retour",
+      "prevention-represailles"
+    ],
+    "exemples": [
+      {
+        "texte": "Un trust de santé mentale et communautaire du NHS a introduit en 2016 une culture juste et apprenante pour revoir sa réponse aux incidents et aux plaintes contre le personnel.",
+        "url": "https://doi.org/10.1051/matecconf/201927301007",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "La Fondation Sécurité des patients Suisse a réalisé une étude de faisabilité sur la culture juste, sur mandat de la Commission fédérale pour la qualité.",
+        "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Écrire la procédure",
+        "qui": "direction, RH, qualité et partenaires sociaux",
+        "comment": "Rédiger en 3 ou 4 séances un arbre de décision qui distingue l'erreur humaine, le comportement à risque et la faute délibérée. S'appuyer sur la recommandation de la CFQ. Faire valider par la direction et les partenaires sociaux.",
+        "livrable": "procédure validée"
+      },
+      {
+        "titre": "Analyser d'abord le système",
+        "qui": "équipe qualité",
+        "comment": "Pour chaque événement grave, analyser les causes en 30 à 45 jours avec les personnes impliquées. Ne prendre aucune mesure disciplinaire avant la fin de l'analyse, sauf danger immédiat ou faute délibérée.",
+        "livrable": "rapport d'analyse avec actions"
+      },
+      {
+        "titre": "Soutenir les personnes impliquées",
+        "qui": "pair·e·s aidant·e·s formé·e·s",
+        "comment": "Former un réseau de pair·e·s par un séminaire de 2 heures, comme dans le programme danois Buddy. Proposer un contact dans les 24 heures après l'événement. Orienter vers un soutien psychologique si besoin.",
+        "livrable": "réseau de pair·e·s et procédure de contact"
+      },
+      {
+        "titre": "Informer la patiente ou le patient",
+        "qui": "médecin responsable avec un·e cadre",
+        "comment": "Organiser un entretien dans les jours qui suivent l'événement. Expliquer les faits connus, présenter des excuses et dire quelles suites seront données.",
+        "livrable": "compte rendu de l'entretien"
+      },
+      {
+        "titre": "Suivre déclarations et sanctions",
+        "qui": "RH et qualité",
+        "comment": "Compter chaque trimestre les déclarations, les délais d'analyse et les sanctions. Présenter les chiffres à la direction et aux partenaires sociaux.",
+        "livrable": "tableau trimestriel"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "CFQ, Promotion de la culture juste",
+        "type": "recommandation",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/dRz2-CuI5zRj/Empfehlungen_Just-Culture_EQK_FR.pdf",
+        "description": "Recommandation de la Commission fédérale pour la qualité (2025), avec des mesures pour la Confédération, les cantons et les établissements.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Fondation Sécurité des patients Suisse, Just Culture",
+        "type": "guide",
+        "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
+        "description": "Page de la fondation avec l'étude de faisabilité sur la culture juste réalisée pour la CFQ.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Soutien par les pair·e·s après un événement indésirable. Une revue de 15 études trouve un bénéfice constant à court terme sur la détresse et l'isolement. Les effets à long terme restent incertains.",
+        "references": [
+          {
+            "texte": "Ong TSK, Goh CN, Tan EKYE et al. Second Victim Syndrome Among Healthcare Professionals: A Systematic Review of Interventions and Outcomes. J Healthc Leadersh. 2025;17:225-239. doi 10.2147/JHL.S526565 PMID 40485771",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40485771/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Schrøder K, Bovil T, Jørgensen JS et al. Evaluation of'the Buddy Study', a peer support program for second victims in healthcare: a survey in two Danish hospital departments. BMC Health Serv Res. 2022;22(1):566. doi 10.1186/s12913-022-07973-9 PMID 35477365",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35477365/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Culture juste et restauratrice. Un trust du NHS a revu en 2016 sa réponse aux incidents et aux plaintes contre le personnel. Il décrit ensuite moins de suspensions et de licenciements et plus de déclarations.",
+        "references": [
+          {
+            "texte": "Brown K, Danby G, D'Souza N et al. Just culture and restorative just culture in healthcare settings: a scoping review of interventions, activities, factors and outcomes. BMC Health Serv Res. 2026;26(1). doi 10.1186/s12913-026-14095-z PMID 41612347",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41612347/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Kaur M, De Boer RJ, Oates A, Rafferty J, Dekker S. Restorative Just Culture: a Study of the Practical and Economic Effects of Implementing Restorative Justice in an NHS Trust. MATEC Web of Conferences. 2019;273:01007. doi 10.1051/matecconf/201927301007 (métadonnées et résumé vérifiés via Crossref)",
+            "url": "https://doi.org/10.1051/matecconf/201927301007",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Nombre de déclarations d'événements et part suivie d'une sanction",
+      "source": "système de déclaration des incidents et RH",
+      "frequence": "chaque trimestre",
+      "indicateur_carewatch": "indicateur:renonce_declarer"
+    },
+    "presse": [
+      {
+        "titre": "Guilty verdict for former nurse in death of woman accidentally given wrong medication sets 'dangerous precedent,' nurses warn",
+        "media": "CBS News (avec AP)",
+        "date": "2022-03-30",
+        "url": "https://www.cbsnews.com/news/radonda-vaught-nurse-guilty-death-wrong-drug-dangerous-precedent-nurses/",
+        "constat": "Aux États-Unis, une infirmière qui avait déclaré elle-même son erreur est condamnée pénalement. Des organisations de soins craignent moins de déclarations honnêtes.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Patientensicherheit im Fokus - Fehlende Fehlerkultur in vielen Schweizer Spitälern",
+        "media": "SRF",
+        "date": "2020-08-29",
+        "url": "https://www.srf.ch/news/schweiz/patientensicherheit-im-fokus-fehlende-fehlerkultur-in-vielen-schweizer-spitaelern",
+        "constat": "Selon SRF, environ un tiers des hôpitaux suisses n'ont pas de processus pour déclarer même les incidents graves.",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "responsable-equite",
+    "titre": "Nommer un·e responsable de l'équité avec des moyens",
+    "theme": "gouvernance",
+    "probleme": "Les engagements d'équité restent sans pilote ni budget.",
+    "en_pratique": "Nommer un·e membre de la direction responsable de l'équité, avec un mandat écrit, un budget et un rapport annuel au conseil. Créer un comité qui réunit RH, qualité, soins et patient·e·s partenaires. Fixer des objectifs chiffrés et datés.",
+    "pour_qui": [
+      "direction",
+      "conseil",
+      "rh"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:leadership",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une étude de 708 entreprises sur 30 ans montre que désigner des responsables de la diversité produit les progrès les plus larges dans la diversité des cadres, et renforce l'effet des autres mesures. L'IHI place la priorité stratégique et les structures dédiées parmi les cinq composantes de l'équité. Aux États-Unis, une enquête de 2023 auprès de 363 responsables de l'équité d'hôpitaux trouve que 8,3% y consacrent tout leur temps et que 14,4% disposent d'un budget suffisant. Le manque de personnel est l'obstacle le plus cité (81,5%).",
+    "limites": "Les données viennent d'entreprises privées américaines et non d'établissements de soins.",
+    "references": [
+      {
+        "texte": "Kalev A, Dobbin F, Kelly E. Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies. American Sociological Review. 2006;71(4):589-617. doi 10.1177/000312240607100404 (métadonnées et résumé vérifiés via Crossref)",
+        "url": "https://doi.org/10.1177/000312240607100404",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Weissman JS, Adler RR, Ilkhani S et al. The Rise of the Hospital Chief Equity Officer-A National Survey of Early Experiences and Attributes. J Gen Intern Med. 2025;40(11):2523-2536. doi 10.1007/s11606-025-09453-2 PMID 40050555",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40050555/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Tan-McGrory A, Bey A, Cowden JD et al. Establishing a Health Equity Office: The Importance of Recentering Equity. Health Equity. 2024;8(1):538-553. doi 10.1089/heq.2024.0004 PMID 40125359",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40125359/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "conseil-supervision-equite",
+      "formation-antiracisme",
+      "tableau-bord-equite"
+    ],
+    "exemples": [],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout d'une enquête nationale de 2025 sur les responsables de l'équité. Presse étrangère consultée inaccessible au robot, donc non citée."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Écrire le mandat",
+        "qui": "conseil et direction générale",
+        "comment": "Rédiger un mandat d'une page avec les objectifs, les pouvoirs, l'accès aux données d'équité et le rattachement direct à la direction générale. Le faire signer par la présidence du conseil.",
+        "livrable": "mandat signé"
+      },
+      {
+        "titre": "Donner du temps et un budget",
+        "qui": "direction générale",
+        "comment": "Fixer par écrit le taux d'activité consacré à l'équité et une ligne budgétaire annuelle. Prévoir l'appui d'un·e analyste de données.",
+        "livrable": "budget annuel de l'équité"
+      },
+      {
+        "titre": "Créer le comité de l'équité",
+        "qui": "responsable de l'équité",
+        "comment": "Réunir 8 à 12 personnes, dont RH, qualité, soins, médecins, 2 patient·e·s partenaires et 1 représentant·e du personnel. Se réunir tous les 2 mois.",
+        "livrable": "règlement et calendrier du comité"
+      },
+      {
+        "titre": "Fixer 3 objectifs chiffrés et datés",
+        "qui": "comité de l'équité",
+        "comment": "Partir du tableau de bord d'équité. Choisir 3 écarts à réduire en 2 ans, avec un·e responsable par objectif.",
+        "livrable": "objectifs inscrits au plan stratégique"
+      },
+      {
+        "titre": "Rendre compte au conseil",
+        "qui": "responsable de l'équité",
+        "comment": "Présenter chaque année un rapport écrit au conseil. Publier un résumé sur le site de l'établissement.",
+        "livrable": "rapport annuel public"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "IHI, Achieving Health Equity",
+        "type": "guide",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "description": "Guide de l'Institute for Healthcare Improvement sur les cinq composantes de l'équité dans un établissement.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
+        "type": "logiciel",
+        "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+        "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Un bureau de l'équité central dans l'établissement. Des hôpitaux pédiatriques des États-Unis et du Canada décrivent un bureau qui coordonne les actions, évite le travail en silos et pilote les indicateurs d'équité.",
+        "references": [
+          {
+            "texte": "Tan-McGrory A, Bey A, Cowden JD et al. Establishing a Health Equity Office: The Importance of Recentering Equity. Health Equity. 2024;8(1):538-553. doi 10.1089/heq.2024.0004 PMID 40125359",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40125359/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des objectifs d'équité atteints à l'échéance",
+      "source": "rapport annuel au conseil",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "maturite:gouvernance"
+    },
+    "presse": []
+  },
+  {
+    "id": "conseil-supervision-equite",
+    "titre": "Faire superviser la culture et l'équité par le conseil",
+    "theme": "gouvernance",
+    "probleme": "Le conseil d'administration suit les finances et peu la culture, la sécurité et l'équité.",
+    "en_pratique": "Inscrire la culture, la sécurité et l'équité à chaque séance du conseil, avec un tableau de bord commun. Former les membres du conseil à la qualité et à l'équité. Nommer un·e membre du conseil responsable du suivi des signalements et des alertes.",
+    "pour_qui": [
+      "conseil",
+      "direction"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:leadership",
+      "alerte:sans_decision",
+      "alerte:rouverte"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une enquête auprès de conseils d'hôpitaux américains trouve que moins de la moitié placent la qualité parmi leurs deux priorités, avec de fortes différences entre hôpitaux performants et peu performants. Une revue associe une supervision efficace à un leadership engagé, des objectifs mesurables et des membres formés. En Suisse, la CFQ recommande en 2025 que le plus haut niveau de direction porte la responsabilité globale de la qualité et de la sécurité, et demande régulièrement des rapports.",
+    "limites": "Les études sont observationnelles et ne prouvent pas un lien de cause à effet.",
+    "references": [
+      {
+        "texte": "Jha A, Epstein A. Hospital governance and the quality of care. Health Aff (Millwood). 2010;29(1):182-7. doi 10.1377/hlthaff.2009.0297 PMID 19897509",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19897509/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Millar R, Mannion R, Freeman T et al. Hospital board oversight of quality and patient safety: a narrative review and synthesis of recent empirical research. Milbank Q. 2013;91(4):738-70. doi 10.1111/1468-0009.12032 PMID 24320168",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24320168/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Braithwaite J, Herkes J, Ludlow K et al. Association between organisational and workplace cultures, and patient outcomes: systematic review. BMJ Open. 2017;7(11):e017708. doi 10.1136/bmjopen-2017-017708 PMID 29122796",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29122796/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale pour la qualité (CFQ). Renforcer la leadership pour la qualité dans le système de santé suisse. Recommandation. Berne, juin 2025.",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Martin GP, Chew S, Dixon-Woods M. Uncovering, creating or constructing problems? Enacting a new role to support staff who raise concerns about quality and safety in the English National Health Service. Health (London). 2021;25(6):757-774. doi 10.1177/1363459319901296 PMID 31984819",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31984819/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Direction de la santé du canton de Zurich. Stellungnahme zum Bericht der vom Spitalrat des USZ eingesetzten unabhängigen Untersuchungskommission UK 16-20. Communiqué, 5 mai 2026.",
+        "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "tableau-bord-equite",
+      "registre-decisions-actions",
+      "responsable-equite"
+    ],
+    "exemples": [
+      {
+        "texte": "La Direction de la santé du canton de Zurich écrit en mai 2026 que la sécurité des patient·e·s de la clinique de chirurgie cardiaque de l'Hôpital universitaire de Zurich n'était pas toujours garantie de 2016 à 2020. Elle juge grave l'erreur d'appréciation du conseil de l'hôpital au printemps 2020.",
+        "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de la recommandation de la CFQ (2025) et de l'exemple zurichois, constaté par le canton."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Fixer un point permanent à l'ordre du jour",
+        "qui": "présidence du conseil",
+        "comment": "Réserver 30 minutes à chaque séance pour la culture, la sécurité et l'équité. Utiliser le même tableau de bord à chaque fois.",
+        "livrable": "ordre du jour type"
+      },
+      {
+        "titre": "Ouvrir par un récit",
+        "qui": "secrétariat du conseil avec la qualité",
+        "comment": "Commencer le point par le récit d'un·e patient·e ou d'un·e employé·e, en 10 minutes, préparé avec la personne.",
+        "livrable": "programme annuel des récits"
+      },
+      {
+        "titre": "Former et auto-évaluer le conseil",
+        "qui": "présidence du conseil",
+        "comment": "Prévoir une demi-journée de formation par an sur la qualité, la sécurité et l'équité. Remplir chaque année un outil d'auto-évaluation de la supervision de la qualité.",
+        "livrable": "résultat de l'auto-évaluation"
+      },
+      {
+        "titre": "Nommer un·e membre référent·e des alertes",
+        "qui": "conseil",
+        "comment": "Désigner un·e membre qui reçoit chaque trimestre un rapport anonymisé des signalements et de leurs suites. Cette personne peut être saisie directement par le personnel.",
+        "livrable": "rapport trimestriel des alertes"
+      },
+      {
+        "titre": "Aller sur le terrain",
+        "qui": "membres du conseil",
+        "comment": "Faire 2 visites par an et par membre, avec un·e patient·e partenaire. Parler avec les équipes sans la présence de leurs cadres.",
+        "livrable": "compte rendu des visites"
+      },
+      {
+        "titre": "Vérifier les assurances de la direction",
+        "qui": "conseil",
+        "comment": "Commander chaque année une revue externe sur un thème, par exemple la mortalité, les plaintes ou le climat de travail. Comparer ses constats avec les rapports internes.",
+        "livrable": "rapport de revue externe"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "IHI, Framework for Effective Board Governance of Health System Quality",
+        "type": "guide",
+        "url": "https://www.ihi.org/resources/white-papers/framework-effective-board-governance-health-system-quality",
+        "description": "Cadre de l'IHI (2018) pour la supervision de la qualité par les conseils, avec un outil d'auto-évaluation. Téléchargement après un formulaire.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "CFQ, Renforcer la leadership pour la qualité",
+        "type": "recommandation",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "description": "Recommandation fédérale de 2025 sur la responsabilité de la direction pour la qualité et la sécurité.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "National Guardian's Office",
+        "type": "guide",
+        "url": "https://nationalguardian.org.uk/",
+        "description": "Ressources anglaises sur les Freedom to Speak Up Guardians, avec formations et guides. Le bureau ferme le 30 juin 2026 et une partie de ses activités passe à NHS England.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Freedom to Speak Up Guardians. En Angleterre, chaque trust désigne une personne qui aide le personnel à faire part de ses préoccupations. Plus de 1000 personnes exercent ce rôle. Une étude qualitative montre un rôle difficile à délimiter.",
+        "references": [
+          {
+            "texte": "Hughes H. Freedom to speak up - the role of freedom to speak up guardians and the National Guardian's Office in England. Future Healthc J. 2019;6(3):186-189. doi 10.7861/fhj.2019-0031 PMID 31660523",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31660523/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Martin GP, Chew S, Dixon-Woods M. Uncovering, creating or constructing problems? Enacting a new role to support staff who raise concerns about quality and safety in the English National Health Service. Health (London). 2021;25(6):757-774. doi 10.1177/1363459319901296 PMID 31984819",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31984819/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des séances du conseil avec un point culture, sécurité et équité suivi d'une décision",
+      "source": "procès-verbaux du conseil",
+      "frequence": "chaque semestre",
+      "indicateur_carewatch": "maturite:gouvernance"
+    },
+    "presse": [
+      {
+        "titre": "Skandal in USZ-Herzklinik - Problematische Eingriffe und Todesfälle: Bericht belegt Vorwürfe",
+        "media": "SRF",
+        "date": "2026-05-05",
+        "url": "https://www.srf.ch/news/schweiz/neuer-untersuchungsbericht-unispital-zuerich-bestaetigt-schwere-fehler-in-der-herzchirurgie",
+        "constat": "Selon SRF, l'enquête indépendante compte 68 à 74 décès de plus qu'attendu sur 4500 opérations de chirurgie cardiaque à l'Hôpital universitaire de Zurich. Trois membres du conseil de l'hôpital ont démissionné.",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "tableau-bord-equite",
+    "titre": "Suivre un tableau de bord d'équité",
+    "theme": "gouvernance",
+    "probleme": "Les écarts entre groupes de patient·e·s restent invisibles dans les indicateurs moyens.",
+    "en_pratique": "Ventiler les indicateurs clés, comme les délais, les plaintes et l'expérience patient, par langue, nationalité, âge, genre et handicap. Afficher les tendances dans le temps avec des cartes de contrôle. Présenter le tableau chaque trimestre à la direction et au conseil avec les actions décidées.",
+    "pour_qui": [
+      "qualite",
+      "direction",
+      "conseil",
+      "canton"
+    ],
+    "declencheurs": [
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement",
+      "maturite:gouvernance",
+      "motif:language",
+      "motif:nationality",
+      "motif:age",
+      "motif:gender",
+      "motif:disability"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Un tableau de bord d'équité aux urgences pédiatriques a révélé une attente plus longue de 15 minutes pour les familles hispanophones (81 contre 66 minutes). L'IHI recommande de faire de l'équité une priorité stratégique soutenue par des structures et des mesures.",
+    "limites": "Ces travaux décrivent la détection des écarts et peu leur réduction.",
+    "references": [
+      {
+        "texte": "Valderrama G, Fronk A, Overmann K et al. To Keep Us on Track: An Equity Dashboard for the Pediatric Emergency Department. Hosp Pediatr. 2025;15(12):978-985. doi 10.1542/hpeds.2025-008427 PMID 41242532",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41242532/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Yi S, Burke C, Reilly A et al. Designing and developing a digital equity dashboard for the emergency department. J Am Coll Emerg Physicians Open. 2023;4(4):e12997. doi 10.1002/emp2.12997 PMID 37397184",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37397184/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Kheyfets A, Vitek K, Conklin C et al. Development of a Maternal Equity Safety Bundle to Eliminate Racial Inequities in Massachusetts. Obstet Gynecol. 2023;142(4):831-839. doi 10.1097/AOG.0000000000005322 PMID 37734090",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37734090/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Grand Conseil de Genève. QUE 2257-A. Réponse du Conseil d'État à la question écrite urgente sur des faits racistes au département de réadaptation et de gériatrie des HUG. 19 novembre 2025.",
+        "url": "https://ge.ch/grandconseil/data/texte/QUE02257A.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "prems-stratifies",
+      "conseil-supervision-equite",
+      "publication-indicateurs"
+    ],
+    "exemples": [
+      {
+        "texte": "En novembre 2025, le Conseil d'État genevois indique que les Hôpitaux universitaires de Genève n'ont pas de statistiques consolidées sur les discriminations liées à la couleur de peau, à l'orientation sexuelle, au salaire ou à la carrière. Ils n'ont pas de statistiques sur l'origine des collaborateur·rice·s.",
+        "url": "https://ge.ch/grandconseil/data/texte/QUE02257A.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de l'exemple genevois, constaté par le Conseil d'État."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Choisir 6 à 10 indicateurs",
+        "qui": "responsable qualité avec 2 patient·e·s partenaires",
+        "comment": "Retenir des indicateurs déjà mesurés, par exemple les délais aux urgences, l'antalgie, les plaintes, l'expérience patient, les réadmissions et le recours à l'interprète.",
+        "livrable": "liste des indicateurs"
+      },
+      {
+        "titre": "Choisir les variables de ventilation",
+        "qui": "qualité et protection des données",
+        "comment": "Utiliser la langue, la nationalité, l'âge, le genre, le handicap et le type d'assurance quand ils sont disponibles. Masquer les groupes de moins de 10 personnes.",
+        "livrable": "règles de ventilation"
+      },
+      {
+        "titre": "Construire le tableau",
+        "qui": "informatique médicale",
+        "comment": "Mettre à jour les données chaque mois, ou chaque jour pour les urgences. Afficher les tendances avec des cartes de contrôle.",
+        "livrable": "tableau en ligne"
+      },
+      {
+        "titre": "Tester avec les utilisateur·rice·s",
+        "qui": "équipe qualité",
+        "comment": "Faire tester le tableau par 5 à 8 cadres et 2 patient·e·s partenaires. Mesurer la facilité d'usage avec un questionnaire court. Corriger avant la diffusion.",
+        "livrable": "version corrigée"
+      },
+      {
+        "titre": "Présenter chaque trimestre avec des décisions",
+        "qui": "direction et conseil",
+        "comment": "Présenter le tableau à la direction puis au conseil. Pour chaque écart présent 2 trimestres de suite, décider une action avec un·e responsable et une échéance dans le registre des décisions.",
+        "livrable": "décisions inscrites au registre"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
+        "type": "logiciel",
+        "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+        "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OFSP et Obsan, rapport sur les iniquités en santé 2025",
+        "type": "rapport",
+        "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
+        "description": "Rapport suisse qui analyse 30 indicateurs de santé par groupe. Utile pour choisir des variables comparables.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "ANQ, mesures nationales de la qualité",
+        "type": "questionnaire validé",
+        "url": "https://www.anq.ch/fr/",
+        "description": "Mesures obligatoires de la qualité dans les hôpitaux suisses, dont l'expérience des patient·e·s.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Tableau d'équité mis à jour chaque jour à partir du dossier électronique, aux urgences d'un hôpital de San Francisco. Les données sont ventilées par âge, origine, langue, orientation sexuelle et identité de genre, et tout le personnel peut les consulter.",
+        "references": [
+          {
+            "texte": "Yi S, Burke C, Reilly A et al. Designing and developing a digital equity dashboard for the emergency department. J Am Coll Emerg Physicians Open. 2023;4(4):e12997. doi 10.1002/emp2.12997 PMID 37397184",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37397184/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Paquet de mesures pour l'équité en maternité, construit par consensus au Massachusetts. Il commence par ventiler les données par origine, ethnie et langue.",
+        "references": [
+          {
+            "texte": "Kheyfets A, Vitek K, Conklin C et al. Development of a Maternal Equity Safety Bundle to Eliminate Racial Inequities in Massachusetts. Obstet Gynecol. 2023;142(4):831-839. doi 10.1097/AOG.0000000000005322 PMID 37734090",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37734090/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Nombre d'écarts entre groupes suivis d'une action décidée",
+      "source": "tableau de bord et registre des décisions",
+      "frequence": "chaque trimestre",
+      "indicateur_carewatch": "indicateur:discrimination_vecue"
+    },
+    "presse": [
+      {
+        "titre": "En matière de santé, certaines catégories de personnes sont désavantagées",
+        "media": "swissinfo.ch (SRF)",
+        "date": "2025-12-18",
+        "url": "https://www.swissinfo.ch/fre/le-meilleur-du-contenu-ssr/en-mati%c3%a8re-de-sant%c3%a9-certaines-cat%c3%a9gories-de-personnes-sont-d%c3%a9savantag%c3%a9es/90652921",
+        "constat": "Selon l'article, le rapport de l'Obsan analyse 30 indicateurs. Les personnes avec un handicap, sans papiers ou racisées sont mal couvertes par les données.",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "audit-equite",
+    "titre": "Conduire des audits d'équité indépendants",
+    "theme": "autorites",
+    "probleme": "Après des signalements graves, les établissements s'évaluent eux-mêmes sans regard extérieur.",
+    "en_pratique": "Mandater une instance indépendante pour auditer les plaintes, les signalements, les décisions RH et les indicateurs stratifiés. Publier un résumé des constats et un plan d'action daté. Programmer un audit de suivi après un an.",
+    "pour_qui": [
+      "canton",
+      "federal",
+      "conseil"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "alerte:sans_decision",
+      "alerte:rouverte",
+      "indicateur:represailles",
+      "indicateur:discrimination_vecue"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Aucune évaluation comparative des audits d'équité en établissement de soins n'a été trouvée. Une analyse des politiques anglaises montre que le diagnostic des écarts ne suffit pas sans obligations d'enquête, de moyens et d'action. L'IHI propose un outil d'auto-évaluation de l'équité.",
+    "limites": "La qualité de l'audit dépend de l'indépendance et des moyens de l'auditeur·rice.",
+    "references": [
+      {
+        "texte": "Reuben P, Wang W, Maniatopoulos G. From compliance to inclusion? An interpretive policy analysis of NHS workforce race equality policymaking, 1978-2023. J Health Serv Res Policy. 2026. 13558196261504675. doi 10.1177/13558196261504675 PMID 42989992",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42989992/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Bureau fédéral de l'égalité entre femmes et hommes (BFEG). Promoting equal pay with Logib. Page officielle.",
+        "url": "https://www.ebg.admin.ch/en/equal-pay-logib",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Grand Conseil de Genève. QUE 2257-A. Réponse du Conseil d'État à la question écrite urgente sur des faits racistes au département de réadaptation et de gériatrie des HUG. 19 novembre 2025.",
+        "url": "https://ge.ch/grandconseil/data/texte/QUE02257A.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Milner A, Baker E, Jeraj S et al. Race-ethnic and gender differences in representation within the English National Health Service: a quantitative analysis. BMJ Open. 2020;10(2):e034258. doi 10.1136/bmjopen-2019-034258 PMID 32060158",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32060158/",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "exigences-equite-contrats",
+      "perennisation-mesures",
+      "publication-indicateurs"
+    ],
+    "exemples": [
+      {
+        "texte": "En Angleterre, le régulateur CQC a fait en 2021 une inspection ciblée sans préavis des soins aux personnes vivant avec une drépanocytose dans un hôpital, après un décès évitable. Il a publié ses constats en février 2022.",
+        "url": "https://cqc.org.uk/news/releases/cqc-tells-north-middlesex-university-hospital-trust-make-improvements-its-services",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "En Suisse, les employeurs de 100 personnes ou plus doivent analyser l'égalité salariale entre femmes et hommes, la faire vérifier par un organe indépendant et informer le personnel du résultat. La Confédération met l'outil Logib à disposition gratuitement.",
+        "url": "https://www.ebg.admin.ch/en/equal-pay-logib",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Le Conseil d'État genevois indique en novembre 2025 que des faits de racisme signalés dans le département de réadaptation et de gériatrie des Hôpitaux universitaires de Genève ont donné lieu à une alerte interne puis à une enquête externe pour établir les faits.",
+        "url": "https://ge.ch/grandconseil/data/texte/QUE02257A.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Demande du mandant. Exemple vérifiable d'un contrôle externe ciblé sur un groupe de patient·e·s."
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de l'obligation légale suisse d'analyse salariale vérifiée et de l'exemple genevois, constaté par le Conseil d'État."
+      }
+    ],
+    "presse": [
+      {
+        "titre": "Inspector slams 'unacceptable' treatment of sickle cell patients at North Mid",
+        "media": "Enfield Dispatch",
+        "date": "2022-02-04",
+        "url": "https://enfielddispatch.co.uk/inspector-slams-unacceptable-treatment-of-sickle-cell-patients-at-north-mid/",
+        "constat": "Selon ce journal local, l'inspection fait suite au décès évitable d'un jeune homme de 21 ans en 2019. Le régulateur demande des améliorations pour les patient·e·s avec une maladie des globules rouges.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Evan Nathan Smith parents' disappointment at CQC report into North Middlesex University Hospital",
+        "media": "Leigh Day (communiqué d'avocat·e·s)",
+        "date": "2022-02-04",
+        "url": "https://www.leighday.co.uk/news/news/2022-news/evan-nathan-smith-parents-disappointment-at-cqc-report-into-north-middlesex-university-hospital",
+        "constat": "Selon ce communiqué, la CQC a fait une inspection ciblée sans préavis en août 2021. Elle juge que les améliorations après le décès de 2019 avancent trop lentement.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "titre": "Skandal in USZ-Herzklinik - Problematische Eingriffe und Todesfälle: Bericht belegt Vorwürfe",
+        "media": "SRF",
+        "date": "2026-05-05",
+        "url": "https://www.srf.ch/news/schweiz/neuer-untersuchungsbericht-unispital-zuerich-bestaetigt-schwere-fehler-in-der-herzchirurgie",
+        "constat": "Selon SRF, une commission d'enquête indépendante a établi des erreurs graves dans la clinique de chirurgie cardiaque de l'Hôpital universitaire de Zurich. L'hôpital a transmis les cas les plus graves au Ministère public.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Définir le mandat",
+        "qui": "canton ou conseil",
+        "comment": "Écrire le périmètre, par exemple plaintes, signalements, décisions RH et indicateurs ventilés. Fixer les questions, la durée de 3 à 6 mois et le droit d'accès aux données.",
+        "livrable": "mandat d'audit"
+      },
+      {
+        "titre": "Choisir un auditeur indépendant",
+        "qui": "canton ou conseil",
+        "comment": "Choisir une équipe sans lien avec la direction depuis au moins 3 ans. Y associer un·e patient·e partenaire et une personne formée à l'équité.",
+        "livrable": "contrat avec l'auditeur"
+      },
+      {
+        "titre": "Collecter les données",
+        "qui": "équipe d'audit",
+        "comment": "Analyser 3 ans de données. Mener 20 à 40 entretiens, dont des personnes qui ont signalé un problème. Diffuser un questionnaire anonyme au personnel. Ajouter l'analyse de l'égalité salariale.",
+        "livrable": "base de données de l'audit"
+      },
+      {
+        "titre": "Observer avec des patient·e·s",
+        "qui": "équipe d'audit et patient·e·s partenaires",
+        "comment": "Organiser des visites courtes de services par des patient·e·s, sur le modèle du 15 Steps Challenge. Noter les observations faites dès l'arrivée.",
+        "livrable": "notes de visite"
+      },
+      {
+        "titre": "Publier le résumé et le plan",
+        "qui": "conseil",
+        "comment": "Publier un résumé des constats dans les 2 mois. Joindre un plan d'action daté, avec un·e responsable par mesure.",
+        "livrable": "résumé public et plan daté"
+      },
+      {
+        "titre": "Faire un audit de suivi",
+        "qui": "même auditeur ou autre instance indépendante",
+        "comment": "Vérifier après 12 mois la mise en œuvre de chaque recommandation. Publier le résultat.",
+        "livrable": "rapport de suivi public"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Logib",
+        "type": "logiciel",
+        "url": "https://www.logib.admin.ch/",
+        "description": "Outil gratuit de la Confédération pour analyser l'égalité salariale entre femmes et hommes.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "IHI, Achieving Health Equity",
+        "type": "guide",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "description": "Guide de l'Institute for Healthcare Improvement, avec un outil d'auto-évaluation de l'équité.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Picker, EBCD Experience-Based Co-Design Toolkit",
+        "type": "guide",
+        "url": "https://picker.org/learning-develop/ebcd-experience-based-co-design-toolkit/",
+        "description": "Guide en 16 chapitres pour mener une co-conception avec patient·e·s et personnel, des entretiens filmés aux groupes de co-conception. Accès après inscription par courriel.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "15 Steps Challenge. Boîte à outils anglaise qui analyse les soins d'un service du point de vue des patient·e·s.",
+        "references": [
+          {
+            "texte": "Callard L, Williams A. The 15 steps challenge: a toolkit for good care. Nurs Manag (Harrow). 2012;19(8):14-8. doi 10.7748/nm2012.12.19.8.14.c9444 PMID 23285787",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23285787/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Workforce Race Equality Standard. Depuis 2015, les trusts du NHS publient 9 indicateurs comparant l'expérience du personnel noir et des minorités ethniques à celle des autres. Un quartier de Londres l'a adapté à la médecine de famille en 2019.",
+        "references": [
+          {
+            "texte": "Kalwij S. Workforce Race Equality Standard survey in general practice: Lewisham 2019. Br J Gen Pract. 2020;70(suppl 1). doi 10.3399/bjgp20X711125 PMID 32554642",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32554642/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Milner A, Baker E, Jeraj S et al. Race-ethnic and gender differences in representation within the English National Health Service: a quantitative analysis. BMJ Open. 2020;10(2):e034258. doi 10.1136/bmjopen-2019-034258 PMID 32060158",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32060158/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Co-conception fondée sur l'expérience. Dans 6 trusts anglais, 96 personnes, dont des patient·e·s et des proches, ont élaboré des recommandations pour réduire les écarts d'hospitalisation sous contrainte entre groupes.",
+        "references": [
+          {
+            "texte": "Mooney R, Joseph D, Mccabe R et al. Experience-based co-design of interventions to improve care quality and reduce detention under the Mental Health Act. BMJ Ment Health. 2026;29(1). doi 10.1136/bmjment-2026-302715 PMID 42982550",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42982550/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des recommandations d'audit réalisées à 12 mois",
+      "source": "rapport d'audit de suivi",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "alerte:sans_decision"
+    }
+  },
+  {
+    "id": "regles-arbitrage-desaccords",
+    "titre": "Écrire les règles pour trancher les désaccords entre responsables",
+    "theme": "gouvernance",
+    "probleme": "Des désaccords entre responsables bloquent des décisions, faute de règles claires sur qui tranche.",
+    "en_pratique": "Écrire dans un règlement qui décide, sur quel sujet et dans quel délai, avec un niveau d'escalade en cas de désaccord. Documenter chaque arbitrage avec ses motifs dans le registre des décisions. Revoir les règles chaque année avec les cadres.",
+    "pour_qui": [
+      "direction",
+      "conseil"
+    ],
+    "declencheurs": [
+      "alerte:sans_decision",
+      "alerte:en_retard",
+      "indicateur:leadership",
+      "maturite:gouvernance"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Aucune étude n'évalue directement des règles d'arbitrage écrites en milieu hospitalier. Une revue sur la supervision par les conseils souligne l'importance d'objectifs clairs et mesurables. Une revue sur la prise de parole montre le poids des hiérarchies et des relations entre métiers.",
+    "limites": "Cette fiche s'appuie sur des principes de gouvernance plus que sur des preuves d'effet.",
+    "references": [
+      {
+        "texte": "Millar R, Mannion R, Freeman T et al. Hospital board oversight of quality and patient safety: a narrative review and synthesis of recent empirical research. Milbank Q. 2013;91(4):738-70. doi 10.1111/1468-0009.12032 PMID 24320168",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24320168/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Jones A, Blake J, Adams M et al. Interventions promoting employee \"speaking-up\" within healthcare workplaces: A systematic narrative review of the international literature. Health Policy. 2021;125(3):375-384. doi 10.1016/j.healthpol.2020.12.016 PMID 33526279",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33526279/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "BDO SA. Analyse des aspects de gouvernance générale et opérationnels du Conseil d'établissement et de la Direction générale de l'Hôpital intercantonal Riviera-Chablais Vaud-Valais. Rapport mandaté par les cantons de Vaud et du Valais, 21 août 2020.",
+        "url": "https://vd.ch/fileadmin/user_upload/accueil/fichiers_pdf/2020_ao%C3%BBt_actus/HRC_-_Analyse_des_aspects_de_gouvernance_g%C3%A9n%C3%A9rale_et_op%C3%A9rationnels__Rapport_de_BDO.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Forbat L, Barclay S. Reducing healthcare conflict: outcomes from using the conflict management framework. Arch Dis Child. 2019;104(4):328-332. doi 10.1136/archdischild-2018-315647 PMID 30154178",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30154178/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale pour la qualité (CFQ). Renforcer la leadership pour la qualité dans le système de santé suisse. Recommandation. Berne, juin 2025.",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "registre-decisions-actions",
+      "conseil-supervision-equite"
+    ],
+    "exemples": [
+      {
+        "texte": "En 2020, un audit de gouvernance commandé par les cantons de Vaud et du Valais juge flous les liens hiérarchiques entre médecins cadres, direction médicale, direction générale et conseil d'établissement de l'Hôpital Riviera-Chablais. Il note des visions divergentes dans la direction générale et recommande de préciser ces liens.",
+        "url": "https://vd.ch/fileadmin/user_upload/accueil/fichiers_pdf/2020_ao%C3%BBt_actus/HRC_-_Analyse_des_aspects_de_gouvernance_g%C3%A9n%C3%A9rale_et_op%C3%A9rationnels__Rapport_de_BDO.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de l'exemple de l'Hôpital Riviera-Chablais, constaté dans un audit mandaté par deux cantons. Aucun article de presse lisible trouvé."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Lister les décisions qui bloquent",
+        "qui": "direction générale avec les cadres",
+        "comment": "Organiser un atelier de 2 heures. Recenser les 10 à 15 décisions où des désaccords reviennent, par exemple les lits, les horaires, les recrutements ou les suites d'un signalement.",
+        "livrable": "liste des décisions sensibles"
+      },
+      {
+        "titre": "Écrire une matrice des responsabilités",
+        "qui": "direction générale",
+        "comment": "Pour chaque décision, écrire qui propose, qui est consulté, qui décide et qui est informé. Une seule personne décide pour chaque décision. Ajouter le délai.",
+        "livrable": "matrice des responsabilités"
+      },
+      {
+        "titre": "Prévoir l'escalade",
+        "qui": "direction générale et conseil",
+        "comment": "Fixer 2 niveaux d'escalade, avec un délai de 5 jours ouvrables par niveau. Pour une urgence clinique, désigner la personne qui tranche sur le moment.",
+        "livrable": "règle d'escalade dans le règlement"
+      },
+      {
+        "titre": "Former à la gestion des conflits",
+        "qui": "RH",
+        "comment": "Proposer une demi-journée aux cadres. Utiliser une méthode structurée en deux temps, repérer puis désamorcer le conflit, lors des transmissions.",
+        "livrable": "cadres formé·e·s"
+      },
+      {
+        "titre": "Documenter chaque arbitrage",
+        "qui": "secrétariat de direction",
+        "comment": "Inscrire dans le registre des décisions le sujet, la personne qui a tranché, les motifs et la date. Informer les personnes concernées dans la semaine.",
+        "livrable": "entrées au registre"
+      },
+      {
+        "titre": "Revoir les règles chaque année",
+        "qui": "direction générale",
+        "comment": "Compter les escalades et les délais. Corriger la matrice avec les cadres.",
+        "livrable": "matrice révisée"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Université McGill, outil RACI",
+        "type": "guide",
+        "url": "https://www.mcgill.ca/myhealthyworkplace/files/myhealthyworkplace/raci_fr.pdf",
+        "description": "Fiche en français des ressources humaines de l'Université McGill pour construire un tableau des responsabilités, étape par étape.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "CFQ, Renforcer la leadership pour la qualité",
+        "type": "recommandation",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "description": "Recommandation fédérale de 2025. Elle demande un recrutement transparent des cadres et des mesures de qualité définies avec les personnes concernées.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Cadre de gestion des conflits utilisé lors des transmissions quotidiennes, dans un service d'oncologie pédiatrique britannique. Les conflits signalés baissent de 64% entre le début et le suivi.",
+        "references": [
+          {
+            "texte": "Forbat L, Barclay S. Reducing healthcare conflict: outcomes from using the conflict management framework. Arch Dis Child. 2019;104(4):328-332. doi 10.1136/archdischild-2018-315647 PMID 30154178",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30154178/",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Nombre de décisions escaladées et délai moyen jusqu'à la décision",
+      "source": "registre des décisions",
+      "frequence": "chaque trimestre",
+      "indicateur_carewatch": "alerte:sans_decision"
+    },
+    "presse": []
+  },
+  {
+    "id": "perennisation-mesures",
+    "titre": "Pérenniser les mesures après une crise",
+    "theme": "gouvernance",
+    "probleme": "Les mesures prises sous la pression d'une crise s'essoufflent une fois l'attention retombée.",
+    "en_pratique": "Inscrire chaque mesure dans un budget pluriannuel et dans les objectifs des cadres. Prévoir dès le départ un suivi à un an et à trois ans, avec les indicateurs à atteindre. Confier à une instance indépendante un bilan public à l'échéance.",
+    "pour_qui": [
+      "direction",
+      "conseil",
+      "canton"
+    ],
+    "declencheurs": [
+      "alerte:rouverte",
+      "maturite:gouvernance",
+      "indicateur:leadership"
+    ],
+    "niveau": "Preuves faibles",
+    "pourquoi": "Une revue de 125 études trouve rarement un maintien complet des programmes quand la pérennité est mesurée avec rigueur, et relève le rôle du contexte, des capacités et des processus. Une revue de 62 études associe une culture positive à de meilleurs résultats pour les patient·e·s. Une autre revue recense 40 facteurs de pérennité, dont 6 présents dans 75 % des modèles. Une revue de 124 études de 2023 trouve que 29 d'entre elles suivent un programme au-delà de 5 ans.",
+    "limites": "Les modèles de pérennité ont rarement été testés de façon prospective.",
+    "references": [
+      {
+        "texte": "Wiltsey Stirman S, Kimberly J, Cook N et al. The sustainability of new programs and innovations: a review of the empirical literature and recommendations for future research. Implement Sci. 2012;7:17. doi 10.1186/1748-5908-7-17 PMID 22417162",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22417162/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Lennox L, Maher L, Reed J. Navigating the sustainability landscape: a systematic review of sustainability approaches in healthcare. Implement Sci. 2018;13(1):27. doi 10.1186/s13012-017-0707-4 PMID 29426341",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29426341/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Braithwaite J, Herkes J, Ludlow K et al. Association between organisational and workplace cultures, and patient outcomes: systematic review. BMJ Open. 2017;7(11):e017708. doi 10.1136/bmjopen-2017-017708 PMID 29122796",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29122796/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Zurynski Y, Ludlow K, Testa L et al. Built to last? Barriers and facilitators of healthcare program sustainability: a systematic integrative review. Implement Sci. 2023;18(1):62. doi 10.1186/s13012-023-01315-x PMID 37957669",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37957669/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Braithwaite J, Ludlow K, Testa L et al. Built to last? The sustainability of healthcare system improvements, programmes and interventions: a systematic integrative review. BMJ Open. 2020;10(6):e036453. doi 10.1136/bmjopen-2019-036453 PMID 32487579",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32487579/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Direction de la santé du canton de Zurich. Stellungnahme zum Bericht der vom Spitalrat des USZ eingesetzten unabhängigen Untersuchungskommission UK 16-20. Communiqué, 5 mai 2026.",
+        "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "registre-decisions-actions",
+      "actions-correctives-fortes",
+      "audit-equite"
+    ],
+    "exemples": [
+      {
+        "texte": "Après des audits externes en 2020, le canton de Zurich a révisé la loi sur l'Hôpital universitaire et l'ordonnance sur les conseils d'hôpitaux. En 2026, il modifie encore cette ordonnance et demande à l'hôpital de rendre compte régulièrement de la mise en œuvre des recommandations.",
+        "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de deux revues sur la pérennité et de l'exemple zurichois, constaté par le canton."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Nommer un·e responsable et un budget",
+        "qui": "direction générale",
+        "comment": "Pour chaque mesure, nommer un·e responsable et inscrire le coût dans le budget sur 3 ans.",
+        "livrable": "fiche de mesure avec budget"
+      },
+      {
+        "titre": "Inscrire la mesure dans les routines",
+        "qui": "cadres concernés",
+        "comment": "L'intégrer dans les procédures, la formation d'accueil et les objectifs annuels des cadres.",
+        "livrable": "procédures mises à jour"
+      },
+      {
+        "titre": "Évaluer la capacité de durer",
+        "qui": "équipe de la mesure",
+        "comment": "Remplir en équipe un outil de pérennité, par exemple le Clinical Sustainability Assessment Tool, à 6 mois puis chaque année. Travailler les points faibles.",
+        "livrable": "profil de pérennité"
+      },
+      {
+        "titre": "Suivre à 1 an et à 3 ans",
+        "qui": "responsable qualité",
+        "comment": "Mesurer les indicateurs fixés au départ. Présenter les résultats au conseil.",
+        "livrable": "rapport de suivi"
+      },
+      {
+        "titre": "Préparer les passations",
+        "qui": "RH",
+        "comment": "Prévoir un dossier de passation pour chaque mesure lors d'un départ de cadre ou d'un changement de direction.",
+        "livrable": "dossier de passation"
+      },
+      {
+        "titre": "Faire un bilan public indépendant",
+        "qui": "canton ou conseil",
+        "comment": "Confier à une instance indépendante un bilan public à 3 ans. Dire quelles mesures sont actives, abandonnées ou à relancer.",
+        "livrable": "bilan public"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "Program Sustainability Assessment Tool (PSAT)",
+        "type": "questionnaire validé",
+        "url": "https://sustaintool.org/psat/",
+        "description": "Outil de l'Université Washington à Saint-Louis pour évaluer la capacité d'un programme à durer, sur 8 domaines comme le financement, les partenariats et l'évaluation.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "Clinical Sustainability Assessment Tool (CSAT)",
+        "type": "questionnaire validé",
+        "url": "https://sustaintool.org/csat/",
+        "description": "Version clinique du même outil, sur 7 domaines comme l'engagement du personnel, l'intégration au travail et le suivi.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Rendre compte régulièrement au propriétaire public. Après une enquête indépendante, le canton de Zurich demande en 2026 un compte rendu régulier de la mise en œuvre des recommandations à son hôpital universitaire.",
+        "references": [
+          {
+            "texte": "Direction de la santé du canton de Zurich. Stellungnahme zum Bericht der vom Spitalrat des USZ eingesetzten unabhängigen Untersuchungskommission UK 16-20. Communiqué, 5 mai 2026.",
+            "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des mesures encore actives et financées à 1 an et à 3 ans",
+      "source": "registre des décisions et budget",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "alerte:rouverte"
+    },
+    "presse": [
+      {
+        "titre": "Skandal in USZ-Herzklinik - Problematische Eingriffe und Todesfälle: Bericht belegt Vorwürfe",
+        "media": "SRF",
+        "date": "2026-05-05",
+        "url": "https://www.srf.ch/news/schweiz/neuer-untersuchungsbericht-unispital-zuerich-bestaetigt-schwere-fehler-in-der-herzchirurgie",
+        "constat": "Selon SRF, l'enquête de 2026 sur l'Hôpital universitaire de Zurich porte sur des faits de 2016 à 2020. L'hôpital annonce un registre des liens d'intérêts et un service de conseil pour les personnes touchées.",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "exigences-equite-contrats",
+    "titre": "Inscrire des exigences d'équité dans les mandats et l'accréditation",
+    "theme": "autorites",
+    "probleme": "Les autorités financent les établissements sans exiger de mesures d'équité.",
+    "en_pratique": "Ajouter aux mandats de prestations des exigences mesurables, comme l'accès à l'interprétariat, le canal de signalement avec retour et le suivi stratifié de l'expérience patient. Demander un rapport annuel sur ces points. Lier une partie du financement ou de l'accréditation au respect de ces exigences.",
+    "pour_qui": [
+      "canton",
+      "federal"
+    ],
+    "declencheurs": [
+      "maturite:gouvernance",
+      "indicateur:discrimination_vecue",
+      "indicateur:renoncement",
+      "alerte:sans_decision"
+    ],
+    "niveau": "Pratique recommandée sans évaluation",
+    "pourquoi": "Aux États-Unis, la Joint Commission a introduit des standards d'équité pour l'accréditation des hôpitaux. Une enquête menée juste après leur publication trouve des progrès surtout dans la gouvernance et moins dans l'usage des données et les soins. En 2025, les CMS ont retiré de leurs programmes hospitaliers la mesure d'engagement pour l'équité et l'ajustement d'équité. En Suisse, la convention de qualité des hôpitaux est en vigueur depuis mai 2024 et la CFQ lui adresse 14 recommandations en 2025.",
+    "limites": "L'effet de ces exigences sur les résultats des patient·e·s n'a pas encore été mesuré.",
+    "references": [
+      {
+        "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
+        "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Centers for Medicare & Medicaid Services (CMS). FY 2026 Hospital Inpatient Prospective Payment System (IPPS) and LTCH PPS Final Rule, CMS-1833-F. Fact sheet, 31 juillet 2025.",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/fy-2026-hospital-inpatient-prospective-payment-system-ipps-long-term-care-hospital-prospective-0",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Liu M, Sandhu S, Joynt Maddox KE et al. Health Equity Adjustment and Hospital Performance in the Medicare Value-Based Purchasing Program. JAMA. 2024;331(16):1387-1396. doi 10.1001/jama.2024.2440 PMID 38536161",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38536161/",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Conseil fédéral. Le Conseil fédéral approuve la convention de qualité entre H+, santésuisse et curafutura. Communiqué, 22 mai 2024.",
+        "url": "https://www.admin.ch/fr/nsb?id=101094",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale pour la qualité (CFQ). Renforcer durablement le système de santé : les recommandations de la Commission fédérale pour la qualité. Communiqué, 29 septembre 2025.",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/EB7F5vFaM4-m/20250929%20EQK%20Medienmitteilung_FR.pdf",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "texte": "Commission fédérale pour la qualité (CFQ). Renforcer la leadership pour la qualité dans le système de santé suisse. Recommandation. Berne, juin 2025.",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "revise_le": "2026-12-11",
+    "mesures_liees": [
+      "financement-interpretariat",
+      "publication-indicateurs",
+      "audit-equite"
+    ],
+    "exemples": [],
+    "revisions": [
+      {
+        "date": "2026-12-11",
+        "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout du retrait des mesures d'équité des CMS en 2025 et de la convention de qualité suisse."
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Choisir 4 à 6 exigences mesurables",
+        "qui": "service cantonal de la santé",
+        "comment": "Par exemple l'accès à l'interprétariat, un canal de signalement avec retour, des données ventilées et un plan d'équité. Associer 2 patient·e·s partenaires au choix.",
+        "livrable": "liste des exigences"
+      },
+      {
+        "titre": "Les écrire dans le mandat de prestations",
+        "qui": "service cantonal de la santé et juristes",
+        "comment": "Pour chaque exigence, écrire l'indicateur, la cible, l'échéance et la preuve attendue.",
+        "livrable": "clauses du mandat"
+      },
+      {
+        "titre": "Consulter les établissements",
+        "qui": "service cantonal de la santé",
+        "comment": "Mener une consultation de 2 mois avec les établissements, le personnel et les associations de patient·e·s.",
+        "livrable": "synthèse de la consultation"
+      },
+      {
+        "titre": "Fournir un modèle de rapport annuel",
+        "qui": "service cantonal de la santé",
+        "comment": "Donner un modèle commun, court, avec les mêmes indicateurs pour tous. Publier les rapports.",
+        "livrable": "modèle de rapport"
+      },
+      {
+        "titre": "Contrôler",
+        "qui": "service cantonal de la santé ou organe externe",
+        "comment": "Vérifier les rapports sur pièces chaque année. Faire une visite tous les 3 ans.",
+        "livrable": "rapport de contrôle"
+      },
+      {
+        "titre": "Prévoir des suites graduées",
+        "qui": "canton",
+        "comment": "Demander d'abord un plan correctif. En cas d'échec répété, lier une part du financement ou de l'accréditation au respect des exigences.",
+        "livrable": "barème des suites"
+      }
+    ],
+    "outils": [
+      {
+        "nom": "H+, convention de qualité selon l'art. 58a LAMal",
+        "type": "convention",
+        "url": "https://cug.hplus.ch/fr/qualite/convention-de-qualite",
+        "description": "Page de H+ sur la convention de qualité des hôpitaux, approuvée par le Conseil fédéral le 22 mai 2024, avec ses annexes et le rapport annuel.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "CFQ, Renforcer la leadership pour la qualité",
+        "type": "recommandation",
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
+        "description": "Recommandation de 2025. Elle rappelle que l'admission cantonale exige de remplir les exigences de qualité des art. 58d et 58g OAMal.",
+        "verifie_le": "2026-12-11"
+      },
+      {
+        "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
+        "type": "logiciel",
+        "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+        "description": "Logiciel gratuit de l'OMS pour analyser les inégalités par groupe, utile pour fixer des cibles.",
+        "verifie_le": "2026-12-11"
+      }
+    ],
+    "innovations": [
+      {
+        "texte": "Ajustement d'équité dans le paiement à la performance. Aux États-Unis, une analyse de 2676 hôpitaux estime que l'ajustement aurait surtout augmenté les paiements des hôpitaux du filet de sécurité. Les CMS l'ont retiré en 2025 avant sa première année d'application.",
+        "references": [
+          {
+            "texte": "Liu M, Sandhu S, Joynt Maddox KE et al. Health Equity Adjustment and Hospital Performance in the Medicare Value-Based Purchasing Program. JAMA. 2024;331(16):1387-1396. doi 10.1001/jama.2024.2440 PMID 38536161",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38536161/",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Centers for Medicare & Medicaid Services (CMS). FY 2026 Hospital Inpatient Prospective Payment System (IPPS) and LTCH PPS Final Rule, CMS-1833-F. Fact sheet, 31 juillet 2025.",
+            "url": "https://www.cms.gov/newsroom/fact-sheets/fy-2026-hospital-inpatient-prospective-payment-system-ipps-long-term-care-hospital-prospective-0",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "texte": "Contrôles externes sur place et publication des résultats. La convention de qualité suisse prévoit des visites par des organes de contrôle externes et la publication des résultats d'audit sur info-hopitaux.ch.",
+        "references": [
+          {
+            "texte": "H+ Les Hôpitaux de Suisse. Convention de qualité selon l'art. 58a LAMal. Page officielle.",
+            "url": "https://cug.hplus.ch/fr/qualite/convention-de-qualite",
+            "verifie_le": "2026-12-11"
+          },
+          {
+            "texte": "Conseil fédéral. Le Conseil fédéral approuve la convention de qualité entre H+, santésuisse et curafutura. Communiqué, 22 mai 2024.",
+            "url": "https://www.admin.ch/fr/nsb?id=101094",
+            "verifie_le": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "indicateur_suivi": {
+      "indicateur": "Part des établissements mandatés qui remplissent chaque exigence d'équité",
+      "source": "rapports annuels des établissements",
+      "frequence": "chaque année",
+      "indicateur_carewatch": "maturite:gouvernance"
+    },
+    "presse": [
+      {
+        "titre": "CMS issues hospital IPPS final rule for FY 2026",
+        "media": "AHA News",
+        "date": "2025-07-31",
+        "url": "https://www.aha.org/news/headline/2025-07-31-cms-issues-hospital-ipps-final-rule-fy-2026",
+        "constat": "Selon la lettre d'information de l'association des hôpitaux américains, les CMS retirent l'ajustement d'équité de leur programme de paiement à la performance.",
+        "verifie_le": "2026-12-11"
+      }
+    ]
+  }
+]

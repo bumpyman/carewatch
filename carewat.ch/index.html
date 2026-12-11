@@ -6301,7 +6301,7 @@ const CW_ROLES_ETAB = [
   { id: 'audit', ref: 'canton', label: 'Audit et inspection', court: 'Audit interne et externe, Cour des comptes, inspection cantonale, patient·e·s auditeur·rice·s', interet: 'Préparer une visite avec des données continues et vérifiées, puis vérifier sur place.',
     indicateurs: ['Note d’équité et motifs signalés, sur 12 mois', 'Alertes avec décision, échéance et bilan', 'Écart entre le stade de maturité déclaré et les données mesurées'],
     outils: [['etab-gouvernance', 'Rapport et grille de contrôle'], ['observation', 'Grille d’observation'], ['etab-alertes', 'Alertes par établissement'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
-  { id: 'citoyen', ref: 'canton', label: 'Patient·e·s, proches et citoyen·ne·s', court: 'Toute personne qui veut vérifier les engagements d’un établissement', interet: 'Observer sur place et vérifier les engagements d’un établissement. Cette pratique s’appelle la sous-veillance. Le NHS anglais l’organise avec des patient·e·s (15 Steps Challenge, PLACE). Les sources sont sur la page Observer un établissement.',
+  { id: 'citoyen', ref: 'canton', label: 'Patient·e·s, proches, citoyen·ne·s et associations', court: 'Toute personne ou association qui veut vérifier les engagements d’un établissement', interet: 'Observer sur place et vérifier les engagements d’un établissement. Cette pratique s’appelle la sous-veillance. Le NHS anglais l’organise avec des patient·e·s (15 Steps Challenge, PLACE). Les sources sont sur la page Observer un établissement.',
     indicateurs: ['Alertes publiques par établissement et suites données', 'Note d’équité et motifs signalés', 'Stade de maturité déclaré par l’établissement'],
     outils: [['observation', 'Grille d’observation'], ['etab-alertes', 'Alertes par établissement'], ['etab-gouvernance', 'Questions à poser'], ['opendata', 'Données ouvertes']] },
   { id: 'commune', ref: 'canton', label: 'Communes', court: 'Exécutif communal, action sociale, intégration, EMS et soins à domicile', interet: 'Selon le canton, les communes gèrent ou financent des EMS, l’aide et les soins à domicile, l’action sociale et l’intégration. CareWatch les aide à repérer les obstacles aux soins de leurs habitant·e·s et à agir avec les associations locales.',
@@ -6473,7 +6473,7 @@ const CW_OUTIL_ICONES = { observation: Eye, rapports: BarChart3, 'etab-alertes':
 const CW_GROUPES_ROLES = [
   ['Dans l’établissement', ['direction', 'qualite', 'rh', 'equipe', 'conseil']],
   ['Autorités et surveillance', ['canton', 'surveillance', 'audit', 'commune', 'federal']],
-  ['Tout le monde', ['citoyen']],
+  ['Société civile', ['citoyen']],
 ];
 // En-tête commun des pages : surtitre, titre, phrase courte, icône.
 function EnteteVolet({ surtitre, titre, icone: I, children }) {
