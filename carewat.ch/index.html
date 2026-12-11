@@ -3441,7 +3441,7 @@ function Landing() {
                 <div className="space-y-1.5 text-sm">
                   <a href="tel:143" className="block hover:text-teal-700">La Main Tendue : 143</a>
                   <a href="tel:142" className="block hover:text-teal-700">Aide aux victimes de violences : 142</a>
-                  <a href="tel:0800800858" className="block hover:text-teal-700">Pro Mente Sana : 0800 800 858</a>
+                  <a href="tel:0840000062" className="block hover:text-teal-700">Pro Mente Sana, conseil psychosocial: 0840 00 00 62</a>
                 </div>
               </div>
             </div>
@@ -4484,7 +4484,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
       cantonRes.mediation.forEach(m => lines.push('Médiation : ' + m.name + (m.tel ? ', ' + m.tel : '')));
       lines.push('Plainte : ' + cantonRes.plainte.name + (cantonRes.plainte.tel ? ', ' + cantonRes.plainte.tel : ''));
       lines.push('LAVI : ' + cantonRes.lavi.name + ', ' + cantonRes.lavi.tel);
-      lines.push('Santé mentale : Pro Mente Sana, 0840 00 00 61');
+      lines.push('Santé mentale : Pro Mente Sana, conseil psychosocial 0840 00 00 62, conseil juridique 0840 00 00 61');
       lines.push('');
       lines.push('== BASES LÉGALES APPLICABLES ==');
       lines.push('• LAMal art. 58a-58e : qualité des prestations');
@@ -10659,7 +10659,7 @@ function PLAFAModule() {
               {[
                 { name: 'Centre LAVI', desc: 'Aide gratuite aux victimes d\'infractions, peut financer un avocat', phone: '+41 22 320 01 02', canton: 'GE' },
                 { name: 'Service d\'aide juridique', desc: 'Assistance juridique pour personnes à faible revenu', phone: '+41 22 546 49 49', canton: 'GE' },
-                { name: 'Pro Mente Sana', desc: 'Conseils juridiques gratuits en santé mentale', phone: '0800 800 858', canton: 'CH' },
+                { name: 'Pro Mente Sana', desc: 'Conseils juridiques gratuits en santé mentale', phone: '0840 00 00 61', canton: 'CH' },
                 { name: 'Ordre des avocats (GE)', desc: 'Permanence de consultation juridique', phone: '+41 22 319 47 47', canton: 'GE' },
               ].map(a => (
                 <div key={a.name} className="bg-white rounded-lg p-3">
@@ -11947,7 +11947,7 @@ function LegalGuide() {
               {/* Contacts nationaux */}
               <h3 className="font-medium text-gray-700 mt-6 mb-3">Contacts nationaux</h3>
               {[
-                { name: 'Pro Mente Sana', desc: 'Conseils juridiques gratuits en santé mentale', phone: '0800 800 858' },
+                { name: 'Pro Mente Sana', desc: 'Conseils juridiques gratuits en santé mentale', phone: '0840 00 00 61' },
                 { name: 'Commission fédérale contre le racisme', desc: 'Signalement de discriminations raciales', phone: '+41 58 464 12 93', url: 'https://www.ekr.admin.ch' },
                 { name: 'Bureau fédéral de l\'égalité', desc: 'Questions de discrimination', phone: '+41 58 462 68 48', url: 'https://www.ebg.admin.ch' },
                 { name: 'Organisation suisse des patients', desc: 'Défense des droits des patient·e·s', phone: '+41 44 252 54 22', url: 'https://www.spo.ch' },
@@ -12072,7 +12072,7 @@ function HelpView() {
   const ressources_sante_mentale = [
     { name: 'minds', fullName: 'minds, Promotion santé mentale', phone: '', desc: 'Ressources, événements et sensibilisation à la santé mentale à Genève', url: 'https://minds-ge.ch', city: 'Genève' },
     { name: 'STÖP SUICIDE', fullName: 'STÖP SUICIDE', phone: '', desc: 'Prévention du suicide chez les jeunes', url: 'https://stopsuicide.ch', city: 'Suisse' },
-    { name: 'Pro Mente Sana', fullName: 'Pro Mente Sana', phone: '0800 800 858', desc: 'Conseils juridiques et soutien en santé mentale (gratuit)', url: 'https://promentesana.ch', city: 'Suisse' },
+    { name: 'Pro Mente Sana', fullName: 'Pro Mente Sana', phone: '0840 00 00 61', desc: 'Conseils juridiques et soutien en santé mentale (gratuit)', url: 'https://promentesana.org', city: 'Suisse' },
   ];
 
   return (
