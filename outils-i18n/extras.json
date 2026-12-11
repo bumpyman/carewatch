@@ -3940,5 +3940,41 @@
   "Alle Merkblätter anzeigen",
   "Vedere tutte le schede",
   "Mussar tut las fegls"
+ ],
+ "Niveaux de preuve": [
+  "Levels of evidence",
+  "Evidenzstufen",
+  "Livelli di prova",
+  "Nivels da cumprova"
+ ],
+ "Plusieurs études solides montrent le même effet.": [
+  "Several strong studies show the same effect.",
+  "Mehrere solide Studien zeigen dieselbe Wirkung.",
+  "Diversi studi solidi mostrano lo stesso effetto.",
+  "Pliras studis solids mussan il medem effect."
+ ],
+ "Les études vont dans le bon sens, elles sont moins nombreuses.": [
+  "Studies point the right way, but there are fewer of them.",
+  "Die Studien weisen in die richtige Richtung, sind aber weniger zahlreich.",
+  "Gli studi vanno nella giusta direzione, ma sono meno numerosi.",
+  "Ils studis van en la dretga direcziun, èn dentant pli paucs."
+ ],
+ "Les études se contredisent.": [
+  "Studies contradict each other.",
+  "Die Studien widersprechen sich.",
+  "Gli studi si contraddicono.",
+  "Ils studis sa cuntradin."
+ ],
+ "Peu d’effet démontré.": [
+  "Little effect shown.",
+  "Wenig nachgewiesene Wirkung.",
+  "Poco effetto dimostrato.",
+  "Pauc effect cumprovà."
+ ],
+ "Des organismes reconnus la recommandent. Aucune étude n’a mesuré son effet.": [
+  "Recognised bodies recommend it. No study has measured its effect.",
+  "Anerkannte Stellen empfehlen sie. Keine Studie hat ihre Wirkung gemessen.",
+  "Organismi riconosciuti la raccomandano. Nessuno studio ne ha misurato l’effetto.",
+  "Organisaziuns renconuschidas la recumondan. Nagin studi n’ha mesirà ses effect."
  ]
 }
