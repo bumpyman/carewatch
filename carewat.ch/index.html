@@ -4095,7 +4095,7 @@ function AppShell() {
               const ouvert = grpBascule[gr.g] !== undefined ? grpBascule[gr.g] : (actif || (aucunActif && gr === groupes.find(x => x.g)));
               return (
                 <div key={gr.g}>
-                  <button aria-expanded={ouvert} onClick={() => setGrpBascule(b => ({ ...b, [gr.g]: !ouvert }))} className="cw-menu-groupe w-full flex items-center gap-2 px-3 pt-3 pb-1.5 text-xs font-semibold uppercase tracking-wide text-left">
+                  <button aria-expanded={ouvert} onClick={() => setGrpBascule(() => { const b = {}; groupes.forEach(x => { if (x.g) b[x.g] = x.g === gr.g ? !ouvert : false; }); return b; })} className="cw-menu-groupe w-full flex items-center gap-2 px-3 pt-3 pb-1.5 text-xs font-semibold uppercase tracking-wide text-left">
                     <span className="flex-1">{gr.g}</span><ChevronDown className={`w-4 h-4 transition-transform ${ouvert ? 'rotate-180' : ''}`} />
                   </button>
                   {ouvert && <div className="space-y-0.5">{gr.l.map(bouton)}</div>}
