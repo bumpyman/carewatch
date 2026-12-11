@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212d';</script>
+    <script>window.CW_I18N_VERSION = '20261212e';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3215,7 +3215,7 @@ function Landing() {
             <button onClick={() => { setLoginType('patient'); setShowLogin(true); }} className="cwp-hero-btn cwp-hero-btn-clair">
               <User className="w-5 h-5" /> Je suis patient·e ou proche <ArrowRight className="w-4 h-4" />
             </button>
-            <button onClick={() => { setUserType('institution'); setView('etab-home'); }} className="cwp-hero-btn cwp-hero-btn-contour">
+            <button onClick={() => { setLoginType('institution'); setShowLogin(true); }} className="cwp-hero-btn cwp-hero-btn-contour">
               <Building className="w-5 h-5" /> Je suis responsable dans une institution
             </button>
           </div>
@@ -3557,14 +3557,14 @@ function LoginModal() {
 
     setUserType(loginType);
     setShowLogin(false);
-    setView(loginType === 'patient' ? 'patient-home' : 'professional-home');
+    setView(loginType === 'patient' ? 'patient-home' : loginType === 'institution' ? 'etab-home' : 'professional-home');
   };
 
   const handleForgotPassword = () => {
     setError('La récupération du mot de passe ouvrira au lancement officiel. Écrivez à contact@carewat.ch.');
   };
 
-  const colors = { patient: 'teal', professional: 'amber', admin: 'rose', retrouver: 'teal' };
+  const colors = { patient: 'teal', professional: 'amber', admin: 'rose', retrouver: 'teal', institution: 'teal' };
 
   const champsRetrouver = (
     <>
@@ -3591,7 +3591,7 @@ function LoginModal() {
         </div>
         
         <p className="text-sm text-gray-600 mb-4">
-          {loginType === 'patient' ? 'Espace Patient·e / Proche / Témoin' : loginType === 'professional' ? 'Espace Professionnel·le de santé' : loginType === 'retrouver' ? 'Vous pourrez consulter l’état du signalement, modifier votre texte ou vos autorisations, ou le retirer.' : 'Équipe CareWatch, établissements et autorités'}
+          {loginType === 'patient' ? 'Espace Patient·e / Proche / Témoin' : loginType === 'professional' ? 'Espace Professionnel·le de santé' : loginType === 'institution' ? 'Espace des responsables d’établissements, des autorités et de la société civile' : loginType === 'retrouver' ? 'Vous pourrez consulter l’état du signalement, modifier votre texte ou vos autorisations, ou le retirer.' : 'Équipe CareWatch, établissements et autorités'}
         </p>
 
         {error && <div role="alert" className="mb-4 p-3 rounded-lg bg-rose-50 text-rose-700 text-sm">{error}</div>}
@@ -3606,9 +3606,10 @@ function LoginModal() {
         {loginType !== 'admin' && loginType !== 'retrouver' && (
           <div className="space-y-3">
             <Button onClick={handleAnonymous} className={`w-full bg-${c}-600 hover:bg-${c}-700`} icon={ArrowRight}>
-              {loginType === 'patient' ? "Accéder à l'espace patient" : "Accéder à l'espace professionnel"}
+              {loginType === 'patient' ? "Accéder à l'espace patient" : loginType === 'institution' ? 'Accéder à l’espace des responsables' : "Accéder à l'espace professionnel"}
             </Button>
-            <p className="text-sm text-gray-600 text-center flex items-center justify-center gap-1.5"><ShieldCheck className={`w-4 h-4 text-${c}-600 flex-shrink-0`} /> Vous restez anonyme.</p>
+            <p className="text-sm text-gray-600 text-center flex items-center justify-center gap-1.5"><ShieldCheck className={`w-4 h-4 text-${c}-600 flex-shrink-0`} /> {loginType === 'institution' ? 'Indicateurs publics, sans compte.' : 'Vous restez anonyme.'}</p>
+            {loginType === 'institution' ? <button onClick={() => { setError(''); setLoginType('admin'); }} className="text-sm text-teal-700 underline w-full text-center">J’ai déjà un accès</button> : <>
             <button onClick={() => setRetrouverOuvert(!retrouverOuvert)} className="text-sm text-teal-700 underline w-full text-center">
               {retrouverOuvert ? 'Masquer' : 'J’ai déjà un numéro de signalement'}
             </button>
@@ -3618,6 +3619,7 @@ function LoginModal() {
                 {champsRetrouver}
               </div>
             )}
+            </>}
           </div>
         )}
 
