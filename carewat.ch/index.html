@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261212b';</script>
+    <script>window.CW_I18N_VERSION = '20261212c';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -39,7 +39,7 @@
       .items-baseline{align-items:baseline}.list-decimal{list-style-type:decimal}.max-h-\[92vh\]{max-height:92vh}
       .bg-amber-700{background-color:#b45309}
       .bg-teal-700{background-color:#0f766e}.bg-white\/20{background-color:rgba(255,255,255,.2)}.h-9{height:2.25rem}.w-9{width:2.25rem}.leading-snug{line-height:1.375}
-      .top-3{top:.75rem}.border-teal-700{border-color:#0f766e}.-mb-px{margin-bottom:-1px}[role=tab][aria-selected=true]{font-weight:600}.border-b-2{border-bottom-width:2px}.w-11{width:2.75rem}.h-11{height:2.75rem}.opacity-80{opacity:.8}.no-underline{text-decoration:none}.w-60{width:15rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      .top-3{top:.75rem}.border-teal-700{border-color:#0f766e}.-mb-px{margin-bottom:-1px}[role=tab][aria-selected=true]{font-weight:600}.border-b-2{border-bottom-width:2px}.w-11{width:2.75rem}.h-11{height:2.75rem}.opacity-80{opacity:.8}.no-underline{text-decoration:none}.w-60{width:15rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-400{border-left-color:#2dd4bf}.border-l-teal-700{border-left-color:#0f766e}.bg-teal-800{background-color:#115e59}.border-teal-800{border-color:#115e59}.pl-12{padding-left:3rem}.hover\:border-teal-600:hover{border-color:#0d9488}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
       /* Identité visuelle de l'espace connecté, alignée sur l'accueil public */
       .cw-menu{background:linear-gradient(180deg,#0a2523 0%,#0e3633 100%);color:#e8efe9}
       .cw-menu-logo{color:#f6f1e7;border-bottom:1px solid rgba(239,226,189,.15)}
@@ -6354,7 +6354,7 @@ function ListeSources({ items, titre }) {
 function FichesLiees({ ids, fiches }) {
   const l = (ids || []).map(id => fiches.find(f => f.id === id)).filter(Boolean);
   if (!l.length) return null;
-  return (<div className="mt-3"><p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-1">Mesures du référentiel</p><div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div></div>);
+  return (<div className="mt-3"><p className="text-xs font-semibold text-gray-600 uppercase tracking-wide mb-1">Mesures correctives recommandées</p><div className="space-y-2">{l.map(f => <FicheMesure key={f.id} f={f} />)}</div></div>);
 }
 function ProblemesDocumentes({ fiches }) {
   const l = useJsonRef('problemes');
@@ -6390,39 +6390,46 @@ const CW_THEMES_REF = { patients: 'Soins aux patient·e·s', formation: 'Formati
 
 function FicheMesure({ f, ouverte }) {
   const [o, setO] = useState(!!ouverte);
+  const [vue, setVue] = useState('etapes');
   const ref = useReferentiel();
   const liees = ref ? ref.fiches : null;
   const lien = (r, i, cle) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r[cle] || r.texte || r.titre || r.nom}</a> : (r[cle] || r.texte || r.titre || r.nom)}</li>;
-  const Bloc = ({ icone: I, titre, children }) => <section className="pt-3 border-t border-gray-100"><h4 className="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-1.5"><I className="w-4 h-4 text-teal-700" />{titre}</h4>{children}</section>;
+  const Bloc = ({ icone: I, titre, children }) => <section className="rounded-lg bg-white border border-gray-200 p-3"><h4 className="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-1.5"><I className="w-4 h-4 text-teal-700" />{titre}</h4>{children}</section>;
   const etapes = Array.isArray(f.etapes) ? f.etapes : [];
+  const aOutils = (Array.isArray(f.outils) && f.outils.length) || (Array.isArray(f.innovations) && f.innovations.length) || (Array.isArray(f.exemples) && f.exemples.length) || (Array.isArray(f.presse) && f.presse.length);
+  const vues = [['etapes', 'Marche à suivre'], ['preuves', 'Preuves et limites'], ...(aOutils ? [['outils', 'Outils et exemples']] : [])];
   return (
-    <div className={`border border-gray-200 border-l-4 ${o ? 'border-l-teal-600' : 'border-l-teal-300'} rounded-xl bg-white shadow-sm overflow-hidden`}>
+    <div className={`border border-gray-300 border-l-4 ${o ? 'border-l-teal-700' : 'border-l-teal-400'} rounded-xl bg-white shadow-sm overflow-hidden`}>
       <button className="w-full text-left p-4 hover:bg-teal-50" aria-expanded={o} onClick={() => setO(!o)}>
-        <p className="flex flex-wrap items-center gap-2"><span className="font-semibold text-gray-900">{f.titre}</span><span className={`px-2 py-0.5 rounded text-xs ${CW_NIVEAUX[f.niveau] || 'bg-gray-100 text-gray-700'}`}>{f.niveau}</span></p>
-        <p className="text-sm text-gray-600 mt-1">{f.probleme}</p>
-        <p className="inline-flex items-center gap-1 text-sm text-teal-800 font-semibold mt-2">{o ? 'Fermer la fiche' : 'Voir la marche à suivre'}<ChevronDown className={`w-4 h-4 transition-transform ${o ? 'rotate-180' : ''}`} /></p>
+        <p className="flex flex-wrap items-center gap-2"><span className="font-semibold text-gray-900 text-base">{f.titre}</span><span className={`px-2 py-0.5 rounded text-xs font-medium ${CW_NIVEAUX[f.niveau] || 'bg-gray-100 text-gray-800'}`}>{f.niveau}</span></p>
+        <p className="text-sm text-gray-800 mt-1" style={o ? undefined : { display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{f.probleme}</p>
+        <p className="inline-flex items-center gap-1 text-sm text-teal-800 font-semibold mt-2">{o ? 'Fermer la fiche' : 'Ouvrir la fiche'}<ChevronDown className={`w-4 h-4 transition-transform ${o ? 'rotate-180' : ''}`} /></p>
       </button>
       {o && (
-        <div className="px-4 pb-4 space-y-3 text-sm text-gray-700">
-          <Bloc icone={ClipboardList} titre="Marche à suivre">
-            {etapes.length > 0 ? (
-              <ol className="space-y-2">{etapes.map((e, i) => (
-                <li key={i} className="flex gap-3"><span className="w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">{i + 1}</span>
-                  <div><p className="font-medium text-gray-900">{e.titre}{e.qui ? <span className="font-normal text-gray-500"> · {e.qui}</span> : null}</p><p>{e.comment}</p>{e.livrable && <p className="text-xs text-gray-500">Livrable : {e.livrable}</p>}</div></li>))}</ol>
-            ) : <p>{f.en_pratique}</p>}
-          </Bloc>
-          {Array.isArray(f.outils) && f.outils.length > 0 && <Bloc icone={Download} titre="Outils prêts à l’emploi"><ul className="space-y-1">{f.outils.map((t, i) => <li key={i}>{t.url ? <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline font-medium">{t.nom}</a> : <span className="font-medium">{t.nom}</span>}{t.type ? <span className="text-xs text-gray-500"> · {t.type}</span> : null}{t.description ? <span className="block text-xs text-gray-600">{t.description}</span> : null}</li>)}</ul></Bloc>}
-          {Array.isArray(f.innovations) && f.innovations.length > 0 && <Bloc icone={Star} titre="Pour aller plus loin"><ul className="space-y-2">{f.innovations.map((t, i) => <li key={i} className="rounded-lg bg-amber-50 border border-amber-100 p-2.5">{(t.titre || t.nom) && <span className="font-medium text-gray-900">{t.titre || t.nom} </span>}{t.texte || t.comment || t.description}{t.url ? <> <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline text-xs">source</a></> : null}{Array.isArray(t.references) && t.references.length > 0 && <span className="block text-xs text-gray-500 mt-1">{t.references.map((r, j) => <React.Fragment key={j}>{j > 0 ? ' · ' : ''}<a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{String(r.texte || '').split('.')[0]}</a></React.Fragment>)}</span>}</li>)}</ul></Bloc>}
-          {f.indicateur_suivi && <Bloc icone={TrendingUp} titre="Indicateur de suivi">{typeof f.indicateur_suivi === 'string' ? <p>{f.indicateur_suivi}</p> : <p>{f.indicateur_suivi.indicateur}<span className="block text-xs text-gray-500">{[f.indicateur_suivi.source && 'Source : ' + f.indicateur_suivi.source, f.indicateur_suivi.frequence].filter(Boolean).join(' · ')}</span></p>}</Bloc>}
-          <Bloc icone={BookOpen} titre="État des preuves">
-            <p>{f.pourquoi}</p>
-            {f.limites && <p className="mt-1 text-gray-600"><strong>Limites</strong> {f.limites}</p>}
-            {Array.isArray(f.references) && f.references.length > 0 && <ul className="text-xs text-gray-600 list-disc pl-5 mt-1.5 space-y-0.5">{f.references.map((r, i) => lien(r, i, 'texte'))}</ul>}
-          </Bloc>
-          {Array.isArray(f.exemples) && f.exemples.length > 0 && <Bloc icone={CheckCircle} titre="Réalisations"><ul className="text-sm list-disc pl-5 space-y-0.5">{f.exemples.map((r, i) => lien(r, i, 'texte'))}</ul></Bloc>}
-          {Array.isArray(f.presse) && f.presse.length > 0 && <Bloc icone={FileText} titre="Dans la presse"><ul className="text-sm list-disc pl-5 space-y-0.5">{f.presse.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r.titre}</a> : r.titre}<span className="text-xs text-gray-500"> · {[r.media, r.date && cwDateCourte(r.date)].filter(Boolean).join(', ')}</span>{r.constat && <span className="block text-xs text-gray-600">{r.constat}</span>}</li>)}</ul></Bloc>}
-          {Array.isArray(f.mesures_liees) && f.mesures_liees.length > 0 && liees && <p className="text-xs text-gray-600 pt-2"><strong>Mesures complémentaires</strong> {f.mesures_liees.map(id => (liees.find(x => x.id === id) || {}).titre).filter(Boolean).join(' · ')}</p>}
-          {f.revise_le && <p className="text-xs text-gray-500">Revu le {cwDateCourte(f.revise_le)}</p>}
+        <div className="px-4 pb-4 pt-3 text-sm text-gray-800 border-t border-gray-200" style={{ background: '#f6f4ee' }}>
+          <div role="tablist" className="flex flex-wrap gap-1.5 mb-3">{vues.map(([v, l]) => (
+            <button key={v} role="tab" aria-selected={vue === v} onClick={() => setVue(v)} className={`px-3 py-1.5 rounded-full text-sm font-medium border ${vue === v ? 'bg-teal-800 text-white border-teal-800' : 'bg-white text-gray-800 border-gray-300 hover:border-teal-600'}`}>{l}</button>))}</div>
+          {vue === 'etapes' && (<div className="space-y-2">
+            {etapes.length > 0 ? etapes.map((e, i) => (
+              <details key={i} className="cw-accordeon rounded-lg bg-white border border-gray-200" open={i === 0}>
+                <summary className="flex items-center gap-3 p-3 cursor-pointer"><span className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0">{i + 1}</span><span className="flex-1"><span className="font-semibold text-gray-900">{e.titre}</span>{e.qui ? <span className="block text-xs text-gray-600">{e.qui}</span> : null}</span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
+                <div className="px-3 pb-3 pl-12"><p>{e.comment}</p>{e.livrable && <p className="text-xs text-gray-600 mt-1"><strong>Livrable</strong> {e.livrable}</p>}</div>
+              </details>)) : <Bloc icone={ClipboardList} titre="En pratique"><p>{f.en_pratique}</p></Bloc>}
+            {f.indicateur_suivi && <Bloc icone={TrendingUp} titre="Indicateur de suivi">{typeof f.indicateur_suivi === 'string' ? <p>{f.indicateur_suivi}</p> : <p>{f.indicateur_suivi.indicateur}<span className="block text-xs text-gray-500">{[f.indicateur_suivi.source && 'Source : ' + f.indicateur_suivi.source, f.indicateur_suivi.frequence].filter(Boolean).join(' · ')}</span></p>}</Bloc>}
+          </div>)}
+          {vue === 'preuves' && (<div className="space-y-2">
+            <Bloc icone={BookOpen} titre="Résultats des études"><p>{f.pourquoi}</p></Bloc>
+            {f.limites && <Bloc icone={AlertTriangle} titre="Limites"><p>{f.limites}</p></Bloc>}
+            {Array.isArray(f.references) && f.references.length > 0 && <details className="rounded-lg bg-white border border-gray-200 p-3"><summary className="cursor-pointer font-semibold text-gray-900">Références ({f.references.length})</summary><ul className="text-xs text-gray-700 list-disc pl-5 mt-2 space-y-1">{f.references.map((r, i) => lien(r, i, 'texte'))}</ul></details>}
+          </div>)}
+          {vue === 'outils' && (<div className="space-y-2">
+            {Array.isArray(f.outils) && f.outils.length > 0 && <Bloc icone={Download} titre="Outils prêts à l’emploi"><ul className="space-y-1">{f.outils.map((t, i) => <li key={i}>{t.url ? <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline font-medium">{t.nom}</a> : <span className="font-medium">{t.nom}</span>}{t.type ? <span className="text-xs text-gray-500"> · {t.type}</span> : null}{t.description ? <span className="block text-xs text-gray-600">{t.description}</span> : null}</li>)}</ul></Bloc>}
+            {Array.isArray(f.innovations) && f.innovations.length > 0 && <Bloc icone={Star} titre="Pour aller plus loin"><ul className="space-y-2">{f.innovations.map((t, i) => <li key={i} className="rounded-lg bg-amber-50 border border-amber-100 p-2.5">{(t.titre || t.nom) && <span className="font-medium text-gray-900">{t.titre || t.nom} </span>}{t.texte || t.comment || t.description}{t.url ? <> <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline text-xs">source</a></> : null}{Array.isArray(t.references) && t.references.length > 0 && <span className="block text-xs text-gray-500 mt-1">{t.references.map((r, j) => <React.Fragment key={j}>{j > 0 ? ' · ' : ''}<a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{String(r.texte || '').split('.')[0]}</a></React.Fragment>)}</span>}</li>)}</ul></Bloc>}
+            {Array.isArray(f.exemples) && f.exemples.length > 0 && <Bloc icone={CheckCircle} titre="Réalisations"><ul className="text-sm list-disc pl-5 space-y-0.5">{f.exemples.map((r, i) => lien(r, i, 'texte'))}</ul></Bloc>}
+            {Array.isArray(f.presse) && f.presse.length > 0 && <Bloc icone={FileText} titre="Dans la presse"><ul className="text-sm list-disc pl-5 space-y-0.5">{f.presse.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r.titre}</a> : r.titre}<span className="text-xs text-gray-500"> · {[r.media, r.date && cwDateCourte(r.date)].filter(Boolean).join(', ')}</span>{r.constat && <span className="block text-xs text-gray-600">{r.constat}</span>}</li>)}</ul></Bloc>}
+          </div>)}
+          {Array.isArray(f.mesures_liees) && f.mesures_liees.length > 0 && liees && <p className="text-xs text-gray-700 pt-3"><strong>Mesures complémentaires</strong> {f.mesures_liees.map(id => (liees.find(x => x.id === id) || {}).titre).filter(Boolean).join(' · ')}</p>}
+          {f.revise_le && <p className="text-xs text-gray-600 mt-1">Revu le {cwDateCourte(f.revise_le)}</p>}
         </div>
       )}
     </div>
@@ -6502,7 +6509,7 @@ function ReferentielPage() {
   const l = (q.trim() && cwRechercheFiches(base, q)) || (q.trim() ? [] : base);
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <EnteteVolet titre="Référentiel des mesures" icone={BookOpen}>Fiches de bonnes pratiques et mesures correctives pour améliorer l’équité des soins et le climat de travail.</EnteteVolet>
+      <EnteteVolet titre="Référentiel des mesures correctives recommandées par la science" icone={BookOpen}>Fiches de bonnes pratiques et mesures correctives pour améliorer l’équité des soins et le climat de travail.</EnteteVolet>
       {ref && ref.revise_le && <p className="text-sm text-gray-500 mb-3">{`Dernière révision le ${cwDateCourte(ref.revise_le)}.`}</p>}
       <a href="/policy/" className="flex items-center gap-4 rounded-2xl p-4 mb-5 no-underline shadow-sm" style={{ background: 'linear-gradient(180deg,#0a2523,#0e3633)', color: '#f6f1e7' }}><span className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: '#efe2bd', color: '#0b2523' }}><Scale className="w-6 h-6" /></span><span className="flex-1 text-sm"><strong>CareWatch Policy</strong> est un sous-projet qui estime l’effet des lois et des votations suisses sur l’accès aux soins et les inégalités.</span><span className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold whitespace-nowrap flex-shrink-0" style={{ background: '#efe2bd', color: '#0a2523' }}>Explorer <ArrowRight className="w-4 h-4" /></span></a>
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
