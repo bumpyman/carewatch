@@ -6754,8 +6754,8 @@ function ObservationCitoyenne() {
       <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Une observation complète nécessite environ une heure. Vous pouvez remplir une partie seulement.</EnteteVolet>
       <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Les espaces ouverts au public. En chambre ou en consultation si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Oui, Non ou Pas vu, point par point.'], [ShieldCheck, 'Envoyez', 'L’équipe vérifie. Dès 3 observations validées, les résultats sont publiés.']].map(([I, t, d], i) => (
         <li key={t} className="rounded-2xl border border-gray-200 bg-white p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-2"><I className="w-5 h-5" /></span><p className="font-semibold text-gray-900 text-sm">{i + 1}. {t}</p><p className="text-sm text-gray-600 mt-0.5">{d}</p></li>))}</ol>
-      <div className="rounded-2xl border border-teal-200 bg-white p-4 mb-3">
-        <p className="font-semibold text-gray-900 mb-1">L’accueil est le premier soin</p>
+      <details className="cw-accordeon rounded-2xl border border-gray-200 bg-white p-4 mb-3">
+        <summary className="cursor-pointer font-semibold text-gray-900">L’accueil est le premier soin</summary>
         <p className="text-sm text-gray-700">Le guichet, le téléphone et la salle d’attente décident souvent de la suite : une personne mal reçue comprend moins bien, attend plus, ou renonce. Les agent·e·s d’accueil trient déjà des patient·e·s, souvent sans formation pour le faire. La grille consacre deux parties à l’accueil.</p>
         <ul className="text-xs text-gray-600 list-disc pl-5 mt-2 space-y-0.5">
           <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/23561784/" target="_blank" rel="noopener noreferrer">Hammond et al., British Journal of General Practice, 2013</a> : les réceptionnistes priorisent des patient·e·s avec peu de temps, d’information et de formation.</li>
@@ -6763,9 +6763,9 @@ function ObservationCitoyenne() {
           <li><a className="underline" href="https://pubmed.ncbi.nlm.nih.gov/38961015/" target="_blank" rel="noopener noreferrer">Journal of General Internal Medicine, 2024</a> : l’expérience téléphonique des patient·e·s qui ne parlent pas la langue locale.</li>
           <li><a className="underline" href="https://www.aphp.fr/patient-public/label-hospitalite/label-hospitalite-la-methodologie" target="_blank" rel="noopener noreferrer">Label Hospitalité de l’AP-HP</a> et <a className="underline" href="https://www.chuv.ch/fileadmin/sites/dso/documents/dso-congres-asi-accueillir-aux-urgences-poster.pdf" target="_blank" rel="noopener noreferrer">CHUV, accueillir aux urgences</a>.</li>
         </ul>
-      </div>
+      </details>
       <details className="rounded-2xl border border-gray-200 bg-white p-4 mb-3">
-        <summary className="cursor-pointer font-semibold text-gray-900">Sur quoi repose cette démarche</summary>
+        <summary className="cursor-pointer font-semibold text-gray-900">Sources et cadre légal</summary>
         <ul className="text-sm text-gray-700 space-y-2 mt-2">
           <li><strong>Un concept étudié.</strong> La sous-veillance désigne l’observation des institutions par les personnes qu’elles servent. Le terme vient de Mann, Nolan et Wellman (2003). <a className="underline" href="https://doi.org/10.24908/ss.v1i3.3344" target="_blank" rel="noopener noreferrer">Article, Surveillance & Society</a></li>
           <li><strong>Une pratique officielle en Angleterre.</strong> Le NHS utilise le « 15 Steps Challenge » : une petite équipe, avec des patient·e·s, note ses premières impressions en entrant dans un service. <a className="underline" href="https://www.england.nhs.uk/publication/the-fifteen-steps-challenge-quality-from-a-patients-perspective-a-guide-for-commissioners/" target="_blank" rel="noopener noreferrer">Guide NHS England</a></li>
