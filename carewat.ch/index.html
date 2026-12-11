@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261213d';</script>
+    <script>window.CW_I18N_VERSION = '20261213e';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6863,6 +6863,11 @@ const CW_LIEUX_OBS = [['accueil_principal', 'Accueil principal'], ['urgences', '
 const CW_PROFILS_OBS = [['patient', 'Patient·e'], ['proche', 'Proche'], ['professionnel', 'Professionnel·le'], ['responsable', 'Responsable'], ['auditeur', 'Auditeur·rice ou inspecteur·rice'], ['citoyen', 'Citoyen·ne']];
 // Équité : les quatre parties qui mesurent directement l’équité de l’accueil, et qui est désavantagé quand une partie fait défaut.
 const CW_OBS_EQUITE = CW_GRILLE_OBSERVATION.map(([d], i) => ['Langue et compréhension', 'Accessibilité et handicap', 'Respect, dignité et non-discrimination', 'Droits, plaintes et signalement'].includes(d) ? i : -1).filter(i => i >= 0);
+// Points d’équité hors de ces quatre parties: handicap, langue, lisibilité, âge, religion, accès sans téléphone.
+const CW_OBS_EQUITE_POINTS = new Set([
+  ...CW_GRILLE_OBSERVATION.flatMap(([, l], i) => CW_OBS_EQUITE.includes(i) ? l.map((x, j) => 'd' + i + 'q' + j) : []),
+  'd0q1', 'd0q4', 'd0q5', 'd1q6', 'd1q7', 'd1q11', 'd2q3', 'd2q4', 'd2q5', 'd3q2', 'd3q5', 'd11q1', 'd11q8', 'd11q9',
+]);
 const CW_OBS_QUI = {
   'Arriver et s’orienter': 'les personnes qui lisent mal le français, les personnes malvoyantes et celles qui viennent pour la première fois.',
   'Accueil au guichet': 'les personnes qui parlent peu le français, les personnes âgées et celles qui craignent d’être jugées.',
@@ -6899,13 +6904,13 @@ function ResultatsObservation({ etab, titre = true }) {
         const pts = v.points || {};
         let to = 0, tn = 0;
         const parties = CW_GRILLE_OBSERVATION.map(([d, l], i) => { let o = 0, n = 0; l.forEach((x, j) => { const w = pts[cwObsCle(i, j)]; if (w) { o += w.oui; n += w.non; } }); to += o; tn += n; return [d, o, n, i]; }).filter(x => x[1] + x[2] > 0).sort((a, b) => (CW_OBS_EQUITE.includes(b[3]) ? 1 : 0) - (CW_OBS_EQUITE.includes(a[3]) ? 1 : 0));
-        const eq = parties.filter(x => CW_OBS_EQUITE.includes(x[3])); const eo = eq.reduce((t, x) => t + x[1], 0), en = eq.reduce((t, x) => t + x[2], 0);
+        let eo = 0, en = 0; Object.entries(pts).forEach(([k, w]) => { if (CW_OBS_EQUITE_POINTS.has(k) && w) { eo += w.oui; en += w.non; } });
         const faibles = CW_GRILLE_OBSERVATION.flatMap(([d, l], i) => l.map((x, j) => { const w = pts[cwObsCle(i, j)]; return w && (w.oui + w.non) >= 3 ? [x, pc(w.oui, w.non), d] : null; })).filter(x => x && x[1] < 50).sort((a, b) => a[1] - b[1]).slice(0, 3);
         return (
           <div key={lx} className="mt-3 rounded-xl bg-white border border-teal-100 p-3">
             <p className="font-semibold text-gray-900">{nomLieu}</p>
             <p className="text-xs text-gray-600 mb-2">{v.n} observations validées sur les 12 derniers mois.</p>
-            {(eo + en) > 0 && <p className="rounded-lg bg-amber-50 border border-amber-200 px-3 py-2 mb-2 text-amber-950"><span className="font-bold">Équité de l’accueil: {pc(eo, en)} % des points conformes.</span> Langue, handicap, respect et droits des patient·e·s.</p>}
+            {(eo + en) > 0 && <p className="rounded-lg bg-amber-50 border border-amber-200 px-3 py-2 mb-2 text-amber-950"><span className="font-bold">Équité de l’accueil: {pc(eo, en)} % des points conformes.</span> Points sur la langue, le handicap, l’âge, le respect et les droits des patient·e·s.</p>}
             <p className="text-gray-800 mb-1">Ensemble de la grille: {pc(to, tn)} % des points conformes.</p>
             <ul className="space-y-1">{parties.map(([d, o, n]) => { const p = pc(o, n); return (
               <li key={d} className="flex items-center gap-2"><span className="flex-1 min-w-0 text-gray-800">{d}{CW_OBS_EQUITE.includes(CW_GRILLE_OBSERVATION.findIndex(g => g[0] === d)) && <span className="ml-1.5 text-xs font-bold px-1.5 rounded bg-amber-100 text-amber-900">Équité</span>}</span><span className="w-20 h-2 rounded bg-gray-100 overflow-hidden flex-shrink-0"><span className={`block h-full ${p < 50 ? 'bg-orange-700' : 'bg-teal-600'}`} style={{ width: p + '%' }} /></span><span className={`w-10 text-right font-semibold flex-shrink-0 ${p < 50 ? 'text-orange-800' : 'text-teal-900'}`}>{p} %</span></li>); })}</ul>
@@ -6951,7 +6956,7 @@ function ObservationCitoyenne() {
   };
   const telecharger = () => {
     const lignes = [];
-    CW_GRILLE_OBSERVATION.forEach(([d, l], i) => l.forEach((x, j) => lignes.push([d, CW_OBS_EQUITE.includes(i) ? 'Oui' : '', x, (choix.find(c => c[0] === rep[cwObsCle(i, j)]) || ['', ''])[1]])));
+    CW_GRILLE_OBSERVATION.forEach(([d, l], i) => l.forEach((x, j) => lignes.push([d, CW_OBS_EQUITE_POINTS.has(cwObsCle(i, j)) ? 'Oui' : '', x, (choix.find(c => c[0] === rep[cwObsCle(i, j)]) || ['', ''])[1]])));
     cwXlsx('carewatch_observation_' + (etab || 'etablissement') + '_' + date + '.xlsx', [{ nom: 'Observation', titre: 'Grille d’observation des établissements', sousTitre: inst ? inst.fullName : '',
       infos: [['Établissement', inst ? inst.fullName : ''], ['Lieu', (CW_LIEUX_OBS.find(x => x[0] === lieu) || ['', ''])[1]], ['Service', lieuPrecis], ['Date de la visite', date], ['Notes', notes]],
       entetes: ['Partie de la grille', 'Équité', 'Point observé', 'Réponse'], largeurs: [30, 9, 70, 14], lignes }]);
@@ -7030,9 +7035,9 @@ function ObservationCitoyenne() {
             {i === CW_OBS_SOINS[0] && <p className="text-sm text-gray-600 mb-3">Cette partie est réservée aux patient·e·s et aux proches, dans la chambre ou en consultation. Notez seulement les soins que vous avez reçus vous-même. Si vous avez vécu une discrimination, <button className="underline" onClick={() => setView('new-report')}>témoignez</button>.</p>}
             <ol className="rounded-xl border border-gray-200 bg-white divide-y divide-gray-200 overflow-hidden">{l.map((x, j) => { const k = cwObsCle(i, j); return (
               <li key={x} className={`px-3 py-3 sm:flex sm:items-center sm:gap-4 ${rep[k] ? 'bg-gray-50' : 'bg-white'}`}>
-                <p className="text-sm text-gray-900 mb-2 sm:mb-0 sm:flex-1 flex gap-2"><span className="flex-shrink-0 w-6 h-6 rounded-full bg-teal-50 text-teal-800 text-xs font-bold flex items-center justify-center">{j + 1}</span><span className="pt-0.5">{x}</span></p>
+                <p className="text-sm text-gray-900 mb-2 sm:mb-0 sm:flex-1 flex gap-2"><span className="flex-shrink-0 w-6 h-6 rounded-full bg-teal-50 text-teal-800 text-xs font-bold flex items-center justify-center">{j + 1}</span><span className="pt-0.5">{x}{!CW_OBS_EQUITE.includes(i) && CW_OBS_EQUITE_POINTS.has(k) && <span className="ml-1.5 text-xs font-bold px-1.5 rounded bg-amber-100 text-amber-900 whitespace-nowrap">Équité</span>}</span></p>
                 <div role="radiogroup" aria-label={x} className="flex gap-2 flex-shrink-0">{choix.map(([v, t]) => (
-                  <button key={v} role="radio" aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-orange-700 border-orange-700 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
+                  <button key={v} role="radio" style={rep[k] === v && v === 'pasvu' ? { backgroundColor: '#334155', borderColor: '#334155' } : undefined} aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-orange-700 border-orange-700 text-white' : 'text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{rep[k] === v ? '✓ ' : ''}{t}</button>))}</div>
               </li>); })}</ol>
             {(() => { const suiv = grille[grille.findIndex(([, x]) => x === i) + 1]; return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => { setOuvert(suiv[1]); setTimeout(() => { const el = document.getElementById('cw-obs-parties'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); }}>Partie suivante: {suiv[0][0]}</Button> : null; })()}
         </section>
