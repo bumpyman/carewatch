@@ -12094,5 +12094,23 @@
   "Mehr erfahren",
   "Per saperne di più",
   "Dapli infurmaziuns"
+ ],
+ "Si des signalements sont effectués dans le même service, pour le même motif, sur une même période de 12 mois, la situation est examinée.": [
+  "If reports are made in the same department, for the same reason, within the same 12-month period, the situation is reviewed.",
+  "Gehen Meldungen zum selben Dienst und aus demselben Grund innerhalb von 12 Monaten ein, wird die Situation geprüft.",
+  "Se vengono effettuate segnalazioni nello stesso reparto, per lo stesso motivo, in uno stesso periodo di 12 mesi, la situazione viene esaminata.",
+  "Sche annunzias vegnan fatgas en il medem servetsch, per il medem motiv, durant ina medema perioda da 12 mais, vegn la situaziun examinada."
+ ],
+ "Un·e responsable porte la mesure avec une date prévue.": [
+  "A responsible person carries out the measure by a set date.",
+  "Eine verantwortliche Person setzt die Massnahme bis zu einem festgelegten Datum um.",
+  "Un·a responsabile porta avanti la misura con una data prevista.",
+  "Ina persuna responsabla porta la mesira cun ina data prevesida."
+ ],
+ "La mesure mise en place, l’établissement rédige un bilan et clôt l’alerte.": [
+  "Once the measure is in place, the institution writes a review and closes the alert.",
+  "Ist die Massnahme umgesetzt, verfasst die Einrichtung eine Bilanz und schliesst die Warnung.",
+  "Attuata la misura, la struttura redige un bilancio e chiude l’allerta.",
+  "Cur che la mesira è realisada, scriva l’instituziun in bilanz e serra l’alarm."
  ]
 }

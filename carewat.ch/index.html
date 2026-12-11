@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261211o';</script>
+    <script>window.CW_I18N_VERSION = '20261211p';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6653,12 +6653,12 @@ function EtabAlertesPage() {
   const lignes = d && d.liste ? Object.entries(d.liste).sort((a, b) => (b[1].sans_decision_90j - a[1].sans_decision_90j) || (b[1].ouvertes - a[1].ouvertes)) : [];
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet titre="Alertes et plan d’action" icone={AlertTriangle}>Quand plusieurs personnes décrivent le même problème, une alerte s’ouvre et l’établissement doit y répondre.</EnteteVolet>
+      <EnteteVolet titre="Alertes et plan d’action" icone={AlertTriangle} />
       <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-        {[[Users, 'Dès 3 témoignages', 'Même service, même motif, en 12 mois. Le comité d’éthique et de vigilance examine la situation.'],
+        {[[Users, 'Dès 3 témoignages', 'Si des signalements sont effectués dans le même service, pour le même motif, sur une même période de 12 mois, la situation est examinée.'],
           [Bell, 'Dès 5 témoignages', 'L’établissement reçoit l’alerte et décide d’une mesure.'],
-          [Calendar, 'Une fonction responsable', 'Elle porte la mesure, avec une date prévue.'],
-          [CheckCircle, 'Le bilan', 'La mesure faite, l’établissement écrit son bilan et clôt l’alerte.']].map(([I, t, d], i) => (
+          [Calendar, 'Une fonction responsable', 'Un·e responsable porte la mesure avec une date prévue.'],
+          [CheckCircle, 'Le bilan', 'La mesure mise en place, l’établissement rédige un bilan et clôt l’alerte.']].map(([I, t, d], i) => (
           <li key={t} className="relative rounded-2xl border border-gray-200 bg-white p-4">
             <span className="absolute top-3 right-3 text-xs font-bold text-gray-300">{i + 1}</span>
             <span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-2"><I className="w-5 h-5" /></span>
@@ -6672,7 +6672,6 @@ function EtabAlertesPage() {
       </details>
       <Card className="p-4 mb-4">
         <h3 className="font-semibold mb-1">Alertes par établissement</h3>
-        <p className="text-xs text-gray-500 mb-3">La page publie des nombres, sans service et sans motif.</p>
         {!d && <p className="text-sm text-gray-500">Chargement…</p>}
         {d && d.absent && <p className="text-sm text-gray-600">Ces chiffres seront publiés après la prochaine mise à jour de la base.</p>}
         {d && d.liste && lignes.length === 0 && <p className="text-sm text-gray-600">Aucune alerte ouverte pour le moment.</p>}
