@@ -6749,6 +6749,7 @@ function ObservationCitoyenne() {
     const el = document.createElement('a'); el.href = u; el.download = 'carewatch_observation_' + (etab || 'etablissement') + '_' + date + '.csv'; el.click(); URL.revokeObjectURL(u);
   };
   const pret = etab && lieu && profil && faits >= 5;
+  const ouvertG = grille.some(([, i]) => i === ouvert) ? ouvert : grille[0][1];
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun peut vérifier sur place les engagements d’un établissement. Une observation complète nécessite environ une heure. Vous pouvez remplir une partie seulement.</EnteteVolet>
@@ -6808,17 +6809,15 @@ function ObservationCitoyenne() {
           {pub.n > 0 && <p className="text-xs text-teal-800 mt-2">Part de « Oui » parmi les réponses Oui ou Non, sur 12 mois.</p>}
         </div>
       )}
-      <div className="space-y-4">
-        {grille.map(([[d, l], i]) => (
-          <section key={d} className={`rounded-2xl border ${CW_OBS_SOINS.includes(i) ? 'border-teal-200 bg-teal-50' : 'border-gray-200 bg-white'}`}>
-            {(() => { const n = l.filter((x, j) => rep[cwObsCle(i, j)]).length; return (
-            <button className="w-full flex items-center gap-3 p-4 text-left" aria-expanded={ouvert === i} onClick={() => setOuvert(ouvert === i ? -1 : i)}>
-              <span className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0 ${n === l.length ? 'bg-teal-600 text-white' : 'bg-gray-100 text-gray-700'}`}>{n === l.length ? <Check className="w-4 h-4" /> : i + 1}</span>
-              <span className="flex-1 font-semibold text-gray-900">{d}</span>
-              <span className="text-xs text-gray-500">{n} / {l.length}</span>
-              <ChevronDown className={`w-4 h-4 text-gray-500 transition-transform ${ouvert === i ? 'rotate-180' : ''}`} />
-            </button>); })()}
-            {ouvert === i && <div className="px-4 pb-4">
+      <div className="flex flex-wrap gap-1.5 mb-3" role="tablist" aria-label="Parties de la grille">
+        {grille.map(([[d, l], i]) => { const n = l.filter((x, j) => rep[cwObsCle(i, j)]).length; const actif = ouvertG === i; return (
+          <button key={d} role="tab" aria-selected={actif} onClick={() => setOuvert(i)} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm border ${actif ? 'cw-menu-actif border-transparent' : n === l.length ? 'bg-teal-50 border-teal-200 text-teal-900' : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>
+            {n === l.length ? <Check className="w-3.5 h-3.5" /> : null}{d}<span className="text-xs opacity-70">{n}/{l.length}</span>
+          </button>); })}
+      </div>
+      {grille.filter(([, i]) => i === ouvertG).map(([[d, l], i]) => (
+        <section key={d} className={`rounded-2xl border p-4 ${CW_OBS_SOINS.includes(i) ? 'border-teal-200 bg-teal-50' : 'border-gray-200 bg-white'}`}>
+          <h3 className="font-semibold text-gray-900 mb-3">{d}</h3>
             {i === CW_OBS_SOINS[0] && <p className="text-sm text-gray-600 mb-3">Pour les patient·e·s et les proches, dans la chambre ou en consultation. Notez seulement vos propres soins. Si vous avez vécu une discrimination, <button className="underline" onClick={() => setView('new-report')}>témoignez</button>.</p>}
             <ul className="space-y-3">{l.map((x, j) => { const k = cwObsCle(i, j); return (
               <li key={x} className="sm:flex sm:items-center sm:gap-4">
@@ -6827,10 +6826,8 @@ function ObservationCitoyenne() {
                   <button key={v} role="radio" aria-checked={rep[k] === v} onClick={() => setRep({ ...rep, [k]: v })} className={`px-3 py-1.5 rounded-full text-sm border-2 ${rep[k] === v ? (v === 'oui' ? 'bg-teal-600 border-teal-600 text-white' : v === 'non' ? 'bg-rose-600 border-rose-600 text-white' : 'bg-gray-600 border-gray-600 text-white') : 'bg-white border-gray-200 text-gray-700 hover:border-teal-400'}`}>{t}</button>))}</div>
               </li>); })}</ul>
             {(() => { const suiv = grille.find(([, x]) => x > i); return suiv ? <Button size="sm" variant="secondary" className="mt-4" onClick={() => setOuvert(suiv[1])}>Partie suivante : {suiv[0][0]}</Button> : null; })()}
-            </div>}
-          </section>
-        ))}
-      </div>
+        </section>
+      ))}
       <div className="mt-4"><TextArea label="Vos notes (faits observés, sans nom)" value={notes} onChange={setNotes} rows={4} maxLength={2000} /></div>
       <div className="rounded-2xl border border-gray-200 bg-gray-50 p-4 mt-4">
         <div className="flex items-center gap-3 mb-3"><div className="flex-1 h-2 rounded-full bg-gray-200 overflow-hidden"><div className="h-full bg-teal-600" style={{ width: (100 * faits / total) + '%' }} /></div><span className="text-sm text-gray-700">{faits} / {total}</span></div>
