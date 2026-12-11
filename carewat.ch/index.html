@@ -39,16 +39,30 @@
       .items-baseline{align-items:baseline}.list-decimal{list-style-type:decimal}.max-h-\[92vh\]{max-height:92vh}
       .bg-amber-700{background-color:#b45309}
       .bg-teal-700{background-color:#0f766e}.bg-white\/20{background-color:rgba(255,255,255,.2)}.h-9{height:2.25rem}.w-9{width:2.25rem}.leading-snug{line-height:1.375}
-      .top-3{top:.75rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      .top-3{top:.75rem}.no-underline{text-decoration:none}.w-60{width:15rem}.border-l-teal-300{border-left-color:#5eead4}.border-l-teal-600{border-left-color:#0d9488}.hover\:bg-teal-50:hover{background-color:#f0fdfa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+      /* Identité visuelle de l'espace connecté, alignée sur l'accueil public */
+      .cw-menu{background:linear-gradient(180deg,#0a2523 0%,#0e3633 100%);color:#e8efe9}
+      .cw-menu-logo{color:#f6f1e7;border-bottom:1px solid rgba(239,226,189,.15)}
+      .cw-menu-logo:hover{background:rgba(255,255,255,.05)}
+      .cw-menu-espace{color:#efe2bd;opacity:.85;padding-top:.75rem}
+      .cw-menu-item{color:#d3e6e2;min-height:44px}
+      .cw-menu-item:hover{background:rgba(255,255,255,.08);color:#fff}
+      .cw-menu-actif,.cw-menu-actif:hover{background:#efe2bd;color:#0b2523;font-weight:600}
+      .cw-menu-pied{border-top:1px solid rgba(239,226,189,.15)}
+      .cw-menu :focus-visible{outline:3px solid #efe2bd;outline-offset:2px}
+      .cw-entete-app .cw-h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:500;font-size:1.25rem;color:#0b2523}
+      main#contenu.flex-1{background:#f4f2ec}
+      main#contenu.flex-1 .border-gray-200,main#contenu.flex-1 .border-gray-200\/80{border-color:#ddd8cb}
+      main#contenu.flex-1 :focus-visible{outline:3px solid #0d9488;outline-offset:2px}
+      main#contenu.flex-1 button,main#contenu.flex-1 [role=radio]{min-height:36px}
+      main#contenu.flex-1 p,main#contenu.flex-1 li{max-width:75ch}
       /* Contraste de l'espace connecté : fond teinté, cartes blanches mieux détachées, textes secondaires plus foncés */
-      main#contenu.flex-1{background:#eef2f1}
-      main#contenu.flex-1 .border-gray-200,main#contenu.flex-1 .border-gray-200\/80{border-color:#cfd8d5}
       main#contenu.flex-1 .shadow-sm{box-shadow:0 1px 3px rgba(16,42,38,.10),0 1px 2px rgba(16,42,38,.06)}
       main#contenu.flex-1 .text-gray-500{color:#58606b}
       main#contenu.flex-1 .text-gray-600{color:#3f4753}
       main#contenu.flex-1 .bg-gray-50{background-color:#f6f8f7}
       @media (min-width:640px){.sm\:flex-1{flex:1 1 0%}.sm\:gap-4{gap:1rem}.sm\:mb-0{margin-bottom:0}}
-      @media (min-width:768px){.md\:mx-8{margin-left:2rem;margin-right:2rem}}
+      @media (min-width:768px){.md\:mx-8{margin-left:2rem;margin-right:2rem}.md\:px-8{padding-left:2rem;padding-right:2rem}}
       @media (min-width:1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
         * { font-family: system-ui, -apple-system, sans-serif; }
         
@@ -4059,21 +4073,22 @@ function AppShell() {
     <div className="h-screen flex overflow-hidden">
       <a href="#contenu" className="cw-skip" onClick={e => { e.preventDefault(); if (mainRef.current) mainRef.current.focus(); }}>Aller au contenu</a>
       {/* Sidebar desktop */}
-      <aside aria-label="Menu" className={`${sidebarOpen ? 'w-56' : 'w-16'} bg-white border-r flex-col hidden md:flex sticky top-0 h-screen`}>
-        <button onClick={() => setView('landing')} className="p-4 border-b flex items-center gap-3 flex-shrink-0 hover:bg-gray-50 transition-colors w-full">
+      <aside aria-label="Menu" className={`cw-menu ${sidebarOpen ? 'w-60' : 'w-16'} flex-col hidden md:flex sticky top-0 h-screen`}>
+        <button onClick={() => setView('landing')} className="cw-menu-logo p-4 flex items-center gap-3 flex-shrink-0 w-full">
           <Logo size="sm" />
-          {sidebarOpen && <span className="font-bold text-gray-900">CareWatch™</span>}
+          {sidebarOpen && <span className="font-bold">CareWatch™</span>}
         </button>
+        {sidebarOpen && <p className="cw-menu-espace px-5 pb-2 text-xs font-semibold uppercase tracking-wide">{userType === 'institution' ? 'Espace des responsables' : userType === 'professional' ? 'Espace professionnel' : userType === 'patient' ? 'Espace patient·e·s et proches' : 'Administration'}</p>}
         <nav aria-label="Navigation principale" className="flex-1 p-2 space-y-1 overflow-y-auto">
           {items.map(i => (
-            <button key={i.v} aria-current={view === i.v ? 'page' : undefined} aria-label={i.label} onClick={() => setView(i.v)} className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors ${view === i.v ? 'bg-teal-50 text-teal-700' : 'text-gray-600 hover:bg-gray-50'}`}>
+            <button key={i.v} aria-current={view === i.v ? 'page' : undefined} aria-label={i.label} onClick={() => setView(i.v)} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-colors ${view === i.v ? 'cw-menu-actif' : ''}`}>
               <i.icon className="w-5 h-5 flex-shrink-0" />
               {sidebarOpen && <span className="text-sm text-left leading-snug">{i.label}</span>}
             </button>
           ))}
         </nav>
-        <div className="p-2 border-t space-y-1 flex-shrink-0">
-          <button onClick={handleLogout} className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-50 ${adminReel ? 'text-rose-600' : 'text-gray-500'}`} title={adminReel ? 'Se déconnecter' : 'Changer d’espace : patient·e ou professionnel·le'}>
+        <div className="cw-menu-pied p-2 space-y-1 flex-shrink-0">
+          <button onClick={handleLogout} className={`cw-menu-item w-full flex items-center gap-3 px-3 py-2.5 rounded-xl ${adminReel ? 'text-rose-300' : ''}`} title={adminReel ? 'Se déconnecter' : 'Changer d’espace : patient·e ou professionnel·le'}>
             {adminReel ? <LogOut className="w-5 h-5 flex-shrink-0" /> : <Users className="w-5 h-5 flex-shrink-0" />}
             {sidebarOpen && <span className="text-sm">{adminReel ? 'Se déconnecter' : 'Changer d’espace'}</span>}
           </button>
@@ -4082,7 +4097,7 @@ function AppShell() {
 
       {/* Main content */}
       <div className="flex-1 flex flex-col min-w-0 min-h-0 overflow-hidden">
-        <header className="bg-white border-b px-4 py-3 flex items-center justify-between flex-shrink-0">
+        <header className="cw-entete-app bg-white border-b px-4 md:px-8 py-3 flex items-center justify-between flex-shrink-0">
           <button onClick={() => setView('landing')} className="flex items-center gap-2 md:hidden hover:opacity-80 transition-opacity">
             <Logo size="sm" />
             <span className="font-bold text-gray-900 text-sm">CareWatch™</span>
@@ -4162,16 +4177,16 @@ function AppShell() {
       )}
 
       {/* Mobile nav */}
-      <nav aria-label="Navigation mobile" className="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t flex justify-around py-1.5 z-40">
+      <nav aria-label="Navigation mobile" className="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t flex justify-around gap-1 px-1 py-1.5 z-40" style={{ boxShadow: '0 -2px 8px rgba(10,37,35,.08)' }}>
         {items.slice(0, 4).map(i => (
-          <button key={i.v} aria-current={view === i.v ? 'page' : undefined} onClick={() => setView(i.v)} className={`flex flex-col items-center gap-0.5 p-1.5 rounded-lg min-w-0 ${view === i.v ? 'text-teal-600' : 'text-gray-400'}`}>
+          <button key={i.v} aria-current={view === i.v ? 'page' : undefined} onClick={() => setView(i.v)} className={`flex flex-col items-center gap-0.5 px-1.5 py-1 rounded-xl min-w-0 flex-1 ${view === i.v ? 'cw-menu-actif' : 'text-gray-700'}`} style={{ minHeight: 48 }}>
             <i.icon className="w-5 h-5" />
-            <span className="text-[10px] leading-tight text-center">{i.label}</span>
+            <span className="text-xs leading-tight text-center">{i.label}</span>
           </button>
         ))}
-        <button aria-expanded={mobileMore} onClick={() => setMobileMore(!mobileMore)} className={`flex flex-col items-center gap-0.5 p-1.5 rounded-lg ${mobileMore ? 'text-teal-600' : 'text-gray-400'}`}>
+        <button aria-expanded={mobileMore} onClick={() => setMobileMore(!mobileMore)} className={`flex flex-col items-center gap-0.5 px-1.5 py-1 rounded-xl ${mobileMore ? 'cw-menu-actif' : 'text-gray-700'}`} style={{ minHeight: 48 }}>
           <Menu className="w-5 h-5" />
-          <span className="text-[10px] leading-tight">Plus</span>
+          <span className="text-xs leading-tight">Plus</span>
         </button>
       </nav>
 
@@ -6433,7 +6448,7 @@ function ReferentielPage() {
   const l = (q.trim() && cwRechercheFiches(base, q)) || (q.trim() ? [] : base);
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <EnteteVolet surtitre="Espace des responsables" titre="Référentiel des mesures" icone={BookOpen}>Bonnes pratiques et mesures correctives pour améliorer l’équité des soins et le climat de travail. Chaque fiche du référentiel dit comment mettre en place la mesure, l’état des preuves et ses limites.</EnteteVolet>
+      <EnteteVolet titre="Référentiel des mesures" icone={BookOpen}>Bonnes pratiques et mesures correctives pour améliorer l’équité des soins et le climat de travail. Chaque fiche du référentiel dit comment mettre en place la mesure, l’état des preuves et ses limites.</EnteteVolet>
       {ref && ref.revise_le && <p className="text-sm text-gray-500 mb-3">{`Dernière révision le ${cwDateCourte(ref.revise_le)}.`}</p>}
       <a href="/policy/" className="flex items-center gap-3 rounded-xl border border-gray-200 bg-white shadow-sm p-3 mb-5 hover:bg-teal-50 no-underline"><Scale className="w-5 h-5 text-teal-700 flex-shrink-0" /><span className="flex-1 text-sm text-gray-800"><strong>CareWatch Policy</strong> estime l’effet des lois et des votations suisses sur l’accès aux soins, les années de vie en bonne santé et les inégalités. Choisissez un canton, ajoutez des lois, l’impact s’affiche.</span><ExternalLink className="w-4 h-4 text-gray-500" /></a>
       {!ref && <p className="text-sm text-gray-500">Chargement…</p>}
@@ -6479,7 +6494,7 @@ const CW_GROUPES_ROLES = [
 function EnteteVolet({ surtitre, titre, icone: I, children }) {
   return (
     <header className="flex items-start gap-4 mb-6">
-      {I && <span className="w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center flex-shrink-0 shadow-sm"><I className="w-6 h-6" /></span>}
+      {I && <span className="w-12 h-12 rounded-2xl text-white flex items-center justify-center flex-shrink-0 shadow-sm" style={{ background: 'linear-gradient(180deg,#0a2523,#0e3633)', color: '#efe2bd' }}><I className="w-6 h-6" /></span>}
       <div>
         {surtitre && <p className="text-xs font-semibold uppercase tracking-wide text-teal-700 mb-0.5">{surtitre}</p>}
         <h2 className="text-2xl font-bold text-gray-900 leading-tight">{titre}</h2>
@@ -6497,7 +6512,7 @@ function EtabAccueil() {
   const IconeRole = r ? (CW_ROLE_ICONES[r.id] || Building) : Building;
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet surtitre="Espace des responsables" titre="Choisissez votre rôle" icone={Building} />
+      <EnteteVolet titre="Choisissez votre rôle" icone={Building} />
       <div role="radiogroup" aria-label="Votre rôle">
         {CW_GROUPES_ROLES.map(([titre, ids]) => (
           <section key={titre} className="mb-5">
@@ -6558,7 +6573,7 @@ function EtabAlertesPage() {
   const lignes = d && d.liste ? Object.entries(d.liste).sort((a, b) => (b[1].sans_decision_90j - a[1].sans_decision_90j) || (b[1].ouvertes - a[1].ouvertes)) : [];
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
-      <EnteteVolet surtitre="Espace des responsables" titre="Alertes et plan d’action" icone={AlertTriangle}>Quand plusieurs personnes décrivent le même problème, une alerte s’ouvre et l’établissement doit y répondre.</EnteteVolet>
+      <EnteteVolet titre="Alertes et plan d’action" icone={AlertTriangle}>Quand plusieurs personnes décrivent le même problème, une alerte s’ouvre et l’établissement doit y répondre.</EnteteVolet>
       <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
         {[[Users, 'Dès 3 témoignages', 'Même service, même motif, en 12 mois. Le comité d’éthique et de vigilance examine la situation.'],
           [Bell, 'Dès 5 témoignages', 'L’établissement reçoit l’alerte et décide d’une mesure.'],
@@ -6611,7 +6626,7 @@ function EtabRhPage() {
   return (
     <div>
       <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-4xl mx-auto">
-        <EnteteVolet surtitre="Espace des responsables" titre="Ressources humaines" icone={Users}>Le climat de travail compte pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</EnteteVolet>
+        <EnteteVolet titre="Ressources humaines" icone={Users}>Le climat de travail compte pour le personnel et pour les patient·e·s. Une personne qui n’ose plus déclarer une erreur met aussi les soins en danger.</EnteteVolet>
         <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-4">{[[Activity, 'Épuisement'], [Users, 'Vécu du leadership'], [Heart, 'Qualité de vie au travail'], [MessageCircle, 'Sécurité pour parler'], [Eye, 'Renoncement à déclarer'], [Shield, 'Mesures défavorables après un signalement']].map(([I, t]) => (
           <li key={t} className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white p-2.5 text-sm text-gray-800"><I className="w-4 h-4 text-teal-700 flex-shrink-0" />{t}</li>))}</ul>
         <Card className="p-4 mb-2">
@@ -6855,7 +6870,7 @@ function EtabGouvernancePage() {
               };
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
-      <EnteteVolet surtitre="Espace des responsables" titre="Rapport de gouvernance" icone={FileText}>Ces rapports sont à destination des conseils d’administration, des autorités de surveillance, des auditeurs et des auditrices. Ils montrent comment sont suivies les alertes et met à disposition les questions de contrôle à poser à la direction.</EnteteVolet>
+      <EnteteVolet titre="Rapport de gouvernance" icone={FileText}>Ces rapports sont à destination des conseils d’administration, des autorités de surveillance, des auditeurs et des auditrices. Ils montrent comment sont suivies les alertes et met à disposition les questions de contrôle à poser à la direction.</EnteteVolet>
       <div className="mb-4 cw-sans-impression"><Select label="Établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Choisissez un établissement' }, ...DB.institutions.slice().sort((x, y) => x.fullName.localeCompare(y.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>
       {inst && (
         <Card className="p-5 mb-4">
