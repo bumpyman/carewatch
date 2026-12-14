@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214o';</script>
+    <script>window.CW_I18N_VERSION = '20261214p';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -51,6 +51,17 @@
       .cw-menu-actif,.cw-menu-actif:hover{background:#efe2bd;color:#0b2523;font-weight:600}
       .cw-menu-pied{border-top:1px solid rgba(239,226,189,.15)}
       p, li, label { text-wrap: pretty; }
+      .cw-repli > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .75rem; padding: 1rem 1.25rem; min-height: 52px; }
+      .cw-repli > summary::-webkit-details-marker { display: none; }
+      .cw-repli > summary h3, .cw-repli > summary h4 { margin: 0 !important; }
+      .cw-repli > summary:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; border-radius: 1rem; }
+      .cw-repli-action { display: inline-flex; align-items: center; gap: .25rem; font-size: .8125rem; font-weight: 600; color: #0f766e; flex-shrink: 0; }
+      .cw-repli-fleche { transition: transform .2s; }
+      .cw-repli[open] .cw-repli-fleche { transform: rotate(180deg); }
+      .cw-repli .cw-si-ouvert, .cw-repli[open] .cw-si-ferme { display: none; }
+      .cw-repli[open] .cw-si-ouvert { display: inline; }
+      .cw-repli-corps { padding: 0 1.25rem 1.25rem; }
+      @media (prefers-reduced-motion: reduce) { .cw-repli-fleche { transition: none; } }
       .cw-etapes-mat .cw-onglets { flex-wrap: wrap; gap: 6px; border-bottom: 0 !important; overflow: visible !important; }
       .cw-etapes-mat .cw-onglets > button { flex-shrink: 0; margin: 0 !important; padding: 6px 12px !important; border: 1px solid #d1d5db !important; border-radius: 9999px; background: #fff; }
       .cw-etapes-mat .cw-onglets > button[aria-selected=true] { background: #115e59; color: #fff !important; border-color: #115e59 !important; }
@@ -1929,6 +1940,16 @@ const Button = ({ children, variant = 'primary', size = 'md', icon: Icon, onClic
   );
 };
 
+// Bloc repliable : le titre seul, le contenu sur demande (moins de texte à l'écran)
+function Repli({ titre, children, className = '', ouvert = false }) {
+  return (
+    <details className={'cw-repli rounded-2xl border border-gray-200 bg-white ' + className} open={ouvert || undefined}>
+      <summary className="cw-repli-titre"><span className="flex-1 min-w-0">{titre}</span><span className="cw-repli-action" aria-hidden="true"><span className="cw-si-ferme">Lire plus</span><span className="cw-si-ouvert">Replier</span><ChevronDown className="cw-repli-fleche w-4 h-4" /></span></summary>
+      <div className="cw-repli-corps">{children}</div>
+    </details>
+  );
+}
+
 const Card = ({ children, className = '', onClick, hover = true }) => (
   <div onClick={onClick} {...(onClick ? { role: 'button', tabIndex: 0, onKeyDown: e => { if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); onClick(e); } } } : {})} className={`bg-white rounded-2xl border border-gray-200/80 shadow-sm ${onClick ? 'cursor-pointer' : ''} ${onClick && hover ? 'hover:shadow-md hover:border-gray-300 active:scale-[0.995]' : ''} transition-all duration-200 ${className}`}>
     {children}
@@ -3372,37 +3393,27 @@ function Landing() {
       <div className="bg-white"><div className="cwp-conteneur" style={{ paddingBottom: '2.5rem' }}>
         <button className="cwp-lien-projet" onClick={() => setView('about')}>Le projet en détail <ArrowRight className="w-4 h-4" /></button>
       </div></div>
-      {/* ===== ÉQUITÉ, INÉGALITÉ, INÉQUITÉ ===== */}
+      {/* ===== COMPRENDRE (repliable) ===== */}
       <section className="bg-gray-50 border-t border-gray-200">
         <div className="max-w-3xl mx-auto px-6 py-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-5">Différence entre équité, inégalité et inéquité</h2>
-          <dl className="space-y-3">
-            <div><dt className="font-semibold text-gray-900 inline">Inégalité. </dt><dd className="inline text-gray-700">Une différence mesurable entre des groupes, par exemple l’espérance de vie selon le revenu.</dd></div>
-            <div><dt className="font-semibold text-gray-900 inline">Inéquité. </dt><dd className="inline text-gray-700">Une inégalité que l’on pourrait éviter et que l’on juge injuste.</dd></div>
-            <div><dt className="font-semibold text-gray-900 inline">Équité. </dt><dd className="inline text-gray-700">Chaque personne reçoit ce dont elle a besoin pour être bien soignée, avec la même courtoisie, le même respect et la même qualité de soins que toute autre personne.</dd></div>
-            <div><dt className="font-semibold text-gray-900 inline">Pour les soignant·e·s. </dt><dd className="inline text-gray-700">L’équité, c’est aussi avoir le temps, les moyens et le soutien pour soigner chacun·e selon ses besoins, et être traité·e avec le même respect que ses collègues.</dd></div>
-          </dl>
-          <button onClick={() => setView('faq')} className="mt-4 text-teal-700 underline font-medium">Plus de détails dans la FAQ</button>
-        </div>
-      </section>
-
-      {/* ===== MISSION ===== */}
-      <section className="bg-white border-t border-b border-gray-200">
-        <div className="max-w-3xl mx-auto px-6 py-14 md:py-16">
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-10">Mission de CareWatch</h2>
-          <div className="space-y-8 md:space-y-0 md:grid md:grid-cols-3 md:gap-10">
-            {[
-              { icon: ClipboardList, color: 'teal', n: '1', title: 'Documenter', desc: 'Témoignages anonymes, recueillis et vérifiés avant publication.' },
-              { icon: TrendingUp, color: 'indigo', n: '2', title: 'Mesurer', desc: 'Une note d’équité par établissement, à partir de témoignages vérifiés.' },
-              { icon: ShieldCheck, color: 'amber', n: '3', title: 'Restituer', desc: 'Les données sont ouvertes, les établissements peuvent répondre et les indicateurs sont lisibles par tout le monde.' },
-            ].map(s => (
-              <div key={s.n} className="border-t-2 border-gray-900 pt-3">
-                <div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-1">{s.title}</h3>
-                  <p className="text-base text-gray-600">{s.desc}</p>
-                </div>
-              </div>
-            ))}
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Comprendre CareWatch</h2>
+          <div className="space-y-3">
+            <Repli titre={<h3 className="text-lg font-semibold text-gray-900">Équité, inégalité, inéquité</h3>}>
+              <dl className="space-y-3">
+                <div><dt className="font-semibold text-gray-900 inline">Inégalité. </dt><dd className="inline text-gray-700">Une différence mesurable entre des groupes, par exemple l’espérance de vie selon le revenu.</dd></div>
+                <div><dt className="font-semibold text-gray-900 inline">Inéquité. </dt><dd className="inline text-gray-700">Une inégalité que l’on pourrait éviter et que l’on juge injuste.</dd></div>
+                <div><dt className="font-semibold text-gray-900 inline">Équité. </dt><dd className="inline text-gray-700">Chaque personne reçoit ce dont elle a besoin pour être bien soignée, avec la même courtoisie, le même respect et la même qualité de soins que toute autre personne.</dd></div>
+                <div><dt className="font-semibold text-gray-900 inline">Pour les soignant·e·s. </dt><dd className="inline text-gray-700">L’équité, c’est aussi avoir le temps, les moyens et le soutien pour soigner chacun·e selon ses besoins, et être traité·e avec le même respect que ses collègues.</dd></div>
+              </dl>
+              <button onClick={() => setView('faq')} className="mt-4 text-teal-700 underline font-medium">Plus de détails dans la FAQ</button>
+            </Repli>
+            <Repli titre={<h3 className="text-lg font-semibold text-gray-900">Mission de CareWatch</h3>}>
+              <ol className="space-y-3">
+                {[['Documenter', 'Témoignages anonymes, recueillis et vérifiés avant publication.'], ['Mesurer', 'Une note d’équité par établissement, à partir de témoignages vérifiés.'], ['Restituer', 'Les données sont ouvertes, les établissements peuvent répondre et les indicateurs sont lisibles par tout le monde.']].map(([t, d], k) => (
+                  <li key={t}><span className="font-semibold text-gray-900">{k + 1}. {t}. </span><span className="text-gray-700">{d}</span></li>
+                ))}
+              </ol>
+            </Repli>
           </div>
         </div>
       </section>
@@ -3461,9 +3472,9 @@ function Landing() {
 
       {/* ===== STATS INFOGRAPHIC ===== */}
       <section className="bg-gradient-to-b from-gray-50 to-white border-b border-gray-200">
-        <div className="max-w-4xl mx-auto px-6 py-14 md:py-20">
-        <h2 className="text-2xl md:text-3xl font-bold text-center text-gray-900 mb-3">Indicateurs</h2>
-        <p className="text-center text-gray-400 text-sm mb-10">{showDemo ? 'Données de démonstration.' : 'Chiffres réels, mis à jour à chaque témoignage.'}</p>
+        <div className="max-w-4xl mx-auto px-6 py-10 md:py-20">
+        <h2 className="text-2xl md:text-3xl font-bold text-center text-gray-900 mb-2">Indicateurs</h2>
+        <p className="text-center text-gray-500 text-sm mb-6 md:mb-10">{showDemo ? 'Données de démonstration.' : 'Chiffres réels, mis à jour à chaque témoignage.'}</p>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
           {showDemo ? (
             <>
@@ -4322,7 +4333,7 @@ function AppShell() {
       {mobileMore && (
         <div className="md:hidden fixed inset-0 z-50">
           <div className="absolute inset-0 bg-black/40" onClick={() => setMobileMore(false)} />
-          <Dialogue onClose={() => setMobileMore(false)} titre="Plus de sections" className="absolute bottom-16 left-4 right-4 bg-white rounded-2xl shadow-xl border p-4 max-h-[60vh] overflow-y-auto">
+          <Dialogue onClose={() => setMobileMore(false)} titre="Plus de sections" className="absolute bottom-16 left-4 right-4 bg-white rounded-2xl shadow-xl border p-4 max-h-[75vh] overflow-y-auto">
             <div className="flex items-center justify-between mb-3">
               <h3 className="font-semibold text-gray-900 text-sm">Plus de sections</h3>
               <button aria-label="Fermer" onClick={() => setMobileMore(false)} className="p-1 rounded-lg hover:bg-gray-100">
@@ -4330,12 +4341,24 @@ function AppShell() {
               </button>
             </div>
             <div className="space-y-1">
-              {items.slice(4).map(i => (
-                <button key={i.v} onClick={() => { setView(i.v); setMobileMore(false); }} className={`w-full flex items-center gap-3 px-3 py-3 rounded-lg text-left transition-colors ${view === i.v ? 'bg-teal-50 text-teal-700' : 'text-gray-600 hover:bg-gray-50'}`}>
-                  <i.icon className="w-5 h-5" />
-                  <span className="text-sm font-medium">{i.label}</span>
-                </button>
-              ))}
+              {(() => {
+                // Rubriques regroupées par thème (Agir, Vos droits, Trouver, S'informer), pour s'y retrouver
+                let g = null;
+                const reste = items.map(i => { if (i.g) g = i.g; return { ...i, grp: g }; }).slice(4);
+                const groupes = [];
+                reste.forEach(i => { const k = i.grp || 'Autres'; let x = groupes.find(y => y.k === k); if (!x) groupes.push(x = { k, l: [] }); x.l.push(i); });
+                return groupes.map(gr => (
+                  <div key={gr.k} role="group" aria-label={gr.k} className="pb-1">
+                    <p className="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wide text-gray-500">{gr.k}</p>
+                    {gr.l.map(i => (
+                      <button key={i.v} onClick={() => { setView(i.v); setMobileMore(false); }} aria-current={view === i.v ? 'page' : undefined} className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-left transition-colors ${view === i.v ? 'bg-teal-50 text-teal-700' : 'text-gray-700 hover:bg-gray-50'}`}>
+                        <i.icon className="w-5 h-5" />
+                        <span className="text-sm font-medium">{i.label}</span>
+                      </button>
+                    ))}
+                  </div>
+                ));
+              })()}
               <div className="border-t mt-2 pt-2">
                 <button onClick={() => { handleLogout(); setMobileMore(false); }} className={`w-full flex items-center gap-3 px-3 py-3 rounded-lg text-left hover:bg-gray-50 ${adminReel ? 'text-orange-700' : 'text-gray-500'}`}>
                   {adminReel ? <LogOut className="w-5 h-5" /> : <Users className="w-5 h-5" />}
@@ -10252,6 +10275,8 @@ function DirectoryView() {
         </div>
         <Select value={selectedCanton} onChange={setSelectedCanton} options={DB.cantons.map(c => ({ value: c, label: DB.cantonNames[c] }))} placeholder="Canton" className="min-w-[8rem] flex-shrink-0" />
       </div>
+      <details className="mb-3" open={(critere || formation) ? true : undefined}>
+      <summary className="cursor-pointer text-sm font-medium text-teal-700 py-1">Filtrer par critère ou par formation</summary>
       <div className="grid sm:grid-cols-2 gap-3 mb-3">
       <div className="relative">
         <select value={critere} onChange={e => setCritere(e.target.value)} aria-label="Critère" className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 hover:border-gray-300 focus:border-teal-500 outline-none bg-white appearance-none cursor-pointer pr-10 font-medium text-gray-700 shadow-sm">
@@ -10262,6 +10287,7 @@ function DirectoryView() {
       </div>
       <Select value={formation} onChange={setFormation} options={CW_ANNUAIRE_THEMES_FORMATION.map(([value, label]) => ({ value, label }))} placeholder="Toutes les formations" />
       </div>
+      </details>
       <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
         <label className="flex items-center gap-2 text-sm text-gray-700 cursor-pointer"><input type="checkbox" checked={valideSeul} onChange={e => setValideSeul(e.target.checked)} /> Fiches validées seulement</label>
         {fiches !== null && !erreur && <span className="text-xs text-gray-500">{toutes.length} fiche{toutes.length > 1 ? 's' : ''}, dont {nbValides} validée{nbValides > 1 ? 's' : ''}</span>}
@@ -12557,7 +12583,7 @@ function HelpView() {
 
 function NewsView() {
   const { ref, setView, userType, user } = useApp();
-  const [nNews, setNNews] = useState(6);
+  const [nNews, setNNews] = useState(3);
   const [activeTab, setActiveTab] = useState('news');
   const veille = useVeille();
   const moderateur = !!(user && user.reel);
@@ -12611,19 +12637,19 @@ function NewsView() {
               {veilleErreur && <p className="text-sm text-orange-800 mb-2">{veilleErreur}</p>}
               {veille.entrees.length === 0 && <p className="text-sm text-gray-500">Aucune entrée pour l’instant.</p>}
               <div className="divide-y">
-                {(moderateur ? veille.entrees : veille.visibles).slice(0, veilleTout ? 200 : 6).map(e => {
+                {(moderateur ? veille.entrees : veille.visibles).slice(0, veilleTout ? 200 : 3).map(e => {
                   const masque = veille.masques.includes(e.lien);
                   return (
                     <div key={e.lien} className={`py-3 ${masque ? 'opacity-60' : ''}`}>
                       <p className="text-xs text-gray-500 mb-0.5">{cwDateCourte(e.date)}{e.source ? ` · ${e.source}` : ''}{masque ? ' · masqué' : ''}</p>
                       <a href={e.lien} target="_blank" rel="noopener noreferrer" className="font-medium text-gray-900 hover:text-teal-700">{e.titre}</a>
-                      {e.resume && <p className="text-sm text-gray-600 mt-1">{e.resume}</p>}
+                      {e.resume && veilleTout && <p className="text-sm text-gray-600 mt-1">{e.resume}</p>}
                       {moderateur && <button onClick={() => basculer(e.lien, !masque)} className="text-xs text-teal-700 underline mt-1">{masque ? 'Réafficher' : 'Masquer'}</button>}
                     </div>
                   );
                 })}
               </div>
-              {(moderateur ? veille.entrees : veille.visibles).length > 6 && (
+              {(moderateur ? veille.entrees : veille.visibles).length > 3 && (
                 <button onClick={() => setVeilleTout(v => !v)} className="text-sm text-teal-700 underline mt-3">{veilleTout ? 'Réduire' : 'Afficher tout'}</button>
               )}
             </Card>
@@ -12817,20 +12843,18 @@ function PeerSupportView() {
             ))}
           </div>
 
-          <Card className="p-4 bg-teal-50 border-teal-100">
-            <h3 className="font-medium text-teal-900 mb-2">Confidentialité garantie</h3>
+          <Repli className="bg-teal-50 border-teal-100" ouvert titre={<h3 className="font-medium text-teal-900">Confidentialité garantie</h3>}>
             <p className="text-sm text-teal-700">Échanges confidentiels avec des pair·e·s aidant·e·s formé·e·s.</p>
-          </Card>
+          </Repli>
         </div>
       )}
 
       {activeTab === 'become' && (
         <div className="space-y-4">
-          <Card className="p-6 bg-gradient-to-r from-amber-50 to-orange-50">
-            <h3 className="font-semibold text-lg mb-2">Devenez pair·e aidant·e</h3>
+          <Repli className="bg-gradient-to-r from-amber-50 to-orange-50" titre={<h3 className="font-semibold text-lg">Devenez pair·e aidant·e</h3>}>
             <p className="text-gray-600 mb-4">Votre expérience peut aider d’autres personnes.</p>
             <Button icon={UserPlus} disabled>Postuler (bientôt)</Button>
-          </Card>
+          </Repli>
 
           <h3 className="font-medium mt-6 mb-3">Conditions requises</h3>
           <div className="space-y-2">
@@ -12847,11 +12871,10 @@ function PeerSupportView() {
             ))}
           </div>
 
-          <Card className="p-4 mt-4">
-            <h3 className="font-medium mb-2">Formation certifiante</h3>
+          <Repli className="mt-4" titre={<h3 className="font-medium">Formation certifiante</h3>}>
             <p className="text-sm text-gray-600 mb-3">Formation de la HES-SO donnée par des pair·e·s. Elle porte sur l’écoute, les émotions et les ressources utiles.</p>
             <p className="text-sm text-amber-600 font-medium">Prochaine session: 15-16 mars 2027</p>
-          </Card>
+          </Repli>
         </div>
       )}
 
@@ -14012,8 +14035,7 @@ function AboutPage() {
       <div className="space-y-6">
 
         {/* Qui sommes-nous, en premier */}
-        <Card className="p-6">
-          <h3 className="text-lg font-semibold mb-4 flex items-center gap-2"><Users className="w-5 h-5 text-indigo-600" /> Qui sommes-nous</h3>
+        <Repli className="" ouvert titre={<h3 className="text-lg font-semibold  flex items-center gap-2"><Users className="w-5 h-5 text-indigo-600" /> Qui sommes-nous</h3>}>
           <p className="text-gray-600 mb-4">CareWatch est la plateforme participative pour l’équité des soins en Suisse romande, portée par des organisations engagées pour l’équité.</p>
           <p className="text-gray-600 mb-4">La plateforme couvre la Suisse romande. Les ressources détaillées sont disponibles pour <strong>Genève et Vaud</strong>, et seront étendues aux autres cantons.</p>
           <div className="space-y-3">
@@ -14040,15 +14062,14 @@ function AboutPage() {
               Voir tous les partenaires et organisations ressources <ChevronRight className="w-4 h-4" />
             </button>
           </div>
-        </Card>
+        </Repli>
 
         <Card className="p-6 bg-gray-50">
           <p className="text-gray-700 font-medium italic text-center text-lg">« Documenter. Valoriser. Améliorer. Contribuons à des soins plus justes. »</p>
         </Card>
 
         {/* Notre mission */}
-        <Card className="p-6 bg-teal-50 border-teal-200">
-          <h3 className="text-lg font-semibold mb-4 text-teal-900 flex items-center gap-2"><ShieldCheck className="w-5 h-5" /> Notre mission</h3>
+        <Repli className="bg-teal-50 border-teal-200" titre={<h3 className="text-lg font-semibold  text-teal-900 flex items-center gap-2"><ShieldCheck className="w-5 h-5" /> Notre mission</h3>}>
           <p className="text-3xl font-extrabold text-teal-800 mb-4 leading-tight">
             Rendre visible l'invisible.
           </p>
@@ -14072,11 +14093,10 @@ function AboutPage() {
               </div>
             ))}
           </div>
-        </Card>
+        </Repli>
 
         {/* Le constat */}
-        <Card className="p-6">
-          <h3 className="text-lg font-semibold mb-3">Le constat</h3>
+        <Repli className="" titre={<h3 className="text-lg font-semibold">Le constat</h3>}>
           <p className="text-gray-600 mb-3">Selon l’Observatoire suisse de la santé, dans l’accès aux soins, « les données disponibles par caractéristiques sociales sont très limitées » (<a href={CWP_SOURCES.burla2025.url} target="_blank" rel="noopener noreferrer" className="underline">Burla, Obsan, 2025, p. 72</a>).</p>
           <p className="text-gray-600 mb-3">Chaque année, des milliers de personnes vivent des inégalités d’accès ou de qualité des soins, largement non documentées. CareWatch crée cette mémoire collective.</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
@@ -14095,11 +14115,10 @@ function AboutPage() {
               </div>
             ))}
           </div>
-        </Card>
+        </Repli>
 
         {/* Que deviennent les données */}
-        <Card className="p-6 bg-indigo-50 border-indigo-200">
-          <h3 className="text-lg font-semibold mb-4 text-indigo-900 flex items-center gap-2"><BarChart3 className="w-5 h-5" /> Que deviennent les données?</h3>
+        <Repli className="bg-indigo-50 border-indigo-200" titre={<h3 className="text-lg font-semibold  text-indigo-900 flex items-center gap-2"><BarChart3 className="w-5 h-5" /> Que deviennent les données?</h3>}>
           <p className="text-gray-700 mb-4">Chaque signalement anonyme contribue à quatre usages concrets:</p>
           <div className="space-y-4">
             {[
@@ -14119,11 +14138,10 @@ function AboutPage() {
               </div>
             ))}
           </div>
-        </Card>
+        </Repli>
 
         {/* Nos inspirations */}
-        <Card className="p-6">
-          <h3 className="text-lg font-semibold mb-4 flex items-center gap-2"><TrendingUp className="w-5 h-5 text-indigo-600" /> Nos inspirations</h3>
+        <Repli className="" titre={<h3 className="text-lg font-semibold  flex items-center gap-2"><TrendingUp className="w-5 h-5 text-indigo-600" /> Nos inspirations</h3>}>
           <div className="space-y-4">
             <div className="p-4 bg-indigo-50 rounded-xl">
               <details><summary className="font-bold text-indigo-900 cursor-pointer">Magnet Recognition (États-Unis)</summary>
@@ -14152,11 +14170,10 @@ function AboutPage() {
             </div>
           </div>
           <p className="text-gray-600 mt-4 text-sm">Notre approche combine ces modèles: <strong>Mesurer</strong> (indicateurs d'équité) → <strong>Transformer</strong> (accompagnement) → <strong>Certifier</strong> (label d'excellence).</p>
-        </Card>
+        </Repli>
 
         {/* Évolution */}
-        <Card className="p-6">
-          <h3 className="text-lg font-semibold mb-4 flex items-center gap-2"><TrendingUp className="w-5 h-5 text-indigo-600" /> Évolution de la plateforme</h3>
+        <Repli className="" titre={<h3 className="text-lg font-semibold  flex items-center gap-2"><TrendingUp className="w-5 h-5 text-indigo-600" /> Évolution de la plateforme</h3>}>
           <div className="space-y-4">
             {[
               { n: 1, title: 'Établissements hospitaliers, Suisse romande', status: 'En cours', color: 'teal', desc: 'Hôpitaux et cliniques, avec précision au niveau du service, département, consultation ou unité. Signalements, évaluations, accès aux soins spécialisés.' },
@@ -14174,11 +14191,10 @@ function AboutPage() {
               </div>
             ))}
           </div>
-        </Card>
+        </Repli>
 
         {/* Protection des données */}
-        <Card className="p-6">
-          <h3 className="text-lg font-semibold mb-3 flex items-center gap-2"><Shield className="w-5 h-5 text-teal-600" /> Protection des données</h3>
+        <Repli className="" titre={<h3 className="text-lg font-semibold  flex items-center gap-2"><Shield className="w-5 h-5 text-teal-600" /> Protection des données</h3>}>
           <p className="text-gray-700 mb-3">Signalements <strong>anonymes</strong>. L’adresse IP n’est pas conservée. Le code postal est vérifié dans le navigateur puis <strong>immédiatement effacé</strong>. L’établissement ne reçoit jamais les signalements individuels; seuls des chiffres d’ensemble sont publiés.</p>
           <div className="space-y-2">
             {[
@@ -14193,7 +14209,7 @@ function AboutPage() {
               </div>
             ))}
           </div>
-        </Card>
+        </Repli>
       </div>
     </div>
   );
@@ -14789,16 +14805,25 @@ const CW_GLOSSAIRE_TERMES = [
   ['Témoignage vérifié', 'Un témoignage relu par l’équipe de modération et jugé cohérent. La note d’équité ne tient compte que de ces témoignages.'],
 ];
 function GlossairePage() {
+  const [q, setQ] = useState('');
+  const n = (x) => norm(x || '');
+  const liste = CW_GLOSSAIRE_TERMES.filter(([t, d]) => !q.trim() || n(t).includes(n(q.trim())) || n(d).includes(n(q.trim())));
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <h2 className="text-2xl font-bold mb-2">Glossaire</h2>
-      <p className="text-gray-600 mb-6">Le sens des sigles et des mots moins courants utilisés dans CareWatch.</p>
-      <Card className="p-5">
-        <dl className="space-y-4">
-          {CW_GLOSSAIRE_TERMES.map(([t, d]) => (
-            <div key={t}><dt className="font-semibold text-gray-900">{t}</dt><dd className="text-sm text-gray-700">{d}</dd></div>
-          ))}
-        </dl>
+      <p className="text-gray-600 mb-4">Le sens des sigles et des mots moins courants. Touchez un mot pour lire sa définition.</p>
+      <div className="relative mb-4">
+        <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" aria-hidden="true" />
+        <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Chercher un mot" aria-label="Chercher un mot dans le glossaire" className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-gray-300 focus:border-teal-500 focus:outline-none" />
+      </div>
+      <Card className="divide-y">
+        {liste.map(([t, d]) => (
+          <details key={t} className="cw-repli-mot" open={q.trim().length > 1 || undefined}>
+            <summary className="px-4 py-3 cursor-pointer font-semibold text-gray-900">{t}</summary>
+            <p className="px-4 pb-3 text-sm text-gray-700">{d}</p>
+          </details>
+        ))}
+        {liste.length === 0 && <p className="p-4 text-sm text-gray-500">Aucun mot trouvé.</p>}
       </Card>
     </div>
   );
@@ -14853,11 +14878,10 @@ function EtatProjetPage() {
       <h2 className="text-2xl font-bold mb-2">Périmètre et état du projet</h2>
       <p className="text-gray-600 mb-6">Version {CW_VERSION}, en test. Fonctionnel, en essai, exemple, à construire.</p>
 
-      <Card className="p-5 mb-4">
-        <h3 className="font-semibold text-gray-900 mb-2">Objet</h3>
+      <Repli className="mb-4" ouvert titre={<h3 className="font-semibold text-gray-900">Objet</h3>}>
         <p className="text-sm text-gray-700 mb-3">CareWatch mesure si chacun·e est traité·e avec la même courtoisie, le même respect et la même qualité de service que toute autre personne, quels que soient son origine, sa langue, son assurance, son handicap ou sa situation sociale. Les résultats nourrissent les démarches qualité des établissements et des cantons (art. 58 LAMal).</p>
         <p className="text-sm text-gray-700">Deux volets, un seul outil: la qualité des soins (LAMal), et l’accompagnement des personnes (signalement par les soignant·e·s, orientation juridique, pair-aidance, accès aux soins), porté avec les associations partenaires et financé autrement. Même base, même modération, mêmes garanties.</p>
-      </Card>
+      </Repli>
 
       <h3 className="font-semibold text-gray-900 mb-2">Noyau: qualité des soins vécue par les patient·e·s</h3>
       <div className="mb-6"><Liste items={noyau} /></div>
@@ -14865,15 +14889,13 @@ function EtatProjetPage() {
       <div className="mb-6"><Liste items={complementaires} /></div>
       <p className="text-xs text-gray-500 mb-6">Opérationnel: fonctionne avec de vraies données. Test: essai avec les personnes invitées. Démonstration: contenu fictif, signalé en tête de page. Prévu: à construire.</p>
 
-      <Card className="p-5 mb-4">
-        <h3 className="font-semibold text-gray-900 mb-2">Mesure systématique</h3>
+      <Repli className="mb-4" titre={<h3 className="font-semibold text-gray-900">Mesure systématique</h3>}>
         <p className="text-sm text-gray-700 mb-2">Les résultats viennent de trois sources: les signalements, les retours positifs et le questionnaire rapide.</p>
         <p className="text-sm text-gray-700 mb-2">La note d’équité de chaque établissement combine la discrimination vécue (70 %) et la part de retours positifs (30 %). Elle est calculée sur les seuls témoignages vérifiés. <button onClick={() => setView('methodology')} className="text-teal-700 underline">Méthodologie</button></p>
         <p className="text-sm text-gray-700">Pour les établissements, une grille de maturité en sept dimensions et sept stades (0 à 6) relie leur organisation aux résultats mesurés. <button onClick={() => setView('maturite')} className="text-teal-700 underline">Grille et autoévaluation</button></p>
-      </Card>
+      </Repli>
 
-      <Card className="p-5 mb-4">
-        <h3 className="font-semibold text-gray-900 mb-2">Boucle d’amélioration avec les établissements</h3>
+      <Repli className="mb-4" titre={<h3 className="font-semibold text-gray-900">Boucle d’amélioration avec les établissements</h3>}>
         <ol className="text-sm text-gray-700 space-y-1 list-disc pl-6">
           <li>Mesurer: recueillir les témoignages et les réponses au questionnaire rapide, que l’équipe vérifie.</li>
           <li>Restituer: transmettre à l’établissement sa note d’équité, son niveau et ses indicateurs par service et par motif. L’établissement peut y répondre.</li>
@@ -14881,19 +14903,17 @@ function EtatProjetPage() {
           <li>Réévaluer: comparer la note d’équité six et douze mois plus tard.</li>
         </ol>
         <p className="text-sm text-gray-700 mt-3">Les effets suivis sont: la discrimination vécue par les patient·e·s, par établissement et par service; la part de retours positifs; le délai et le contenu des réponses des établissements; les actions correctives; le renoncement aux soins; la confiance des patient·e·s et du personnel dans CareWatch; l’épuisement ressenti par le personnel; le soutien que le personnel reçoit de sa ou son responsable; le sens de cohérence du personnel au travail; le partenariat de soins vu par les patient·e·s et par le personnel. Les cibles et la méthode avant-après figurent dans la <button onClick={() => setView('methodology')} className="text-teal-700 underline">Méthodologie</button>, point 6b. Un comité de suivi réunit établissements partenaires, autorités cantonales invitées et associations; sa composition sera publiée.</p>
-      </Card>
+      </Repli>
 
-      <Card className="p-5 mb-4">
-        <h3 className="font-semibold text-gray-900 mb-2">Complémentarité avec les dispositifs existants</h3>
+      <Repli className="mb-4" titre={<h3 className="font-semibold text-gray-900">Complémentarité avec les dispositifs existants</h3>}>
         <div className="text-sm text-gray-700 space-y-2">
           <p><span className="font-medium">CIRS</span> : déclaration interne d’incidents de sécurité clinique, gérée par chaque établissement. CareWatch est externe aux établissements et porte sur l’équité de traitement.</p>
           <p><span className="font-medium">PatBox.ch</span> : signalement national d’incidents individuels, du point de vue du patient. CareWatch ajoute une mesure standardisée, un indice par établissement et des données ouvertes, conçus pour être repris par ces dispositifs.</p>
           <p><span className="font-medium">PREMs de l’ANQ</span> : enquêtes nationales de satisfaction. CareWatch propose des questions sur l’équité, compatibles avec ces enquêtes, dans le but de les y intégrer.</p>
         </div>
-      </Card>
+      </Repli>
 
-      <Card className="p-5 mb-4">
-        <h3 className="font-semibold text-gray-900 mb-2">Données</h3>
+      <Repli className="mb-4" titre={<h3 className="font-semibold text-gray-900">Données</h3>}>
         <ul className="text-sm text-gray-700 space-y-1 list-disc pl-6">
           <li>Hébergement en Suisse (base à Zurich, site à Genève), données limitées au nécessaire, signalements anonymes.</li>
           <li>Relecture humaine des témoignages; les textes libres restent dans la base et ne sont jamais transmis aux établissements.</li>
@@ -14901,7 +14921,7 @@ function EtatProjetPage() {
           <li>Code source publié sous licence AGPL-3.0, données ouvertes sous licence CC BY 4.0, sans dépendance à un fournisseur.</li>
         </ul>
         <p className="text-sm text-gray-700 mt-2"><button onClick={() => setView('privacy-public')} className="text-teal-700 underline">Confidentialité</button> · <a href="https://github.com/bumpyman/carewatch" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">Dépôt GitHub</a></p>
-      </Card>
+      </Repli>
     </div>
   );
 }
@@ -14914,19 +14934,16 @@ function MethodologyPage() {
       <h2 className="text-2xl font-bold mb-3">Méthodologie</h2>
       <p className="text-sm text-gray-500 mb-5 flex items-center gap-1.5"><Shield className="w-3.5 h-3.5 text-teal-600" /> Méthode publique et reproductible; données individuelles anonymisées.</p>
       <div className="space-y-6">
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">1. Les sept questions</h3>
+        <Repli className="" ouvert titre={<h3 className="font-semibold">1. Les sept questions</h3>}>
           <p className="text-gray-600 mb-2">Sept questions mesurent la discrimination vécue dans les soins. Elles viennent d’un questionnaire scientifique, le DMS (Discrimination in Medical Settings).</p>
           <p className="text-gray-600">Ces sept questions sont posées dans les signalements et dans le questionnaire rapide, ouvert à toute personne soignée. Les réponses au questionnaire comptent dans la discrimination vécue de l’établissement, comme les signalements vérifiés.</p>
-        </Card>
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">2. Note d’équité par établissement</h3>
+        </Repli>
+        <Repli className="" titre={<h3 className="font-semibold">2. Note d’équité par établissement</h3>}>
           <p className="text-gray-600 mb-2">Calculée automatiquement, uniquement à partir des témoignages <strong>vérifiés</strong> par la modération, et seulement à partir de <strong>5 témoignages vérifiés</strong> pour un établissement. En dessous, l’établissement affiche « Pas encore d’évaluation ».</p>
           <p className="text-gray-600 mb-2"><strong>Note (0 à 100) = 70 × (1 − discrimination vécue moyenne) + 30 × part des retours positifs.</strong> La discrimination vécue est la moyenne des réponses aux sept questions (0 = jamais, 1 = toujours) sur les signalements vérifiés; la part des retours positifs est le nombre de retours positifs vérifiés divisé par le total des témoignages vérifiés.</p>
           <p className="text-gray-600">Niveaux selon la note: Exemplaire de 75 à 100, Satisfaisant de 50 à 74, À améliorer de 25 à 49, Insuffisant en dessous de 25. La formule est appliquée dans la base de données elle-même. Le site et les données ouvertes utilisent le même calcul, sans autre pondération.</p>
-        </Card>
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">3. Les 4 niveaux</h3>
+        </Repli>
+        <Repli className="" titre={<h3 className="font-semibold">3. Les 4 niveaux</h3>}>
           <div className="space-y-2 mt-3">
             {Object.entries(DB.ratings).filter(([k]) => k !== 'no_data').map(([k, r]) => (
               <div key={k} className="flex items-center gap-3">
@@ -14935,18 +14952,16 @@ function MethodologyPage() {
               </div>
             ))}
           </div>
-        </Card>
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">4. Protection contre les abus</h3>
+        </Repli>
+        <Repli className="" titre={<h3 className="font-semibold">4. Protection contre les abus</h3>}>
           <ul className="list-disc pl-6 text-gray-600 space-y-1 text-sm">
             <li>Vérification de la cohérence entre le code postal et l’établissement</li>
             <li>Lecture possible sous 72h</li>
             <li>Droit de contestation pour les établissements</li>
             <li>Note d’équité calculée seulement à partir de 5 témoignages vérifiés</li>
           </ul>
-        </Card>
-        <Card className="p-6 bg-blue-50 border-blue-200">
-          <h3 className="font-semibold mb-3 text-blue-900">5. Cartographie de l'accès aux soins</h3>
+        </Repli>
+        <Repli className="bg-blue-50 border-blue-200" titre={<h3 className="font-semibold  text-blue-900">5. Cartographie de l'accès aux soins</h3>}>
           <p className="text-blue-800 text-sm mb-3">Au-delà de l'équité de traitement, CareWatch documente l'équité d'accès selon quatre axes:</p>
           <ul className="list-disc pl-6 text-blue-700 space-y-1 text-sm">
             <li><strong>Équipements spécialisés</strong>, Disponibilité de plateaux techniques avancés (accès vasculaire écho-guidé, aphérèse, imagerie haute résolution)</li>
@@ -14955,14 +14970,12 @@ function MethodologyPage() {
             <li><strong>Interprétariat et médiation</strong>, Services d'interprétariat communautaire (Appartenances, Interpret) et médiation interculturelle intégrée</li>
           </ul>
           <p className="text-sm text-blue-600 mt-3 italic">Sources: sites institutionnels, ERN EuroBloodNet, ORPHANET Suisse, partenaires CareWatch. Données vérifiées trimestriellement.</p>
-        </Card>
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">6. Boucle d’amélioration avec les établissements</h3>
+        </Repli>
+        <Repli className="" titre={<h3 className="font-semibold">6. Boucle d’amélioration avec les établissements</h3>}>
           <p className="text-gray-600 text-sm mb-2">Mesurer, restituer, agir, réévaluer. L’établissement reçoit ses indicateurs par service et par motif, avec un droit de réponse, documente ses actions correctives dans son plan qualité, et suit l’évolution à six et douze mois.</p>
           <p className="text-gray-600 text-sm">Les effets suivis sont: la discrimination vécue par les patient·e·s, par établissement et par service; la part de retours positifs; le délai et le contenu des réponses des établissements; les actions correctives; le renoncement aux soins; l’épuisement ressenti par le personnel; le soutien que le personnel reçoit de sa ou son responsable; le sens de cohérence du personnel au travail; le partenariat de soins vu par les patient·e·s et par le personnel.</p>
-        </Card>
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">6b. Effets attendus sur les prestations: cibles et méthode</h3>
+        </Repli>
+        <Repli className="" titre={<h3 className="font-semibold">6b. Effets attendus sur les prestations: cibles et méthode</h3>}>
           <p className="text-gray-600 text-sm mb-3">Valeurs cibles proposées pour un pilote de 24 mois dans les services participants, à revoir avec les établissements et le comité de suivi avant le lancement.</p>
           <div className="overflow-x-auto">
             <table className="cw-tableau w-full text-sm">
@@ -14984,21 +14997,19 @@ function MethodologyPage() {
             </table>
           </div>
           <p className="text-gray-600 text-sm mt-3"><span className="font-medium text-gray-800">Méthode.</span> Trois mois de référence par service avant toute restitution, puis mesure continue, comparée aux mois 12 et 24. Il faut au moins 30 réponses par trimestre et par service pour interpréter une variation. Les services qui ne participent pas encore servent de comparaison. Résultats par service et par motif, sans texte libre, publiés en données ouvertes au niveau de l’établissement.</p>
-        </Card>
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">7. Protection contre la réidentification</h3>
+        </Repli>
+        <Repli className="" titre={<h3 className="font-semibold">7. Protection contre la réidentification</h3>}>
           <ul className="list-disc pl-6 text-gray-600 space-y-1 text-sm">
             <li>Les textes libres restent dans la base, relus par l’équipe, et ne sont jamais transmis aux établissements.</li>
             <li>Les chiffres sont publiés par établissement dès cinq témoignages vérifiés, jamais en dessous.</li>
             <li>Une fiche résumée n’est publiée qu’avec l’accord de la personne, après généralisation des détails (dates, noms de services précis, circonstances rares).</li>
             <li>Les données ouvertes contiennent la fiche résumée, le score DMS et l’établissement, sans date exacte, sans âge précis, sans récit.</li>
           </ul>
-        </Card>
-        <Card className="p-6">
-          <h3 className="font-semibold mb-3">8. Dispositifs existants</h3>
+        </Repli>
+        <Repli className="" titre={<h3 className="font-semibold">8. Dispositifs existants</h3>}>
           <p className="text-gray-600 text-sm mb-2">CIRS: déclaration interne d’incidents de sécurité clinique. PatBox.ch: signalement national d’incidents individuels du point de vue du patient. PREMs de l’ANQ: enquêtes nationales de satisfaction.</p>
           <p className="text-gray-600 text-sm">CareWatch ajoute une mesure standardisée de l’équité de traitement, indépendante des établissements, comparable entre eux et publiée en données ouvertes. Ses indicateurs sont conçus pour être repris par ces dispositifs; l’équipe propose aussi une dimension équité aux enquêtes existantes.</p>
-        </Card>
+        </Repli>
       </div>
     </div>
   );

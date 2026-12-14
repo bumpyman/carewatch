@@ -21346,5 +21346,71 @@
   "In einem auf Menschen wie sie spezialisierten Dienst: {0} von {1} Antworten.",
   "In un servizio specializzato per persone come loro: {0} su {1} risposte.",
   "En in servetsch specialisà per persunas sco ellas: {0} da {1} respostas."
+ ],
+ "Lire plus": [
+  "Read more",
+  "Mehr lesen",
+  "Leggi di più",
+  "Leger dapli"
+ ],
+ "Comprendre CareWatch": [
+  "Understanding CareWatch",
+  "CareWatch verstehen",
+  "Capire CareWatch",
+  "Chapir CareWatch"
+ ],
+ "Équité, inégalité, inéquité": [
+  "Equity, inequality, inequity",
+  "Chancengerechtigkeit, Ungleichheit, Ungerechtigkeit",
+  "Equità, disuguaglianza, iniquità",
+  "Equitad, inegualitad, inequitad"
+ ],
+ "Documenter": [
+  "Document",
+  "Dokumentieren",
+  "Documentare",
+  "Documentar"
+ ],
+ "Mesurer": [
+  "Measure",
+  "Messen",
+  "Misurare",
+  "Mesirar"
+ ],
+ "Restituer": [
+  "Report back",
+  "Zurückmelden",
+  "Restituire",
+  "Restituir"
+ ],
+ "Le sens des sigles et des mots moins courants. Touchez un mot pour lire sa définition.": [
+  "The meaning of acronyms and less common words. Tap a word to read its definition.",
+  "Die Bedeutung von Abkürzungen und weniger geläufigen Wörtern. Tippen Sie auf ein Wort, um die Erklärung zu lesen.",
+  "Il significato delle sigle e delle parole meno comuni. Tocchi una parola per leggerne la definizione.",
+  "Il senn da las abreviaziuns e dals pleds main enconuschents. Tutgai in pled per leger sia definiziun."
+ ],
+ "Chercher un mot": [
+  "Search for a word",
+  "Wort suchen",
+  "Cerca una parola",
+  "Tschertgar in pled"
+ ],
+ "Chercher un mot dans le glossaire": [
+  "Search for a word in the glossary",
+  "Wort im Glossar suchen",
+  "Cerca una parola nel glossario",
+  "Tschertgar in pled en il glossari"
+ ],
+ "Aucun mot trouvé.": [
+  "No word found.",
+  "Kein Wort gefunden.",
+  "Nessuna parola trovata.",
+  "Nagin pled chattà."
+ ],
+ "Filtrer par critère ou par formation": [
+  "Filter by criterion or training",
+  "Nach Kriterium oder Weiterbildung filtern",
+  "Filtra per criterio o formazione",
+  "Filtrar tenor criteri u furmaziun"
  ]
 }
