@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214j';</script>
+    <script>window.CW_I18N_VERSION = '20261214k';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -14115,8 +14115,8 @@ function AboutPage() {
     </div>
   );
 }
-// Grille de maturité en équité des soins : six dimensions, six stades, plus le stade 0. Publiée sous licence CC BY 4.0.
-const CW_MATURITE_VERSION = '0.3';
+// Grille de maturité en équité des soins : sept dimensions, six stades, plus le stade 0. Publiée sous licence CC BY 4.0.
+const CW_MATURITE_VERSION = '0.4';
 // Fiches du référentiel proposées pour progresser dans chaque dimension de la grille
 const CW_MATURITE_MESURES = {
   gouvernance: { declencheurs: ['maturite:gouvernance', 'alerte:sans_decision'] },
@@ -14125,6 +14125,7 @@ const CW_MATURITE_MESURES = {
   formation: { themes: ['formation'] },
   signalement: { declencheurs: ['indicateur:securite_parler', 'indicateur:represailles', 'indicateur:renonce_declarer'] },
   amelioration: { ids: ['plaintes-retour-plaignant', 'perennisation-mesures'], declencheurs: ['alerte:rouverte', 'alerte:en_retard'] },
+  partenariat: { ids: ['partenariat-patient', 'decision-partagee', 'agents-sante-communautaires-mediation', 'pairs-aidants-sante-mentale'] },
 };
 const CW_MATURITE_STADES = ['Non démarré', 'Sensibilisé', 'Engagé', 'Organisé', 'Mesuré', 'Apprenant', 'Exemplaire'];
 const CW_MATURITE = [
@@ -14175,6 +14176,14 @@ const CW_MATURITE = [
     'Des actions correctives sont décidées à partir des indicateurs mesurés et revues à six mois. Chaque alerte CareWatch reçoit une décision écrite, une fonction responsable et une échéance.',
     'L’effet des actions est mesuré (ressenti des patient·e·s, retours positifs) et les actions sont ajustées.',
     'Les résultats d’équité s’améliorent deux années de suite et sont partagés avec d’autres établissements.',
+  ]},
+  { id: 'partenariat', court: 'Partenariat', titre: 'Partenariat avec les patient·e·s', stades: [
+    'L’établissement demande l’avis de patient·e·s ou d’associations sur des projets précis (questionnaire, groupe de discussion), sans leur donner de rôle durable.',
+    'Une personne est chargée du partenariat avec les patient·e·s, avec du temps dédié. Une charte écrite fixe le rôle des patient·e·s partenaires, leur formation, leur rémunération et la confidentialité.',
+    'Des patient·e·s partenaires siègent, avec droit de vote, dans au moins deux commissions permanentes (qualité, éthique, plaintes ou soins). Au moins un nouveau service, parcours ou document destiné aux patient·e·s est conçu avec elles et eux chaque année.',
+    'L’établissement publie chaque année les quatre chiffres du partenariat (commissions, conception, formation, reconnaissance). Les patient·e·s partenaires reflètent la diversité des personnes soignées (langue, âge, handicap, origine, situation sociale).',
+    'Des patient·e·s partenaires donnent ou co-animent des formations, initiales et continues, pour les équipes. L’établissement leur rend compte par écrit des décisions prises à partir de leurs avis et mesure l’effet de leurs propositions.',
+    'Des patient·e·s partenaires siègent dans une instance de direction (conseil d’administration ou direction générale) et pilotent le plan d’équité avec la direction. Les résultats sont publiés chaque année avec elles et eux.',
   ]},
 ];
 // Plafond observé à partir des données CareWatch de l'établissement : sans mesure, le stade global ne dépasse pas 3.
@@ -14235,18 +14244,19 @@ function MaturitePage({ mode, etabFixe }) {
   const [onglet, setOnglet] = useState(autoOuverte ? 'auto' : 'pyramide');
   const [demandeAcces, setDemandeAcces] = useState(false);
   const [dim, setDim] = useState(CW_MATURITE[0].id);
-  // Autoévaluation par étapes : début, six dimensions, résultat
+  // Autoévaluation par étapes : début, sept dimensions, résultat
   const [etape, setEtape] = useState('debut');
   const allerA = (e) => { setEtape(e); setTimeout(() => { const el = document.getElementById('cw-maturite-etapes'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); };
   const [etab, setEtab] = useState(etabFixe || '');
   const [tous, setTous] = useState(() => { try {
     let brut = JSON.parse(cwStore.get('cw_maturite') || '{}');
     if (CW_MATURITE.some(d => d.id in brut)) brut = { _: brut };
-    if (cwStore.get('cw_maturite_v') !== CW_MATURITE_VERSION) {
+    const vStock = cwStore.get('cw_maturite_v');
+    if (vStock !== CW_MATURITE_VERSION && (!vStock || vStock < '0.3')) {
       const decale = (nv) => Object.fromEntries(Object.entries(nv).map(([k, v]) => [k, v >= 2 ? v + 1 : v]));
       brut = Object.fromEntries(Object.entries(brut).map(([e, nv]) => [e, decale(nv)]));
-      cwStore.set('cw_maturite_v', CW_MATURITE_VERSION);
     }
+    cwStore.set('cw_maturite_v', CW_MATURITE_VERSION);
     return brut;
   } catch (e) { return {}; } });
   useEffect(() => { try { cwStore.set('cw_maturite', JSON.stringify(tous)); } catch (e) {} }, [tous]);
@@ -14338,6 +14348,11 @@ function MaturitePage({ mode, etabFixe }) {
   const [publiees, setPubliees] = useState([]);
   const [msgPub, setMsgPub] = useState('');
   const [busyPub, setBusyPub] = useState(false);
+  // Partenariat vu par les patient·e·s (dès 30 réponses), pour confirmer le stade 4 ou plus de la dimension Partenariat
+  const [partData, setPartData] = useState({});
+  useEffect(() => { (async () => { try { if (!window.cwDb) return; const { data } = await window.cwDb.rpc('maturite_partenariat_publique'); if (data && typeof data === 'object') setPartData(data); } catch (e) {} })(); }, []);
+  const chiffres = (notes && typeof notes._chiffres === 'object' && notes._chiffres) || {};
+  const setChiffre = (k, v) => setNote('_chiffres', { ...chiffres, [k]: v });
   const chargerPubliees = async () => { try { if (!window.cwDb) return; const { data } = await window.cwDb.rpc('maturite_publiques'); if (Array.isArray(data)) setPubliees(data); } catch (e) {} };
   useEffect(() => { chargerPubliees(); }, []);
   useEffect(() => { if (etabMode && etabFixe && Object.keys(niveaux).length === 0) { const mienne = publiees.find(x => x.etablissement_id === etabFixe); if (mienne && mienne.niveaux) setNiveaux(mienne.niveaux); } }, [publiees]);
@@ -14353,16 +14368,22 @@ function MaturitePage({ mode, etabFixe }) {
   const publier = async () => {
     setBusyPub(true); setMsgPub('');
     try {
-      const { error } = await window.cwDb.rpc('etab_maturite_enregistrer', { p: { niveaux: niveauxAff, grille_version: CW_MATURITE_VERSION } });
+      const { error } = await window.cwDb.rpc('etab_maturite_enregistrer', { p: { niveaux: niveauxAff, grille_version: CW_MATURITE_VERSION, chiffres } });
       if (error) setMsgPub(/schema cache/i.test(error.message || '') ? 'La publication de l’autoévaluation sera possible après la prochaine mise à jour de la base de données.' : cwTraduireErreur(error));
       else { setMsgPub('Autoévaluation publiée. Les patient·e·s et les professionnel·le·s peuvent la consulter, sans la modifier, dans l’onglet « Pyramide » de leur espace.'); chargerPubliees(); }
     } catch (ex) { setMsgPub(cwTraduireErreur(ex)); }
     setBusyPub(false);
   };
-  const declare = CW_MATURITE.map(d => niveauxAff[d.id] || 0);
-  const complet = CW_MATURITE.every(d => niveauxAff[d.id] !== undefined);
+  const nbRep = CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length;
+  // Grille publiée avant l'ajout de la dimension Partenariat (version 0.3) : six dimensions sur sept
+  const ancienne = !(etabMode || (autoOuverte && onglet === 'auto')) && nbRep === CW_MATURITE.length - 1 && niveauxAff.partenariat === undefined;
+  const declare = CW_MATURITE.filter(d => !(ancienne && d.id === 'partenariat')).map(d => niveauxAff[d.id] || 0);
+  const complet = nbRep === CW_MATURITE.length || ancienne;
   const stadeDeclare = complet ? Math.min(...declare) : null;
-  const obs = cwMaturiteObservee(stat);
+  const pd = partData[etab];
+  const capPart = (niveauxAff.partenariat || 0) >= 4 && !(pd && pd.n >= 30 && pd.score >= 6) ? 3 : 6;
+  const obs0 = cwMaturiteObservee(stat);
+  const obs = capPart < obs0.plafond ? { plafond: capPart, motif: pd ? `partenariat vu par les patient·e·s ${pd.score} sur 10, il faut au moins 6 sur 10` : 'partenariat vu par les patient·e·s, moins de 30 réponses' } : obs0;
   const stadeGlobal = stadeDeclare === null ? null : Math.min(stadeDeclare, obs.plafond);
   const Radar = () => {
     const cx = 195, cy = 140, r = 80, n = CW_MATURITE.length, max = 6;
@@ -14370,7 +14391,7 @@ function MaturitePage({ mode, etabFixe }) {
     const pt = (i, v) => [cx + Math.cos(ang(i)) * r * v / max, cy + Math.sin(ang(i)) * r * v / max];
     const poly = (v) => CW_MATURITE.map((_, i) => pt(i, v).join(',')).join(' ');
     return (
-      <svg viewBox="0 0 390 280" className="w-full mx-auto" style={{ maxWidth: 420 }} role="img" aria-label="Stade atteint dans chacune des six dimensions (graphique en radar)">
+      <svg viewBox="0 0 390 280" className="w-full mx-auto" style={{ maxWidth: 420 }} role="img" aria-label="Stade atteint dans chacune des sept dimensions (graphique en radar)">
         {[1, 2, 3, 4, 5, 6].map(v => <polygon key={v} points={poly(v)} fill="none" stroke="#e5e7eb" strokeWidth="1" />)}
         {CW_MATURITE.map((d, i) => { const [x, y] = pt(i, max); return <line key={d.id} x1={cx} y1={cy} x2={x} y2={y} stroke="#e5e7eb" strokeWidth="1" />; })}
         {[1, 2, 3, 4, 5, 6].map(v => <text key={v} x={cx + 4} y={cy - r * v / max + 3} fontSize="8" fill="#9ca3af">{v}</text>)}
@@ -14387,7 +14408,7 @@ function MaturitePage({ mode, etabFixe }) {
   const exporter = () => {
     const inst = DB.institutions.find(i => i.id === etab);
     cwXlsx(`carewatch_maturite_${new Date().toISOString().slice(0, 10)}.xlsx`, [{ nom: 'Maturité en équité', titre: 'Maturité en équité des soins', sousTitre: inst ? inst.fullName : '',
-      infos: [['Établissement', inst ? inst.fullName : ''], ['Stade déclaré', stadeDeclare ?? ''], ['Stade maximal permis par les données CareWatch', obs.plafond], ['Raison', obs.motif], ['Stade retenu', stadeGlobal ?? ''], ['Version de la grille', CW_MATURITE_VERSION]],
+      infos: [['Établissement', inst ? inst.fullName : ''], ['Stade déclaré', stadeDeclare ?? ''], ['Stade maximal permis par les données CareWatch', obs.plafond], ['Raison', obs.motif], ['Stade retenu', stadeGlobal ?? ''], ['Version de la grille', CW_MATURITE_VERSION], ['Commissions avec patient·e partenaire', chiffres.commissions_avec != null && chiffres.commissions_avec !== '' ? `${chiffres.commissions_avec} sur ${chiffres.commissions_total || '?'}` : ''], ['Projets conçus avec des patient·e·s partenaires (année)', chiffres.projets ?? ''], ['Heures de formation données par des patient·e·s partenaires (année)', chiffres.heures ?? ''], ['Patient·e·s partenaires actifs', chiffres.actifs ?? ''], ['Rémunération', chiffres.remuneration === 'oui' ? `oui, ${chiffres.tarif || '?'} CHF par heure` : chiffres.remuneration === 'non' ? 'non' : '']],
       entetes: ['Dimension', 'Stade (0 à 6)', 'Description du stade', 'Prochain critère à remplir', 'Preuves et remarques'], largeurs: [34, 12, 18, 70, 50], lignes: CW_MATURITE.map(d => [d.titre, niveauxAff[d.id] || 0, CW_MATURITE_STADES[niveauxAff[d.id] || 0], (niveauxAff[d.id] || 0) < 6 ? d.stades[niveauxAff[d.id] || 0] : 'Stade le plus élevé atteint', notes[d.id] || '']) }]);
   };
 
@@ -14403,7 +14424,7 @@ function MaturitePage({ mode, etabFixe }) {
         <div className="space-y-4">
           <Card className="p-4">
             <p className="text-sm text-gray-700 mb-2"><span className="font-semibold">Stades.</span> {CW_MATURITE_STADES.map((s, i) => `${i} ${s}`).join(' · ')}.</p>
-            <details><summary className="text-sm font-semibold text-teal-700 cursor-pointer">Lecture des stades</summary><div className="text-sm text-gray-700 mt-2 space-y-1"><p>Pour atteindre un stade, l’établissement doit remplir les critères de tous les stades inférieurs.</p><p>Le stade global est le stade le plus bas obtenu parmi les six dimensions.</p><p>Pour atteindre le stade 4, l’établissement doit mesurer l’expérience des patient·e·s, par exemple avec le questionnaire rapide de CareWatch.</p></div></details>
+            <details><summary className="text-sm font-semibold text-teal-700 cursor-pointer">Lecture des stades</summary><div className="text-sm text-gray-700 mt-2 space-y-1"><p>Pour atteindre un stade, l’établissement doit remplir les critères de tous les stades inférieurs.</p><p>Le stade global est le stade le plus bas obtenu parmi les sept dimensions.</p><p>Pour atteindre le stade 4, l’établissement doit mesurer l’expérience des patient·e·s, par exemple avec le questionnaire rapide de CareWatch.</p></div></details>
           </Card>
           <Onglets valeur={dim} onChange={setDim} options={CW_MATURITE.map(d => [d.id, d.court])} />
           {CW_MATURITE.filter(d => d.id === dim).map(d => (
@@ -14423,21 +14444,33 @@ function MaturitePage({ mode, etabFixe }) {
           {SelectEtab()}
           <p className="text-sm text-gray-700 mt-3 mb-2">{stadeGlobal !== null ? `${nomEtab ? nomEtab + ' · ' : ''}autoévaluation${demoActif ? ' (exemple fictif)' : (pub && pub.modifie_le ? ' publiée le ' + new Date(pub.modifie_le).toLocaleDateString('fr-CH') : '')} : stade ${stadeDeclare}, ${CW_MATURITE_STADES[stadeDeclare]} ; retenu après plafonnement par les données : ${stadeGlobal}, ${CW_MATURITE_STADES[stadeGlobal]}.` : (etabMode ? 'Répondez aux questions de l’autoévaluation pour voir votre stade sur la pyramide.' : 'Les sept stades de maturité se lisent du socle (0) au sommet (6).')}</p>
           <PyramideMaturite stadeDeclare={stadeDeclare} stadeGlobal={stadeGlobal} />
+          {ancienne && <p className="text-sm text-gray-700 mt-2">Grille publiée avant l’ajout de la dimension « Partenariat avec les patient·e·s ». Six dimensions sur sept sont remplies.</p>}
+          {pub && pub.chiffres && Object.keys(pub.chiffres).length > 0 && (() => { const c = pub.chiffres; return (
+            <div className="mt-3 rounded-xl border border-gray-200 p-3 text-sm text-gray-800">
+              <p className="font-semibold mb-1">Partenariat avec les patient·e·s, chiffres de l’année</p>
+              <ul className="space-y-0.5">
+                {c.commissions_avec !== undefined && c.commissions_avec !== '' && <li>Commissions avec patient·e partenaire: {c.commissions_avec} sur {c.commissions_total || '?'}</li>}
+                {c.projets !== undefined && c.projets !== '' && <li>Projets conçus avec des patient·e·s partenaires: {c.projets}</li>}
+                {c.heures !== undefined && c.heures !== '' && <li>Heures de formation données par des patient·e·s partenaires: {c.heures}</li>}
+                {c.actifs !== undefined && c.actifs !== '' && <li>Patient·e·s partenaires actifs: {c.actifs}</li>}
+                {c.remuneration && <li>Rémunération: {c.remuneration === 'oui' ? `oui, ${c.tarif || '?'} CHF par heure` : 'non'}</li>}
+              </ul>
+            </div>); })()}
           {stadeGlobal !== null && <p className="text-xs text-gray-500 mt-2">Étage plein: stade atteint. Contour pointillé: stade déclaré par l’établissement, pas encore confirmé par les données CareWatch ({obs.motif}). Étage pâle: stade encore à atteindre.</p>}
         </Card>
       )}
       {onglet === 'auto' && (
         <div className="space-y-4">
           <div id="cw-maturite-etapes" style={{ scrollMarginTop: 16 }}>
-            <div className="flex items-center justify-between text-sm text-gray-700 mb-1"><span>{(k => `${k} dimension${k > 1 ? 's' : ''} sur 6 remplie${k > 1 ? 's' : ''}`)(CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length)}</span></div>
-            <div className="h-2 rounded-full bg-gray-200 overflow-hidden" aria-hidden="true"><div className="h-full bg-teal-700" style={{ width: `${Math.round(100 * CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length / 6)}%` }} /></div>
+            <div className="flex items-center justify-between text-sm text-gray-700 mb-1"><span>{(k => `${k} dimension${k > 1 ? 's' : ''} sur 7 remplie${k > 1 ? 's' : ''}`)(CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length)}</span></div>
+            <div className="h-2 rounded-full bg-gray-200 overflow-hidden" aria-hidden="true"><div className="h-full bg-teal-700" style={{ width: `${Math.round(100 * CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length / CW_MATURITE.length)}%` }} /></div>
           </div>
           <div className="cw-etapes-mat"><Onglets valeur={etape} onChange={allerA} options={[['debut', 'Début'], ...CW_MATURITE.map(d => [d.id, d.court + (niveauxAff[d.id] !== undefined ? ' ✓' : '')]), ['resultat', 'Résultat']]} /></div>
           {etape === 'debut' && <>
           <Card className="p-4">
             <h3 className="font-semibold text-gray-900 mb-1">Comment remplir la grille</h3>
             <ol className="mt-2 space-y-2" style={{ listStyle: 'none', padding: 0 }}>
-              <li className="flex items-start gap-3 text-sm text-gray-700"><span aria-hidden="true" className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0" style={{ minWidth: 24 }}>1</span><span>Pour chacune des six dimensions, cochez les critères déjà en place dans votre établissement, dans l’ordre. Un stade est atteint quand ses critères et ceux de tous les stades précédents sont remplis.</span></li>
+              <li className="flex items-start gap-3 text-sm text-gray-700"><span aria-hidden="true" className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0" style={{ minWidth: 24 }}>1</span><span>Pour chacune des sept dimensions, cochez les critères déjà en place dans votre établissement, dans l’ordre. Un stade est atteint quand ses critères et ceux de tous les stades précédents sont remplis.</span></li>
               <li className="flex items-start gap-3 text-sm text-gray-700"><span aria-hidden="true" className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0" style={{ minWidth: 24 }}>2</span><span>Notez les preuves: un document, une décision, une date. Elles serviront lors d’un audit ou d’un échange avec l’équipe CareWatch.</span></li>
               <li className="flex items-start gap-3 text-sm text-gray-700"><span aria-hidden="true" className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0" style={{ minWidth: 24 }}>3</span><span>Le résultat indique, pour chaque dimension, le prochain critère à remplir et les mesures du référentiel qui aident à y arriver.</span></li>
             </ol>
@@ -14504,6 +14537,20 @@ function MaturitePage({ mode, etabFixe }) {
                 })}
               </ol>
               <button type="button" onClick={() => setNiveaux(p => ({ ...p, [d.id]: 0 }))} className={`mt-2 text-sm underline ${nv === 0 ? 'text-gray-900 font-semibold' : 'text-teal-700'}`}>{nv === 0 ? '✓ Aucun critère en place pour l’instant' : 'Aucun critère en place pour l’instant'}</button>
+              {d.id === 'partenariat' && (
+                <fieldset className="mt-4 rounded-xl border border-gray-200 p-3">
+                  <legend className="px-1 text-sm font-semibold text-gray-900">Chiffres de l’année</legend>
+                  <p className="text-xs text-gray-600 mb-3">Publiés avec l’autoévaluation. Ils montrent la place réelle des patient·e·s partenaires.</p>
+                  <div className="grid gap-3" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))' }}>
+                    {[['commissions_avec', 'Commissions permanentes avec au moins un·e patient·e partenaire'], ['commissions_total', 'Nombre total de commissions permanentes'], ['projets', 'Services, parcours ou documents conçus avec des patient·e·s partenaires'], ['heures', 'Heures de formation des équipes données par des patient·e·s partenaires'], ['actifs', 'Patient·e·s partenaires actifs']].map(([k, l]) => (
+                      <label key={k} className="block text-sm text-gray-700"><span className="block mb-1">{l}</span><input type="number" min="0" inputMode="numeric" value={chiffres[k] ?? ''} onChange={e => setChiffre(k, e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none" /></label>
+                    ))}
+                    <label className="block text-sm text-gray-700"><span className="block mb-1">Rémunération des patient·e·s partenaires</span><select value={chiffres.remuneration || ''} onChange={e => setChiffre('remuneration', e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none bg-white"><option value="">Choisissez</option><option value="oui">Oui</option><option value="non">Non</option></select></label>
+                    {chiffres.remuneration === 'oui' && <label className="block text-sm text-gray-700"><span className="block mb-1">Tarif horaire (CHF)</span><input type="number" min="0" inputMode="decimal" value={chiffres.tarif ?? ''} onChange={e => setChiffre('tarif', e.target.value)} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none" /></label>}
+                  </div>
+                  <p className="text-xs text-gray-600 mt-3">{pd ? `Partenariat de soins vu par les patient·e·s de cet établissement dans CareWatch: ${pd.score} sur 10 (${pd.n} réponses). Le stade 4 ou plus est confirmé dès 6 sur 10.` : 'Le stade 4 ou plus est confirmé quand au moins 30 patient·e·s de l’établissement ont noté le partenariat de soins dans le questionnaire rapide, avec une note d’au moins 6 sur 10.'}</p>
+                </fieldset>
+              )}
               <label className="block mt-4"><span className="block text-sm font-medium text-gray-700 mb-1">Preuves et remarques</span>
                 <textarea value={notes[d.id] || ''} onChange={e => setNote(d.id, e.target.value)} rows={3} placeholder="Par exemple: charte signée par la direction le 3 mars 2026, plan qualité 2027 p. 12" className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm" /></label>
               {nv !== undefined && atteint < 6 && <MesuresProposees declencheurs={mes.declencheurs || []} themes={mes.themes || []} ids={mes.ids || []} titre={`Mesures pour atteindre le stade ${atteint + 1}`} />}
@@ -14515,7 +14562,7 @@ function MaturitePage({ mode, etabFixe }) {
           {etape === 'resultat' && <>
           <Card className="p-4">
             <h3 id="cw-maturite-resultat" className="font-semibold text-gray-900 mb-3">Résultat</h3>
-            {!complet && <p className="text-sm text-gray-500 mb-3">Répondez aux six dimensions pour obtenir le stade global.</p>}
+            {!complet && <p className="text-sm text-gray-500 mb-3">Répondez aux sept dimensions pour obtenir le stade global.</p>}
             {nomEtab && <p className="text-sm font-semibold text-gray-900 mb-2">{nomEtab}{demoActif ? ' · exemple fictif' : ''}</p>}
             <div className="grid gap-4" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
               <PyramideMaturite stadeDeclare={stadeDeclare} stadeGlobal={stadeGlobal} compact />
@@ -14523,7 +14570,7 @@ function MaturitePage({ mode, etabFixe }) {
             </div>
             <div className="divide-y text-sm mt-3">
               {CW_MATURITE.map(d => <div key={d.id} className="py-1.5 flex justify-between gap-3"><span className="text-gray-700">{d.titre}</span><span className="font-semibold">{niveauxAff[d.id] !== undefined ? `${niveauxAff[d.id]} · ${CW_MATURITE_STADES[niveauxAff[d.id]]}` : '-'}</span></div>)}
-              <div className="py-1.5 flex justify-between gap-3"><span className="text-gray-700">Stade déclaré (le plus bas des six dimensions)</span><span className="font-semibold">{stadeDeclare === null ? '-' : `${stadeDeclare} · ${CW_MATURITE_STADES[stadeDeclare]}`}</span></div>
+              <div className="py-1.5 flex justify-between gap-3"><span className="text-gray-700">Stade déclaré (le plus bas des sept dimensions)</span><span className="font-semibold">{stadeDeclare === null ? '-' : `${stadeDeclare} · ${CW_MATURITE_STADES[stadeDeclare]}`}</span></div>
               <div className="py-1.5 flex justify-between gap-3"><span className="text-gray-700">Stade maximal permis par les données CareWatch{etab ? '' : ' (établissement non choisi)'}</span><span className="font-semibold">{obs.plafond} <span className="text-gray-500 font-normal">· {obs.motif}</span></span></div>
               <div className="py-2 flex justify-between gap-3 text-base"><span className="font-semibold text-gray-900">Stade global</span><span className="font-bold text-teal-800">{stadeGlobal === null ? '-' : `${stadeGlobal} · ${CW_MATURITE_STADES[stadeGlobal]}`}</span></div>
             </div>
@@ -14692,7 +14739,7 @@ function EtatProjetPage() {
     ['Tableau de bord par établissement', 'Indicateurs par service, par motif et par mois, sans récit, téléchargeables en tableur Excel', 'En test'],
     ['Rapport annuel aux autorités cantonales', 'Chiffres par canton et par type d’établissement, recommandations', 'Prévu'],
     ['Actualités et veille', 'Annonces de l’équipe et titres relevés automatiquement', 'Opérationnel'],
-    ['Maturité en équité des soins', 'Grille en six dimensions et sept stades (0 à 6). L’établissement s’évalue lui-même; les données mesurées par CareWatch limitent le stade qu’il peut atteindre.', 'En test'],
+    ['Maturité en équité des soins', 'Grille en sept dimensions et sept stades (0 à 6). L’établissement s’évalue lui-même; les données mesurées par CareWatch limitent le stade qu’il peut atteindre.', 'En test'],
     ['Fiche publique par établissement', 'Note, témoignages, fiches résumées et réponses de l’établissement', 'Opérationnel'],
   ];
   const complementaires = [
@@ -14739,7 +14786,7 @@ function EtatProjetPage() {
         <h3 className="font-semibold text-gray-900 mb-2">Mesure systématique</h3>
         <p className="text-sm text-gray-700 mb-2">Les résultats viennent de trois sources: les signalements, les retours positifs et le questionnaire rapide.</p>
         <p className="text-sm text-gray-700 mb-2">La note d’équité de chaque établissement combine la discrimination vécue (70 %) et la part de retours positifs (30 %). Elle est calculée sur les seuls témoignages vérifiés. <button onClick={() => setView('methodology')} className="text-teal-700 underline">Méthodologie</button></p>
-        <p className="text-sm text-gray-700">Pour les établissements, une grille de maturité en six dimensions et sept stades (0 à 6) relie leur organisation aux résultats mesurés. <button onClick={() => setView('maturite')} className="text-teal-700 underline">Grille et autoévaluation</button></p>
+        <p className="text-sm text-gray-700">Pour les établissements, une grille de maturité en sept dimensions et sept stades (0 à 6) relie leur organisation aux résultats mesurés. <button onClick={() => setView('maturite')} className="text-teal-700 underline">Grille et autoévaluation</button></p>
       </Card>
 
       <Card className="p-5 mb-4">
@@ -15937,6 +15984,10 @@ function OpenDataPage({ integre }) {
     })();
   }, []);
 
+  const [maturites, setMaturites] = useState(null);
+  useEffect(() => { (async () => { try { const { data } = await window.cwDb.rpc('maturite_publiques'); setMaturites(Array.isArray(data) ? data : []); } catch (e) { setMaturites([]); } })(); }, []);
+  const colMat = ['etablissement_id', 'nom', 'stade_declare', 'grille_version', 'modifie_le', ...CW_MATURITE.map(d => 'stade_' + d.id), 'commissions_avec_patient_partenaire', 'commissions_total', 'projets_concus_avec_patients', 'heures_formation_par_patients', 'patients_partenaires_actifs', 'remuneration', 'tarif_horaire_chf'];
+  const lignesMat = (maturites || []).map(m => { const c = m.chiffres || {}; const l = { etablissement_id: m.etablissement_id, nom: m.nom, stade_declare: m.stade_declare, grille_version: m.grille_version, modifie_le: (m.modifie_le || '').slice(0, 10), commissions_avec_patient_partenaire: c.commissions_avec, commissions_total: c.commissions_total, projets_concus_avec_patients: c.projets, heures_formation_par_patients: c.heures, patients_partenaires_actifs: c.actifs, remuneration: c.remuneration, tarif_horaire_chf: c.tarif }; CW_MATURITE.forEach(d => { l['stade_' + d.id] = m.niveaux ? m.niveaux[d.id] : ''; }); return l; });
   const jour = new Date().toISOString().slice(0, 10);
   const pe = (realStats && realStats.par_etablissement) || {};
   const etabl = DB.institutions.map(i => {
@@ -16023,7 +16074,12 @@ function OpenDataPage({ integre }) {
           <p className="text-xs text-gray-500 mt-3">Syntaxe des filtres: PostgREST (eq., in., order=, limit=). Les téléchargements CSV de cette page sont produits à partir de ces mêmes appels.</p>
         </Bloc>
 
-        <Bloc titre="5. Licence et bonnes pratiques">
+        <Bloc titre="5. Maturité en équité des établissements">
+          <p className="text-sm text-gray-600 mb-3">Autoévaluations publiées par les établissements: stade de chaque dimension de la grille et chiffres annuels du partenariat avec les patient·e·s.</p>
+          {maturites === null ? <p className="text-sm text-gray-500">Chargement…</p> : <Button variant="outline" icon={FileText} onClick={() => cwTelecharger(`carewatch_maturite_${jour}.csv`, cwCsv(lignesMat, colMat))} disabled={!lignesMat.length}>{`Télécharger le CSV (${lignesMat.length} lignes)`}</Button>}
+        </Bloc>
+
+        <Bloc titre="6. Licence et bonnes pratiques">
           <p className="text-sm text-gray-600 mb-2"><strong>Licence Creative Commons BY 4.0</strong> : réutilisation libre, y compris commerciale, avec attribution « CareWatch, carewat.ch ».</p>
           <p className="text-sm text-gray-600">N’essayez pas de réidentifier des personnes à partir de ces données: c’est contraire à la licence, à la loi sur la protection des données et à l’esprit de la plateforme. Les seuils de publication existent pour cela.</p>
         </Bloc>

@@ -20710,5 +20710,233 @@
   "Ohne Nachricht.",
   "Senza messaggio.",
   "Senza messadi."
+ ],
+ "Grille en sept dimensions et sept stades (0 à 6). L’établissement s’évalue lui-même; les données mesurées par CareWatch limitent le stade qu’il peut atteindre.": [
+  "Grid with seven dimensions and seven stages (0 to 6). The institution assesses itself; the data measured by CareWatch limits the stage it can reach.",
+  "Raster mit sieben Dimensionen und sieben Stufen (0 bis 6). Die Einrichtung beurteilt sich selbst; die von CareWatch gemessenen Daten begrenzen die Stufe, die sie erreichen kann.",
+  "Griglia a sette dimensioni e sette stadi (da 0 a 6). La struttura si valuta da sé; i dati misurati da CareWatch limitano lo stadio che può raggiungere.",
+  "Grilla cun set dimensiuns e set nivels (0 fin 6). L’institutiun sa valitescha sezza; las datas mesuradas da CareWatch limitan il nivel ch’ella po cuntanscher."
+ ],
+ "Le stade global est le stade le plus bas obtenu parmi les sept dimensions.": [
+  "The overall stage is the lowest stage obtained among the seven dimensions.",
+  "Die Gesamtstufe ist die tiefste Stufe, die in den sieben Dimensionen erreicht wurde.",
+  "Lo stadio globale è lo stadio più basso ottenuto tra le sette dimensioni.",
+  "Il nivel total è il nivel il pli bass cuntanschì tranter las set dimensiuns."
+ ],
+ "Pour chacune des sept dimensions, cochez les critères déjà en place dans votre établissement, dans l’ordre. Un stade est atteint quand ses critères et ceux de tous les stades précédents sont remplis.": [
+  "For each of the seven dimensions, tick the criteria already in place in your institution, in order. A stage is reached when its criteria and those of all previous stages are met.",
+  "Kreuzen Sie für jede der sieben Dimensionen der Reihe nach die Kriterien an, die in Ihrer Einrichtung bereits erfüllt sind. Eine Stufe ist erreicht, wenn ihre Kriterien und die aller vorherigen Stufen erfüllt sind.",
+  "Per ciascuna delle sette dimensioni, spunti nell’ordine i criteri già presenti nella Sua struttura. Uno stadio è raggiunto quando i suoi criteri e quelli di tutti gli stadi precedenti sono soddisfatti.",
+  "Per mintga da las set dimensiuns marcai en urden ils criteris ch’èn gia ademplids en Vossa instituziun. In stadi è cuntanschì, sche ses criteris e quels da tut ils stadis precedents èn ademplids."
+ ],
+ "Répondez aux sept dimensions pour obtenir le stade global.": [
+  "Answer all seven dimensions to get the overall stage.",
+  "Beantworten Sie alle sieben Dimensionen, um die Gesamtstufe zu erhalten.",
+  "Risponda alle sette dimensioni per ottenere lo stadio globale.",
+  "Respundai a las set dimensiuns per obtegnair il stadi global."
+ ],
+ "Stade atteint dans chacune des sept dimensions (graphique en radar)": [
+  "Stage reached in each of the seven dimensions (radar chart)",
+  "Erreichte Stufe in jeder der sieben Dimensionen (Netzdiagramm)",
+  "Stadio raggiunto in ciascuna delle sette dimensioni (grafico radar)",
+  "Nivel cuntanschì en mintga ina da las set dimensiuns (grafica radar)"
+ ],
+ "Stade déclaré (le plus bas des sept dimensions)": [
+  "Declared stage (the lowest of the seven dimensions)",
+  "Angegebene Stufe (die tiefste der sieben Dimensionen)",
+  "Stadio dichiarato (il più basso tra le sette dimensioni)",
+  "Nivel decleran (il pli bass da las set dimensiuns)"
+ ],
+ "Partenariat": [
+  "Partnership",
+  "Partnerschaft",
+  "Partenariato",
+  "Partenadi"
+ ],
+ "Partenariat avec les patient·e·s": [
+  "Partnership with patients",
+  "Partnerschaft mit Patientinnen und Patienten",
+  "Partenariato con i e le pazienti",
+  "Partenadi cun las pazientas e cun ils pazients"
+ ],
+ "L’établissement demande l’avis de patient·e·s ou d’associations sur des projets précis (questionnaire, groupe de discussion), sans leur donner de rôle durable.": [
+  "The institution asks patients or associations for their opinion on specific projects (questionnaire, focus group), without giving them a lasting role.",
+  "Die Einrichtung holt die Meinung von Patientinnen, Patienten oder Verbänden zu bestimmten Projekten ein (Fragebogen, Gesprächsgruppe), ohne ihnen eine dauerhafte Rolle zu geben.",
+  "La struttura chiede il parere di pazienti o associazioni su progetti precisi (questionario, gruppo di discussione), senza dare loro un ruolo duraturo.",
+  "L’instituziun dumonda l’opiniun da pazientas, pazients u associaziuns davart projects precis (questiunari, gruppa da discussiun), senza als dar ina rolla durabla."
+ ],
+ "Une personne est chargée du partenariat avec les patient·e·s, avec du temps dédié. Une charte écrite fixe le rôle des patient·e·s partenaires, leur formation, leur rémunération et la confidentialité.": [
+  "A person is in charge of the partnership with patients, with dedicated time. A written charter sets out the role of patient partners, their training, their pay and confidentiality.",
+  "Eine Person ist mit eigener Arbeitszeit für die Partnerschaft mit Patientinnen und Patienten zuständig. Eine schriftliche Charta regelt die Rolle der Patientenpartnerinnen und -partner, ihre Ausbildung, ihre Entlöhnung und die Vertraulichkeit.",
+  "Una persona è incaricata del partenariato con i e le pazienti, con tempo dedicato. Una carta scritta stabilisce il ruolo dei e delle pazienti partner, la loro formazione, la loro retribuzione e la confidenzialità.",
+  "Ina persuna è responsabla per il partenadi cun las pazientas e cun ils pazients, cun temp dedità. Ina charta en scrit fixescha la rolla da las pazientas partenarias e dals pazients partenaris, lur furmaziun, lur salari e la confidenzialitad."
+ ],
+ "Des patient·e·s partenaires siègent, avec droit de vote, dans au moins deux commissions permanentes (qualité, éthique, plaintes ou soins). Au moins un nouveau service, parcours ou document destiné aux patient·e·s est conçu avec elles et eux chaque année.": [
+  "Patient partners sit, with voting rights, on at least two standing committees (quality, ethics, complaints or care). At least one new service, care pathway or document for patients is designed with them every year.",
+  "Patientenpartnerinnen und -partner sitzen mit Stimmrecht in mindestens zwei ständigen Kommissionen (Qualität, Ethik, Beschwerden oder Pflege). Jedes Jahr wird mindestens ein neues Angebot, ein Behandlungspfad oder ein Dokument für Patientinnen und Patienten mit ihnen gestaltet.",
+  "Pazienti partner siedono, con diritto di voto, in almeno due commissioni permanenti (qualità, etica, reclami o cure). Ogni anno almeno un nuovo servizio, percorso o documento destinato ai e alle pazienti è concepito con loro.",
+  "Pazientas partenarias e pazients partenaris han sez, cun dretg da votar, en almain duas cumissiuns permanentas (qualitad, etica, recurs u tgiras). Mintga onn vegn concepì cun els almain in nov servetsch, percurs u document per las pazientas e per ils pazients."
+ ],
+ "L’établissement publie chaque année les quatre chiffres du partenariat (commissions, conception, formation, reconnaissance). Les patient·e·s partenaires reflètent la diversité des personnes soignées (langue, âge, handicap, origine, situation sociale).": [
+  "The institution publishes the four partnership figures every year (committees, design, training, recognition). Patient partners reflect the diversity of the people cared for (language, age, disability, origin, social situation).",
+  "Die Einrichtung veröffentlicht jedes Jahr die vier Kennzahlen der Partnerschaft (Kommissionen, Gestaltung, Ausbildung, Anerkennung). Die Patientenpartnerinnen und -partner bilden die Vielfalt der behandelten Menschen ab (Sprache, Alter, Behinderung, Herkunft, soziale Lage).",
+  "La struttura pubblica ogni anno le quattro cifre del partenariato (commissioni, progettazione, formazione, riconoscimento). I e le pazienti partner rispecchiano la diversità delle persone curate (lingua, età, disabilità, origine, situazione sociale).",
+  "L’instituziun publitgescha mintga onn las quatter cifras dal partenadi (cumissiuns, concepziun, furmaziun, renconuschientscha). Las pazientas partenarias e pazients partenaris reflecteschan la diversitad da las persunas tgiradas (lingua, vegliadetgna, handicap, derivanza, situaziun sociala)."
+ ],
+ "Des patient·e·s partenaires donnent ou co-animent des formations, initiales et continues, pour les équipes. L’établissement leur rend compte par écrit des décisions prises à partir de leurs avis et mesure l’effet de leurs propositions.": [
+  "Patient partners give or co-lead initial and continuing training for staff. The institution reports back to them in writing on the decisions taken from their advice and measures the effect of their proposals.",
+  "Patientenpartnerinnen und -partner geben oder leiten gemeinsam Aus- und Weiterbildungen für die Teams. Die Einrichtung informiert sie schriftlich über die Entscheide, die auf ihre Rückmeldungen hin getroffen wurden, und misst die Wirkung ihrer Vorschläge.",
+  "Pazienti partner tengono o co-conducono formazioni, di base e continue, per le équipe. La struttura rende loro conto per iscritto delle decisioni prese sulla base dei loro pareri e misura l’effetto delle loro proposte.",
+  "Pazientas partenarias e pazients partenaris dattan u co-maneschan furmaziuns, da basa e supplementaras, per ils teams. L’instituziun als infurmescha en scrit davart las decisiuns pigliadas sin basa da lur opiniuns e mesira l’effect da lur propostas."
+ ],
+ "Des patient·e·s partenaires siègent dans une instance de direction (conseil d’administration ou direction générale) et pilotent le plan d’équité avec la direction. Les résultats sont publiés chaque année avec elles et eux.": [
+  "Patient partners sit on a governing body (board of directors or executive management) and steer the equity plan with management. Results are published every year with them.",
+  "Patientenpartnerinnen und -partner sitzen in einem Leitungsgremium (Verwaltungsrat oder Geschäftsleitung) und steuern den Chancengerechtigkeitsplan gemeinsam mit der Direktion. Die Ergebnisse werden jedes Jahr mit ihnen veröffentlicht.",
+  "Pazienti partner siedono in un organo direttivo (consiglio di amministrazione o direzione generale) e guidano il piano di equità con la direzione. I risultati sono pubblicati ogni anno con loro.",
+  "Pazientas partenarias e pazients partenaris han sez en in organ da direcziun (cussegl d’administraziun u direcziun generala) e manan il plan d’equitad ensemen cun la direcziun. Ils resultats vegnan publitgads mintga onn cun els."
+ ],
+ "Chiffres de l’année": [
+  "Figures for the year",
+  "Kennzahlen des Jahres",
+  "Cifre dell’anno",
+  "Cifras da l’onn"
+ ],
+ "Publiés avec l’autoévaluation. Ils montrent la place réelle des patient·e·s partenaires.": [
+  "Published with the self-assessment. They show the real place of patient partners.",
+  "Werden mit der Selbstbeurteilung veröffentlicht. Sie zeigen den tatsächlichen Platz der Patientenpartnerinnen und -partner.",
+  "Pubblicate con l’autovalutazione. Mostrano il posto reale dei e delle pazienti partner.",
+  "Publitgadas cun l’autoevaluaziun. Ellas mussan la plazza reala da las pazientas partenarias e dals pazients partenaris."
+ ],
+ "Commissions permanentes avec au moins un·e patient·e partenaire": [
+  "Standing committees with at least one patient partner",
+  "Ständige Kommissionen mit mindestens einer Patientenpartnerin oder einem Patientenpartner",
+  "Commissioni permanenti con almeno un o una paziente partner",
+  "Cumissiuns permanentas cun almain ina pazienta partenaria u in pazient partenari"
+ ],
+ "Nombre total de commissions permanentes": [
+  "Total number of standing committees",
+  "Gesamtzahl der ständigen Kommissionen",
+  "Numero totale di commissioni permanenti",
+  "Dumber total da cumissiuns permanentas"
+ ],
+ "Services, parcours ou documents conçus avec des patient·e·s partenaires": [
+  "Services, care pathways or documents designed with patient partners",
+  "Angebote, Behandlungspfade oder Dokumente, die mit Patientenpartnerinnen und -partnern gestaltet wurden",
+  "Servizi, percorsi o documenti concepiti con pazienti partner",
+  "Servetschs, percurs u documents concepids cun pazientas partenarias e pazients partenaris"
+ ],
+ "Heures de formation des équipes données par des patient·e·s partenaires": [
+  "Hours of staff training given by patient partners",
+  "Stunden Teamschulung durch Patientenpartnerinnen und -partner",
+  "Ore di formazione delle équipe tenute da pazienti partner",
+  "Uras da furmaziun dals teams dadas da pazientas partenarias e pazients partenaris"
+ ],
+ "Patient·e·s partenaires actifs": [
+  "Active patient partners",
+  "Aktive Patientenpartnerinnen und -partner",
+  "Pazienti partner attivi",
+  "Pazientas partenarias e pazients partenaris activs"
+ ],
+ "Rémunération des patient·e·s partenaires": [
+  "Pay for patient partners",
+  "Entlöhnung der Patientenpartnerinnen und -partner",
+  "Retribuzione dei e delle pazienti partner",
+  "Salari da las pazientas partenarias e dals pazients partenaris"
+ ],
+ "Tarif horaire (CHF)": [
+  "Hourly rate (CHF)",
+  "Stundenansatz (CHF)",
+  "Tariffa oraria (CHF)",
+  "Tariffa per ura (CHF)"
+ ],
+ "Partenariat de soins vu par les patient·e·s de cet établissement dans CareWatch: {0} sur 10 ({1} réponses). Le stade 4 ou plus est confirmé dès 6 sur 10.": [
+  "Care partnership as seen by this institution’s patients in CareWatch: {0} out of 10 ({1} answers). Stage 4 or higher is confirmed from 6 out of 10.",
+  "Behandlungspartnerschaft aus Sicht der Patientinnen und Patienten dieser Einrichtung in CareWatch: {0} von 10 ({1} Antworten). Stufe 4 oder höher wird ab 6 von 10 bestätigt.",
+  "Partenariato di cura visto dai e dalle pazienti di questa struttura in CareWatch: {0} su 10 ({1} risposte). Lo stadio 4 o superiore è confermato da 6 su 10.",
+  "Partenadi da tgira vis da las pazientas e dals pazients da questa instituziun en CareWatch: {0} da 10 ({1} respostas). Il stadi 4 u pli aut vegn confermà a partir da 6 da 10."
+ ],
+ "Le stade 4 ou plus est confirmé quand au moins 30 patient·e·s de l’établissement ont noté le partenariat de soins dans le questionnaire rapide, avec une note d’au moins 6 sur 10.": [
+  "Stage 4 or higher is confirmed when at least 30 of the institution’s patients have rated the care partnership in the quick questionnaire, with a score of at least 6 out of 10.",
+  "Stufe 4 oder höher wird bestätigt, wenn mindestens 30 Patientinnen und Patienten der Einrichtung die Behandlungspartnerschaft im Kurzfragebogen mit mindestens 6 von 10 bewertet haben.",
+  "Lo stadio 4 o superiore è confermato quando almeno 30 pazienti della struttura hanno valutato il partenariato di cura nel questionario rapido, con un voto di almeno 6 su 10.",
+  "Il stadi 4 u pli aut vegn confermà, sche almain 30 pazientas e pazients da l’instituziun han valità il partenadi da tgira en il questiunari svelt cun almain 6 da 10."
+ ],
+ "Grille publiée avant l’ajout de la dimension « Partenariat avec les patient·e·s ». Six dimensions sur sept sont remplies.": [
+  "Grid published before the “Partnership with patients” dimension was added. Six of seven dimensions are filled in.",
+  "Raster veröffentlicht vor der Ergänzung der Dimension «Partnerschaft mit Patientinnen und Patienten». Sechs von sieben Dimensionen sind ausgefüllt.",
+  "Griglia pubblicata prima dell’aggiunta della dimensione «Partenariato con i e le pazienti». Sei dimensioni su sette sono compilate.",
+  "Grilla publitgada avant l’agiunta da la dimensiun «Partenadi cun las pazientas e cun ils pazients». Sis da set dimensiuns èn emplenidas."
+ ],
+ "Partenariat avec les patient·e·s, chiffres de l’année": [
+  "Partnership with patients, figures for the year",
+  "Partnerschaft mit Patientinnen und Patienten, Kennzahlen des Jahres",
+  "Partenariato con i e le pazienti, cifre dell’anno",
+  "Partenadi cun las pazientas e cun ils pazients, cifras da l’onn"
+ ],
+ "Commissions avec patient·e partenaire: {0} sur {1}": [
+  "Committees with a patient partner: {0} of {1}",
+  "Kommissionen mit Patientenpartnerin oder -partner: {0} von {1}",
+  "Commissioni con paziente partner: {0} su {1}",
+  "Cumissiuns cun pazienta partenaria u pazient partenari: {0} da {1}"
+ ],
+ "Projets conçus avec des patient·e·s partenaires: {0}": [
+  "Projects designed with patient partners: {0}",
+  "Mit Patientenpartnerinnen und -partnern gestaltete Projekte: {0}",
+  "Progetti concepiti con pazienti partner: {0}",
+  "Projects concepids cun pazientas partenarias e pazients partenaris: {0}"
+ ],
+ "Heures de formation données par des patient·e·s partenaires: {0}": [
+  "Training hours given by patient partners: {0}",
+  "Schulungsstunden durch Patientenpartnerinnen und -partner: {0}",
+  "Ore di formazione tenute da pazienti partner: {0}",
+  "Uras da furmaziun dadas da pazientas partenarias e pazients partenaris: {0}"
+ ],
+ "Patient·e·s partenaires actifs: {0}": [
+  "Active patient partners: {0}",
+  "Aktive Patientenpartnerinnen und -partner: {0}",
+  "Pazienti partner attivi: {0}",
+  "Pazientas partenarias e pazients partenaris activs: {0}"
+ ],
+ "Rémunération: {0}": [
+  "Pay: {0}",
+  "Entlöhnung: {0}",
+  "Retribuzione: {0}",
+  "Salari: {0}"
+ ],
+ "oui, {0} CHF par heure": [
+  "yes, {0} CHF per hour",
+  "ja, {0} CHF pro Stunde",
+  "sì, {0} CHF all’ora",
+  "gea, {0} CHF per ura"
+ ],
+ "5. Maturité en équité des établissements": [
+  "5. Equity maturity of institutions",
+  "5. Reifegrad der Einrichtungen in Chancengerechtigkeit",
+  "5. Maturità in equità delle strutture",
+  "5. Maturitad en equitad da las instituziuns"
+ ],
+ "6. Licence et bonnes pratiques": [
+  "6. Licence and good practice",
+  "6. Lizenz und gute Praxis",
+  "6. Licenza e buone pratiche",
+  "6. Licenza e bunas praticas"
+ ],
+ "Autoévaluations publiées par les établissements: stade de chaque dimension de la grille et chiffres annuels du partenariat avec les patient·e·s.": [
+  "Self-assessments published by institutions: stage of each grid dimension and annual figures on partnership with patients.",
+  "Von den Einrichtungen veröffentlichte Selbstbeurteilungen: Stufe jeder Dimension des Rasters und jährliche Kennzahlen zur Partnerschaft mit Patientinnen und Patienten.",
+  "Autovalutazioni pubblicate dalle strutture: stadio di ogni dimensione della griglia e cifre annuali del partenariato con i e le pazienti.",
+  "Autoevaluaziuns publitgadas da las instituziuns: stadi da mintga dimensiun da la grilla e cifras annualas dal partenadi cun las pazientas e cun ils pazients."
+ ],
+ "Télécharger le CSV ({0} lignes)": [
+  "Download the CSV ({0} rows)",
+  "CSV herunterladen ({0} Zeilen)",
+  "Scaricare il CSV ({0} righe)",
+  "Chargiar giu il CSV ({0} lingias)"
+ ],
+ "{0} dimension{1} sur 7 remplie{2}": [
+  "{0} dimension{1} of 7 completed",
+  "{0} von 7 Dimensionen ausgefüllt",
+  "{0} dimensioni su 7 compilate",
+  "{0} da 7 dimensiuns emplenidas"
  ]
 }
