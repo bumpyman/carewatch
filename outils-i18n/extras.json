@@ -21706,5 +21706,11 @@
   "Kreuzen Sie jedes umgesetzte Kriterium an. Wenn keines umgesetzt ist, kreuzen Sie Stufe 0 an.",
   "Spunti ogni criterio in atto. Se nessuno lo è, spunti lo stadio 0.",
   "Marcai mintga criteri realisà. Sch’i n’è nagin, marcai il stadi 0."
+ ],
+ "Stade {0} · {1}.": [
+  "Stage {0} · {1}.",
+  "Stufe {0} · {1}.",
+  "Stadio {0} · {1}.",
+  "Stadi {0} · {1}."
  ]
 }

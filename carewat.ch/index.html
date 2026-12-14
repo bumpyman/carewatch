@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214z';</script>
+    <script>window.CW_I18N_VERSION = '20261215a';</script>
     <script src="/i18n/i18n.js?v=20261214a"></script>
     
     <!-- React 18 -->
@@ -14677,7 +14677,7 @@ function MaturitePage({ mode, etabFixe }) {
                 <li className={nv === 0 ? 'bg-gray-50' : 'bg-white'}>
                   <label className="flex items-start gap-3 p-3 cursor-pointer">
                     <input type="checkbox" checked={nv === 0} onChange={() => setNiveaux(p => { const q = { ...p }; if (p[d.id] === 0) delete q[d.id]; else q[d.id] = 0; return q; })} className="mt-1 w-5 h-5 flex-shrink-0" />
-                    <span className="text-sm text-gray-800"><span className="font-semibold">Stade 0 · {CW_MATURITE_STADES[0]}.</span> {CW_MATURITE_STADE0}</span>
+                    <span className="text-sm text-gray-800"><span className="font-semibold">{`Stade 0 · ${CW_MATURITE_STADES[0]}.`}</span> {CW_MATURITE_STADE0}</span>
                   </label>
                 </li>
                 {d.stades.map((c, i) => {
@@ -14687,7 +14687,7 @@ function MaturitePage({ mode, etabFixe }) {
                   <li key={i} className={coche ? 'bg-gray-50' : 'bg-white'}>
                     <label className="flex items-start gap-3 p-3 cursor-pointer">
                       <input type="checkbox" checked={coche} onChange={() => basculer(i)} className="mt-1 w-5 h-5 flex-shrink-0" />
-                      <span className="text-sm text-gray-800"><span className="font-semibold">Stade {i + 1} · {CW_MATURITE_STADES[i + 1]}.</span> {c}{prochain && <span className="block text-xs font-semibold text-teal-800 mt-1">Prochain critère à remplir</span>}</span>
+                      <span className="text-sm text-gray-800"><span className="font-semibold">{`Stade ${i + 1} · ${CW_MATURITE_STADES[i + 1]}.`}</span> {c}{prochain && <span className="block text-xs font-semibold text-teal-800 mt-1">Prochain critère à remplir</span>}</span>
                     </label>
                   </li>);
                 })}
