@@ -20692,5 +20692,23 @@
   "6-stelliger Code",
   "Codice a 6 cifre",
   "Code da 6 cifras"
+ ],
+ "Dernières décisions ({0})": [
+  "Latest decisions ({0})",
+  "Letzte Entscheide ({0})",
+  "Ultime decisioni ({0})",
+  "Davosas decisiuns ({0})"
+ ],
+ "Les 50 dernières demandes traitées, avec leur message, y compris celles de la période des codes d’invitation.": [
+  "The last 50 processed requests, with their message, including those from the invitation-code period.",
+  "Die letzten 50 bearbeiteten Anfragen mit ihrer Nachricht, auch aus der Zeit der Einladungscodes.",
+  "Le ultime 50 richieste trattate, con il loro messaggio, comprese quelle del periodo dei codici d’invito.",
+  "Las davosas 50 dumondas tractadas, cun lur messadi, era quellas dal temp dals codes d’invitaziun."
+ ],
+ "Sans message.": [
+  "No message.",
+  "Ohne Nachricht.",
+  "Senza messaggio.",
+  "Senza messadi."
  ]
 }

@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214i';</script>
+    <script>window.CW_I18N_VERSION = '20261214j';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -2725,6 +2725,7 @@ function CareWatch({ alphaOk, ouvrirAcces, entrerPro } = {}) {
          view.endsWith('-public') ? <PublicPage /> :
          (view === 'about' || view === 'pour-institutions' || view === 'vos-donnees' || view === 'methodology' || view === 'faq' || view === 'partners' || view === 'opendata' || view === 'opendata-spec' || view === 'privacy') ? <PublicPage /> :
          <AppShell />}
+        {view === 'landing' && <BoutonsFlottants />}
         <LoginModal />
         <StorageNotice />
       </div>
@@ -4092,6 +4093,7 @@ function AppShell() {
       { icon: Building, label: 'Établissements', v: 'institutions' },
       { g: 'S’informer', icon: BarChart3, label: 'Résultats du questionnaire rapide', v: 'barometre' },
       { icon: BarChart3, label: 'Rapports', v: 'rapports' },
+      { icon: TrendingUp, label: 'Maturité en équité', v: 'maturite' },
       { icon: BookOpen, label: 'Actualités', v: 'news' },
       { icon: HelpCircle, label: 'Aide', v: 'help' },
       { icon: MessageCircle, label: 'Bug ou avis', v: 'feedback' },
@@ -15222,7 +15224,7 @@ function AdminAcces({ signaler, dateFr }) {
   };
 
   const enAttente = (demandes || []).filter(d => d.statut === 'en_attente');
-  const traitees = (demandes || []).filter(d => d.statut !== 'en_attente').slice(0, 10);
+  const traitees = (demandes || []).filter(d => d.statut !== 'en_attente');
   return (
     <>
       <Card className="p-4 mb-4">
@@ -15243,6 +15245,21 @@ function AdminAcces({ signaler, dateFr }) {
           ))}
         </div>
       </Card>
+      {traitees.length > 0 && <Card className="p-4 mb-4">
+        <details>
+          <summary className="font-semibold cursor-pointer">Dernières décisions ({traitees.length})</summary>
+          <p className="text-sm text-gray-600 mt-1 mb-2">Les 50 dernières demandes traitées, avec leur message, y compris celles de la période des codes d’invitation.</p>
+          <div className="space-y-2">
+            {traitees.map(d => (
+              <div key={d.id} className="border rounded-xl p-3">
+                <p className="text-sm"><span className="font-semibold">{d.nom || d.email}</span>{d.nom ? <span className="text-gray-600"> · {d.email}</span> : null}{d.organisation ? <span className="text-gray-600"> · {d.organisation}</span> : null}</p>
+                <p className="text-xs text-gray-500 mb-1">Demande du {dateFr(d.cree_le)} · {d.statut === 'approuvee' || d.statut === 'approuve' ? 'approuvée' : d.statut === 'refusee' || d.statut === 'refuse' ? 'refusée' : d.statut}{d.traite_le ? ' le ' + dateFr(d.traite_le) : ''}</p>
+                {d.message ? <p className="text-sm text-gray-700 whitespace-pre-line">{d.message}</p> : <p className="text-sm text-gray-500">Sans message.</p>}
+              </div>
+            ))}
+          </div>
+        </details>
+      </Card>}
       <Card className="p-4 mb-4">
         <h2 className="font-semibold mb-1">Comptes de l’équipe et des établissements</h2>
         <p className="text-sm text-gray-700 mb-2">Le site est ouvert à tout le monde, sans code. Un compte sert seulement à trois rôles: administration, modération et établissement (tableau de bord et droit de réponse). Les codes d’invitation de la version de test fermée ne servent plus.</p>
