@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214e';</script>
+    <script>window.CW_I18N_VERSION = '20261214f';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6432,22 +6432,30 @@ const CW_ROLES_ETAB = [
     outils: [['rapports', 'Indicateurs et comparaisons'], ['opendata', 'Données ouvertes'], ['methodology', 'Méthode']] },
 ];
 
-let cwRefPromesse = null;
+// Référentiel : version traduite (referentiel/nom.xx.json) selon la langue, repli sur le français
+const cwRefPromesses = {};
+function cwChargerRef(nom, vide) {
+  const l = window.cwLangue || 'fr';
+  const cle = nom + '|' + l;
+  const brut = (suffixe) => fetch('referentiel/' + nom + suffixe + '.json', { cache: 'no-cache' }).then(x => x.ok ? x.json() : null).catch(() => null);
+  if (!cwRefPromesses[cle]) cwRefPromesses[cle] = (l === 'fr' ? brut('') : brut('.' + l).then(d => d || brut(''))).then(d => d || vide);
+  return cwRefPromesses[cle];
+}
+function useLangueRef() {
+  const [l, setL] = useState(window.cwLangue || 'fr');
+  useEffect(() => { const maj = () => setL(window.cwLangue || 'fr'); window.addEventListener('cw-lang', maj); return () => window.removeEventListener('cw-lang', maj); }, []);
+  return l;
+}
 function useReferentiel() {
   const [r, setR] = useState(null);
-  useEffect(() => {
-    if (!cwRefPromesse) cwRefPromesse = fetch('referentiel/referentiel.json', { cache: 'no-cache' }).then(x => x.ok ? x.json() : null).catch(() => null);
-    cwRefPromesse.then(d => setR(d && Array.isArray(d.fiches) ? d : { fiches: [] }));
-  }, []);
+  const l = useLangueRef();
+  useEffect(() => { let actif = true; cwChargerRef('referentiel', null).then(d => { if (actif) setR(d && Array.isArray(d.fiches) ? d : { fiches: [] }); }); return () => { actif = false; }; }, [l]);
   return r;
 }
-const cwJsonPromesses = {};
 function useJsonRef(nom) {
   const [r, setR] = useState(null);
-  useEffect(() => {
-    if (!cwJsonPromesses[nom]) cwJsonPromesses[nom] = fetch('referentiel/' + nom + '.json', { cache: 'no-cache' }).then(x => x.ok ? x.json() : []).catch(() => []);
-    cwJsonPromesses[nom].then(d => setR(Array.isArray(d) ? d : []));
-  }, [nom]);
+  const l = useLangueRef();
+  useEffect(() => { let actif = true; cwChargerRef(nom, []).then(d => { if (actif) setR(Array.isArray(d) ? d : []); }); return () => { actif = false; }; }, [nom, l]);
   return r;
 }
 // Liste de sources : texte lié à son URL.
@@ -14209,13 +14217,37 @@ function MaturitePage({ mode, etabFixe }) {
       setEtatSauv('ok'); setHeureSauv(new Date().toLocaleTimeString('fr-CH', { hour: '2-digit', minute: '2-digit' }));
     } catch (e) { setEtatSauv('erreur'); }
   };
+  // Comptes connectés (administration, établissement) : grille enregistrée dans le compte
+  const compte = !!(user && user.reel);
+  const [compteCharge, setCompteCharge] = useState(false);
+  const sauverCompte = async () => {
+    setEtatSauv('envoi');
+    try {
+      const { data, error } = await window.cwDb.rpc('maturite_compte_enregistrer', { p: { niveaux, notes, etablissement_id: etab || null, grille_version: CW_MATURITE_VERSION } });
+      if (error || !data || !data.ok) { setEtatSauv('erreur'); return; }
+      setEtatSauv('ok'); setHeureSauv(new Date().toLocaleTimeString('fr-CH', { hour: '2-digit', minute: '2-digit' }));
+    } catch (e) { setEtatSauv('erreur'); }
+  };
+  useEffect(() => {
+    if (!compte || !window.cwDb) return;
+    let actif = true; setCompteCharge(false);
+    (async () => {
+      try {
+        const { data } = await window.cwDb.rpc('maturite_compte_lire', { p_etablissement_id: etab || '' });
+        if (actif && data && data.ok && !data.vide) { const k = etab || '_'; setTous(prev => ({ ...prev, [k]: data.niveaux || {}, [k + '#notes']: data.notes || {} })); }
+      } catch (e) {}
+      if (actif) setCompteCharge(true);
+    })();
+    return () => { actif = false; };
+  }, [compte, etab]);
   const premierRendu = useRef(true);
   useEffect(() => {
     if (premierRendu.current) { premierRendu.current = false; return; }
+    if (compte) { if (!compteCharge) return; const t = setTimeout(sauverCompte, 1500); return () => clearTimeout(t); }
     if (!codeReprise) return;
     const t = setTimeout(() => sauverServeur(codeReprise), 1500);
     return () => clearTimeout(t);
-  }, [JSON.stringify(niveaux), JSON.stringify(notes), etab, codeReprise]);
+  }, [JSON.stringify(niveaux), JSON.stringify(notes), etab, codeReprise, compteCharge]);
   const appliquerSauvegarde = (d) => {
     const e = etabFixe || d.etablissement_id || '';
     const k = e || '_';
@@ -14349,7 +14381,10 @@ function MaturitePage({ mode, etabFixe }) {
           </Card>
           <Card className="p-4">
             <h3 className="font-semibold text-gray-900 mb-1">Sauvegarde</h3>
-            {codeReprise ? (<>
+            {compte ? (<>
+              <p className="text-sm text-gray-700">Chaque modification est enregistrée dans votre compte CareWatch. Vous retrouvez la grille en vous connectant depuis n’importe quel appareil.</p>
+              <p role="status" className="text-xs text-gray-600 mt-2">{!compteCharge ? 'Chargement de votre grille…' : etatSauv === 'envoi' ? 'Enregistrement…' : etatSauv === 'erreur' ? 'Dernier enregistrement impossible. Vos réponses restent sur cet appareil. Nouvel essai à la prochaine modification.' : heureSauv ? `Enregistré à ${heureSauv}.` : 'Enregistrement automatique activé.'}</p>
+            </>) : codeReprise ? (<>
               <p className="text-sm text-gray-700">Chaque modification est enregistrée sur les serveurs de CareWatch. Pour reprendre sur un autre appareil ou un autre jour, gardez ce code de reprise:</p>
               <p className="my-2"><span className="inline-block font-mono text-lg font-bold tracking-wider bg-gray-100 rounded-lg px-3 py-1.5" translate="no">{formaterCode(codeReprise)}</span></p>
               <p role="status" className="text-xs text-gray-600">{etatSauv === 'envoi' ? 'Enregistrement…' : etatSauv === 'erreur' ? 'Dernier enregistrement impossible. Vos réponses restent sur cet appareil. Nouvel essai à la prochaine modification.' : heureSauv ? `Enregistré à ${heureSauv}.` : 'Enregistrement automatique activé.'}</p>
@@ -14365,11 +14400,11 @@ function MaturitePage({ mode, etabFixe }) {
             </>)}
             <p className="text-xs text-gray-600 mt-3">N’écrivez pas de nom de patient·e ni de collaborateur·rice dans les preuves.</p>
             <details className="mt-3">
-              <summary className="text-sm font-semibold text-teal-700 cursor-pointer">Reprendre une autoévaluation</summary>
-              <div className="mt-2 flex flex-wrap items-end gap-2">
+              <summary className="text-sm font-semibold text-teal-700 cursor-pointer">{compte ? 'Fichier de sauvegarde' : 'Reprendre une autoévaluation'}</summary>
+              {!compte && <div className="mt-2 flex flex-wrap items-end gap-2">
                 <label className="text-sm text-gray-700"><span className="block mb-1">Code de reprise</span><input value={codeSaisi} onChange={e => setCodeSaisi(e.target.value)} placeholder="XXXX-XXXX-XXXX-XXXX" className="px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none font-mono" translate="no" /></label>
                 <Button variant="outline" onClick={reprendre}>Reprendre</Button>
-              </div>
+              </div>}
               <div className="flex flex-wrap gap-2 mt-3">
                 <Button variant="outline" onClick={telechargerSauvegarde}>Télécharger un fichier de sauvegarde</Button>
                 <Button variant="outline" onClick={() => fichierRef.current && fichierRef.current.click()}>Ouvrir un fichier de sauvegarde</Button>

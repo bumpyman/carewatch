@@ -39,7 +39,7 @@ begin
     return jsonb_build_object('ok', false, 'erreur', 'trop_long');
   end if;
   -- ménage : brouillons abandonnés depuis plus de 12 mois
-  delete from public.maturite_brouillons where modifie_le < now() - interval '12 months';
+  delete from public.maturite_brouillons where user_id is null and modifie_le < now() - interval '12 months';
 
   if v_code = '' then
     v_code := upper(encode(gen_random_bytes(8), 'hex'));
@@ -90,3 +90,52 @@ revoke all on function public.maturite_brouillons_stats() from public;
 grant execute on function public.maturite_brouillon_enregistrer(text, jsonb) to anon, authenticated;
 grant execute on function public.maturite_brouillon_lire(text) to anon, authenticated;
 grant execute on function public.maturite_brouillons_stats() to authenticated;
+
+-- ---------------------------------------------------------------------------
+-- Ajout du 14 déc. 2026 : sauvegarde liée au compte (administration, établissement)
+-- Une grille par compte et par établissement évalué. Aucun code de reprise nécessaire.
+alter table public.maturite_brouillons add column if not exists user_id uuid references auth.users(id) on delete cascade;
+alter table public.maturite_brouillons alter column code_hash drop not null;
+create unique index if not exists maturite_brouillons_compte on public.maturite_brouillons (user_id, coalesce(etablissement_id, ''));
+
+create or replace function public.maturite_compte_enregistrer(p jsonb)
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare
+  v_uid uuid := auth.uid();
+  v_niv jsonb := coalesce(p->'niveaux', '{}'::jsonb);
+  v_notes jsonb := coalesce(p->'notes', '{}'::jsonb);
+  v_etab text := nullif(left(coalesce(p->>'etablissement_id', ''), 80), '');
+  v_ver text := left(coalesce(p->>'grille_version', ''), 10);
+begin
+  if v_uid is null then return jsonb_build_object('ok', false, 'erreur', 'non_connecte'); end if;
+  if jsonb_typeof(v_niv) <> 'object' or jsonb_typeof(v_notes) <> 'object' then return jsonb_build_object('ok', false, 'erreur', 'format'); end if;
+  if length(v_niv::text) > 2000 or length(v_notes::text) > 30000 then return jsonb_build_object('ok', false, 'erreur', 'trop_long'); end if;
+  insert into public.maturite_brouillons (user_id, etablissement_id, grille_version, niveaux, notes)
+  values (v_uid, v_etab, v_ver, v_niv, v_notes)
+  on conflict (user_id, coalesce(etablissement_id, '')) do update
+    set grille_version = excluded.grille_version, niveaux = excluded.niveaux, notes = excluded.notes, modifie_le = now();
+  return jsonb_build_object('ok', true, 'modifie_le', now());
+end $$;
+
+create or replace function public.maturite_compte_lire(p_etablissement_id text)
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare r public.maturite_brouillons;
+begin
+  if auth.uid() is null then return jsonb_build_object('ok', false, 'erreur', 'non_connecte'); end if;
+  select * into r from public.maturite_brouillons
+   where user_id = auth.uid() and coalesce(etablissement_id, '') = coalesce(nullif(p_etablissement_id, ''), '');
+  if not found then return jsonb_build_object('ok', true, 'vide', true); end if;
+  return jsonb_build_object('ok', true, 'etablissement_id', r.etablissement_id, 'grille_version', r.grille_version,
+    'niveaux', r.niveaux, 'notes', r.notes, 'modifie_le', r.modifie_le);
+end $$;
+
+-- le ménage des 12 mois ne touche que les brouillons à code (les grilles de compte restent tant que le compte existe)
+create or replace function public.maturite_brouillon_menage() returns void language sql security definer set search_path = public as $$
+  delete from public.maturite_brouillons where user_id is null and modifie_le < now() - interval '12 months';
+$$;
+revoke all on function public.maturite_brouillon_menage() from public, anon, authenticated;
+
+revoke all on function public.maturite_compte_enregistrer(jsonb) from public, anon;
+revoke all on function public.maturite_compte_lire(text) from public, anon;
+grant execute on function public.maturite_compte_enregistrer(jsonb) to authenticated;
+grant execute on function public.maturite_compte_lire(text) to authenticated;
