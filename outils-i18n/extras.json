@@ -21580,5 +21580,89 @@
   "Eintrag anzeigen",
   "Vedi la scheda",
   "Mussar la fitga"
+ ],
+ "Étape {0} sur {1} · {2}": [
+  "Step {0} of {1} · {2}",
+  "Schritt {0} von {1} · {2}",
+  "Passo {0} di {1} · {2}",
+  "Pass {0} da {1} · {2}"
+ ],
+ "Vos documents": [
+  "Your documents",
+  "Ihre Dokumente",
+  "I Suoi documenti",
+  "Voss documents"
+ ],
+ "Votre situation": [
+  "Your situation",
+  "Ihre Situation",
+  "La Sua situazione",
+  "Vossa situaziun"
+ ],
+ "Lancer l’analyse": [
+  "Start the analysis",
+  "Analyse starten",
+  "Avviare l’analisi",
+  "Lantschar l’analisa"
+ ],
+ "Suivant": [
+  "Next",
+  "Weiter",
+  "Avanti",
+  "Vinavant"
+ ],
+ "Précédent": [
+  "Back",
+  "Zurück",
+  "Indietro",
+  "Enavos"
+ ],
+ "Ajoutez au moins un document pour continuer.": [
+  "Add at least one document to continue.",
+  "Fügen Sie mindestens ein Dokument hinzu, um fortzufahren.",
+  "Aggiunga almeno un documento per continuare.",
+  "Agiuntai almain in document per cuntinuar."
+ ],
+ "Points vérifiés par l’analyse": [
+  "What the analysis checks",
+  "Von der Analyse geprüfte Punkte",
+  "Punti verificati dall’analisi",
+  "Puncts verifitgads da l’analisa"
+ ],
+ ", avec votre description": [
+  ", with your description",
+  ", mit Ihrer Beschreibung",
+  ", con la Sua descrizione",
+  ", cun Vossa descripziun"
+ ],
+ "Choisir le courrier": [
+  "Choose the letter",
+  "Brief auswählen",
+  "Scegliere la lettera",
+  "Tscherner la brev"
+ ],
+ "Canton et coordonnées": [
+  "Canton and contact details",
+  "Kanton und Kontaktangaben",
+  "Cantone e recapiti",
+  "Chantun e datas da contact"
+ ],
+ "Relire et télécharger": [
+  "Review and download",
+  "Prüfen und herunterladen",
+  "Rileggere e scaricare",
+  "Leger e telechargiar"
+ ],
+ "Voir le courrier": [
+  "See the letter",
+  "Brief anzeigen",
+  "Vedere la lettera",
+  "Vesair la brev"
+ ],
+ "Un courrier pré-rempli{0}, qui reste sur votre appareil. Relisez et complétez les [crochets] avant envoi.": [
+  "A pre-filled letter{0}, which stays on your device. Review it and fill in the [brackets] before sending.",
+  "Ein vorausgefüllter Brief{0}, der auf Ihrem Gerät bleibt. Prüfen Sie ihn und ergänzen Sie die [Klammern] vor dem Versand.",
+  "Una lettera precompilata{0}, che resta sul Suo dispositivo. La rilegga e completi le [parentesi] prima dell’invio.",
+  "Ina brev preimplenida{0}, che resta sin Voss apparat. Legai ella ed emplenì las [parantesas] avant la trametter."
  ]
 }

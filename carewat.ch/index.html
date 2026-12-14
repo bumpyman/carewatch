@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214v';</script>
+    <script>window.CW_I18N_VERSION = '20261214w';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3397,14 +3397,12 @@ function Landing() {
       <div className="bg-white"><div className="cwp-conteneur" style={{ paddingBottom: '2.5rem' }}>
         <button className="cwp-lien-projet" onClick={() => setView('about')}>Le projet en détail <ArrowRight className="w-4 h-4" /></button>
       </div></div>
+      <PitchParcours />
       {/* ===== COMPRENDRE (repliable) ===== */}
       <section className="bg-gray-50 border-t border-gray-200">
         <div className="max-w-3xl mx-auto px-6 py-10">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Comprendre CareWatch</h2>
           <div className="space-y-3">
-            <Repli titre={<h3 className="text-lg font-semibold text-gray-900">CareWatch accompagne chaque étape du parcours de soins</h3>}>
-              <div className="cw-pitch-replie"><PitchParcours /></div>
-            </Repli>
             <Repli titre={<h3 className="text-lg font-semibold text-gray-900">Les iniquités de soins sont encore peu mesurées en Suisse</h3>}>
               <div className="cw-pitch-replie"><PitchProbleme /></div>
             </Repli>
@@ -6849,6 +6847,16 @@ function PageRubrique({ id, children }) {
 }
 
 // En-tête commun des pages : surtitre, titre, phrase courte, icône.
+// Indicateur d'étapes d'un formulaire découpé : « Étape 2 sur 3 · Titre » et barre de progression
+function EtapesFormulaire({ etape, titres }) {
+  return (
+    <div className="mb-1" aria-live="polite">
+      <p className="text-sm font-semibold text-gray-900">Étape {etape} sur {titres.length} · {titres[etape - 1]}</p>
+      <div className="flex gap-1.5 mt-2" aria-hidden="true">{titres.map((t, i) => <span key={t} className={`h-1.5 flex-1 rounded-full ${i < etape ? 'bg-teal-600' : 'bg-gray-200'}`} />)}</div>
+    </div>
+  );
+}
+
 // Introduction limitée à deux lignes, « Lire plus » pour la suite
 function IntroCourte({ children, className = '' }) {
   const ref = useRef(null);
@@ -11084,6 +11092,7 @@ function PLAFAModule() {
 
 function DossierAnalysis() {
   const { setView, userType } = useApp();
+  const [etapeDA, setEtapeDA] = useState(1);
   const [files, setFiles] = useState([]);
   const [context, setContext] = useState('');
   const [analyzing, setAnalyzing] = useState(false);
@@ -11313,7 +11322,9 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
 
       {!results ? (
         <div className="space-y-5">
+          <EtapesFormulaire etape={etapeDA} titres={['Vos documents', 'Votre situation', 'Lancer l’analyse']} />
           {/* File upload */}
+          {etapeDA === 1 && <>
           <Card className="p-5">
             <h3 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
               <Upload className="w-5 h-5 text-purple-600" />
@@ -11347,8 +11358,12 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
               </div>
             )}
           </Card>
+          <div className="flex justify-end"><Button onClick={() => setEtapeDA(2)} disabled={files.length === 0} icon={ArrowRight}>Suivant</Button></div>
+          {files.length === 0 && <p className="text-xs text-gray-500 text-right -mt-3">Ajoutez au moins un document pour continuer.</p>}
+          </>}
 
           {/* Context */}
+          {etapeDA === 2 && <>
           <Card className="p-5">
             <h3 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
               <MessageCircle className="w-5 h-5 text-purple-600" />
@@ -11362,10 +11377,13 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
               className="w-full px-4 py-3 rounded-xl border-2 border-gray-100 focus:border-purple-500 outline-none resize-none bg-gray-50 focus:bg-white transition-all"
             />
           </Card>
+          <div className="flex justify-between gap-2"><Button variant="outline" onClick={() => setEtapeDA(1)} icon={ChevronLeft}>Précédent</Button><Button onClick={() => setEtapeDA(3)} icon={ArrowRight}>Suivant</Button></div>
+          </>}
 
           {/* What it checks */}
-          <Card className="p-5 bg-gray-50">
-            <h3 className="font-semibold text-gray-900 mb-3">Points vérifiés par l’analyse:</h3>
+          {etapeDA === 3 && <>
+          <p className="text-sm text-gray-700">{files.length} document{files.length > 1 ? 's' : ''} prêt{files.length > 1 ? 's' : ''}{context.trim() ? ', avec votre description' : ''}.</p>
+          <Repli className="bg-gray-50" titre={<h3 className="font-semibold text-gray-900">Points vérifiés par l’analyse</h3>}>
             <div className="grid grid-cols-2 gap-2">
               {[
                 { icon: '⚖️', label: 'Le PLAFA était-il justifié?', desc: 'Art. 426-439 CC' },
@@ -11386,7 +11404,7 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
                 </div>
               ))}
             </div>
-          </Card>
+          </Repli>
 
           {error && (
             <div role="alert" className="p-3 bg-orange-50 border border-orange-200 rounded-xl text-sm text-orange-800 flex items-start gap-2">
@@ -11405,6 +11423,8 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
               <p className="text-sm text-purple-700 font-medium">{progress}</p>
             </div>
           )}
+          {!analyzing && <Button variant="outline" onClick={() => setEtapeDA(2)} icon={ChevronLeft}>Précédent</Button>}
+          </>}
         </div>
       ) : (
         /* Results */
@@ -11507,7 +11527,7 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
 
           {/* Actions */}
           <div className="flex flex-col sm:flex-row gap-3">
-            <Button onClick={() => { setResults(null); setFiles([]); setContext(''); }} variant="outline" icon={Plus} className="flex-1">
+            <Button onClick={() => { setResults(null); setFiles([]); setContext(''); setEtapeDA(1); }} variant="outline" icon={Plus} className="flex-1">
               Nouvelle analyse
             </Button>
             <Button onClick={() => setView('rights')} icon={Shield} className="flex-1 bg-indigo-600 hover:bg-indigo-700">
@@ -11531,6 +11551,8 @@ function LegalGuide() {
     return lr?.canton || 'GE';
   });
   const [docType, setDocType] = useState(legalDocRequest || null);
+  const [etapeDoc, setEtapeDoc] = useState(legalDocRequest ? 2 : 1);
+  useEffect(() => { if (docType && etapeDoc === 1) setEtapeDoc(2); }, [docType]);
   const [docUserInfo, setDocUserInfo] = useState({ nom: '', prenom: '', adresse: '', npa: '', ville: '', tel: '', email: '' });
   const isPro = userType === 'professional';
 
@@ -12061,21 +12083,21 @@ function LegalGuide() {
       {/* GÉNÉRER UN COURRIER */}
       {activeTab === 'documents' && (
         <div className="space-y-4">
-          <Card className="p-4 bg-indigo-50 border-indigo-100">
-            <div className="flex items-start gap-3">
-              <FileText className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" />
-              <div>
-                <p className="text-sm text-indigo-800">
-                  <strong>Générez un courrier juridique pré-rempli</strong> à partir de votre signalement CareWatch.{lastReport ? ` Votre dernier signalement (${lastReport.code}) a été utilisé pour pré-remplir les documents.` : ' Effectuez d\u2019abord un signalement pour pré-remplir automatiquement les courriers.'}
-                </p>
-                <p className="text-sm text-indigo-600 mt-1">Les documents générés restent sur votre appareil. Aucune donnée n'est envoyée. Relisez et complétez les champs entre [crochets] avant envoi.</p>
-              </div>
+          <p className="text-sm text-gray-600">Un courrier pré-rempli{lastReport ? ` avec votre dernier signalement (${lastReport.code})` : ''}, qui reste sur votre appareil. Relisez et complétez les [crochets] avant envoi.</p>
+          <EtapesFormulaire etape={etapeDoc} titres={['Choisir le courrier', 'Canton et coordonnées', 'Relire et télécharger']} />
+          {etapeDoc === 1 && (
+            <div className="space-y-2">
+              {documentTypes.map(dt => (
+                <button key={dt.id} type="button" onClick={() => { setDocType(dt.id); setEtapeDoc(2); }} className={`w-full p-4 text-left rounded-2xl border-2 transition-colors flex items-start gap-3 ${docType === dt.id ? 'border-indigo-500 bg-indigo-50' : 'border-gray-200 bg-white hover:border-indigo-300'}`}>
+                  <dt.icon className={`w-5 h-5 flex-shrink-0 mt-0.5 ${dt.id === 'plafa' ? 'text-orange-700' : dt.id === 'penal' ? 'text-amber-600' : 'text-indigo-600'}`} />
+                  <span className="flex-1"><span className="block font-medium text-gray-900">{dt.label}</span><span className="block text-sm text-gray-600 mt-0.5">{dt.desc}</span></span>
+                  <ChevronRight className="w-5 h-5 text-gray-400 flex-shrink-0" />
+                </button>
+              ))}
             </div>
-          </Card>
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-            {/* Sidebar: canton + coordonnées */}
-            <div className="lg:col-span-1 space-y-4">
+          )}
+          {etapeDoc === 2 && (
+            <div className="space-y-4">
               {/* Sélection du canton */}
               <Card className="p-4">
                 <h3 className="font-medium text-gray-900 mb-2 flex items-center gap-2">
@@ -12112,28 +12134,12 @@ function LegalGuide() {
                   <input value={docUserInfo.email} onChange={e => setDocUserInfo({...docUserInfo, email: e.target.value})} placeholder="Email" className="px-3 py-2 text-sm rounded-lg border border-gray-200 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
                 </div>
               </Card>
+              <div className="flex justify-between gap-2"><Button variant="outline" onClick={() => setEtapeDoc(1)} icon={ChevronLeft}>Précédent</Button><Button onClick={() => setEtapeDoc(3)} icon={ArrowRight}>Voir le courrier</Button></div>
             </div>
-
-            {/* Main: documents */}
-            <div className="lg:col-span-2 space-y-3">
-            {documentTypes.map(dt => {
-              const isOpen = docType === dt.id;
-              return (
-                <Card key={dt.id} className="overflow-hidden">
-                  <button onClick={() => setDocType(isOpen ? null : dt.id)} className="w-full p-4 text-left hover:bg-gray-50 transition-colors">
-                    <div className="flex items-start gap-3">
-                      <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${dt.id === 'plafa'? 'bg-orange-50': dt.id === 'penal'? 'bg-amber-50': 'bg-indigo-50'}`}>
-                        <dt.icon className={`w-5 h-5 ${dt.id === 'plafa'? 'text-orange-700': dt.id === 'penal'? 'text-amber-600': 'text-indigo-600'}`} />
-                      </div>
-                      <div className="flex-1">
-                        <h3 className="font-medium text-gray-900">{dt.label}</h3>
-                        <p className="text-sm text-gray-600 mt-0.5">{dt.desc}</p>
-                      </div>
-                      <ChevronDown className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform ${isOpen? 'rotate-180': ''}`} />
-                    </div>
-                  </button>
-                  {isOpen && (
-                    <div className="px-4 pb-4 border-t">
+          )}
+          {etapeDoc === 3 && docType && (
+            <Card className="p-4">
+              <h3 className="font-medium text-gray-900 mb-1">{(documentTypes.find(d => d.id === docType) || {}).label}</h3>
                       <div className="mt-3 mb-3">
                         <div className="flex items-center gap-2 mb-2">
                           <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${lastReport? 'bg-emerald-100 text-emerald-700': 'bg-gray-100 text-gray-500'}`}>
@@ -12142,12 +12148,12 @@ function LegalGuide() {
                           <span className="text-sm text-gray-500">Canton : {DB.cantonNames?.[selectedCanton] || 'Genève'}</span>
                         </div>
                       </div>
-                      <pre className="bg-gray-50 rounded-xl p-4 text-sm text-gray-700 whitespace-pre-wrap font-mono max-h-80 overflow-y-auto border border-gray-200 mb-3">{generateDocument(dt.id)}</pre>
+                      <pre className="bg-gray-50 rounded-xl p-4 text-sm text-gray-700 whitespace-pre-wrap font-mono max-h-80 overflow-y-auto border border-gray-200 mb-3">{generateDocument(docType)}</pre>
                       <div className="flex gap-2">
-                        <button onClick={() => { navigator.clipboard?.writeText(generateDocument(dt.id)); }} className="flex-1 py-2 px-3 rounded-lg bg-indigo-600 text-white text-xs font-medium hover:bg-indigo-700 transition-colors flex items-center justify-center gap-1.5">
+                        <button onClick={() => { navigator.clipboard?.writeText(generateDocument(docType)); }} className="flex-1 py-2 px-3 rounded-lg bg-indigo-600 text-white text-xs font-medium hover:bg-indigo-700 transition-colors flex items-center justify-center gap-1.5">
                           <ClipboardList className="w-3.5 h-3.5" /> Copier
                         </button>
-                        <button onClick={() => { const blob = new Blob([generateDocument(dt.id)], {type: 'text/plain;charset=utf-8'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'CareWatch_' + dt.id + '_' + new Date().toISOString().slice(0,10) + '.txt'; a.click(); }} className="flex-1 py-2 px-3 rounded-lg bg-white text-indigo-700 text-xs font-medium border border-indigo-300 hover:bg-indigo-50 transition-colors flex items-center justify-center gap-1.5">
+                        <button onClick={() => { const blob = new Blob([generateDocument(docType)], {type: 'text/plain;charset=utf-8'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'CareWatch_' + docType + '_' + new Date().toISOString().slice(0,10) + '.txt'; a.click(); }} className="flex-1 py-2 px-3 rounded-lg bg-white text-indigo-700 text-xs font-medium border border-indigo-300 hover:bg-indigo-50 transition-colors flex items-center justify-center gap-1.5">
                           <Download className="w-3.5 h-3.5" /> Télécharger (.txt)
                         </button>
                       </div>
@@ -12155,13 +12161,9 @@ function LegalGuide() {
                         <AlertTriangle className="w-3 h-3 flex-shrink-0 mt-0.5" />
                         Ce modèle ne constitue pas un conseil juridique. Relisez attentivement, complétez les champs entre [crochets], et consultez un·e avocat·e ou un·e délégué·e CareWatch en cas de doute.
                       </p>
-                    </div>
-                  )}
-                </Card>
-              );
-            })}
-          </div>
-          </div>
+              <div className="mt-4"><Button variant="outline" onClick={() => setEtapeDoc(2)} icon={ChevronLeft}>Précédent</Button></div>
+            </Card>
+          )}
         </div>
       )}
 
