@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214t';</script>
+    <script>window.CW_I18N_VERSION = '20261214u';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -3394,7 +3394,6 @@ function Landing() {
           <p className="text-sm text-gray-600 mt-3">{DB.institutions.filter(i => i.rating === 'no_data').length > 0 && <>{DB.institutions.filter(i => i.rating === 'no_data').length} établissements n’ont pas encore assez de témoignages vérifiés pour recevoir une note. </>}<button className="cw-lien underline" onClick={() => setView('methodology')}>Comment la note est calculée</button></p>
         </div>
       </section>
-      <PitchParcours />
       <div className="bg-white"><div className="cwp-conteneur" style={{ paddingBottom: '2.5rem' }}>
         <button className="cwp-lien-projet" onClick={() => setView('about')}>Le projet en détail <ArrowRight className="w-4 h-4" /></button>
       </div></div>
@@ -3403,6 +3402,9 @@ function Landing() {
         <div className="max-w-3xl mx-auto px-6 py-10">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Comprendre CareWatch</h2>
           <div className="space-y-3">
+            <Repli titre={<h3 className="text-lg font-semibold text-gray-900">CareWatch accompagne chaque étape du parcours de soins</h3>}>
+              <div className="cw-pitch-replie"><PitchParcours /></div>
+            </Repli>
             <Repli titre={<h3 className="text-lg font-semibold text-gray-900">Les iniquités de soins sont encore peu mesurées en Suisse</h3>}>
               <div className="cw-pitch-replie"><PitchProbleme /></div>
             </Repli>
@@ -3551,10 +3553,10 @@ function Landing() {
       </main>
 
       {/* ===== FOOTER ===== */}
-      <footer className="bg-gray-100 text-gray-600 border-t border-gray-200 py-10 px-6">
+      <footer className="bg-gray-100 text-gray-600 border-t border-gray-200 py-8 md:py-10 px-6">
         <div className="max-w-4xl mx-auto">
-          <div className="flex flex-col md:flex-row gap-8 mb-8">
-            <div className="flex-1">
+          <div className="flex flex-col md:flex-row gap-8 mb-6 md:mb-8">
+            <div className="flex-1 hidden md:block">
               <div className="flex items-center gap-2.5 mb-3">
                 <Logo size="sm" />
                 <span className="font-bold text-lg text-gray-900">CareWatch</span>
@@ -5709,24 +5711,21 @@ function NewReport() {
         {/* Step 0: Charte */}
         {step === 0 && (
           <div>
-            <div className="text-center mb-6">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-teal-400 to-emerald-500 flex items-center justify-center mx-auto mb-4 shadow-lg">
-                <Shield className="w-8 h-8 text-white" />
-              </div>
-              <h2 className="text-xl font-bold text-gray-900 mb-2">Avant de commencer</h2>
+            <div className="mb-4">
+              <h2 className="text-xl font-bold text-gray-900 mb-1">Avant de commencer</h2>
               <p className="text-gray-600">Quelques principes pour que votre témoignage améliore l’équité des soins.</p>
             </div>
             
-            <div className="bg-teal-50 rounded-xl p-4 mb-6">
-              <h3 className="font-semibold text-teal-900 mb-3">Notre engagement mutuel</h3>
-              <div className="space-y-3">
+            <div className="bg-teal-50 rounded-xl p-4 mb-5">
+              <h3 className="font-semibold text-teal-900 mb-2">Notre engagement mutuel</h3>
+              <div className="space-y-1.5">
                 {[
                   { icon: Check, text: 'Je signale des faits que j\'ai personnellement vécus ou observés' },
                   { icon: Heart, text: 'Mon objectif est l\'amélioration du système, pas la vengeance' },
                   { icon: Shield, text: 'Je ne divulgue pas d\'informations permettant d\'identifier des tiers' },
                   { icon: Scale, text: 'Je comprends que les faux signalements peuvent avoir des conséquences légales' },
                 ].map((item, i) => (
-                  <div key={i} className="flex items-start gap-3 bg-white rounded-lg p-3">
+                  <div key={i} className="flex items-start gap-2.5">
                     <item.icon className="w-5 h-5 text-teal-600 mt-0.5 flex-shrink-0" />
                     <p className="text-sm text-gray-700">{item.text}</p>
                   </div>
@@ -5754,15 +5753,14 @@ function NewReport() {
               </div>
             </div>
 
-            <div className="mt-6 p-5 rounded-xl" style={{ background: '#f0fdfa', border: '1px solid #99f6e4' }}>
-              <h3 className="text-base font-bold mb-3" style={{ color: '#134e4a' }}>Votre signalement en bref</h3>
+            <Repli className="mt-5" titre={<h3 className="text-base font-bold" style={{ color: '#134e4a' }}>Votre signalement en bref</h3>}>
               <ul className="space-y-2 text-sm" style={{ color: '#111827', lineHeight: 1.65 }}>
                 <li>Nous enregistrons votre <strong>récit</strong>, le canton, l’établissement et vos choix. Votre nom n’est pas demandé.</li>
                 <li>Votre code postal et votre adresse IP <strong>ne sont pas enregistrés</strong>. Votre adresse e-mail n’est transmise que si vous la laissez pour être recontacté·e.</li>
                 <li>Seule <strong>l’équipe de modération</strong> le lit, tenue au secret. L’établissement ne le reçoit jamais.</li>
                 <li>Ensuite, vous recevez un <strong>numéro et un code</strong> pour le retrouver, le modifier ou le retirer. Il n’y a pas de compte. Une copie reste sur cet appareil et vous pouvez la retirer. Rien n’est transmis à une autorité sans votre décision.</li>
               </ul>
-            </div>
+            </Repli>
           </div>
         )}
 
@@ -6720,7 +6718,7 @@ function ReferentielPage() {
   const [role, setRole] = useState(() => { try { return localStorage.getItem('cw_role_etab') || ''; } catch (e) { return ''; } });
   const [theme, setTheme] = useState('');
   const [q, setQ] = useState('');
-  const [nAff, setNAff] = useState(6);
+  const [nAff, setNAff] = useState(4);
   const [vue, setVue] = useState('mesures');
   const fiches = ref ? ref.fiches : [];
   const n = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -9968,7 +9966,7 @@ function InstitutionsView() {
   const { showDemo, DB, searchQuery, setSearchQuery, selectedCanton, setSelectedCanton, selectedInstitution, setSelectedInstitution, setView, userType } = useApp();
   const [ratingFilter, setRatingFilter] = useState('');
   const [sortBy, setSortBy] = useState('rating');
-  const [nAff, setNAff] = useState(15);
+  const [nAff, setNAff] = useState(8);
   useEffect(() => { setNAff(15); }, [searchQuery, selectedCanton, ratingFilter, sortBy]);
   const [obsResume, setObsResume] = useState({});
   useEffect(() => { if (!window.cwDb) return; window.cwDb.rpc('observations_resume').then(({ data, error }) => { if (!error && data) setObsResume(data); }).catch(() => {}); }, []);
@@ -10254,7 +10252,7 @@ function SignalementFiche({ fiche, onClose, onDone }) {
 
 function DirectoryView() {
   const { DB, showDemo, setView } = useApp();
-  const [nAff, setNAff] = useState(6);
+  const [nAff, setNAff] = useState(3);
   const [fiches, setFiches] = useState(null);
   const [erreur, setErreur] = useState('');
   const [searchQuery, setSearchQuery] = useState('');
@@ -12767,6 +12765,7 @@ function PeerSupportView() {
   useScrollOnChange(activeTab);
   const [selectedSupporter, setSelectedSupporter] = useState(null);
   const [filterLang, setFilterLang] = useState('');
+  const [nPairs, setNPairs] = useState(3);
   const [filterSpecialty, setFilterSpecialty] = useState('');
 
   const supporters = !showDemo ? [] : [
@@ -12819,7 +12818,7 @@ function PeerSupportView() {
           </div>
 
           <div className="space-y-4">
-            {filteredSupporters.map(p => (
+            {filteredSupporters.slice(0, nPairs).map(p => (
               <Card key={p.id} className="p-4">
                 <div className="flex items-start gap-4">
                   <div className="w-14 h-14 rounded-full bg-amber-100 flex items-center justify-center text-amber-700 font-semibold text-lg">
@@ -12851,6 +12850,7 @@ function PeerSupportView() {
                 </div>
               </Card>
             ))}
+            {filteredSupporters.length > nPairs && <button type="button" onClick={() => setNPairs(n => n + 6)} className="w-full py-2.5 text-sm font-medium text-teal-700 underline">Voir plus de pair·e·s aidant·e·s ({filteredSupporters.length - nPairs})</button>}
             {filteredSupporters.length === 0 && (
               <Card className="p-8 text-center">
                 <Users className="w-12 h-12 mx-auto mb-3 text-gray-400" />
