@@ -21784,5 +21784,107 @@
   "{0} validierte Beobachtung(en).",
   "{0} osservazione/i convalidata/e.",
   "{0} observaziun(s) validada(s)."
+ ],
+ "Sens de cohérence: capacité à comprendre et à gérer sa situation. Pour les stresseurs, une note haute signale une charge forte.": [
+  "Sense of coherence: the ability to understand and manage one’s situation. For stressors, a high score means a heavy load.",
+  "Kohärenzgefühl: die Fähigkeit, die eigene Situation zu verstehen und zu bewältigen. Bei den Stressoren bedeutet ein hoher Wert eine starke Belastung.",
+  "Senso di coerenza: capacità di capire e gestire la propria situazione. Per i fattori di stress, un punteggio alto indica un carico forte.",
+  "Senn da coerenza: abilitad da chapir e da manar l’atgna situaziun. Tar ils facturs da stress munta ina nota auta ina chargia gronda."
+ ],
+ "Partenariat de soins vu par les patient·e·s, puis par le personnel. Sens de cohérence des patient·e·s: capacité à comprendre et à gérer sa situation.": [
+  "Care partnership as seen by patients, then by staff. Patients’ sense of coherence: the ability to understand and manage one’s situation.",
+  "Behandlungspartnerschaft aus Sicht der Patientinnen und Patienten, dann des Personals. Kohärenzgefühl der Patientinnen und Patienten: die Fähigkeit, die eigene Situation zu verstehen und zu bewältigen.",
+  "Partenariato di cura visto dai pazienti, poi dal personale. Senso di coerenza dei pazienti: capacità di capire e gestire la propria situazione.",
+  "Partenadi da tgira vis dals pazients, lura dal persunal. Senn da coerenza dals pazients: abilitad da chapir e da manar l’atgna situaziun."
+ ],
+ "Pour l’épuisement, une note haute signale une charge forte. Pour le leadership, une note haute signale un bon soutien.": [
+  "For exhaustion, a high score means a heavy load. For leadership, a high score means good support.",
+  "Bei der Erschöpfung bedeutet ein hoher Wert eine starke Belastung. Beim Leadership bedeutet ein hoher Wert gute Unterstützung.",
+  "Per l’esaurimento, un punteggio alto indica un carico forte. Per la leadership, un punteggio alto indica un buon sostegno.",
+  "Tar l’exaustiun munta ina nota auta ina chargia gronda. Tar il leadership munta ina nota auta in bun sustegn."
+ ],
+ "Partenariat, patient·e·s": [
+  "Partnership, patients",
+  "Partnerschaft, Patient:innen",
+  "Partenariato, pazienti",
+  "Partenadi, pazients"
+ ],
+ "Partenariat, personnel": [
+  "Partnership, staff",
+  "Partnerschaft, Personal",
+  "Partenariato, personale",
+  "Partenadi, persunal"
+ ],
+ "Atteint": [
+  "Reached",
+  "Erreicht",
+  "Raggiunto",
+  "Cuntanschì"
+ ],
+ "À confirmer": [
+  "To be confirmed",
+  "Zu bestätigen",
+  "Da confermare",
+  "Da confermar"
+ ],
+ "À atteindre": [
+  "To reach",
+  "Zu erreichen",
+  "Da raggiungere",
+  "Da cuntanscher"
+ ],
+ "Légende": [
+  "Legend",
+  "Legende",
+  "Legenda",
+  "Legenda"
+ ],
+ "Stade {0} déclaré, stade {1} confirmé par les données CareWatch.": [
+  "Stage {0} declared, stage {1} confirmed by CareWatch data.",
+  "Stufe {0} angegeben, Stufe {1} durch CareWatch-Daten bestätigt.",
+  "Stadio {0} dichiarato, stadio {1} confermato dai dati CareWatch.",
+  "Stadi {0} declarà, stadi {1} confermà da las datas da CareWatch."
+ ],
+ "Limite actuelle: {0}.": [
+  "Current limit: {0}.",
+  "Aktuelle Grenze: {0}.",
+  "Limite attuale: {0}.",
+  "Limita actuala: {0}."
+ ],
+ "Effacer la sélection": [
+  "Clear selection",
+  "Auswahl löschen",
+  "Cancella la selezione",
+  "Stizzar la selecziun"
+ ],
+ "Prochaine session: {0}": [
+  "Next session: {0}",
+  "Nächste Durchführung: {0}",
+  "Prossima sessione: {0}",
+  "Proxima sessiun: {0}"
+ ],
+ "Témoignages sur 12 mois": [
+  "Accounts over 12 months",
+  "Erfahrungsberichte in 12 Monaten",
+  "Testimonianze su 12 mesi",
+  "Testimonianzas en 12 mais"
+ ],
+ "{0} témoignages reçus, dont {1} vérifiés. Décision écrite prise en {2} jours en moyenne après une alerte.": [
+  "{0} accounts received, {1} of them verified. Written decision taken on average {2} days after an alert.",
+  "{0} Erfahrungsberichte erhalten, davon {1} überprüft. Schriftlicher Entscheid im Durchschnitt {2} Tage nach einer Warnung.",
+  "{0} testimonianze ricevute, di cui {1} verificate. Decisione scritta presa in media {2} giorni dopo un’allerta.",
+  "{0} testimonianzas retschavidas, da quellas {1} verifitgadas. Decisiun en scrit prendida en media {2} dis suenter ina alarma."
+ ],
+ "Motifs les plus cités": [
+  "Most cited grounds",
+  "Am häufigsten genannte Gründe",
+  "Motivi più citati",
+  "Motivs ils pli numnads"
+ ],
+ "Tableau de bord d’un établissement": [
+  "Dashboard of an institution",
+  "Dashboard einer Einrichtung",
+  "Cruscotto di un istituto",
+  "Tabla da bord d’in institut"
  ]
 }

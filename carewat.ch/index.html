@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261215e';</script>
+    <script>window.CW_I18N_VERSION = '20261215f';</script>
     <script src="/i18n/i18n.js?v=20261214a"></script>
     
     <!-- React 18 -->
@@ -6946,7 +6946,9 @@ function EnteteVolet({ surtitre, titre, icone: I, children, force }) {
 }
 
 function EtabAccueil() {
-  const { setView } = useApp();
+  const { setView, showDemo } = useApp();
+  const gd = showDemo ? cwGouvernanceDemo('etab-demo') : null;
+  const ad = showDemo ? cwAlertesDemo('etab-demo') : null;
   const [demandeAcces, setDemandeAcces] = useState(false);
   const [role, setRoleEtat] = useState(() => { try { return localStorage.getItem('cw_role_etab') || 'direction'; } catch (e) { return 'direction'; } });
   const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} };
@@ -6990,6 +6992,24 @@ function EtabAccueil() {
               </div>
             </div>
           </section>
+          {gd && (
+            <section className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
+              <h4 className="text-sm font-semibold text-gray-900 mb-3 flex items-center gap-2">Tableau de bord d’un établissement<span className="text-xs font-medium px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">exemple fictif</span></h4>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
+                {[[gd.temoignages, 'Témoignages sur 12 mois'], [gd.verifies, 'Témoignages vérifiés'], [ad.ouvertes, 'Alertes ouvertes'], [gd.stade, 'Stade de maturité déclaré']].map(([v, l]) => (
+                  <div key={l} className="rounded-xl bg-white border border-amber-100 p-3"><p className="text-2xl font-bold text-gray-900">{v}</p><p className="text-xs text-gray-600">{l}</p></div>))}
+              </div>
+              <div className="grid sm:grid-cols-2 gap-4 text-sm">
+                <div><p className="font-semibold text-gray-900 mb-1">Services les plus signalés</p><ul className="space-y-1">{gd.services.map(([x, n]) => <li key={x} className="flex justify-between gap-2 border-b border-amber-100 pb-1"><span>{x}</span><span className="font-semibold">{n}</span></li>)}</ul></div>
+                <div><p className="font-semibold text-gray-900 mb-1">Motifs les plus cités</p><ul className="space-y-1">{gd.motifs.map(([x, n]) => <li key={x} className="flex justify-between gap-2 border-b border-amber-100 pb-1"><span>{cwMotifNom(x)}</span><span className="font-semibold">{n}</span></li>)}</ul></div>
+              </div>
+              <div className="flex flex-wrap gap-2 mt-4">
+                <Button size="sm" variant="outline" onClick={() => setView('etab-alertes')}>Alertes</Button>
+                <Button size="sm" variant="outline" onClick={() => setView('etab-gouvernance')}>Rapport de gouvernance</Button>
+                <Button size="sm" variant="outline" onClick={() => setView('etab-rh')}>Ressources humaines</Button>
+              </div>
+            </section>
+          )}
           <div className="rounded-2xl border border-gray-200 bg-white p-4 flex flex-col sm:flex-row sm:items-center gap-3">
             <Lock className="w-6 h-6 text-teal-700 flex-shrink-0" />
             <p className="flex-1 text-sm text-gray-700"><strong className="text-gray-900">Résultats de votre établissement.</strong> Service par service, avec la possibilité de répondre aux témoignages.</p>
@@ -7003,6 +7023,22 @@ function EtabAccueil() {
   );
 }
 
+// Chiffres fictifs d'un établissement pour le mode démonstration (toujours les mêmes pour un même établissement)
+const cwGraineDemo = (id) => [...String(id || 'demo')].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+function cwAlertesDemo(id) { const g = cwGraineDemo(id); return { ouvertes: 1 + g % 4, sans_decision_90j: g % 3 === 0 ? 1 : 0, cloturees: 2 + (g >> 3) % 6 }; }
+function cwGouvernanceDemo(id) {
+  const g = cwGraineDemo(id);
+  const services = ['Urgences adultes', 'Accueil et admissions', 'Médecine interne', 'Psychiatrie', 'Maternité', 'Consultation externe', 'Chirurgie'];
+  const motifs = ['ethnicity', 'language', 'nationality', 'socioeconomic', 'disability', 'gender', 'age', 'weight'];
+  const pick = (l, k) => { const r = [...l]; const out = []; for (let i = 0; i < k; i++) out.push(r.splice((g >> (i * 3)) % r.length, 1)[0]); return out; };
+  const nb = 18 + g % 40;
+  return {
+    temoignages: nb, verifies: Math.round(nb * 0.7),
+    services: pick(services, 3).map((x, i) => [x, Math.max(5, Math.round(nb * [0.32, 0.21, 0.14][i]))]),
+    motifs: pick(motifs, 3).map((x, i) => [x, Math.max(5, Math.round(nb * [0.38, 0.24, 0.16][i]))]),
+    delai: 12 + g % 30, stade: 1 + g % 4,
+  };
+}
 function useAlertesPubliques() {
   const { showDemo, DB } = useApp();
   const [d, setD] = useState(null);
@@ -7010,7 +7046,7 @@ function useAlertesPubliques() {
   if (showDemo) {
     const ids = (DB.institutions || []).map(i => i.id).filter((id, i) => i % 6 === 0).slice(0, 9);
     const liste = {};
-    ids.forEach((id, i) => { liste[id] = { ouvertes: 1 + (i * 7) % 4, sans_decision_90j: i % 3 === 0 ? 1 : 0, cloturees: (i * 5) % 6 }; });
+    ids.forEach(id => { liste[id] = cwAlertesDemo(id); });
     return { liste, demo: true };
   }
   return d;
@@ -7388,8 +7424,10 @@ function EtabGouvernancePage() {
   const [etab, setEtab] = useState('');
   useEffect(() => { (async () => { try { const { data } = await window.cwDb.rpc('maturite_publiques'); if (Array.isArray(data)) setMat(data); } catch (e) {} })(); }, []);
   const inst = DB.institutions.find(i => i.id === etab);
-  const a = d && d.liste && etab ? (d.liste[etab] || { ouvertes: 0, sans_decision_90j: 0, cloturees: 0 }) : null;
-  const m = mat.find(x => x.etablissement_id === etab);
+  const { showDemo } = useApp();
+  const a = d && d.liste && etab ? (d.liste[etab] || (d.demo ? cwAlertesDemo(etab) : { ouvertes: 0, sans_decision_90j: 0, cloturees: 0 })) : null;
+  const gd = showDemo && etab ? cwGouvernanceDemo(etab) : null;
+  const m = mat.find(x => x.etablissement_id === etab) || (gd ? { stade_declare: gd.stade } : null);
   const v = x => (x == null ? '-' : x);
   const [onglet, setOnglet] = useOngletUrl('rapport');
   const telechargerGrille = () => {
@@ -7414,6 +7452,16 @@ function EtabGouvernancePage() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
             {[[a ? a.ouvertes : null, 'Alertes ouvertes'], [a ? a.sans_decision_90j : null, 'Sans décision depuis plus de trois mois'], [a ? a.cloturees : null, 'Alertes clôturées'], [m ? m.stade_declare : null, 'Stade de maturité en équité déclaré par l’établissement, sur 6']].map(([x, l]) => <div key={l} className="text-center p-3 rounded-xl bg-gray-50 border border-gray-200"><p className="text-2xl font-extrabold text-gray-800">{v(x)}</p><p className="text-xs text-gray-600">{l}</p></div>)}
           </div>
+            {gd && (
+              <div className="mb-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm">
+                <p className="font-semibold text-gray-900 mb-3 flex items-center gap-2">Témoignages sur 12 mois<span className="text-xs font-medium px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">exemple fictif</span></p>
+                <p className="text-gray-800 mb-3">{`${gd.temoignages} témoignages reçus, dont ${gd.verifies} vérifiés. Décision écrite prise en ${gd.delai} jours en moyenne après une alerte.`}</p>
+                <div className="grid sm:grid-cols-2 gap-4">
+                  <div><p className="font-semibold text-gray-900 mb-1">Services les plus signalés</p><ul className="space-y-1">{gd.services.map(([x, n]) => <li key={x} className="flex justify-between gap-2 border-b border-amber-100 pb-1"><span>{x}</span><span className="font-semibold">{n}</span></li>)}</ul></div>
+                  <div><p className="font-semibold text-gray-900 mb-1">Motifs les plus cités</p><ul className="space-y-1">{gd.motifs.map(([x, n]) => <li key={x} className="flex justify-between gap-2 border-b border-amber-100 pb-1"><span>{cwMotifNom(x)}</span><span className="font-semibold">{n}</span></li>)}</ul></div>
+                </div>
+              </div>
+            )}
             <div className="flex flex-wrap gap-2 cw-sans-impression">
               <Button size="sm" icon={Download} onClick={() => window.print()}>Rapport (PDF)</Button>
               <Button size="sm" variant="outline" icon={Download} onClick={() => telechargerGrille()}>Grille de contrôle (Excel)</Button>
@@ -8372,10 +8420,11 @@ function BarometreExperience({ mode, lectureInit, roleInit, integre }) {
   const Opt = ({ i, opt }) => <button key={opt} role="radio" aria-checked={d.dms[i] === opt} tabIndex={d.dms[i] === opt || (!d.dms[i] && opt === 'Jamais') ? 0 : -1} onClick={() => setD(prev => ({ ...prev, dms: { ...prev.dms, [i]: opt } }))} className={`py-1.5 px-3 rounded-lg text-xs font-medium transition-colors ${d.dms[i] === opt ? 'bg-teal-500 text-white' : 'bg-white border text-gray-700 hover:border-teal-400'}`}>{opt}</button>;
   const Barre = ({ v, max, bon, lib }) => { const r = v / max; const c = bon ? (r >= 0.7 ? 'bg-emerald-500' : r >= 0.6 ? 'bg-teal-500' : r >= 0.5 ? 'bg-amber-500' : 'bg-orange-700') : (r < 0.15 ? 'bg-emerald-500' : r < 0.25 ? 'bg-teal-500' : r < 0.3 ? 'bg-amber-500' : 'bg-orange-700'); return <div className="flex items-center gap-2"><span className="cw-barre-lib text-xs text-gray-500">{lib}</span><div className="flex-1 h-2 bg-gray-100 rounded-full overflow-hidden"><div className={`h-full rounded-full ${c}`} style={{ width: `${Math.round(r * 100)}%` }} /></div><span className="text-xs font-semibold text-gray-700 text-right" style={{ width: 34 }}>{max === 10 ? String(v).replace('.', ',') : Math.round(r * 100) + ' %'}</span></div>; };
   const BarreEpuisement = ({ v, lib }) => { const c = v < 5 ? 'bg-emerald-500' : v < 6 ? 'bg-teal-500' : v < 7 ? 'bg-amber-500' : 'bg-orange-700'; return <div className="flex items-center gap-2"><span className="cw-barre-lib text-xs text-gray-500">{lib}</span><div className="flex-1 h-2 bg-gray-100 rounded-full overflow-hidden"><div className={`h-full rounded-full ${c}`} style={{ width: `${Math.round(v * 10)}%` }} /></div><span className="text-xs font-semibold text-gray-700 text-right" style={{ width: 34 }}>{String(v).replace('.', ',')}</span></div>; };
-  const Grille = ({ colonnes, lignes, rendu }) => (
+  const Grille = ({ colonnes, lignes, rendu, note }) => (
     <div className="text-sm">
-      <div className="cw-grille cw-grille-entete text-xs text-gray-500 pb-1 border-b border-gray-200 mb-1" style={{ gridTemplateColumns: colonnes }}>{rendu.entetes.map((h, i) => <span key={i} className={i > 0 ? 'text-right' : ''}>{h}</span>)}</div>
-      {lignes.map((l, i) => <div key={i} className="cw-grille py-1" style={{ gridTemplateColumns: colonnes }}>{rendu.ligne(l)}</div>)}
+      <div className="cw-grille cw-grille-entete text-xs font-semibold text-gray-700 pb-2 border-b border-gray-300" style={{ gridTemplateColumns: colonnes, alignItems: 'end' }}>{rendu.entetes.map((h, i) => <span key={i} className={i === rendu.entetes.length - 1 ? 'text-right' : ''}>{h}</span>)}</div>
+      {lignes.map((l, i) => <div key={i} className="cw-grille py-2 border-b border-gray-200 last:border-b-0" style={{ gridTemplateColumns: colonnes }}>{rendu.ligne(l)}</div>)}
+      {note && <p className="text-xs text-gray-600 mt-3">{note}</p>}
     </div>
   );
   return (
@@ -8404,8 +8453,9 @@ function BarometreExperience({ mode, lectureInit, roleInit, integre }) {
         <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100" open>
           <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Réponses du personnel, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
           <div className="mt-3">
-          <Grille colonnes="minmax(110px, 1.2fr) 1fr 1fr 52px" lignes={[['Maternité', 96, 4.1, 7.8], ['Pédiatrie', 74, 4.4, 7.5], ['Consultation externe', 121, 5.0, 6.8], ['Oncologie', 58, 5.2, 7.1], ['Chirurgie', 88, 5.9, 6.2], ['Médecine interne', 102, 6.1, 6.0], ['Psychiatrie', 47, 6.6, 5.7], ['Accueil et admissions', 63, 6.9, 5.1], ['Urgences adultes', 139, 7.4, 4.8]]}
-            rendu={{ entetes: ['Service', 'Épuisement', 'Leadership', 'Réponses'], ligne: ([svc, nb, ep, ld]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><BarreEpuisement v={ep} lib="Épuisement" /><Barre v={ld} max={10} bon lib="Leadership" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
+          <Grille colonnes="minmax(150px, 1.3fr) 1fr 1fr 52px" lignes={[['Maternité', 96, 4.1, 7.8], ['Pédiatrie', 74, 4.4, 7.5], ['Consultation externe', 121, 5.0, 6.8], ['Oncologie', 58, 5.2, 7.1], ['Chirurgie', 88, 5.9, 6.2], ['Médecine interne', 102, 6.1, 6.0], ['Psychiatrie', 47, 6.6, 5.7], ['Accueil et admissions', 63, 6.9, 5.1], ['Urgences adultes', 139, 7.4, 4.8]]}
+            rendu={{ entetes: ['Service', 'Épuisement', 'Leadership', 'Réponses'], ligne: ([svc, nb, ep, ld]) => <React.Fragment key={svc}><span className="cw-nom text-gray-800 leading-tight">{svc}</span><BarreEpuisement v={ep} lib="Épuisement" /><Barre v={ld} max={10} bon lib="Leadership" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }}
+            note="Pour l’épuisement, une note haute signale une charge forte. Pour le leadership, une note haute signale un bon soutien." />
           </div>
         </details>
       )}
@@ -8413,8 +8463,8 @@ function BarometreExperience({ mode, lectureInit, roleInit, integre }) {
         <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100" open>
           <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Réponses des patient·e·s et des proches, par service <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
           <div className="mt-3">
-          <Grille colonnes="minmax(110px, 1.2fr) 2fr 52px" lignes={[['Maternité', 412, 0.09], ['Pédiatrie', 268, 0.11], ['Oncologie', 187, 0.13], ['Chirurgie', 305, 0.17], ['Consultation externe', 640, 0.19], ['Médecine interne', 351, 0.24], ['Psychiatrie', 142, 0.27], ['Urgences adultes', 1024, 0.31], ['Accueil et admissions', 288, 0.34]]}
-            rendu={{ entetes: ['Service', 'Discrimination vécue', 'Réponses'], ligne: ([svc, nb, r]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><Barre v={r} max={1} lib="Discrimination" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
+          <Grille colonnes="minmax(150px, 1.3fr) 2fr 52px" lignes={[['Maternité', 412, 0.09], ['Pédiatrie', 268, 0.11], ['Oncologie', 187, 0.13], ['Chirurgie', 305, 0.17], ['Consultation externe', 640, 0.19], ['Médecine interne', 351, 0.24], ['Psychiatrie', 142, 0.27], ['Urgences adultes', 1024, 0.31], ['Accueil et admissions', 288, 0.34]]}
+            rendu={{ entetes: ['Service', 'Discrimination vécue', 'Réponses'], ligne: ([svc, nb, r]) => <React.Fragment key={svc}><span className="cw-nom text-gray-800 leading-tight">{svc}</span><Barre v={r} max={1} lib="Discrimination" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
           </div>
         </details>
       )}
@@ -8422,8 +8472,9 @@ function BarometreExperience({ mode, lectureInit, roleInit, integre }) {
         <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100">
           <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Partenariat de soins et sens de cohérence, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
           <div className="mt-3">
-          <Grille colonnes="minmax(100px, 1.1fr) 1fr 1fr 1fr 52px" lignes={[['Maternité', 412, 7.9, 8.2, 7.1], ['Pédiatrie', 268, 7.7, 8.0, 6.9], ['Oncologie', 187, 7.4, 7.9, 6.6], ['Consultation externe', 640, 6.8, 7.4, 6.4], ['Chirurgie', 305, 6.4, 7.2, 6.0], ['Médecine interne', 351, 6.1, 7.0, 5.8], ['Psychiatrie', 142, 5.8, 6.9, 5.4], ['Accueil et admissions', 288, 5.4, 6.6, 5.2], ['Urgences adultes', 1024, 5.0, 6.8, 4.9]]}
-            rendu={{ entetes: ['Service', 'Partenariat vu par les patient·e·s', 'Partenariat vu par le personnel', 'Sens de cohérence des patient·e·s', 'Réponses'], ligne: ([svc, nb, pa, pe, sc]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><Barre v={pa} max={10} bon lib="Patient·e·s" /><Barre v={pe} max={10} bon lib="Personnel" /><Barre v={sc} max={10} bon lib="Cohérence" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
+          <Grille colonnes="minmax(150px, 1.3fr) 1fr 1fr 1fr 52px" lignes={[['Maternité', 412, 7.9, 8.2, 7.1], ['Pédiatrie', 268, 7.7, 8.0, 6.9], ['Oncologie', 187, 7.4, 7.9, 6.6], ['Consultation externe', 640, 6.8, 7.4, 6.4], ['Chirurgie', 305, 6.4, 7.2, 6.0], ['Médecine interne', 351, 6.1, 7.0, 5.8], ['Psychiatrie', 142, 5.8, 6.9, 5.4], ['Accueil et admissions', 288, 5.4, 6.6, 5.2], ['Urgences adultes', 1024, 5.0, 6.8, 4.9]]}
+            rendu={{ entetes: ['Service', 'Partenariat, patient·e·s', 'Partenariat, personnel', 'Sens de cohérence', 'Réponses'], ligne: ([svc, nb, pa, pe, sc]) => <React.Fragment key={svc}><span className="cw-nom text-gray-800 leading-tight">{svc}</span><Barre v={pa} max={10} bon lib="Patient·e·s" /><Barre v={pe} max={10} bon lib="Personnel" /><Barre v={sc} max={10} bon lib="Cohérence" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }}
+            note="Partenariat de soins vu par les patient·e·s, puis par le personnel. Sens de cohérence des patient·e·s: capacité à comprendre et à gérer sa situation." />
           </div>
         </details>
       )}
@@ -8431,8 +8482,9 @@ function BarometreExperience({ mode, lectureInit, roleInit, integre }) {
         <details className="cw-accordeon rounded-2xl p-4 mb-4 bg-amber-50 border border-amber-100">
           <summary className="flex items-center gap-2 cursor-pointer text-sm font-semibold text-gray-900"><span className="flex-1">Qualité de vie au travail du personnel, par service (0 à 10) <span className="ml-2 px-2 py-0.5 rounded text-xs font-normal bg-amber-100 text-amber-800">exemple fictif</span></span><ChevronDown className="w-4 h-4 text-gray-500 cw-accordeon-fleche" /></summary>
           <div className="mt-3">
-          <Grille colonnes="minmax(100px, 1.1fr) 1fr 1fr 1fr 52px" lignes={[['Maternité', 96, 7.6, 7.4, 3.8], ['Pédiatrie', 74, 7.4, 7.2, 4.2], ['Consultation externe', 121, 6.9, 6.8, 4.9], ['Oncologie', 58, 7.0, 6.9, 5.3], ['Chirurgie', 88, 6.2, 6.0, 5.8], ['Médecine interne', 102, 5.9, 5.8, 6.2], ['Psychiatrie', 47, 5.5, 5.6, 6.7], ['Accueil et admissions', 63, 5.0, 5.1, 7.0], ['Urgences adultes', 139, 4.6, 4.8, 7.7]]}
-            rendu={{ entetes: ['Service', 'Sens de cohérence (capacité à comprendre et à gérer sa situation)', 'Ressources', 'Stresseurs', 'Réponses'], ligne: ([svc, nb, so, re, st]) => <React.Fragment key={svc}><span className="cw-nom truncate text-gray-800">{svc}</span><Barre v={so} max={10} bon lib="Cohérence" /><Barre v={re} max={10} bon lib="Ressources" /><BarreEpuisement v={st} lib="Stresseurs" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }} />
+          <Grille colonnes="minmax(150px, 1.3fr) 1fr 1fr 1fr 52px" lignes={[['Maternité', 96, 7.6, 7.4, 3.8], ['Pédiatrie', 74, 7.4, 7.2, 4.2], ['Consultation externe', 121, 6.9, 6.8, 4.9], ['Oncologie', 58, 7.0, 6.9, 5.3], ['Chirurgie', 88, 6.2, 6.0, 5.8], ['Médecine interne', 102, 5.9, 5.8, 6.2], ['Psychiatrie', 47, 5.5, 5.6, 6.7], ['Accueil et admissions', 63, 5.0, 5.1, 7.0], ['Urgences adultes', 139, 4.6, 4.8, 7.7]]}
+            rendu={{ entetes: ['Service', 'Sens de cohérence', 'Ressources', 'Stresseurs', 'Réponses'], ligne: ([svc, nb, so, re, st]) => <React.Fragment key={svc}><span className="cw-nom text-gray-800 leading-tight">{svc}</span><Barre v={so} max={10} bon lib="Cohérence" /><Barre v={re} max={10} bon lib="Ressources" /><BarreEpuisement v={st} lib="Stresseurs" /><span className="cw-nb text-xs text-gray-500 text-right">{nb}<span className="cw-barre-lib">{' réponses'}</span></span></React.Fragment> }}
+            note="Sens de cohérence: capacité à comprendre et à gérer sa situation. Pour les stresseurs, une note haute signale une charge forte." />
           </div>
         </details>
       )}
@@ -12845,6 +12897,9 @@ function NewsView() {
 }
 
 function PeerSupportView() {
+  // Créneaux fictifs toujours à venir, quatre à six semaines plus tard, en jours ouvrés
+  const creneau = (jours, heure) => { const d = new Date(); d.setDate(d.getDate() + jours); while (d.getDay() === 0 || d.getDay() === 6) d.setDate(d.getDate() + 1); return d.toLocaleDateString(window.cwLocale || 'fr-CH', { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' }) + ', ' + heure; };
+  const sessionFormation = (() => { const a = new Date(); a.setDate(a.getDate() + 150); while (a.getDay() !== 5) a.setDate(a.getDate() + 1); const b = new Date(a); b.setDate(b.getDate() + 1); return a.getMonth() === b.getMonth() ? `${a.getDate()}-${b.getDate()} ${b.toLocaleDateString(window.cwLocale || 'fr-CH', { month: 'long', year: 'numeric' })}` : `${a.toLocaleDateString(window.cwLocale || 'fr-CH', { day: 'numeric', month: 'long' })} au ${b.toLocaleDateString(window.cwLocale || 'fr-CH', { day: 'numeric', month: 'long', year: 'numeric' })}`; })();
   const { showDemo, setView, userType } = useApp();
   const [activeTab, setActiveTab] = useOngletUrl('supporters');
   useScrollOnChange(activeTab);
@@ -12854,12 +12909,12 @@ function PeerSupportView() {
   const [filterSpecialty, setFilterSpecialty] = useState('');
 
   const supporters = !showDemo ? [] : [
-    { id: 1, name: 'Aïcha Traoré', role: 'Médiatrice interculturelle', org: 'FAANG', available: true, languages: ['FR', 'Bambara', 'EN'], specialties: ['Médiation', 'Accompagnement administratif'], bio: 'Médiatrice expérimentée, j\'accompagne les personnes dans leurs démarches de santé depuis 8 ans.', nextSlot: 'Lun 3 fév, 14h' },
-    { id: 2, name: 'Marc Koné', role: 'Pair aidant certifié', org: 'Réseau de pairs (fictif)', available: true, languages: ['FR', 'EN'], specialties: ['Discrimination au travail', 'Burn-out'], bio: 'Infirmier aux HUG pendant 12 ans, j\'ai vécu des situations de discrimination et je suis formé pour accompagner mes pairs.', nextSlot: 'Mar 4 fév, 10h' },
-    { id: 3, name: 'Dre Claudine Mbeki', role: 'Psychologue transculturelle', org: 'HUG', available: true, languages: ['FR', 'Lingala', 'EN', 'PT'], specialties: ['Trauma', 'Santé mentale', 'Approche transculturelle'], bio: 'Psychologue spécialisée dans l\'accompagnement des personnes migrantes et victimes de discrimination.', nextSlot: 'Mer 5 fév, 16h' },
-    { id: 4, name: 'Fatou Diallo', role: 'Patiente experte, vit avec une drépanocytose', org: 'Suisse Drépano', available: true, languages: ['FR', 'Wolof', 'EN'], specialties: ['Drépanocytose', 'Parcours de soins', 'Advocacy'], bio: 'Vivant avec la drépanocytose depuis ma naissance, je partage mon expérience pour aider d\'autres patient·e·s.', nextSlot: 'Jeu 6 fév, 11h' },
+    { id: 1, name: 'Aïcha Traoré', role: 'Médiatrice interculturelle', org: 'FAANG', available: true, languages: ['FR', 'Bambara', 'EN'], specialties: ['Médiation', 'Accompagnement administratif'], bio: 'Médiatrice expérimentée, j\'accompagne les personnes dans leurs démarches de santé depuis 8 ans.', nextSlot: creneau(28, '14h') },
+    { id: 2, name: 'Marc Koné', role: 'Pair aidant certifié', org: 'Réseau de pairs (fictif)', available: true, languages: ['FR', 'EN'], specialties: ['Discrimination au travail', 'Burn-out'], bio: 'Infirmier aux HUG pendant 12 ans, j\'ai vécu des situations de discrimination et je suis formé pour accompagner mes pairs.', nextSlot: creneau(32, '10h') },
+    { id: 3, name: 'Dre Claudine Mbeki', role: 'Psychologue transculturelle', org: 'HUG', available: true, languages: ['FR', 'Lingala', 'EN', 'PT'], specialties: ['Trauma', 'Santé mentale', 'Approche transculturelle'], bio: 'Psychologue spécialisée dans l\'accompagnement des personnes migrantes et victimes de discrimination.', nextSlot: creneau(36, '16h') },
+    { id: 4, name: 'Fatou Diallo', role: 'Patiente experte, vit avec une drépanocytose', org: 'Suisse Drépano', available: true, languages: ['FR', 'Wolof', 'EN'], specialties: ['Drépanocytose', 'Parcours de soins', 'Advocacy'], bio: 'Vivant avec la drépanocytose depuis ma naissance, je partage mon expérience pour aider d\'autres patient·e·s.', nextSlot: creneau(40, '11h') },
     { id: 5, name: 'Ibrahim Sanogo', role: 'Médiateur santé', org: 'Appartenances', available: false, languages: ['FR', 'Soninké', 'Arabe'], specialties: ['Interprétariat', 'Médiation culturelle'], bio: 'Interprète communautaire et médiateur santé, je facilite la communication entre patient·e·s et soignant·e·s.', nextSlot: null },
-    { id: 6, name: 'Dre Aminata Sy', role: 'Médecin généraliste', org: 'Réseau de pairs (fictif)', available: true, languages: ['FR', 'Peul', 'EN'], specialties: ['Médecine générale', 'Santé des femmes'], bio: 'Médecin engagée pour l\'équité des soins, je propose des consultations de soutien pour les professionnel·le·s.', nextSlot: 'Ven 7 fév, 9h' },
+    { id: 6, name: 'Dre Aminata Sy', role: 'Médecin généraliste', org: 'Réseau de pairs (fictif)', available: true, languages: ['FR', 'Peul', 'EN'], specialties: ['Médecine générale', 'Santé des femmes'], bio: 'Médecin engagée pour l\'équité des soins, je propose des consultations de soutien pour les professionnel·le·s.', nextSlot: creneau(44, '9h') },
   ];
 
   const allLanguages = [...new Set(supporters.flatMap(s => s.languages))].sort();
@@ -12998,7 +13053,7 @@ function PeerSupportView() {
 
           <Repli className="mt-4" titre={<h3 className="font-medium">Formation certifiante</h3>}>
             <p className="text-sm text-gray-600 mb-3">Formation de la HES-SO donnée par des pair·e·s. Elle porte sur l’écoute, les émotions et les ressources utiles.</p>
-            <p className="text-sm text-amber-600 font-medium">Prochaine session: 15-16 mars 2027</p>
+            <p className="text-sm text-amber-600 font-medium">{`Prochaine session: ${sessionFormation}`}</p>
           </Repli>
         </div>
       )}
@@ -13072,27 +13127,27 @@ function FormationsView() {
   
   // Sessions fictives toujours à venir : les dates se calculent à partir d'aujourd'hui, en jours ouvrés
   const dateDans = (jours) => { const d = new Date(); d.setDate(d.getDate() + jours); while (d.getDay() === 0 || d.getDay() === 6) d.setDate(d.getDate() + 1); return d; };
-  const jour = (jours) => dateDans(jours).toLocaleDateString('fr-CH', { day: 'numeric', month: 'long', year: 'numeric' });
-  const deuxJours = (jours) => { const a = dateDans(jours), b = dateDans(jours + 1); return a.getMonth() === b.getMonth() ? `${a.getDate()}-${b.getDate()} ${b.toLocaleDateString('fr-CH', { month: 'long', year: 'numeric' })}` : `${jour(jours)} au ${jour(jours + 1)}`; };
+  const jour = (jours) => dateDans(jours).toLocaleDateString(window.cwLocale || 'fr-CH', { day: 'numeric', month: 'long', year: 'numeric' });
+  const deuxJours = (jours) => { const a = dateDans(jours), b = dateDans(jours + 1); return a.getMonth() === b.getMonth() ? `${a.getDate()}-${b.getDate()} ${b.toLocaleDateString(window.cwLocale || 'fr-CH', { month: 'long', year: 'numeric' })}` : `${jour(jours)} au ${jour(jours + 1)}`; };
   const formations = [
-    { id: 1, theme: 'discriminations', title: 'Sensibilisation aux biais inconscients', duration: '2h', provider: 'Partenaire associatif', date: jour(12), spots: 12, spotsLeft: 5, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Identifier et comprendre ses propres biais pour améliorer la relation soignant-soigné.', objectives: ['Comprendre les mécanismes des biais inconscients', 'Identifier ses propres biais', 'Développer des stratégies pour les contrer'], audience: 'Tout·e professionnel·le de santé', certificate: true },
-    { id: 2, theme: 'interculturel', title: 'Communication interculturelle en santé', duration: '4h', provider: 'HES-SO', date: jour(19), spots: 20, spotsLeft: 8, level: 'Intermédiaire', format: 'Présentiel', price: 'CHF 50', desc: 'Techniques de communication adaptées aux contextes multiculturels.', objectives: ['Adapter sa communication aux différents contextes culturels', 'Utiliser des techniques d\'écoute active', 'Gérer les malentendus interculturels'], audience: 'Soignant·e·s avec expérience clinique', certificate: true },
-    { id: 3, title: 'Drépanocytose: comprendre et accompagner', duration: '3h', provider: 'Suisse Drépano', date: jour(33), spots: 15, spotsLeft: 15, level: 'Tous niveaux', format: 'Hybride', price: 'Gratuit', desc: 'Comprendre la maladie et ses implications pour un meilleur accompagnement des patient·e·s.', objectives: ['Connaître la physiopathologie de la drépanocytose', 'Comprendre le vécu des patient·e·s', 'Adapter la prise en charge aux spécificités de la maladie'], audience: 'Tout·e professionnel·le de santé', certificate: true },
-    { id: 4, theme: 'discriminations', title: 'Gestion des micro-agressions', duration: '2h', provider: 'FAANG', date: jour(40), spots: 10, spotsLeft: 3, level: 'Intermédiaire', format: 'En ligne', price: 'Gratuit', desc: 'Reconnaître et répondre aux micro-agressions en milieu de soins.', objectives: ['Définir et reconnaître les micro-agressions', 'Comprendre leur impact sur la santé', 'Développer des réponses appropriées'], audience: 'Tout·e professionnel·le de santé', certificate: false },
-    { id: 5, theme: 'accueil', title: 'Accueil inclusif des patient·e·s', duration: '3h', provider: 'HES-SO', date: jour(61), spots: 20, spotsLeft: 12, level: 'Débutant', format: 'Présentiel', price: 'CHF 30', desc: 'Créer un environnement d’accueil bienveillant et équitable pour chaque patient·e.', objectives: ['Analyser les obstacles à l\'accueil inclusif', 'Mettre en place des pratiques inclusives', 'Évaluer et améliorer continuellement l\'accueil'], audience: 'Personnel d\'accueil et administratif', certificate: true },
-    { id: 6, theme: 'discriminations', title: 'Leadership inclusif en santé', duration: '1 jour', provider: 'Unisanté', date: jour(68), spots: 12, spotsLeft: 6, level: 'Avancé', format: 'Présentiel', price: 'CHF 150', desc: 'Pour les cadres: créer et maintenir un environnement de travail inclusif.', objectives: ['Développer une vision inclusive pour son équipe', 'Mettre en place des politiques anti-discrimination', 'Gérer les situations de discrimination'], audience: 'Cadres et responsables d\'équipe', certificate: true },
-    { id: 7, theme: 'interculturel', title: 'Interprétariat communautaire', duration: '2 jours', provider: 'Appartenances', date: deuxJours(82), spots: 8, spotsLeft: 4, level: 'Avancé', format: 'Présentiel', price: 'CHF 200', desc: 'Formation certifiante pour devenir interprète communautaire en milieu de santé.', objectives: ['Maîtriser les techniques d\'interprétariat', 'Comprendre le rôle et les limites de l\'interprète', 'Gérer les situations émotionnellement difficiles'], audience: 'Personnes bilingues souhaitant devenir interprètes', certificate: true },
-    { id: 8, theme: 'interculturel', title: 'Approche transculturelle en psychiatrie', duration: '4h', provider: 'HUG', date: jour(96), spots: 15, spotsLeft: 10, level: 'Intermédiaire', format: 'Hybride', price: 'CHF 80', desc: 'Adapter la prise en charge psychiatrique aux spécificités culturelles des patient·e·s.', objectives: ['Comprendre l\'influence de la culture sur la santé mentale', 'Adapter l\'évaluation psychiatrique', 'Développer des interventions culturellement adaptées'], audience: 'Professionnel·le·s en santé mentale', certificate: true },
-    { id: 9, theme: 'racisme', title: 'Racisme et discriminations dans les soins: reconnaître et agir', duration: '3h', provider: 'Association partenaire', date: jour(110), spots: 16, spotsLeft: 9, level: 'Intermédiaire', format: 'Hybride', price: 'Gratuit', desc: 'Comprendre comment le racisme structurel et les biais cliniques influencent l’accès aux soins, l’évaluation de la douleur et la relation de soin, et savoir agir en équipe.', objectives: ['Distinguer racisme interpersonnel, institutionnel et structurel en milieu de soins', 'Repérer les biais dans l’évaluation de la douleur et dans l’orientation des patient·e·s', 'Agir: réponse sur le moment, signalement, soutien à la personne concernée'], audience: 'Tout·e professionnel·le de santé', certificate: true },
-    { id: 10, theme: 'lgbtiqa', title: 'Accueillir les personnes LGBTIQA+ en santé', duration: '3h', provider: 'Association partenaire', date: jour(124), spots: 20, spotsLeft: 14, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Vocabulaire, anamnèse inclusive et respect du nom, des pronoms et de l’identité de genre, du premier contact à la consultation.', objectives: ['Utiliser un vocabulaire juste, le nom et les pronoms choisis par la personne', 'Mener une anamnèse inclusive, sans présupposé sur l’orientation ou la configuration familiale', 'Connaître les besoins de santé des personnes trans, intersexes et des couples de même sexe', 'Repérer les obstacles à l’accès aux soins et y répondre'], audience: 'Tout·e professionnel·le de santé, personnel d’accueil compris', certificate: true },
-    { id: 11, theme: 'migration', title: 'Santé des personnes migrantes: accès, droits et exil', duration: '4h', provider: 'Organisme partenaire', date: jour(138), spots: 18, spotsLeft: 11, level: 'Intermédiaire', format: 'Présentiel', price: 'CHF 40', desc: 'Repères sur les statuts de séjour, l’accès aux soins et les effets de l’exil sur la santé, avec le recours à l’interprétariat professionnel.', objectives: ['Situer les principaux statuts de séjour et leurs effets sur l’accès aux soins', 'Repérer les vulnérabilités liées à l’exil et aux violences vécues', 'Mobiliser l’interprétariat professionnel et les services d’orientation du canton'], audience: 'Soignant·e·s et travailleur·euse·s sociaux·ales', certificate: true },
-    { id: 12, theme: 'religions', title: 'Diversité religieuse et soins: pratiques, pudeur et fin de vie', duration: '3h', provider: 'Haute école partenaire', date: jour(152), spots: 20, spotsLeft: 13, level: 'Débutant', format: 'Présentiel', price: 'CHF 30', desc: 'Prière, jeûne, alimentation, pudeur, port du voile, accompagnement spirituel: répondre aux attentes des patient·e·s dans le respect de leur consentement.', objectives: ['Connaître les pratiques et attentes courantes liées aux principales religions et convictions', 'Proposer des aménagements respectueux de la pudeur, dont le port du voile, avec l’accord de la personne', 'Demander à chaque personne ses priorités et faire appel à l’aumônerie au besoin'], audience: 'Tout·e professionnel·le de santé', certificate: true },
-    { id: 13, theme: 'handicap', title: 'Accueillir les personnes en situation de handicap', duration: '3h', provider: 'Organisme partenaire', date: jour(166), spots: 16, spotsLeft: 10, level: 'Débutant', format: 'Présentiel', price: 'CHF 30', desc: 'Adapter les lieux, l’information et la communication pour que chaque personne comprenne, décide et soit soignée dans de bonnes conditions.', objectives: ['Adapter l’accueil et l’information: lieux, documents en langage facile à lire, langue des signes', 'S’adresser directement à la personne et soutenir sa décision', 'Organiser des consultations accessibles: temps, installation, présence d’un·e accompagnant·e'], audience: 'Tout·e professionnel·le de santé, personnel d’accueil compris', certificate: true },
-    { id: 14, theme: 'trauma', title: 'Approche tenant compte des traumatismes en consultation', duration: '4h', provider: 'Haute école partenaire', date: jour(180), spots: 15, spotsLeft: 8, level: 'Intermédiaire', format: 'Hybride', price: 'CHF 60', desc: 'Sécurité, transparence, choix et collaboration: adapter la consultation pour réduire le risque de revivre un traumatisme.', objectives: ['Connaître les six principes d’une approche tenant compte des traumatismes (SAMHSA, 2014)', 'Reconnaître les réactions liées au traumatisme en consultation', 'Annoncer chaque geste, offrir des choix et des pauses, vérifier l’accord de la personne'], audience: 'Soignant·e·s, y compris en santé mentale et en maternité', certificate: true },
-    { id: 15, theme: 'accueil', title: 'Premier contact: accueil au secrétariat et à la réception', duration: '2h', provider: 'Partenaire associatif', date: jour(194), spots: 24, spotsLeft: 17, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Le premier contact donne le ton de la consultation: accueil, information sur les tarifs et les délais, orientation.', objectives: ['Accueillir chaque personne avec le même niveau de courtoisie et de respect', 'Expliquer clairement tarifs, prise en charge et délais, à l’oral et par écrit', 'Désamorcer les situations tendues et orienter vers la bonne personne'], audience: 'Personnel d’accueil et administratif', certificate: true },
-    { id: 16, theme: 'accueil', title: 'Consentement et gestes de soins: annoncer, demander, s’arrêter', duration: '3h', provider: 'Haute école partenaire', date: jour(208), spots: 14, spotsLeft: 7, level: 'Intermédiaire', format: 'Présentiel', price: 'CHF 40', desc: 'Demander l’accord avant chaque examen ou geste, protéger l’intimité, accepter la pause ou le refus, notamment pour les examens intimes.', objectives: ['Annoncer et demander l’accord avant chaque examen ou geste', 'Protéger l’intimité et la pudeur: installation, couverture, présence d’un tiers au choix de la personne', 'Accepter la pause et le refus, et en tenir compte dans la suite des soins'], audience: 'Soignant·e·s réalisant des examens physiques', certificate: true },
-    { id: 17, theme: 'accueil', title: 'Expliquer et décider ensemble: décision partagée et reformulation', duration: '3h', provider: 'Partenaire associatif', date: jour(222), spots: 20, spotsLeft: 12, level: 'Intermédiaire', format: 'En ligne', price: 'Gratuit', desc: 'Exposer les options, vérifier la compréhension par la reformulation (teach-back) et décider avec la personne.', objectives: ['Exposer choix, options, bénéfices et risques en langage clair', 'Vérifier la compréhension par la reformulation (teach-back)', 'Explorer les préférences et conclure par une décision partagée et une suite claire'], audience: 'Tout·e professionnel·le de santé', certificate: true },
-    { id: 18, theme: 'interculturel', title: 'Travailler avec un·e interprète professionnel·le', duration: '2h', provider: 'Organisme partenaire', date: jour(236), spots: 24, spotsLeft: 19, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Préparer l’entretien, se placer, s’adresser directement à la personne et relire la suite de la consultation avec l’interprète.', objectives: ['Savoir à quel moment faire appel à un·e interprète professionnel·le', 'Conduire l’entretien: briefing, placement, phrases courtes, échange direct avec la personne', 'Réserver l’interprétation aux professionnel·le·s: les proches et les enfants gardent leur rôle de proches'], audience: 'Tout·e professionnel·le de santé', certificate: true },
+    { id: 1, theme: 'discriminations', title: 'Sensibilisation aux biais inconscients', duration: '2h', provider: 'Partenaire associatif', date: jour(78), spots: 12, spotsLeft: 5, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Identifier et comprendre ses propres biais pour améliorer la relation soignant-soigné.', objectives: ['Comprendre les mécanismes des biais inconscients', 'Identifier ses propres biais', 'Développer des stratégies pour les contrer'], audience: 'Tout·e professionnel·le de santé', certificate: true },
+    { id: 2, theme: 'interculturel', title: 'Communication interculturelle en santé', duration: '4h', provider: 'HES-SO', date: jour(88), spots: 20, spotsLeft: 8, level: 'Intermédiaire', format: 'Présentiel', price: 'CHF 50', desc: 'Techniques de communication adaptées aux contextes multiculturels.', objectives: ['Adapter sa communication aux différents contextes culturels', 'Utiliser des techniques d\'écoute active', 'Gérer les malentendus interculturels'], audience: 'Soignant·e·s avec expérience clinique', certificate: true },
+    { id: 3, title: 'Drépanocytose: comprendre et accompagner', duration: '3h', provider: 'Suisse Drépano', date: jour(110), spots: 15, spotsLeft: 15, level: 'Tous niveaux', format: 'Hybride', price: 'Gratuit', desc: 'Comprendre la maladie et ses implications pour un meilleur accompagnement des patient·e·s.', objectives: ['Connaître la physiopathologie de la drépanocytose', 'Comprendre le vécu des patient·e·s', 'Adapter la prise en charge aux spécificités de la maladie'], audience: 'Tout·e professionnel·le de santé', certificate: true },
+    { id: 4, theme: 'discriminations', title: 'Gestion des micro-agressions', duration: '2h', provider: 'FAANG', date: jour(120), spots: 10, spotsLeft: 3, level: 'Intermédiaire', format: 'En ligne', price: 'Gratuit', desc: 'Reconnaître et répondre aux micro-agressions en milieu de soins.', objectives: ['Définir et reconnaître les micro-agressions', 'Comprendre leur impact sur la santé', 'Développer des réponses appropriées'], audience: 'Tout·e professionnel·le de santé', certificate: false },
+    { id: 5, theme: 'accueil', title: 'Accueil inclusif des patient·e·s', duration: '3h', provider: 'HES-SO', date: jour(152), spots: 20, spotsLeft: 12, level: 'Débutant', format: 'Présentiel', price: 'CHF 30', desc: 'Créer un environnement d’accueil bienveillant et équitable pour chaque patient·e.', objectives: ['Analyser les obstacles à l\'accueil inclusif', 'Mettre en place des pratiques inclusives', 'Évaluer et améliorer continuellement l\'accueil'], audience: 'Personnel d\'accueil et administratif', certificate: true },
+    { id: 6, theme: 'discriminations', title: 'Leadership inclusif en santé', duration: '1 jour', provider: 'Unisanté', date: jour(162), spots: 12, spotsLeft: 6, level: 'Avancé', format: 'Présentiel', price: 'CHF 150', desc: 'Pour les cadres: créer et maintenir un environnement de travail inclusif.', objectives: ['Développer une vision inclusive pour son équipe', 'Mettre en place des politiques anti-discrimination', 'Gérer les situations de discrimination'], audience: 'Cadres et responsables d\'équipe', certificate: true },
+    { id: 7, theme: 'interculturel', title: 'Interprétariat communautaire', duration: '2 jours', provider: 'Appartenances', date: deuxJours(183), spots: 8, spotsLeft: 4, level: 'Avancé', format: 'Présentiel', price: 'CHF 200', desc: 'Formation certifiante pour devenir interprète communautaire en milieu de santé.', objectives: ['Maîtriser les techniques d\'interprétariat', 'Comprendre le rôle et les limites de l\'interprète', 'Gérer les situations émotionnellement difficiles'], audience: 'Personnes bilingues souhaitant devenir interprètes', certificate: true },
+    { id: 8, theme: 'interculturel', title: 'Approche transculturelle en psychiatrie', duration: '4h', provider: 'HUG', date: jour(204), spots: 15, spotsLeft: 10, level: 'Intermédiaire', format: 'Hybride', price: 'CHF 80', desc: 'Adapter la prise en charge psychiatrique aux spécificités culturelles des patient·e·s.', objectives: ['Comprendre l\'influence de la culture sur la santé mentale', 'Adapter l\'évaluation psychiatrique', 'Développer des interventions culturellement adaptées'], audience: 'Professionnel·le·s en santé mentale', certificate: true },
+    { id: 9, theme: 'racisme', title: 'Racisme et discriminations dans les soins: reconnaître et agir', duration: '3h', provider: 'Association partenaire', date: jour(225), spots: 16, spotsLeft: 9, level: 'Intermédiaire', format: 'Hybride', price: 'Gratuit', desc: 'Comprendre comment le racisme structurel et les biais cliniques influencent l’accès aux soins, l’évaluation de la douleur et la relation de soin, et savoir agir en équipe.', objectives: ['Distinguer racisme interpersonnel, institutionnel et structurel en milieu de soins', 'Repérer les biais dans l’évaluation de la douleur et dans l’orientation des patient·e·s', 'Agir: réponse sur le moment, signalement, soutien à la personne concernée'], audience: 'Tout·e professionnel·le de santé', certificate: true },
+    { id: 10, theme: 'lgbtiqa', title: 'Accueillir les personnes LGBTIQA+ en santé', duration: '3h', provider: 'Association partenaire', date: jour(246), spots: 20, spotsLeft: 14, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Vocabulaire, anamnèse inclusive et respect du nom, des pronoms et de l’identité de genre, du premier contact à la consultation.', objectives: ['Utiliser un vocabulaire juste, le nom et les pronoms choisis par la personne', 'Mener une anamnèse inclusive, sans présupposé sur l’orientation ou la configuration familiale', 'Connaître les besoins de santé des personnes trans, intersexes et des couples de même sexe', 'Repérer les obstacles à l’accès aux soins et y répondre'], audience: 'Tout·e professionnel·le de santé, personnel d’accueil compris', certificate: true },
+    { id: 11, theme: 'migration', title: 'Santé des personnes migrantes: accès, droits et exil', duration: '4h', provider: 'Organisme partenaire', date: jour(267), spots: 18, spotsLeft: 11, level: 'Intermédiaire', format: 'Présentiel', price: 'CHF 40', desc: 'Repères sur les statuts de séjour, l’accès aux soins et les effets de l’exil sur la santé, avec le recours à l’interprétariat professionnel.', objectives: ['Situer les principaux statuts de séjour et leurs effets sur l’accès aux soins', 'Repérer les vulnérabilités liées à l’exil et aux violences vécues', 'Mobiliser l’interprétariat professionnel et les services d’orientation du canton'], audience: 'Soignant·e·s et travailleur·euse·s sociaux·ales', certificate: true },
+    { id: 12, theme: 'religions', title: 'Diversité religieuse et soins: pratiques, pudeur et fin de vie', duration: '3h', provider: 'Haute école partenaire', date: jour(288), spots: 20, spotsLeft: 13, level: 'Débutant', format: 'Présentiel', price: 'CHF 30', desc: 'Prière, jeûne, alimentation, pudeur, port du voile, accompagnement spirituel: répondre aux attentes des patient·e·s dans le respect de leur consentement.', objectives: ['Connaître les pratiques et attentes courantes liées aux principales religions et convictions', 'Proposer des aménagements respectueux de la pudeur, dont le port du voile, avec l’accord de la personne', 'Demander à chaque personne ses priorités et faire appel à l’aumônerie au besoin'], audience: 'Tout·e professionnel·le de santé', certificate: true },
+    { id: 13, theme: 'handicap', title: 'Accueillir les personnes en situation de handicap', duration: '3h', provider: 'Organisme partenaire', date: jour(309), spots: 16, spotsLeft: 10, level: 'Débutant', format: 'Présentiel', price: 'CHF 30', desc: 'Adapter les lieux, l’information et la communication pour que chaque personne comprenne, décide et soit soignée dans de bonnes conditions.', objectives: ['Adapter l’accueil et l’information: lieux, documents en langage facile à lire, langue des signes', 'S’adresser directement à la personne et soutenir sa décision', 'Organiser des consultations accessibles: temps, installation, présence d’un·e accompagnant·e'], audience: 'Tout·e professionnel·le de santé, personnel d’accueil compris', certificate: true },
+    { id: 14, theme: 'trauma', title: 'Approche tenant compte des traumatismes en consultation', duration: '4h', provider: 'Haute école partenaire', date: jour(330), spots: 15, spotsLeft: 8, level: 'Intermédiaire', format: 'Hybride', price: 'CHF 60', desc: 'Sécurité, transparence, choix et collaboration: adapter la consultation pour réduire le risque de revivre un traumatisme.', objectives: ['Connaître les six principes d’une approche tenant compte des traumatismes (SAMHSA, 2014)', 'Reconnaître les réactions liées au traumatisme en consultation', 'Annoncer chaque geste, offrir des choix et des pauses, vérifier l’accord de la personne'], audience: 'Soignant·e·s, y compris en santé mentale et en maternité', certificate: true },
+    { id: 15, theme: 'accueil', title: 'Premier contact: accueil au secrétariat et à la réception', duration: '2h', provider: 'Partenaire associatif', date: jour(351), spots: 24, spotsLeft: 17, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Le premier contact donne le ton de la consultation: accueil, information sur les tarifs et les délais, orientation.', objectives: ['Accueillir chaque personne avec le même niveau de courtoisie et de respect', 'Expliquer clairement tarifs, prise en charge et délais, à l’oral et par écrit', 'Désamorcer les situations tendues et orienter vers la bonne personne'], audience: 'Personnel d’accueil et administratif', certificate: true },
+    { id: 16, theme: 'accueil', title: 'Consentement et gestes de soins: annoncer, demander, s’arrêter', duration: '3h', provider: 'Haute école partenaire', date: jour(372), spots: 14, spotsLeft: 7, level: 'Intermédiaire', format: 'Présentiel', price: 'CHF 40', desc: 'Demander l’accord avant chaque examen ou geste, protéger l’intimité, accepter la pause ou le refus, notamment pour les examens intimes.', objectives: ['Annoncer et demander l’accord avant chaque examen ou geste', 'Protéger l’intimité et la pudeur: installation, couverture, présence d’un tiers au choix de la personne', 'Accepter la pause et le refus, et en tenir compte dans la suite des soins'], audience: 'Soignant·e·s réalisant des examens physiques', certificate: true },
+    { id: 17, theme: 'accueil', title: 'Expliquer et décider ensemble: décision partagée et reformulation', duration: '3h', provider: 'Partenaire associatif', date: jour(393), spots: 20, spotsLeft: 12, level: 'Intermédiaire', format: 'En ligne', price: 'Gratuit', desc: 'Exposer les options, vérifier la compréhension par la reformulation (teach-back) et décider avec la personne.', objectives: ['Exposer choix, options, bénéfices et risques en langage clair', 'Vérifier la compréhension par la reformulation (teach-back)', 'Explorer les préférences et conclure par une décision partagée et une suite claire'], audience: 'Tout·e professionnel·le de santé', certificate: true },
+    { id: 18, theme: 'interculturel', title: 'Travailler avec un·e interprète professionnel·le', duration: '2h', provider: 'Organisme partenaire', date: jour(414), spots: 24, spotsLeft: 19, level: 'Débutant', format: 'En ligne', price: 'Gratuit', desc: 'Préparer l’entretien, se placer, s’adresser directement à la personne et relire la suite de la consultation avec l’interprète.', objectives: ['Savoir à quel moment faire appel à un·e interprète professionnel·le', 'Conduire l’entretien: briefing, placement, phrases courtes, échange direct avec la personne', 'Réserver l’interprétation aux professionnel·le·s: les proches et les enfants gardent leur rôle de proches'], audience: 'Tout·e professionnel·le de santé', certificate: true },
   ];
 
   const providers = [...new Set(formations.map(f => f.provider))].sort();
@@ -14671,7 +14726,7 @@ function MaturitePage({ mode, etabFixe }) {
       {onglet === 'pyramide' && (
         <Card className="p-4">
           {SelectEtab()}
-          {!etabMode && etab && <button type="button" onClick={() => setEtab('')} className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-teal-700 underline"><X className="w-4 h-4" />Aucun établissement, pyramide vide</button>}
+          {!etabMode && etab && <button type="button" onClick={() => setEtab('')} className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-teal-700 underline"><X className="w-4 h-4" />Effacer la sélection</button>}
           <p className="text-sm text-gray-700 mt-3 mb-2">{stadeGlobal !== null ? `${nomEtab ? nomEtab + ' · ' : ''}autoévaluation${demoActif ? ' (exemple fictif)' : (pub && pub.modifie_le ? ' publiée le ' + new Date(pub.modifie_le).toLocaleDateString('fr-CH') : '')} : stade ${stadeDeclare}, ${CW_MATURITE_STADES[stadeDeclare]} ; retenu après plafonnement par les données : ${stadeGlobal}, ${CW_MATURITE_STADES[stadeGlobal]}.` : (etabMode ? 'Répondez aux questions de l’autoévaluation pour voir votre stade sur la pyramide.' : 'Les sept stades de maturité se lisent du socle (0) au sommet (6).')}</p>
           <PyramideMaturite stadeDeclare={stadeDeclare} stadeGlobal={stadeGlobal} />
           {ancienne && <p className="text-sm text-gray-700 mt-2">Grille publiée avant l’ajout de la dimension « Partenariat avec les patient·e·s ». Six dimensions sur sept sont remplies.</p>}
@@ -14686,7 +14741,14 @@ function MaturitePage({ mode, etabFixe }) {
                 {c.remuneration && <li>Rémunération: {c.remuneration === 'oui' ? `oui, ${c.tarif || '?'} CHF par heure` : 'non'}</li>}
               </ul>
             </div>); })()}
-          {stadeGlobal !== null && <p className="text-xs text-gray-500 mt-2">Étage plein: stade atteint. Contour pointillé: stade déclaré par l’établissement, pas encore confirmé par les données CareWatch ({obs.motif}). Étage pâle: stade encore à atteindre.</p>}
+          {stadeGlobal !== null && <>
+            <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-gray-700" aria-label="Légende">
+              <li className="flex items-center gap-2"><span aria-hidden="true" className="w-6 h-4 rounded" style={{ background: '#14b8a6' }} />Atteint</li>
+              <li className="flex items-center gap-2"><span aria-hidden="true" className="w-6 h-4 rounded" style={{ background: '#14b8a6', outline: '2px dashed #c2410c', outlineOffset: -2 }} />À confirmer</li>
+              <li className="flex items-center gap-2"><span aria-hidden="true" className="w-6 h-4 rounded" style={{ background: '#14b8a6', opacity: 0.22 }} />À atteindre</li>
+            </ul>
+            {stadeDeclare > stadeGlobal && <p className="text-sm text-gray-700 mt-2">{`Stade ${stadeDeclare} déclaré, stade ${stadeGlobal} confirmé par les données CareWatch.`} <span className="text-gray-600">{`Limite actuelle: ${obs.motif}.`}</span></p>}
+          </>}
         </Card>
       )}
       {onglet === 'auto' && (

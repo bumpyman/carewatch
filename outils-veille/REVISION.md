@@ -1,8 +1,8 @@
 # Tenir à jour le référentiel des mesures CareWatch
 
-Procédure reprise de BeeMyBlood. Rien n'est mis en ligne sans validation : la veille prépare les changements et un rapport.
+Procédure reprise de BeeMyBlood. Depuis le 15 décembre 2026, la révision est quotidienne : la tâche programmée « carewatch-referentiel-quotidien » relit chaque jour les fiches d'un thème, à tour de rôle, et publie après contrôles (date `revise_le` du jour, journal `docs/referentiel/veille/journal.md`). Aucune validation humaine : un changement de niveau est appliqué quand une revue systématique, un essai ou une recommandation officielle lue le justifie, avec une note datée qui cite la source.
 
-## Chaque mois
+## Chaque jour (étapes reprises par la tâche programmée)
 
 1. Lancer `python veille_pubmed.py` depuis ce dossier. Il rejoue les requêtes de `docs/referentiel/requetes_veille.json` depuis la dernière revue, écrit `docs/referentiel/veille/nouveautes_pubmed.json` et signale les références publiées devenues introuvables.
    Lancer aussi `python veille_openalex.py`. OpenAlex couvre toutes les disciplines, y compris la gestion et la sociologie des organisations, absentes de PubMed. Le script relève les revues de littérature qui citent une référence du référentiel, et les nouvelles revues Cochrane et Campbell sur ses thèmes. Il écrit `docs/referentiel/veille/nouveautes_openalex.json`. Commencer par les articles liés au plus grand nombre de fiches.
@@ -15,7 +15,7 @@ Procédure reprise de BeeMyBlood. Rien n'est mis en ligne sans validation : la v
    - le niveau ne change que si une revue systématique, un essai ou une recommandation officielle le justifie ;
    - `revise_le` du fichier à la date de la revue.
 6. Mettre à jour `derniere_revue` dans `requetes_veille.json` et écrire `docs/referentiel/veille/rapport_AAAA-MM.md` : articles examinés, fiches modifiées, fiches à créer, points à trancher.
-7. Préparer les changements sur une branche. La mise en ligne attend la validation de David-Zacharie Issom.
+7. Préparer les changements sur une branche, fusionner après contrôles et vérifier la mise en ligne.
 
 ## Règles communes
 
