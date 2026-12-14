@@ -1,0 +1,275 @@
+[
+ {
+  "id": "effet-sur-les-ecarts",
+  "titre": "Las emprovas mesiran in effect mesaun, darar la reducziun da las differenzas tranter las gruppas",
+  "en_clair": "Ina mesira po gidar a tuts senza reducir la differenza tranter las gruppas. Las survistas davart ils agids da decisiun mussan meglers resultats tar las persunas dischavantagiadas. Ina survista dal 2021 concluda tuttina ch'els na reduceschan betg las inegualitads. Ils studis davart l'interpretaziun, la cumpetenza da leger e scriver, la navigaziun u l'accumpagnament tras la spendrera rapportan darar lur resultats tenor lingua, origin u entradas.",
+  "fiches": [
+   "decision-partagee",
+   "navigation-patients",
+   "interpretariat-professionnel",
+   "teach-back",
+   "communication-litteratie",
+   "soins-maternite-respectueux",
+   "rappels-vaccination-rendez-vous",
+   "education-sante-culturellement-adaptee"
+  ],
+  "mesure_carewatch": "Las perditgas da pazientas e pazients cun il questiunari validà DMS (Discrimination in Medical Settings), repartidas tenor motiv, permettan da cumparegliar la differenza tranter las gruppas avant e suenter ina mesira, en in servetsch che l'applitgescha ed en in servetsch da cumparegliaziun.",
+  "references": [
+   {
+    "texte": "Yen RW, Smith J, Engel J et al. A Systematic Review and Meta-Analysis of Patient Decision Aids for Socially Disadvantaged Populations: Update from the International Patient Decision Aid Standards (IPDAS). Med Decis Making. 2021;41(7):870-896. doi 10.1177/0272989X211020317 PMID 34151614",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34151614/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Durand MA, Carpenter L, Dolan H et al. Do interventions designed to support shared decision-making reduce health inequalities? A systematic review and meta-analysis. PLoS One. 2014;9(4):e94670. doi 10.1371/journal.pone.0094670 PMID 24736389",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24736389/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "formations-sans-resultat-patient",
+  "titre": "Las furmaziuns midan las enconuschientschas e las attitudes, senza cumprova d'in effect sin las tgiras survegnidas",
+  "en_clair": "Las furmaziuns davart ils pregiudizis, l'antirassissem, la stigmatisaziun dal pais u dals disturbis psichics, la discriminaziun da vegliadetgna e la retschavida da las persunas LGBTIQ mesiran surtut enconuschientschas ed attitudes, curt temp suenter. Ina survista Cochrane dal 2026 davart la prevenziun da la molestaziun sexuala chatta mo effects sin las enconuschientschas. Ina emprova en curs en ils Stadis Unids vegn a mesirar per l'emprima giada la differenza da dolur suenter il part tranter dunnas nairas ed alvas suenter ina furmaziun.",
+  "fiches": [
+   "formation-biais-implicites",
+   "formation-antiracisme",
+   "soins-culturellement-surs",
+   "stigmatisation-poids",
+   "stigmatisation-psychique-soignants",
+   "agisme-soins",
+   "accueil-lgbtiq",
+   "formation-initiale-equite",
+   "formation-temoins",
+   "soins-personnes-trans"
+  ],
+  "mesure_carewatch": "Las perditgas DMS tenor motiv (pais, disturbis psichics, vegliadetgna, origin, identitad da gender), rimnadas avant e suenter ina furmaziun en ils servetschs furmads ed en servetschs da cumparegliaziun, mesiran l'effect sin las tgiras vivladas. Las observaziuns da las citadinas e dals citadins cumpletteschan las perditgas.",
+  "references": [
+   {
+    "texte": "Dalsbø TK, Greve RA, Jørgensen IL et al. Education and training interventions for healthcare workers to prevent sexual harassment. Cochrane Database Syst Rev. 2026;10(10):CD016096. doi 10.1002/14651858.CD016096.pub2 PMID 42861686",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42861686/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "harcelement-agressions-climat",
+  "titre": "Nagina emprova solida davart la prevenziun da la molestaziun, da las aggressiuns e dal rassissem envers il persunal",
+  "en_clair": "Ina survista Cochrane davart la molestaziun a la plazza da lavur giuditgescha tut las cumprovas sco da qualitad fitg bassa. Ina survista Cochrane davart las furmaziuns cunter las aggressiuns da pazientas e pazients na chatta nagin effect sin las aggressiuns a lunga vista. Ina survista Cochrane dal 2023 chatta in effect da las mesiras individualas cunter il stress, cun ina tschertezza bassa. Las mesiras d'organisaziun ed il sustegn al persunal pertutgà da rassissem n'èn betg vegnids evaluads cun emprovas.",
+  "fiches": [
+   "securite-psychologique",
+   "programme-speak-up",
+   "soutien-personnel-racisme",
+   "prevention-represailles",
+   "prevention-epuisement",
+   "culture-juste",
+   "visites-securite-direction"
+  ],
+  "mesure_carewatch": "Il questiunari dal persunal davart la libertad d'annunziar in sbagl senza tema e davart las represaglias, repetì per equipa, serva sco mesira dal resultat. El permetta da cumparegliar equipas che applitgeschan ina mesira cun autras equipas, en il decurs dal temp.",
+  "references": [
+   {
+    "texte": "Gillen PA, Sinclair M, Kernohan WG et al. Interventions for prevention of bullying in the workplace. Cochrane Database Syst Rev. 2017;1(1):CD009778. doi 10.1002/14651858.CD009778.pub2 PMID 28134445",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28134445/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Geoffrion S, Hills DJ, Ross HM et al. Education and training for preventing and minimizing workplace aggression directed toward healthcare workers. Cochrane Database Syst Rev. 2020;9(9):CD011860. doi 10.1002/14651858.CD011860.pub2 PMID 32898304",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32898304/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Tamminga SJ, Emal LM, Boschman JS et al. Individual-level interventions for reducing occupational stress in healthcare workers. Cochrane Database Syst Rev. 2023;5(5):CD002892. doi 10.1002/14651858.CD002892.pub6 PMID 37169364",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37169364/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "suites-des-signalements",
+  "titre": "L'effect dal resun a la persuna che fa la plant e dals temps da decisiun n'è betg mesirà",
+  "en_clair": "Las guidas pretendan da confermar la retschavida, da respunder svelt e da confidar mintga acziun ad ina persuna cun in termin. Nagin studi na mesira l'effect d'in resun sistematic u d'in termin da finamira sin la fiduzia da las pazientas e dals pazients e dal persunal. A Genevra documentescha la Cuort da quint temps lungs per las plants giuditgadas en cumissiun.",
+  "fiches": [
+   "canal-signalement-retour",
+   "registre-decisions-actions",
+   "actions-correctives-fortes",
+   "plaintes-retour-plaignant",
+   "commissions-surveillance-delais",
+   "protection-lanceurs-alerte",
+   "mediation-patients"
+  ],
+  "mesure_carewatch": "Ils alarms ed ils temps da decisiun mesiran il temp tranter ina annunzia ed ina decisiun, ed ils alarms reavrids. Il questiunari dal persunal mesira lura sche las persunas renunzian d'annunziar. Las duas seras permettan da testar sch'in temp curt va a pèr cun dapli fiduzia.",
+  "references": [
+   {
+    "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Cour des comptes de Genève. Analyse de l'efficience de la Commission de surveillance des professions de la santé et des droits des patients (CSPSDP). Lettre-rapport du 10 octobre 2024.",
+    "url": "https://cdc-ge.ch/wp-content/uploads/2024/10/Rapport_CSPSDP_anonymise_Final.pdf",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "protocoles-standardises",
+  "titre": "Las differenzas da triascha e da tractament da la dolur èn mesiradas, l'effect dals protocols standardisads betg",
+  "en_clair": "Ina meta-analisa mussa main medicaments cunter la dolur per pazientas e pazients nairs en ils Stadis Unids. Studis chattan là er triaschas main urgentas. Nagina emprova n'ha mussà ch'in protocol standardisà reducescha questas differenzas. In studi dal 2026 chatta che differenzas persistan suenter l'introducziun d'in protocol da reconvalescenza svelta suenter chirurgia. Las medemas dumondas sa tschentan per ils apparats medicinals, ils algoritmus ed ils pleds en la documentaziun da pazient.",
+  "fiches": [
+   "triage-douleur-equitable",
+   "langage-dossier-patient",
+   "dispositifs-medicaux-peau",
+   "algorithmes-ia-equitables"
+  ],
+  "mesure_carewatch": "Las perditgas DMS tenor motiv (origin, colur da la pel, lingua) al post d'urgenza e suenter ina operaziun, e las observaziuns da las citadinas e dals citadins, pon mussar sch'in protocol reducescha il sentiment d'esser tractà main bain. Las datas da triascha e da tractament da la dolur tenor gruppa ston vegnir suandadas da l'instituziun.",
+  "references": [
+   {
+    "texte": "Baek A, Smith R, Coots LB et al. Effect of Enhanced Recovery After Surgery on Racial Inequalities in Prescribing Practices for Autologous Breast Reconstruction. J Reconstr Microsurg. 2026;42(4):298-305. doi 10.1055/a-2632-2565 PMID 40609547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40609547/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Meghani SH, Byun E, Gallagher RM. Time to take stock: a meta-analysis and systematic review of analgesic treatment disparities for pain in the United States. Pain Med. 2012;13(2):150-74. doi 10.1111/j.1526-4637.2011.01310.x PMID 22239747",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22239747/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "gouvernance-equite",
+  "titre": "Las mesiras da guvernanza da l'equitad n'èn betg evaluadas",
+  "en_clair": "Ina persuna responsabla da l'equitad, in cussegl che survegla, ina tabla da bord, in audit u pretensiuns d'accreditaziun vegnan recumandads. Nagin studi na mesira lur effect sin las tgiras survegnidas. La survista Cochrane davart la publicaziun dals indicaturs chatta pauc u nagin effect sin las tschernas, cun ina tschertezza bassa.",
+  "fiches": [
+   "responsable-equite",
+   "conseil-supervision-equite",
+   "tableau-bord-equite",
+   "audit-equite",
+   "regles-arbitrage-desaccords",
+   "perennisation-mesures",
+   "exigences-equite-contrats",
+   "publication-indicateurs",
+   "suivi-national-equite",
+   "collecte-donnees-equite"
+  ],
+  "mesure_carewatch": "La matrisch da maturitad, las perditgas DMS ed ils temps da decisiun suandads en il decurs dal temp permettan da cumparegliar instituziuns avant e suenter ina mesira da guvernanza, per exempel la nominaziun d'ina persuna responsabla u l'introducziun d'ina tabla da bord.",
+  "references": [
+   {
+    "texte": "Metcalfe D, Rios Diaz AJ, Olufajo OA et al. Impact of public release of performance data on the behaviour of healthcare consumers and providers. Cochrane Database Syst Rev. 2018;9(9):CD004538. doi 10.1002/14651858.CD004538.pub3 PMID 30188566",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30188566/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "groupes-peu-etudies-suisse",
+  "titre": "Paucas datas svizras e gruppas quasi absentas da las emprovas",
+  "en_clair": "Las emprovas vegnan surtut dals Stadis Unids, dal Reginavel Unì e da l'Australia. Las persunas senza documents, las persunas cun in impediment intellectual, las persunas trans, las minoritads religiusas e las persunas che tschertgan asil vegnan darar integradas. La mediaziun interculturala svizra n'è betg vegnida evaluada cun ina emprova.",
+  "fiches": [
+   "acces-soins-sans-papiers",
+   "handicap-intellectuel-autisme",
+   "soins-personnes-trans",
+   "spiritualite-fin-de-vie",
+   "sante-mentale-requerants-asile",
+   "agents-sante-communautaires-mediation",
+   "reperage-besoin-linguistique",
+   "reduire-obstacles-financiers"
+  ],
+  "mesure_carewatch": "Las perditgas tenor motiv, la renunzia a las tgiras suenter ina experientscha e las observaziuns da las citadinas e dals citadins dattan datas svizras davart questas gruppas, senza spetgar ina emprova. Ellas mussan er nua ch'ina emprova fiss la pli utila.",
+  "references": [
+   {
+    "texte": "Winters M, Rechel B, de Jong L et al. A systematic review on the use of healthcare services by undocumented migrants in Europe. BMC Health Serv Res. 2018;18(1):30. doi 10.1186/s12913-018-2838-y PMID 29347933",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29347933/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Lewin S, Munabi-Babigumira S, Glenton C et al. Lay health workers in primary and community health care for maternal and child health and the management of infectious diseases. Cochrane Database Syst Rev. 2010;2010(3):CD004015. doi 10.1002/14651858.CD004015.pub3 PMID 20238326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20238326/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "equite-parcours-personnel",
+  "titre": "L'effect da las mesiras RH sin l'equitad da las carrieras n'è betg cumprovà",
+  "en_clair": "Las intervistas structuradas prevesan bain la prestaziun. Lur effect sin l'equitad da las tschernas n'è betg vegnì mesirà en l'ambient da la tgira. La transparenza da las promoziuns, il mentorat e la surveglianza da las differenzas sa basan sin ina interpresa ordaifer las tgiras, sin enquistas u sin analisas da politicas.",
+  "fiches": [
+   "recrutement-structure",
+   "transparence-mutations-promotions",
+   "mentorat-personnes-racisees",
+   "suivi-equite-personnel",
+   "conflits-interets-parente",
+   "protection-grossesse-personnel"
+  ],
+  "mesure_carewatch": "Il questiunari dal persunal, repartì tenor professiun e tenor profil, mesira sche las persunas s'audan d'annunziar ina ingiustia da carriera e sch'ellas han tema da represaglias. Repetì avant e suenter ina refurma RH, dat el ina emprima mesira da l'effect.",
+  "references": [
+   {
+    "texte": "Sackett PR, Zhang C, Berry CM et al. Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range. J Appl Psychol. 2022;107(11):2040-2068. doi 10.1037/apl0000994 PMID 34968080",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34968080/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Castilla EJ. Accounting for the Gap: A Firm Study Manipulating Organizational Accountability and Transparency in Pay Decisions. Organization Science. 2015;26(2):311-333. doi 10.1287/orsc.2014.0950 (métadonnées et résumé vérifiés via Crossref)",
+    "url": "https://doi.org/10.1287/orsc.2014.0950",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "renoncement-apres-discrimination",
+  "titre": "La renunzia a las tgiras suenter ina discriminaziun vegn observada en enquistas, nagina mesira n'è vegnida evaluada per la reducir",
+  "en_clair": "Ina survista da 70 studis chatta ina connexiun tranter il rassissem vivì ed il fatg da spustar u da betg survegnir tgiras, cun paucs studis. En Frantscha mussa ina enquista tar 21'761 persunas che la discriminaziun vivida en las tgiras explitgescha fin ad in terz da la differenza da renunzia, per exempel 32 % per las persunas vegnidas da l'Africa subsaharica. En Germania rapportan dus terzs dals 3'246 creschids dumandads il 2025 almain ina experientscha da discriminaziun en las tgiras, colliada cun la renunzia. Quests studis descrivan ina connexiun. Nagin na testescha ina mesira per reducir questa renunzia, e nagin na vegn da la Svizra.",
+  "fiches": [
+   "navigation-patients",
+   "reduire-obstacles-financiers",
+   "acces-soins-sans-papiers"
+  ],
+  "mesure_carewatch": "Mintga perditga dumonda sche la persuna ha renunzià a tgiras suenter l'experientscha. Tenor instituziun, tenor servetsch e tenor motiv dat questa dumonda ina mesira svizra da la renunzia colliada cun la discriminaziun, repetida avant e suenter ina mesira.",
+  "references": [
+   {
+    "texte": "Ben J, Cormack D, Harris R, Paradies Y. Racism and health service utilisation: A systematic review and meta-analysis. PLoS One. 2017;12(12):e0189900. doi 10.1371/journal.pone.0189900 PMID 29253855",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29253855/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Rivenbark JG, Ichou M. Discrimination in healthcare as a barrier to care: experiences of socially disadvantaged populations in France from a nationally representative survey. BMC Public Health. 2020;20(1):31. doi 10.1186/s12889-019-8124-z PMID 31918699",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31918699/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "von dem Knesebeck O, Dingoyan D, Makowski A, Klein J. Frequency of interpersonal discrimination experiences - differences between inpatient and outpatient care and associations with delayed and forgone care. Int J Equity Health. 2025;24(1):139. doi 10.1186/s12939-025-02512-4 PMID 40382570",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40382570/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ }
+]
