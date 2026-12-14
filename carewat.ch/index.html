@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214a';</script>
+    <script>window.CW_I18N_VERSION = '20261214c';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -1028,7 +1028,7 @@ const VUE_TITRES = {
   'my-reports': 'Mes témoignages', 'institutions': 'Établissements', 'access-care': 'Accès aux soins', 'directory': 'Annuaire',
   'legal-guide': 'Guide juridique', 'plafa-doc': 'PLAFA', 'dossier-analysis': 'Analyse de dossier', 'news': 'Actualités', 'help': 'Aide et ressources',
   'peer-support': 'Pair-aidance', 'formations': 'Formations', 'dashboard': 'Tableau de bord (démonstration)', 'admin-reports': 'Signalements (démonstration)',
-  'users': 'Utilisateurs (démonstration)', 'moderation': 'Accès sur invitation', 'inspections': 'Inspections (démonstration)', 'admin-opendata': 'Données ouvertes (démonstration)', 'admin-config': 'Configuration (démonstration)',
+  'users': 'Utilisateurs (démonstration)', 'moderation': 'Connexion équipe et établissements', 'inspections': 'Inspections (démonstration)', 'admin-opendata': 'Données ouvertes (démonstration)', 'admin-config': 'Configuration (démonstration)',
 };
 const CW_DESC_MIN = 20;
 const CwDescHint = ({ value }) => {
@@ -2126,6 +2126,56 @@ const Modal = ({ isOpen, onClose, title, children, size = 'md' }) => {
   );
 };
 
+// Demande d'accès à un compte (établissement, autorité, société civile) : enregistrée dans la base, copie à l'équipe par courriel.
+function DemandeAccesFenetre({ ouvert, onClose }) {
+  const vide = { nom: '', fonction: '', organisation: '', email: '', message: '' };
+  const [d, setD] = useState(vide);
+  const [etat, setEtat] = useState('saisie');
+  const [erreur, setErreur] = useState('');
+  const fermer = () => { onClose(); setTimeout(() => { setD(vide); setEtat('saisie'); setErreur(''); }, 200); };
+  const envoyer = async () => {
+    const email = d.email.trim();
+    if (!d.nom.trim() || !d.organisation.trim()) { setErreur('Indiquez votre nom et votre établissement ou organisation.'); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { setErreur('Indiquez une adresse e-mail valide.'); return; }
+    setErreur(''); setEtat('envoi');
+    const message = (d.fonction.trim() ? 'Fonction: ' + d.fonction.trim() + '\n' : '') + d.message.trim();
+    let data = null, error = null;
+    try { ({ data, error } = await window.cwDb.rpc('demander_invitation', { p_email: email, p_nom: d.nom.trim(), p_organisation: d.organisation.trim(), p_message: message || null })); } catch (ex) { error = ex; }
+    if (error || !data || !data.ok) {
+      const m = (error && error.message) || (data && data.erreur) || '';
+      setErreur(/Trop de demandes/i.test(m) ? 'Trop de demandes depuis cette connexion. Réessayez demain.' : 'La demande n’a pas pu être enregistrée. Écrivez à contact@carewat.ch.');
+      setEtat('saisie'); return;
+    }
+    try {
+      await fetch(CW_NOTIFIER_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ _subject: '[CareWatch] Demande d’accès', type: 'DEMANDE_ACCES', nom: d.nom.trim(), fonction: d.fonction.trim() || '-', organisation: d.organisation.trim(), email, message: d.message.trim() || '-', suite: 'à traiter dans Accès et comptes' }) });
+    } catch (e) {}
+    setEtat('fait');
+  };
+  return (
+    <Modal isOpen={ouvert} onClose={fermer} title="Demander un accès">
+      {etat === 'fait' ? (
+        <div className="space-y-3">
+          <p className="text-gray-800"><strong>Demande envoyée.</strong> L’équipe vérifie votre fonction, puis vous envoie un code d’accès à {d.email.trim()}.</p>
+          <Button onClick={fermer} className="w-full">Fermer</Button>
+        </div>
+      ) : (
+        <div className="space-y-3">
+          <p className="text-sm text-gray-700">Pour les responsables d’établissements, les autorités et les organisations de la société civile. Le compte donne accès aux résultats de votre établissement, service par service, et au droit de réponse.</p>
+          <Input label="Nom et prénom" autoComplete="name" value={d.nom} onChange={v => setD({ ...d, nom: v })} required />
+          <Input label="Fonction" value={d.fonction} onChange={v => setD({ ...d, fonction: v })} placeholder="Par exemple: responsable qualité" />
+          <Input label="Établissement ou organisation" value={d.organisation} onChange={v => setD({ ...d, organisation: v })} required />
+          <Input label="Adresse e-mail professionnelle" type="email" autoComplete="email" value={d.email} onChange={v => setD({ ...d, email: v })} required />
+          <label className="block"><span className="block text-sm font-medium text-gray-700 mb-1">Message (facultatif)</span><textarea value={d.message} onChange={e => setD({ ...d, message: e.target.value })} rows={3} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none" /></label>
+          {erreur && <p role="alert" className="text-sm text-orange-800">{erreur}</p>}
+          <Button onClick={envoyer} disabled={etat === 'envoi'} className="w-full">{etat === 'envoi' ? 'Envoi…' : 'Envoyer la demande'}</Button>
+          <p className="text-xs text-gray-600">Votre adresse sert uniquement à traiter cette demande.</p>
+        </div>
+      )}
+    </Modal>
+  );
+}
+
 const Stat = ({ icon: Icon, value, label, color = 'teal', tooltip }) => {
   return (
     <Card className="p-3 sm:p-4 text-center">
@@ -3170,7 +3220,7 @@ function Landing() {
             <button onClick={() => { setLoginType('retrouver'); setShowLogin(true); }} className="px-3 py-2 text-sm text-gray-500 hover:text-gray-700 rounded-lg hover:bg-gray-100 flex items-center gap-1.5 font-medium">
               <Lock className="w-3.5 h-3.5" /> Retrouver mon signalement
             </button>
-            <button onClick={() => { setLoginType('admin'); setShowLogin(true); }} className="p-2 text-gray-300 hover:text-gray-500 rounded-lg hover:bg-gray-100" title="Accès sur invitation">
+            <button onClick={() => { setLoginType('admin'); setShowLogin(true); }} className="p-2 text-gray-300 hover:text-gray-500 rounded-lg hover:bg-gray-100" title="Connexion équipe et établissements">
               <Settings className="w-3.5 h-3.5" />
             </button>
           </div>
@@ -3199,7 +3249,7 @@ function Landing() {
                 <Lock className="w-4 h-4" /> Retrouver mon signalement
               </button>
               <button onClick={() => { setLoginType('admin'); setShowLogin(true); setMenuOpen(false); }} className="block w-full text-left px-4 py-3 rounded-xl text-gray-400 hover:bg-gray-50 flex items-center gap-2 text-xs">
-                <Settings className="w-3.5 h-3.5" /> Accès sur invitation
+                <Settings className="w-3.5 h-3.5" /> Connexion équipe et établissements
               </button>
             </div>
           </div>
@@ -3483,6 +3533,7 @@ function Landing() {
 
 function LoginModal() {
   const { showLogin, setShowLogin, loginType, setLoginType, setUserType, setUser, setView, setGererPrefill, setEmailModeration, setOtpDemande, alphaOk, ouvrirAcces } = useApp();
+  const [demandeAccesOuverte, setDemandeAccesOuverte] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
@@ -3610,7 +3661,7 @@ function LoginModal() {
           <div className="flex items-center gap-3">
             <Logo size="sm" />
             <h2 className="text-xl font-semibold">
-              {loginType === 'admin' ? 'Accès sur invitation' : loginType === 'retrouver' ? 'Retrouver mon signalement' : 'Accéder à CareWatch'}
+              {loginType === 'admin' ? 'Connexion équipe et établissements' : loginType === 'retrouver' ? 'Retrouver mon signalement' : 'Accéder à CareWatch'}
             </h2>
           </div>
           <button onClick={() => setShowLogin(false)} aria-label="Fermer" className="text-gray-400 hover:text-gray-600"><X className="w-5 h-5" /></button>
@@ -3635,7 +3686,7 @@ function LoginModal() {
               {loginType === 'patient' ? "Accéder à l’espace patient·e·s et proches" : loginType === 'institution' ? 'Accéder à l’espace des responsables' : "Accéder à l'espace professionnel"}
             </Button>
             <p className="text-sm text-gray-600 text-center flex items-center justify-center gap-1.5"><ShieldCheck className={`w-4 h-4 text-${c}-600 flex-shrink-0`} /> {loginType === 'institution' ? 'Les indicateurs publics sont consultables sans compte.' : 'Vous restez anonyme.'}</p>
-            {loginType === 'institution' ? <button onClick={() => { setError(''); setLoginType('admin'); }} className="text-sm text-teal-700 underline w-full text-center">J’ai déjà un accès</button> : <>
+            {loginType === 'institution' ? <><Button variant="outline" onClick={() => setDemandeAccesOuverte(true)} className="w-full">Demander un accès</Button><button onClick={() => { setError(''); setLoginType('admin'); }} className="text-sm text-teal-700 underline w-full text-center">J’ai déjà un accès</button><DemandeAccesFenetre ouvert={demandeAccesOuverte} onClose={() => setDemandeAccesOuverte(false)} /></> : <>
             <button onClick={() => setRetrouverOuvert(!retrouverOuvert)} className="text-sm text-teal-700 underline w-full text-center">
               {retrouverOuvert ? 'Masquer' : 'J’ai déjà un numéro de signalement'}
             </button>
@@ -3652,6 +3703,7 @@ function LoginModal() {
         {/* Admin, login required */}
         {loginType === 'admin' && (
           <div className="space-y-4" onKeyDown={e => { if (e.key === 'Enter') validerAdmin(); }}>
+            <p className="text-sm text-gray-700">Pour les comptes d’administration, de modération et d’établissement. Le reste du site est ouvert à tout le monde, sans compte.</p>
             <Input label="E-mail" type="email" autoComplete="email" value={email} onChange={setEmail} placeholder="prenom@carewat.ch" />
             {etatEmail === 'compte_sans_mdp' && (
               <div className="p-3 rounded-xl bg-teal-50 border border-teal-100 text-sm text-teal-900"><strong>Votre compte est créé. Vous n’avez pas encore choisi de mot de passe.</strong> Cliquez sur « Se connecter »: un code vous est envoyé par e-mail, puis vous choisissez votre mot de passe.</div>
@@ -6672,6 +6724,7 @@ function EnteteVolet({ surtitre, titre, icone: I, children }) {
 
 function EtabAccueil() {
   const { setView } = useApp();
+  const [demandeAcces, setDemandeAcces] = useState(false);
   const [role, setRoleEtat] = useState(() => { try { return localStorage.getItem('cw_role_etab') || 'direction'; } catch (e) { return 'direction'; } });
   const setRole = r => { setRoleEtat(r); try { localStorage.setItem('cw_role_etab', r); } catch (e) {} };
   const r = CW_ROLES_ETAB.find(x => x.id === role) || CW_ROLES_ETAB[0];
@@ -6716,8 +6769,10 @@ function EtabAccueil() {
           </section>
           <div className="rounded-2xl border border-gray-200 bg-white p-4 flex flex-col sm:flex-row sm:items-center gap-3">
             <Lock className="w-6 h-6 text-teal-700 flex-shrink-0" />
-            <p className="flex-1 text-sm text-gray-700"><strong className="text-gray-900">Résultats de votre établissement.</strong> Service par service, avec la possibilité de répondre aux témoignages. Accès sur demande à <a className="underline" href="mailto:contact@carewat.ch">contact@carewat.ch</a>.</p>
-            <Button size="sm" onClick={() => setView('moderation')}>J’ai déjà un accès</Button>
+            <p className="flex-1 text-sm text-gray-700"><strong className="text-gray-900">Résultats de votre établissement.</strong> Service par service, avec la possibilité de répondre aux témoignages.</p>
+            <Button size="sm" onClick={() => setDemandeAcces(true)}>Demander un accès</Button>
+            <Button size="sm" variant="outline" onClick={() => setView('moderation')}>J’ai déjà un accès</Button>
+            <DemandeAccesFenetre ouvert={demandeAcces} onClose={() => setDemandeAcces(false)} />
           </div>
         </div>
       </div>
@@ -14573,7 +14628,7 @@ function FAQPage() {
   const faqs = [
     { q: 'Que faites-vous avec les données recueillies?', a: 'Chaque témoignage, positif ou négatif, alimente quatre usages: recueillir et structurer les expériences du terrain, produire des indicateurs d’équité publics librement accessibles, outiller le plaidoyer des associations partenaires, et offrir aux établissements un miroir pour s’améliorer. Seules des données regroupées sont publiées, jamais des témoignages individuels. L’établissement ne voit jamais votre signalement. Avant publication, l’équipe généralise les détails trop précis.' },
     { q: 'Peut-on aussi partager un retour positif?', a: 'Oui. Les retours positifs mettent en valeur les équipes qui font bien les choses et comptent dans la note d’équité de l’établissement. Utilisez le bouton « Partager un retour positif » depuis votre espace. Comme pour un signalement, vous restez anonyme. Votre identité n’est pas demandée. Vous ne la donnez que si vous le choisissez, par exemple en laissant votre adresse e-mail.' },
-    { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch ne vous demande pas votre identité : l\'accès se fait par un code d\'invitation anonyme. Votre adresse IP n\'est pas conservée avec votre témoignage ; une empreinte non réversible limite les abus pendant 24 heures. Votre code postal est vérifié dans votre navigateur puis effacé. L\'établissement ne reçoit que des chiffres d’ensemble. Si votre témoignage décrit une situation trop précise (petit service, date précise), les détails sont généralisés avant publication (voir question suivante).' },
+    { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch ne vous demande pas votre identité : vous témoignez sans compte. Votre adresse IP n\'est pas conservée avec votre témoignage ; une empreinte non réversible limite les abus pendant 24 heures. Votre code postal est vérifié dans votre navigateur puis effacé. L\'établissement ne reçoit que des chiffres d’ensemble. Si votre témoignage décrit une situation trop précise (petit service, date précise), les détails sont généralisés avant publication (voir question suivante).' },
     { q: 'Comment empêchez-vous qu\'on me reconnaisse à travers mon témoignage ?', a: 'Même sans votre nom, plusieurs détails précis réunis (date, petit service, motif rare) pourraient permettre de deviner qui a témoigné. Avant toute publication, l’équipe de modération généralise donc les détails trop précis. Par exemple, « 3 février » devient « février 2026 », et « Unité 4B de médecine interne » devient « Médecine interne ». Une vérification automatique est en préparation: elle contrôlera que chaque combinaison de détails publiés correspond à au moins 5 personnes. Votre témoignage complet est conservé pour l’analyse statistique. Les données publiques sont toujours généralisées. Le risque qu’on vous reconnaisse devient très faible. Aucun système ne peut toutefois garantir un anonymat absolu.' },
     { q: 'Comment sont stockées les données?', a: 'Le site est hébergé chez Infomaniak à Genève (certifié ISO 27001). Les signalements sont enregistrés dans une base de données Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos par l\'hébergeur. La base contient : votre récit et son impact, le canton, l\'établissement et le service, le type d\'incident, les motifs perçus, le score de ressenti, le résultat de cohérence géographique, vos choix de suivi, ainsi que le numéro du signalement et l\'empreinte (hachage) de votre code personnel. Votre adresse e-mail et votre adresse IP n\'y sont pas conservées ; une empreinte non réversible de l\'IP sert uniquement à limiter les abus, 24 heures au plus. La notification à l\'équipe part depuis l\'hébergement suisse du site. Les données regroupées sont publiées en open data (licence CC BY 4.0). Le détail figure dans la politique de confidentialité, conforme à la nLPD.' },
     { q: 'Quels mécanismes de sécurité sont en place?', a: 'Chiffrement : toutes les communications sont chiffrées en transit (HTTPS) et la base de données est chiffrée au repos par l\'hébergeur. Anonymat : votre identité n\'est pas demandée, l\'anonymat fait partie de la conception. Code personnel haché : votre code n\'est jamais stocké en clair, seule son empreinte l\'est, et il est indispensable pour lire, modifier ou retirer un signalement. Accès cloisonné : la base n\'est pas accessible directement depuis le navigateur, seules des fonctions contrôlées le sont, et seule l\'équipe de modération, tenue au secret par contrat, lit les récits. Journal : chaque opération (envoi, modification, retrait) est journalisée avec le numéro du signalement, sans information sur la personne. Vérification locale : le code postal est traité uniquement dans votre navigateur et n\'est jamais envoyé. Protection contre les abus : limites de fréquence côté base. Le détail figure dans la politique de confidentialité.' },
@@ -14896,20 +14951,14 @@ function AdminAcces({ signaler, dateFr }) {
   };
   useEffect(() => { charger(); }, []);
   const traiterDemande = async (d, decision) => {
-    if (decision === 'refuser' && !window.confirm('Refuser la demande d’invitation de ' + d.email + ' ?')) return;
+    if (decision === 'refuser' && !window.confirm('Refuser la demande d’accès de ' + d.email + ' ?')) return;
     setBusy(true);
     const { data, error } = await window.cwDb.rpc('admin_demande_traiter', { p_id: d.id, p_decision: decision });
     setBusy(false);
     if (error || !data || !data.ok) { signaler('Refusé: ' + ((error && error.message) || (data && data.erreur) || '')); return; }
     if (decision === 'approuver') {
-      let envoye = false;
-      try {
-        const rep = await fetch(CW_NOTIFIER_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ _mode: 'invitation', email: data.email, nom: data.nom || '', code: data.code }) });
-        envoye = rep.ok;
-      } catch (e) {}
-      setDernierCode(String(data.code || '').toUpperCase());
-      signaler(envoye ? 'Code ' + String(data.code).toUpperCase() + ' envoyé à ' + data.email + '.' : 'Code ' + String(data.code).toUpperCase() + ' créé. Le courriel n’est pas parti, transmettez-le vous-même à ' + data.email + '.');
+      setNvMod({ email: d.email, nom: d.nom || '', role: 'etablissement' });
+      signaler('Demande approuvée. Le formulaire ci-dessous est prérempli: vérifiez le rôle et l’établissement, puis cliquez sur « Autoriser » pour envoyer le code d’accès.');
     } else signaler('Demande refusée.');
     charger();
   };
@@ -14928,69 +14977,26 @@ function AdminAcces({ signaler, dateFr }) {
   return (
     <>
       <Card className="p-4 mb-4">
-        <div className="flex items-center justify-between mb-3">
-          <h2 className="font-semibold">Demandes d’invitation{enAttente.length ? ` (${enAttente.length} en attente)` : ''}</h2>
-        </div>
+        <h2 className="font-semibold mb-3">Demandes d’accès{enAttente.length ? ` (${enAttente.length} en attente)` : ''}</h2>
         {demandes === null && <p className="text-sm text-gray-500">Chargement…</p>}
-        {demandes !== null && enAttente.length === 0 && <p className="text-sm text-gray-500 mb-2">Aucune demande en attente.</p>}
+        {demandes !== null && enAttente.length === 0 && <p className="text-sm text-gray-500">Aucune demande en attente.</p>}
         <div className="space-y-2">
           {enAttente.map(d => (
             <div key={d.id} className="border rounded-xl p-3 bg-amber-50 border-amber-100">
               <p className="text-sm"><span className="font-semibold">{d.nom || d.email}</span>{d.nom ? <span className="text-gray-600"> · {d.email}</span> : null}{d.organisation ? <span className="text-gray-600"> · {d.organisation}</span> : null}</p>
               <p className="text-xs text-gray-500 mb-1">{dateFr(d.cree_le)}</p>
-              {d.message && <p className="text-sm text-gray-700 mb-2">{d.message}</p>}
+              {d.message && <p className="text-sm text-gray-700 mb-2 whitespace-pre-line">{d.message}</p>}
               <div className="flex gap-2">
-                <Button size="sm" onClick={() => traiterDemande(d, 'approuver')} disabled={busy}>Approuver et envoyer le code</Button>
+                <Button size="sm" onClick={() => traiterDemande(d, 'approuver')} disabled={busy}>Approuver et préparer le compte</Button>
                 <Button size="sm" variant="secondary" onClick={() => traiterDemande(d, 'refuser')} disabled={busy}>Refuser</Button>
               </div>
             </div>
           ))}
         </div>
-        {traitees.length > 0 && (
-          <div className="mt-3">
-            <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">Dernières décisions</p>
-            <div className="text-sm divide-y">
-              {traitees.map(d => (
-                <div key={d.id} className="py-1.5 flex flex-wrap gap-2 text-gray-700">
-                  <span>{d.nom || d.email}</span>
-                  <span className={d.statut === 'approuvee' ? 'text-emerald-700' : 'text-orange-800'}>{d.statut === 'approuvee' ? 'approuvée' : 'refusée'}</span>
-                  {d.code && <span className="font-mono">{String(d.code).toUpperCase()}</span>}
-                  <span className="text-gray-500">{d.traite_le ? dateFr(d.traite_le) : ''}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
       </Card>
       <Card className="p-4 mb-4">
-        <div className="flex items-center justify-between mb-3">
-          <h2 className="font-semibold">Codes d’invitation</h2>
-          <Button size="sm" variant="secondary" onClick={charger} disabled={busy}>Actualiser</Button>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-2">
-          <Input label="Attribué à" value={nvInv.attribue_a} onChange={v => setNvInv({ ...nvInv, attribue_a: v })} placeholder="Prénom Nom ou organisation" />
-          <Input label="E-mail (facultatif)" value={nvInv.email} onChange={v => setNvInv({ ...nvInv, email: v })} placeholder="prenom@exemple.ch" />
-          <div className="flex items-end"><Button onClick={async () => { const r = await ecrire('invitation_creer', nvInv); if (r) { setDernierCode(r.code.toUpperCase()); setNvInv({ attribue_a: '', email: '' }); } }} disabled={busy || !nvInv.attribue_a} className="w-full" icon={Plus}>Créer un code</Button></div>
-        </div>
-        {dernierCode && <p className="text-sm text-teal-800 mb-3">Nouveau code: <span className="font-mono font-bold">{dernierCode}</span>, à transmettre avec l’adresse du site.</p>}
-        {acces && (
-          <div className="overflow-x-auto" style={{ maxHeight: '40vh', overflowY: 'auto' }}>
-            <table className="cw-tableau w-full text-sm">
-              <thead><tr className="text-left text-xs text-gray-500 border-b"><th className="py-1 pr-3">Code</th><th className="py-1 pr-3">Attribué à</th><th className="py-1 pr-3">E-mail</th><th className="py-1 pr-3">Date</th><th className="py-1 pr-3">Accord signé</th><th className="py-1 pr-3">Actif</th></tr></thead>
-              <tbody>{acces.invitations.map(i => (
-                <tr key={i.code} className="border-b border-gray-100">
-                  <td data-label="Code" className="py-1 pr-3 font-mono">{i.code.toUpperCase()}</td><td data-label="Attribué à" className="py-1 pr-3">{i.attribue_a || '-'}</td><td data-label="E-mail" className="py-1 pr-3">{i.email || '-'}</td>
-                  <td data-label="Date" className="py-1 pr-3">{i.attribue_le || '-'}</td><td data-label="Accord signé" className="py-1 pr-3">{i.nda_signe_le ? dateFr(i.nda_signe_le) : 'non'}</td>
-                  <td data-label="Actif" className="py-1 pr-3"><button onClick={() => ecrire('invitation_actif', { code: i.code, actif: !i.actif }, i.actif ? 'Code désactivé.' : 'Code réactivé.')} className={`text-xs underline ${i.actif ? 'text-emerald-700' : 'text-orange-700'}`}>{i.actif ? 'actif · désactiver' : 'inactif · réactiver'}</button></td>
-                </tr>
-              ))}</tbody>
-            </table>
-          </div>
-        )}
-      </Card>
-
-      <Card className="p-4 mb-4">
-        <h2 className="font-semibold mb-1">Comptes de modération</h2>
+        <h2 className="font-semibold mb-1">Comptes de l’équipe et des établissements</h2>
+        <p className="text-sm text-gray-700 mb-2">Le site est ouvert à tout le monde, sans code. Un compte sert seulement à trois rôles: administration, modération et établissement (tableau de bord et droit de réponse). Les codes d’invitation de la version de test fermée ne servent plus.</p>
         <p className="text-xs text-gray-500 mb-3">Autorisez une adresse: un code d’accès à usage unique vous est remis pour la personne. Avec son e-mail et ce code, elle reçoit un lien de connexion, son compte est créé et inscrit automatiquement, puis elle choisit son mot de passe et active le second facteur.</p>
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-2 mb-3">
           <Input label="E-mail" value={nvMod.email} onChange={v => setNvMod({ ...nvMod, email: v })} placeholder="prenom@exemple.ch" />
@@ -15019,7 +15025,7 @@ function AdminAcces({ signaler, dateFr }) {
         {dernierAcces && (
           <div className="p-3 rounded-xl bg-teal-50 border border-teal-200 text-sm text-teal-900 mb-3">
             <p><strong>{dernierAcces.envoye ? 'Code d’accès envoyé par e-mail à ' + dernierAcces.email : 'Le courriel n’a pas pu partir: transmettez ce code à ' + dernierAcces.email}</strong> · <span className="font-mono text-lg">{dernierAcces.code}</span></p>
-            <p className="text-xs mt-1">Valable 14 jours, usage unique. La personne saisit son e-mail et ce code dans la fenêtre « Accès sur invitation », puis choisit son mot de passe.</p>
+            <p className="text-xs mt-1">Valable 14 jours, usage unique. La personne saisit son e-mail et ce code dans la fenêtre « Connexion équipe et établissements », puis choisit son mot de passe.</p>
           </div>
         )}
         {acces && (
@@ -15332,7 +15338,7 @@ function ModerationPage({ integre }) {
             </div>
           )}
         </div>
-        <h1 className="text-2xl font-bold text-gray-900 mb-1 flex items-center gap-2"><Lock className="w-6 h-6 text-teal-600" /> Accès sur invitation</h1>
+        <h1 className="text-2xl font-bold text-gray-900 mb-1 flex items-center gap-2"><Lock className="w-6 h-6 text-teal-600" /> Connexion équipe et établissements</h1>
         <p className="text-sm text-gray-600 mb-6">{etape === 'mfa-inscription' ? 'Activation du second facteur' : etape === 'mfa-code' ? 'Code de votre application d’authentification' : etape === 'mdp' ? 'Choix du mot de passe' : otpAttendu ? 'Code reçu par e-mail' : 'Vérification de la session'}</p>
         {msg && <div role="status" className="mb-4 p-3 rounded-xl bg-amber-50 border border-amber-200 text-sm text-amber-800">{msg}</div>}
         {contenu}
@@ -15815,7 +15821,7 @@ const PRIVACY_SECTIONS = [
     'Communications chiffrées (HTTPS). Le code personnel est stocké uniquement sous forme de hachage. La base n’est pas accessible directement depuis le navigateur: seules des fonctions contrôlées, qui vérifient le numéro et le code, peuvent lire ou modifier un signalement. La clé publique présente dans le site ne donne aucun accès direct aux données.',
   ]},
   { title: '11. Données stockées dans votre navigateur', body: [
-    'Le site n’utilise aucun cookie. Il peut conserver localement, sur votre appareil uniquement: votre accès alpha (pour ne pas redemander le code d’invitation), vos préférences d’affichage (par exemple l’affichage des données de démonstration) et la liste de vos témoignages avec leur numéro, sans pièces jointes, pour l’écran « Mes témoignages ». Ces informations ne nous sont pas transmises et disparaissent si vous effacez les données du site dans votre navigateur. Un bandeau vous en informe à la première visite et vous permet de choisir « Ne rien mémoriser »: dans ce cas, rien n’est écrit sur votre appareil au-delà de la session en cours.',
+    'Le site n’utilise aucun cookie. Il peut conserver localement, sur votre appareil uniquement: vos préférences d’affichage (par exemple l’affichage des données de démonstration) et la liste de vos témoignages avec leur numéro, sans pièces jointes, pour l’écran « Mes témoignages ». Ces informations ne nous sont pas transmises et disparaissent si vous effacez les données du site dans votre navigateur. Un bandeau vous en informe à la première visite et vous permet de choisir « Ne rien mémoriser »: dans ce cas, rien n’est écrit sur votre appareil au-delà de la session en cours.',
     'Votre code personnel n’est jamais mémorisé par le site, même sur votre appareil: notez-le. Chaque entrée de la liste peut être retirée de l’appareil d’un clic, sans effet sur le signalement lui-même.',
     'Les membres de l’équipe qui se connectent à l’espace de modération ont une session d’authentification conservée dans leur navigateur (jeton Supabase), protégée par mot de passe et second facteur. Cela ne concerne pas les personnes qui témoignent.',
   ]},
@@ -15829,7 +15835,7 @@ const PRIVACY_SECTIONS = [
     'La personne concernée demande le retrait de sa fiche avec le lien « Cette fiche me concerne ou contient une erreur »: la fiche est masquée immédiatement et l’équipe contrôle la demande. Elle peut aussi demander la correction d’une information. Les fiches sont conservées jusqu’au retrait ou à la suppression par l’équipe.',
   ]},
   { title: '12b. Phase alpha fermée et accord de confidentialité', body: [
-    'Pendant la phase alpha, l’accès au site se fait sur invitation. À la première entrée, la personne invitée lit et signe électroniquement un accord de confidentialité. Nous enregistrons alors son nom, son organisation, son adresse e-mail, son code d’invitation, la date, la version de l’accord, l’identification de son navigateur et une empreinte technique non réversible de sa connexion, uniquement pour établir l’existence de l’accord et la contacter au sujet de la phase alpha. Ces données sont conservées cinq ans après la fin de la phase alpha et ne sont jamais reliées aux témoignages.',
+    'Jusqu’au 6 décembre 2026, l’accès au site se faisait sur invitation. À la première entrée, la personne invitée lisait et signait électroniquement un accord de confidentialité. Nous avons alors enregistré son nom, son organisation, son adresse e-mail, son code d’invitation, la date, la version de l’accord, l’identification de son navigateur et une empreinte technique non réversible de sa connexion, uniquement pour établir l’existence de l’accord et la contacter au sujet de la phase alpha. Ces données sont conservées cinq ans après la fin de la phase alpha et ne sont jamais reliées aux témoignages.',
   ]},
   { title: '13. Mineur·e·s', body: [
     'Le site s’adresse aux personnes de 16 ans et plus. Si vous avez moins de 16 ans, faites-vous accompagner par un·e adulte de confiance.',
@@ -16521,7 +16527,7 @@ function PublicPageContenu() {
         icon: Shield,
         color: 'indigo',
         items: [
-          { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch ne vous demande pas votre identité. L\'accès se fait par code d\'invitation, et votre adresse IP n\'est pas conservée avec votre témoignage. Le code postal est vérifié dans votre navigateur, sans être transmis. Votre récit, lui, est enregistré pour être lu par l\'équipe ; vous pouvez le retirer à tout moment avec votre numéro et votre code personnel. Avant publication, l\'équipe de modération généralise les détails trop spécifiques : par exemple, « 3 février » devient « février 2026 », ou « Unité 4B » devient « Médecine interne ». Un témoignage ne peut ainsi pas être relié à une seule personne.' },
+          { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch ne vous demande pas votre identité. Vous témoignez sans compte, et votre adresse IP n\'est pas conservée avec votre témoignage. Le code postal est vérifié dans votre navigateur, sans être transmis. Votre récit, lui, est enregistré pour être lu par l\'équipe ; vous pouvez le retirer à tout moment avec votre numéro et votre code personnel. Avant publication, l\'équipe de modération généralise les détails trop spécifiques : par exemple, « 3 février » devient « février 2026 », ou « Unité 4B » devient « Médecine interne ». Un témoignage ne peut ainsi pas être relié à une seule personne.' },
           { q: 'Comment sont stockées et sécurisées les données?', a: 'Site hébergé chez Infomaniak à Genève (ISO 27001) ; base des signalements chez Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos. Communications chiffrées (HTTPS). Anonymat intégré dès la conception. Code personnel stocké uniquement sous forme d\'empreinte. Base inaccessible directement depuis le navigateur. Journal des opérations sans donnée personnelle. Politique de confidentialité conforme à la nLPD en pied de page.' },
           { q: 'Qui a accès aux signalements?', a: 'Uniquement l\'équipe de modération CareWatch, sous strict accord de confidentialité. Les données publiques sont toujours des chiffres d’ensemble anonymes. Aucun signalement individuel n\'est publié. L\'établissement n\'en reçoit aucun. Même l\'équipe de modération ne peut pas vous identifier.' },
           { q: 'Comment sont utilisées les données?', a: 'Pour calculer les évaluations des établissements, alimenter la recherche sur l’équité des soins et informer les politiques publiques. Toutes les données publiées sont des chiffres d’ensemble anonymes. Aucun témoignage n’est publié individuellement, et les détails sont généralisés. Licence CC BY 4.0.' },

@@ -132,7 +132,7 @@ if (isset($donnees['_mode']) && $donnees['_mode'] === 'nda') {
     $ident = preg_replace('/[^0-9a-f\-]/', '', (string) ($donnees['id'] ?? ''));
 
     $ACCORD = [
-        ['1. Objet', ["Le présent accord encadre l'accès à la version alpha fermée de la plateforme CareWatch(TM) (carewat.ch), développée et exploitée par la Haute école de gestion de Genève (HEG-Genève, HES-SO), avec Unisanté pour l'épidémiologie et la recherche. L'accès est personnel, accordé sur invitation, à des fins d'essai et de retour d'expérience."]],
+        ['1. Objet', ["Le présent accord encadre l'accès à la version alpha fermée de la plateforme CareWatch (carewat.ch), développée et exploitée par la Haute école de gestion de Genève (HEG-Genève, HES-SO), avec Unisanté pour l'épidémiologie et la recherche. L'accès est personnel, accordé sur invitation, à des fins d'essai et de retour d'expérience."]],
         ['2. Informations confidentielles', ["Sont confidentiels : la plateforme et ses fonctionnalités, son apparence et ses textes, les indicateurs et résultats affichés, les témoignages ou fiches consultables, les codes d'invitation, les échanges avec l'équipe et tout défaut constaté.", "Ne sont pas confidentielles les informations que l'équipe a elle-même rendues publiques, notamment sur le site public et dans ses communications officielles."]],
         ['3. Engagements de la personne invitée', ["Ne pas divulguer les informations confidentielles à des tiers, sous quelque forme que ce soit, y compris par captures d'écran, enregistrements ou copies.", "Ne pas transmettre son code d'invitation et ne pas donner accès à la plateforme à d'autres personnes.", "Ne pas tenter de contourner les protections techniques, ni d'extraire des données au-delà de l'usage normal de la plateforme.", "Signaler à l'équipe (contact@carewat.ch) les défauts, incohérences ou risques constatés.", "Ne saisir aucune information permettant d'identifier une personne tierce."]],
         ["4. Témoignages saisis pendant l'alpha", ["Les témoignages envoyés pendant la phase alpha sont traités selon la politique de confidentialité du site. Ils peuvent toutefois être effacés lors des remises à zéro de la base qui précèdent le lancement public. La personne invitée en est informée et l'accepte."]],
@@ -143,7 +143,7 @@ if (isset($donnees['_mode']) && $donnees['_mode'] === 'nda') {
     ];
 
     $corps  = "Bonjour" . ($nom !== '' ? ' ' . $nom : '') . ",\r\n\r\n";
-    $corps .= "Voici la copie de l'accord de confidentialité que vous avez signé électroniquement pour accéder à la version alpha fermée de CareWatch(TM).\r\n\r\n";
+    $corps .= "Voici la copie de l'accord de confidentialité que vous avez signé électroniquement pour accéder à la version alpha fermée de CareWatch.\r\n\r\n";
     $corps .= str_repeat('=', 64) . "\r\n";
     $corps .= "ACCORD DE CONFIDENTIALITÉ - ALPHA FERMÉE CAREWATCH(TM)\r\n";
     $corps .= "Version de l'accord : " . ($vers !== '' ? $vers : 'n/d') . "\r\n";
@@ -162,7 +162,7 @@ if (isset($donnees['_mode']) && $donnees['_mode'] === 'nda') {
     $corps .= "Référence         : " . ($ident !== '' ? $ident : 'n/d') . "\r\n";
     $corps .= str_repeat('-', 64) . "\r\n\r\n";
     $corps .= "Conservez ce courriel. Pour toute question : contact@carewat.ch\r\n";
-    $corps .= "HEG-Genève - CareWatch(TM), plateforme en phase alpha fermée.\r\n";
+    $corps .= "HEG-Genève - CareWatch, plateforme en phase alpha fermée.\r\n";
 
     $sujetNda = '=?UTF-8?B?' . base64_encode('Votre accord de confidentialité CareWatch (alpha fermée)') . '?=';
     $entetesNda  = "From: CareWatch <" . $SMTP['expediteur'] . ">\r\n";
@@ -211,10 +211,10 @@ if (isset($donnees['_mode']) && in_array($donnees['_mode'], ['verif_pro_envoyer'
         $codeV = str_pad((string) random_int(0, 999999), 6, '0', STR_PAD_LEFT);
         $echeance = time() + 15 * 60;
         @file_put_contents($fichierEmp, hash('sha256', $codeV . '|' . $emailPro . '|' . $echeance) . "\n" . $echeance, LOCK_EX);
-        $corps  = "Bonjour,\r\n\r\nVotre code de vérification CareWatch(TM) : " . $codeV . "\r\n\r\n";
+        $corps  = "Bonjour,\r\n\r\nVotre code de vérification CareWatch : " . $codeV . "\r\n\r\n";
         $corps .= "Il est valable 15 minutes et sert uniquement à confirmer que vous disposez d'une adresse professionnelle.\r\n";
         $corps .= "Votre adresse n'est pas enregistrée avec votre signalement ; seul le domaine (" . $domaine . ") est retenu.\r\n\r\n";
-        $corps .= "Si vous n'avez rien demandé, ignorez ce message.\r\n\r\nL'équipe CareWatch(TM)\r\n";
+        $corps .= "Si vous n'avez rien demandé, ignorez ce message.\r\n\r\nL'équipe CareWatch\r\n";
         $sujetV = '=?UTF-8?B?' . base64_encode('Votre code de vérification CareWatch') . '?=';
         $entetesV  = "From: CareWatch <" . $SMTP['expediteur'] . ">\r\nTo: <" . $emailPro . ">\r\nReply-To: <" . $DESTINATAIRE . ">\r\nSubject: " . $sujetV . "\r\nDate: " . date('r') . "\r\n";
         $entetesV .= "Message-ID: <" . bin2hex(random_bytes(12)) . "@carewat.ch>\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\nX-Mailer: CareWatch-notifier\r\n";
@@ -242,6 +242,8 @@ if (isset($donnees['_mode']) && in_array($donnees['_mode'], ['verif_pro_envoyer'
 // 4d. Code d'invitation envoyé à la personne dont la demande vient d'être approuvée.
 //     Le navigateur fournit l'adresse, le nom et le code ; le texte est côté serveur. Copie à l'équipe.
 if (isset($donnees['_mode']) && $donnees['_mode'] === 'invitation') {
+    // Codes d'invitation retirés le 14 décembre 2026 : le site est ouvert à tout le monde sans code.
+    repondre(410, false, 'Les codes d\'invitation ne sont plus utilisés');
     $fichierQuotaInv = sys_get_temp_dir() . '/carewatch_invitation_' . gmdate('YmdH') . '.cnt';
     $compteInv = 0;
     $fp = @fopen($fichierQuotaInv, 'c+');
@@ -260,7 +262,7 @@ if (isset($donnees['_mode']) && $donnees['_mode'] === 'invitation') {
     if (strlen($code) < 6) { repondre(400, false, 'Code invalide'); }
 
     $corps  = "Bonjour" . ($nom !== '' ? ' ' . $nom : '') . ",\r\n\r\n";
-    $corps .= "Votre demande de participation à la version alpha de CareWatch(TM) a été acceptée.\r\n\r\n";
+    $corps .= "Votre demande de participation à la version alpha de CareWatch a été acceptée.\r\n\r\n";
     $corps .= "Votre code d'invitation : " . $code . "\r\n\r\n";
     $corps .= "Pour entrer :\r\n";
     $corps .= "1. Ouvrez https://carewat.ch\r\n";
@@ -268,7 +270,7 @@ if (isset($donnees['_mode']) && $donnees['_mode'] === 'invitation') {
     $corps .= "3. Lisez et signez l'accord de confidentialité qui s'affiche à la première entrée.\r\n\r\n";
     $corps .= "Le code est personnel. Merci de ne pas le transmettre.\r\n\r\n";
     $corps .= "Si vous n'avez rien demandé, ignorez ce message.\r\n\r\n";
-    $corps .= "L'équipe CareWatch(TM)\r\n";
+    $corps .= "L'équipe CareWatch\r\n";
 
     $sujetInv = '=?UTF-8?B?' . base64_encode('Votre invitation CareWatch') . '?=';
     $entetesInv  = "From: CareWatch <" . $SMTP['expediteur'] . ">\r\n";
@@ -309,20 +311,20 @@ if (isset($donnees['_mode']) && $donnees['_mode'] === 'acces') {
     if (strlen($code) < 6) { repondre(400, false, 'Code invalide'); }
 
     $corps  = "Bonjour" . ($nom !== '' ? ' ' . $nom : '') . ",\r\n\r\n";
-    $corps .= "Un accès " . $role . " à l'espace de modération de CareWatch(TM) vous a été ouvert.\r\n\r\n";
+    $corps .= "Un compte " . $role . " vous a été ouvert sur CareWatch.\r\n\r\n";
     $corps .= "Votre code d'accès à usage unique : " . $code . "\r\n";
     $corps .= "Valable 14 jours.\r\n\r\n";
     $corps .= "Pour l'activer :\r\n";
-    $corps .= "1. Ouvrez https://carewat.ch, entrez avec votre code d'invitation si la porte le demande.\r\n";
-    $corps .= "2. Cliquez sur l'icône d'administration (roue dentée) en haut de la page.\r\n";
+    $corps .= "1. Ouvrez https://carewat.ch\r\n";
+    $corps .= "2. Cliquez sur « Connexion équipe et établissements » (roue dentée en haut de la page, ou dans le menu sur téléphone).\r\n";
     $corps .= "3. Saisissez cette adresse e-mail : le champ « Code d'accès » apparaît. Entrez le code ci-dessus.\r\n";
     $corps .= "4. Un second e-mail arrive, envoyé par la plateforme, avec un code chiffré à saisir.\r\n";
     $corps .= "5. Vous activez ensuite le second facteur avec une application d'authentification\r\n";
     $corps .= "   (Aegis, FreeOTP, Google Authenticator), puis choisissez votre mot de passe.\r\n\r\n";
     $corps .= "Si vous n'attendiez pas cet accès, ignorez ce message et prévenez contact@carewat.ch.\r\n\r\n";
-    $corps .= "L'équipe CareWatch(TM)\r\n";
+    $corps .= "L'équipe CareWatch\r\n";
 
-    $sujetAcces = '=?UTF-8?B?' . base64_encode('Votre accès à l\'espace de modération CareWatch') . '?=';
+    $sujetAcces = '=?UTF-8?B?' . base64_encode('Votre compte CareWatch') . '?=';
     $entetesAcces  = "From: CareWatch <" . $SMTP['expediteur'] . ">\r\n";
     $entetesAcces .= "To: <" . $emailPersonne . ">\r\n";
     $entetesAcces .= "Reply-To: <" . $DESTINATAIRE . ">\r\n";
@@ -334,7 +336,7 @@ if (isset($donnees['_mode']) && $donnees['_mode'] === 'acces') {
     $etape = '';
     $ok = smtp_envoyer($SMTP, $emailPersonne, $entetesAcces . "\r\n" . $corps, $etape);
     $entetesEquipe = str_replace("To: <" . $emailPersonne . ">", "To: <" . $DESTINATAIRE . ">", $entetesAcces);
-    $entetesEquipe = preg_replace('/Subject: .*\r\n/', "Subject: " . '=?UTF-8?B?' . base64_encode('[CareWatch] Accès modération ouvert pour ' . $emailPersonne) . '?=' . "\r\n", $entetesEquipe);
+    $entetesEquipe = preg_replace('/Subject: .*\r\n/', "Subject: " . '=?UTF-8?B?' . base64_encode('[CareWatch] Compte ouvert pour ' . $emailPersonne) . '?=' . "\r\n", $entetesEquipe);
     $etape2 = '';
     smtp_envoyer($SMTP, $DESTINATAIRE, $entetesEquipe . "\r\n" . "Accès " . $role . " ouvert pour " . $emailPersonne . ($nom !== '' ? ' (' . $nom . ')' : '') . ". Le code a été envoyé à la personne.\r\n", $etape2);
     if (!$ok) { repondre(500, false, 'Envoi impossible (SMTP : ' . $etape . ')'); }
