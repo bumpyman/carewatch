@@ -21694,5 +21694,17 @@
   "Analyse läuft...",
   "Analisi in corso...",
   "Analisa en lavur..."
+ ],
+ "Aucun des critères de cette dimension n’est en place. Les situations sont traitées au cas par cas, sans règle écrite.": [
+  "None of the criteria in this dimension is in place. Situations are handled case by case, with no written rule.",
+  "Keines der Kriterien dieser Dimension ist umgesetzt. Situationen werden von Fall zu Fall behandelt, ohne schriftliche Regel.",
+  "Nessuno dei criteri di questa dimensione è in atto. Le situazioni sono trattate caso per caso, senza regole scritte.",
+  "Nagin dals criteris da questa dimensiun n’è realisà. Las situaziuns vegnan tractadas da cas a cas, senza regla en scrit."
+ ],
+ "Cochez chaque critère en place. Si aucun ne l’est, cochez le stade 0.": [
+  "Tick each criterion in place. If none is, tick stage 0.",
+  "Kreuzen Sie jedes umgesetzte Kriterium an. Wenn keines umgesetzt ist, kreuzen Sie Stufe 0 an.",
+  "Spunti ogni criterio in atto. Se nessuno lo è, spunti lo stadio 0.",
+  "Marcai mintga criteri realisà. Sch’i n’è nagin, marcai il stadi 0."
  ]
 }

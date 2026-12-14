@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214y';</script>
+    <script>window.CW_I18N_VERSION = '20261214z';</script>
     <script src="/i18n/i18n.js?v=20261214a"></script>
     
     <!-- React 18 -->
@@ -14343,7 +14343,8 @@ const cwMaturiteObservee = (stat) => {
 };
 
 // Pyramide des stades : une couleur par stade ; plein = atteint, contour pointillé = déclaré sans confirmation, pâle = à atteindre.
-const CW_MATURITE_COULEURS = { 1: '#94a3b8', 2: '#a78bfa', 3: '#38bdf8', 4: '#14b8a6', 5: '#22c55e', 6: '#f59e0b' };
+const CW_MATURITE_STADE0 = 'Aucun des critères de cette dimension n’est en place. Les situations sont traitées au cas par cas, sans règle écrite.';
+const CW_MATURITE_COULEURS = { 0: '#e5e7eb', 1: '#94a3b8', 2: '#a78bfa', 3: '#38bdf8', 4: '#14b8a6', 5: '#22c55e', 6: '#f59e0b' };
 const CW_MATURITE_DESC = {
   1: ['La direction a pris position,', 'les équipes sont informées.'],
   2: ['Engagements personnels pris,', 'retour sur les comportements.'],
@@ -14578,6 +14579,7 @@ function MaturitePage({ mode, etabFixe }) {
             <Card key={d.id} className="p-4">
               <h3 className="font-semibold text-gray-900 mb-3">{d.titre}</h3>
               <ol className="space-y-3">
+                <li className="flex items-start gap-3 text-sm text-gray-700"><span className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0" style={{ background: CW_MATURITE_COULEURS[0], color: '#111827' }}>0</span><span><span className="font-semibold text-gray-900">{CW_MATURITE_STADES[0]}.</span> {CW_MATURITE_STADE0}</span></li>
                 {d.stades.map((c, i) => <li key={i} className="flex items-start gap-3 text-sm text-gray-700"><span className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0" style={{ background: CW_MATURITE_COULEURS[i + 1], color: '#111827' }}>{i + 1}</span><span><span className="font-semibold text-gray-900">{CW_MATURITE_STADES[i + 1]}.</span> {c}</span></li>)}
               </ol>
             </Card>
@@ -14670,7 +14672,14 @@ function MaturitePage({ mode, etabFixe }) {
             <Card key={d.id} className="p-4">
               <h3 className="font-semibold text-gray-900">{d.titre}</h3>
               <p className="text-sm text-gray-700 mb-3">Stade atteint: <strong>{nv === undefined ? 'pas encore répondu' : <>{atteint} · <span>{CW_MATURITE_STADES[atteint]}</span></>}</strong></p>
+              <p className="text-xs text-gray-600 mb-2">Cochez chaque critère en place. Si aucun ne l’est, cochez le stade 0.</p>
               <ol className="rounded-xl border border-gray-200 divide-y divide-gray-200 overflow-hidden">
+                <li className={nv === 0 ? 'bg-gray-50' : 'bg-white'}>
+                  <label className="flex items-start gap-3 p-3 cursor-pointer">
+                    <input type="checkbox" checked={nv === 0} onChange={() => setNiveaux(p => { const q = { ...p }; if (p[d.id] === 0) delete q[d.id]; else q[d.id] = 0; return q; })} className="mt-1 w-5 h-5 flex-shrink-0" />
+                    <span className="text-sm text-gray-800"><span className="font-semibold">Stade 0 · {CW_MATURITE_STADES[0]}.</span> {CW_MATURITE_STADE0}</span>
+                  </label>
+                </li>
                 {d.stades.map((c, i) => {
                   const coche = i < atteint;
                   const prochain = i === atteint && nv !== undefined;
@@ -14683,7 +14692,6 @@ function MaturitePage({ mode, etabFixe }) {
                   </li>);
                 })}
               </ol>
-              <button type="button" onClick={() => setNiveaux(p => ({ ...p, [d.id]: 0 }))} className={`mt-2 text-sm underline ${nv === 0 ? 'text-gray-900 font-semibold' : 'text-teal-700'}`}>{nv === 0 ? '✓ Aucun critère en place pour l’instant' : 'Aucun critère en place pour l’instant'}</button>
               {d.id === 'partenariat' && (
                 <fieldset className="mt-4 rounded-xl border border-gray-200 p-3">
                   <legend className="px-1 text-sm font-semibold text-gray-900">Chiffres de l’année</legend>
