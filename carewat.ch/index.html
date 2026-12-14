@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214d';</script>
+    <script>window.CW_I18N_VERSION = '20261214e';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -4078,16 +4078,21 @@ function AppShell() {
   const menuAdminReel = (user && user.role === 'etablissement') ? [
     { icon: BarChart3, label: 'Mon établissement', v: 'dashboard' },
     { icon: Settings, label: 'Mon compte', v: 'admin-config' },
-  ] : [
+  ] : (user && user.role === 'admin') ? [
     { icon: BarChart3, label: 'Tableau de bord', v: 'dashboard' },
     { icon: ClipboardList, label: 'Signalements', v: 'admin-reports' },
     { icon: HelpCircle, label: 'Questions', v: 'admin-questions' },
     { icon: Users, label: 'Annuaire', v: 'admin-annuaire' },
-    ...(user && user.role === 'admin' ? [
-      { icon: Building, label: 'Référentiels', v: 'institutions' },
-      { icon: Users, label: 'Accès et comptes', v: 'users' },
-      { icon: FileText, label: 'Données ouvertes', v: 'admin-opendata' },
-    ] : []),
+    { icon: TrendingUp, label: 'Maturité en équité', v: 'maturite' },
+    { icon: Building, label: 'Référentiels', v: 'institutions' },
+    { icon: Users, label: 'Accès et comptes', v: 'users' },
+    { icon: FileText, label: 'Données ouvertes', v: 'admin-opendata' },
+    { icon: Settings, label: 'Mon compte', v: 'admin-config' },
+  ] : [
+    // Modération : uniquement les contenus à modérer
+    { icon: ClipboardList, label: 'Signalements', v: 'admin-reports' },
+    { icon: HelpCircle, label: 'Questions', v: 'admin-questions' },
+    { icon: Users, label: 'Annuaire', v: 'admin-annuaire' },
     { icon: Settings, label: 'Mon compte', v: 'admin-config' },
   ];
   const items = adminReel ? menuAdminReel : (menus[userType] || menus.patient);
@@ -4099,8 +4104,11 @@ function AppShell() {
     setView('landing');
   };
 
+  // Vues permises par rôle pour les comptes réels
+  const CW_VUES_ROLE = { moderateur: ['admin-reports', 'admin-questions', 'admin-annuaire', 'admin-config', 'feedback'] };
   const renderContent = () => {
     if (adminReel && user && user.role === 'etablissement' && view !== 'admin-config') return <EspaceEtablissement />;
+    if (adminReel && user && user.role !== 'admin' && user.role !== 'etablissement' && !CW_VUES_ROLE.moderateur.includes(view)) return <ModerationPage integre="moderation" />;
     switch (view) {
       case 'patient-home': return <PatientHome />;
       case 'professional-home': return <ProfessionalHome />;
@@ -14156,11 +14164,11 @@ function PyramideMaturite({ stadeDeclare, stadeGlobal, compact }) {
   );
 }
 
-// Autoévaluation de maturité : réservée aux établissements, résultats conservés sur l'appareil, par établissement.
+// Autoévaluation de maturité : brouillon sur l'appareil, sauvegarde facultative sur le serveur avec un code de reprise, publication par les comptes d'établissement.
 function MaturitePage({ mode, etabFixe }) {
   const etabMode = mode === 'etablissement';
-  const { DB, realStats, setView, showDemo, userType } = useApp();
-  const autoOuverte = etabMode || userType === 'institution';
+  const { DB, realStats, setView, showDemo, userType, user } = useApp();
+  const autoOuverte = etabMode || userType === 'institution' || !!(user && user.reel && user.role === 'admin');
   const [onglet, setOnglet] = useState(autoOuverte ? 'auto' : 'pyramide');
   const [demandeAcces, setDemandeAcces] = useState(false);
   const [dim, setDim] = useState(CW_MATURITE[0].id);
@@ -14182,6 +14190,61 @@ function MaturitePage({ mode, etabFixe }) {
   const cleNotes = cle + '#notes';
   const notes = tous[cleNotes] || {};
   const setNote = (id, v) => setTous(prev => ({ ...prev, [cleNotes]: { ...(prev[cleNotes] || {}), [id]: v } }));
+  // Sauvegarde sur le serveur avec un code de reprise (sans compte)
+  const [codeReprise, setCodeReprise] = useState(() => cwStore.get('cw_maturite_code') || '');
+  const [etatSauv, setEtatSauv] = useState(''); // '' | envoi | ok | erreur
+  const [heureSauv, setHeureSauv] = useState('');
+  const [codeSaisi, setCodeSaisi] = useState('');
+  const [msgReprise, setMsgReprise] = useState('');
+  const [accordServeur, setAccordServeur] = useState(false);
+  const fichierRef = useRef(null);
+  const formaterCode = (c) => (c || '').replace(/[^A-Za-z0-9]/g, '').toUpperCase().replace(/(.{4})(?=.)/g, '$1-');
+  const sauverServeur = async (code) => {
+    if (!window.cwDb) return;
+    setEtatSauv('envoi');
+    try {
+      const { data, error } = await window.cwDb.rpc('maturite_brouillon_enregistrer', { p_code: code || '', p: { niveaux, notes, etablissement_id: etab || null, grille_version: CW_MATURITE_VERSION } });
+      if (error || !data || !data.ok) { setEtatSauv('erreur'); return; }
+      if (!code) { setCodeReprise(data.code); cwStore.set('cw_maturite_code', data.code); }
+      setEtatSauv('ok'); setHeureSauv(new Date().toLocaleTimeString('fr-CH', { hour: '2-digit', minute: '2-digit' }));
+    } catch (e) { setEtatSauv('erreur'); }
+  };
+  const premierRendu = useRef(true);
+  useEffect(() => {
+    if (premierRendu.current) { premierRendu.current = false; return; }
+    if (!codeReprise) return;
+    const t = setTimeout(() => sauverServeur(codeReprise), 1500);
+    return () => clearTimeout(t);
+  }, [JSON.stringify(niveaux), JSON.stringify(notes), etab, codeReprise]);
+  const appliquerSauvegarde = (d) => {
+    const e = etabFixe || d.etablissement_id || '';
+    const k = e || '_';
+    if (!etabFixe) setEtab(e);
+    setTous(prev => ({ ...prev, [k]: d.niveaux || {}, [k + '#notes']: d.notes || {} }));
+  };
+  const reprendre = async () => {
+    setMsgReprise('');
+    const c = codeSaisi.replace(/[^A-Za-z0-9]/g, '').toUpperCase();
+    if (c.length !== 16) { setMsgReprise('Le code compte 16 caractères, par exemple 3F9A-0C21-B7E4-58D0.'); return; }
+    try {
+      const { data, error } = await window.cwDb.rpc('maturite_brouillon_lire', { p_code: c });
+      if (error || !data || !data.ok) { setMsgReprise('Code inconnu. Vérifiez les caractères ou téléversez votre fichier de sauvegarde.'); return; }
+      appliquerSauvegarde(data); setCodeReprise(c); cwStore.set('cw_maturite_code', c); setCodeSaisi('');
+      setMsgReprise('Autoévaluation reprise. Les prochaines modifications sont enregistrées avec ce code.');
+    } catch (e) { setMsgReprise('Reprise impossible pour le moment. Réessayez plus tard.'); }
+  };
+  const telechargerSauvegarde = () => {
+    const d = { format: 'carewatch-maturite', grille_version: CW_MATURITE_VERSION, enregistre_le: new Date().toISOString(), etablissement_id: etab || null, niveaux, notes };
+    const url = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }));
+    const a = document.createElement('a'); a.href = url; a.download = 'CareWatch_maturite_' + new Date().toISOString().slice(0, 10) + '.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  const ouvrirSauvegarde = (ev) => {
+    const f = ev.target.files && ev.target.files[0]; ev.target.value = '';
+    if (!f) return;
+    const r = new FileReader();
+    r.onload = () => { try { const d = JSON.parse(r.result); if (d.format !== 'carewatch-maturite') throw 0; appliquerSauvegarde(d); setMsgReprise('Fichier de sauvegarde ouvert.'); } catch (e) { setMsgReprise('Ce fichier n’est pas une sauvegarde CareWatch de la grille de maturité.'); } };
+    r.readAsText(f);
+  };
   const [publiees, setPubliees] = useState([]);
   const [msgPub, setMsgPub] = useState('');
   const [busyPub, setBusyPub] = useState(false);
@@ -14282,8 +14345,38 @@ function MaturitePage({ mode, etabFixe }) {
               <li>Notez les preuves: un document, une décision, une date. Elles serviront lors d’un audit ou d’un échange avec l’équipe CareWatch.</li>
               <li>Le résultat indique, pour chaque dimension, le prochain critère à remplir et les mesures du référentiel qui aident à y arriver.</li>
             </ol>
-            <p className="text-xs text-gray-600 mt-2">{etabMode ? 'Vos réponses restent sur cet appareil jusqu’à leur publication.' : 'Vos réponses restent sur cet appareil. Rien n’est envoyé à CareWatch.'}</p>
             {!etabMode && <div className="mt-3"><Select label="Établissement évalué (facultatif)" value={etab} onChange={setEtab} options={[{ value: '', label: 'Sans établissement' }, ...DB.institutions.slice().sort((a, b) => a.fullName.localeCompare(b.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>}
+          </Card>
+          <Card className="p-4">
+            <h3 className="font-semibold text-gray-900 mb-1">Sauvegarde</h3>
+            {codeReprise ? (<>
+              <p className="text-sm text-gray-700">Chaque modification est enregistrée sur les serveurs de CareWatch. Pour reprendre sur un autre appareil ou un autre jour, gardez ce code de reprise:</p>
+              <p className="my-2"><span className="inline-block font-mono text-lg font-bold tracking-wider bg-gray-100 rounded-lg px-3 py-1.5" translate="no">{formaterCode(codeReprise)}</span></p>
+              <p role="status" className="text-xs text-gray-600">{etatSauv === 'envoi' ? 'Enregistrement…' : etatSauv === 'erreur' ? 'Dernier enregistrement impossible. Vos réponses restent sur cet appareil. Nouvel essai à la prochaine modification.' : heureSauv ? `Enregistré à ${heureSauv}.` : 'Enregistrement automatique activé.'}</p>
+              <div className="flex flex-wrap gap-2 mt-3">
+                <Button variant="outline" onClick={() => { try { navigator.clipboard.writeText(formaterCode(codeReprise)); setMsgReprise('Code copié.'); } catch (e) {} }}>Copier le code</Button>
+                <Button variant="outline" onClick={() => { if (window.confirm('Arrêter l’enregistrement sur le serveur sur cet appareil? Notez d’abord votre code pour reprendre plus tard.')) { setCodeReprise(''); cwStore.set('cw_maturite_code', ''); setEtatSauv(''); } }}>Arrêter l’enregistrement ici</Button>
+              </div>
+            </>) : (<>
+              <p className="text-sm text-gray-700">Vos réponses restent sur cet appareil. Pour les retrouver ailleurs ou plus tard, enregistrez-les sur les serveurs de CareWatch. Vous recevez un code de reprise, sans créer de compte.</p>
+              <label className="flex items-start gap-2 text-sm text-gray-700 mt-3"><input type="checkbox" checked={accordServeur} onChange={e => setAccordServeur(e.target.checked)} className="mt-1 w-4 h-4" /><span>J’accepte que mes réponses soient conservées par CareWatch pendant 12 mois après la dernière modification et utilisées, sans nom de personne, pour des statistiques sur la maturité des établissements.</span></label>
+              <div className="flex flex-wrap gap-2 mt-3"><Button onClick={() => sauverServeur('')} disabled={!accordServeur || etatSauv === 'envoi'}>{etatSauv === 'envoi' ? 'Enregistrement…' : 'Enregistrer et obtenir un code'}</Button></div>
+              {etatSauv === 'erreur' && <p role="status" className="text-sm text-red-700 mt-2">Enregistrement impossible pour le moment. Téléchargez un fichier de sauvegarde à la place.</p>}
+            </>)}
+            <p className="text-xs text-gray-600 mt-3">N’écrivez pas de nom de patient·e ni de collaborateur·rice dans les preuves.</p>
+            <details className="mt-3">
+              <summary className="text-sm font-semibold text-teal-700 cursor-pointer">Reprendre une autoévaluation</summary>
+              <div className="mt-2 flex flex-wrap items-end gap-2">
+                <label className="text-sm text-gray-700"><span className="block mb-1">Code de reprise</span><input value={codeSaisi} onChange={e => setCodeSaisi(e.target.value)} placeholder="XXXX-XXXX-XXXX-XXXX" className="px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none font-mono" translate="no" /></label>
+                <Button variant="outline" onClick={reprendre}>Reprendre</Button>
+              </div>
+              <div className="flex flex-wrap gap-2 mt-3">
+                <Button variant="outline" onClick={telechargerSauvegarde}>Télécharger un fichier de sauvegarde</Button>
+                <Button variant="outline" onClick={() => fichierRef.current && fichierRef.current.click()}>Ouvrir un fichier de sauvegarde</Button>
+                <input ref={fichierRef} type="file" accept="application/json,.json" className="hidden" style={{ display: 'none' }} onChange={ouvrirSauvegarde} />
+              </div>
+            </details>
+            {msgReprise && <p role="status" className="text-sm text-teal-800 mt-2">{msgReprise}</p>}
           </Card>
           <div>
             <div className="flex items-center justify-between text-sm text-gray-700 mb-1"><span>{(k => `${k} dimension${k > 1 ? 's' : ''} sur 6 remplie${k > 1 ? 's' : ''}`)(CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length)}</span></div>
@@ -15154,7 +15247,7 @@ function ModerationPage({ integre }) {
     if (etape === 'pret' && !integre && profil) {
       setUser({ reel: true, role: profil.role || 'moderateur', email: (utilisateur && utilisateur.email) || profil.email || '', name: profil.nom || (utilisateur && utilisateur.email) || 'Modération' });
       setUserType('admin');
-      setView('dashboard');
+      setView((profil.role || 'moderateur') === 'moderateur' ? 'admin-reports' : 'dashboard');
     }
   }, [etape, profil]);
   const [tousRecits, setTousRecits] = useState(null);

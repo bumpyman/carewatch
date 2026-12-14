@@ -20452,5 +20452,167 @@
   "Um Ihre Selbstbeurteilung zu veröffentlichen und mit den gemessenen Daten Ihrer Einrichtung zu vergleichen, brauchen Sie ein Konto der Einrichtung.",
   "Per pubblicare la Sua autovalutazione e confrontarla con i dati misurati della Sua struttura, serve un account di struttura.",
   "Per publitgar Vossa autoevaluaziun e la cumparegliar cun las datas mesiradas da Vossa instituziun, dovrais Vus in conto d’instituziun."
+ ],
+ "Sauvegarde": [
+  "Saving",
+  "Speichern",
+  "Salvataggio",
+  "Memorisaziun"
+ ],
+ "Chaque modification est enregistrée sur les serveurs de CareWatch. Pour reprendre sur un autre appareil ou un autre jour, gardez ce code de reprise:": [
+  "Every change is saved on CareWatch’s servers. To continue on another device or another day, keep this resume code:",
+  "Jede Änderung wird auf den Servern von CareWatch gespeichert. Um auf einem anderen Gerät oder an einem anderen Tag weiterzumachen, bewahren Sie diesen Fortsetzungscode auf:",
+  "Ogni modifica viene salvata sui server di CareWatch. Per riprendere su un altro dispositivo o un altro giorno, conservi questo codice di ripresa:",
+  "Mintga midada vegn memorisada sin ils servers da CareWatch. Per cuntinuar sin in auter apparat u in auter di, tegnai quest code da cuntinuaziun:"
+ ],
+ "Enregistrement…": [
+  "Saving…",
+  "Wird gespeichert…",
+  "Salvataggio…",
+  "Memorisar…"
+ ],
+ "Dernier enregistrement impossible. Vos réponses restent sur cet appareil. Nouvel essai à la prochaine modification.": [
+  "Last save failed. Your answers stay on this device. New attempt at the next change.",
+  "Letztes Speichern nicht möglich. Ihre Antworten bleiben auf diesem Gerät. Neuer Versuch bei der nächsten Änderung.",
+  "Ultimo salvataggio non riuscito. Le Sue risposte restano su questo dispositivo. Nuovo tentativo alla prossima modifica.",
+  "La davosa memorisaziun n’è betg reussida. Vossas respostas restan sin quest apparat. Nov emprov tar la proxima midada."
+ ],
+ "Enregistré à {0}.": [
+  "Saved at {0}.",
+  "Gespeichert um {0}.",
+  "Salvato alle {0}.",
+  "Memorisà a las {0}."
+ ],
+ "Enregistrement automatique activé.": [
+  "Automatic saving is on.",
+  "Automatisches Speichern ist aktiviert.",
+  "Salvataggio automatico attivo.",
+  "Memorisaziun automatica activada."
+ ],
+ "Copier le code": [
+  "Copy the code",
+  "Code kopieren",
+  "Copiare il codice",
+  "Copiar il code"
+ ],
+ "Code copié.": [
+  "Code copied.",
+  "Code kopiert.",
+  "Codice copiato.",
+  "Code copià."
+ ],
+ "Arrêter l’enregistrement ici": [
+  "Stop saving here",
+  "Speichern hier beenden",
+  "Interrompere il salvataggio qui",
+  "Terminar la memorisaziun qua"
+ ],
+ "Arrêter l’enregistrement sur le serveur sur cet appareil? Notez d’abord votre code pour reprendre plus tard.": [
+  "Stop saving to the server on this device? Note your code first so you can continue later.",
+  "Speichern auf dem Server auf diesem Gerät beenden? Notieren Sie zuerst Ihren Code, um später weiterzumachen.",
+  "Interrompere il salvataggio sul server su questo dispositivo? Annoti prima il Suo codice per riprendere più tardi.",
+  "Terminar la memorisaziun sin il server sin quest apparat? Notai l’emprim Voss code per cuntinuar pli tard."
+ ],
+ "Vos réponses restent sur cet appareil. Pour les retrouver ailleurs ou plus tard, enregistrez-les sur les serveurs de CareWatch. Vous recevez un code de reprise, sans créer de compte.": [
+  "Your answers stay on this device. To find them elsewhere or later, save them on CareWatch’s servers. You receive a resume code, without creating an account.",
+  "Ihre Antworten bleiben auf diesem Gerät. Um sie anderswo oder später wiederzufinden, speichern Sie sie auf den Servern von CareWatch. Sie erhalten einen Fortsetzungscode, ohne ein Konto zu erstellen.",
+  "Le Sue risposte restano su questo dispositivo. Per ritrovarle altrove o più tardi, le salvi sui server di CareWatch. Riceve un codice di ripresa, senza creare un account.",
+  "Vossas respostas restan sin quest apparat. Per las chattar autrò u pli tard, memorisai ellas sin ils servers da CareWatch. Vus retschavais in code da cuntinuaziun, senza crear in conto."
+ ],
+ "J’accepte que mes réponses soient conservées par CareWatch pendant 12 mois après la dernière modification et utilisées, sans nom de personne, pour des statistiques sur la maturité des établissements.": [
+  "I agree that CareWatch keeps my answers for 12 months after the last change and uses them, without any person’s name, for statistics on the maturity of institutions.",
+  "Ich bin einverstanden, dass CareWatch meine Antworten bis 12 Monate nach der letzten Änderung aufbewahrt und sie ohne Personennamen für Statistiken zum Reifegrad der Einrichtungen verwendet.",
+  "Accetto che CareWatch conservi le mie risposte per 12 mesi dopo l’ultima modifica e le utilizzi, senza nomi di persone, per statistiche sulla maturità delle strutture.",
+  "Jau accept che CareWatch conservia mias respostas durant 12 mais suenter la davosa midada e las dovria, senza num da persunas, per statisticas davart la maturitad da las instituziuns."
+ ],
+ "Enregistrer et obtenir un code": [
+  "Save and get a code",
+  "Speichern und Code erhalten",
+  "Salvare e ottenere un codice",
+  "Memorisar ed obtegnair in code"
+ ],
+ "Enregistrement impossible pour le moment. Téléchargez un fichier de sauvegarde à la place.": [
+  "Saving is not possible right now. Download a backup file instead.",
+  "Speichern ist im Moment nicht möglich. Laden Sie stattdessen eine Sicherungsdatei herunter.",
+  "Salvataggio al momento impossibile. Scarichi invece un file di backup.",
+  "La memorisaziun n’è actualmain betg pussaivla. Chargiai giu empè ina datoteca da segirezza."
+ ],
+ "N’écrivez pas de nom de patient·e ni de collaborateur·rice dans les preuves.": [
+  "Do not write the name of any patient or staff member in the evidence.",
+  "Schreiben Sie keine Namen von Patientinnen, Patienten oder Mitarbeitenden in die Nachweise.",
+  "Non scriva nomi di pazienti o di collaboratori e collaboratrici nelle prove.",
+  "Na scrivai nagins nums da pazientas, pazients u collavuraturs en las cumprovas."
+ ],
+ "Reprendre une autoévaluation": [
+  "Resume a self-assessment",
+  "Selbstbeurteilung fortsetzen",
+  "Riprendere un’autovalutazione",
+  "Cuntinuar ina autoevaluaziun"
+ ],
+ "Code de reprise": [
+  "Resume code",
+  "Fortsetzungscode",
+  "Codice di ripresa",
+  "Code da cuntinuaziun"
+ ],
+ "Reprendre": [
+  "Resume",
+  "Fortsetzen",
+  "Riprendere",
+  "Cuntinuar"
+ ],
+ "Télécharger un fichier de sauvegarde": [
+  "Download a backup file",
+  "Sicherungsdatei herunterladen",
+  "Scaricare un file di backup",
+  "Chargiar giu ina datoteca da segirezza"
+ ],
+ "Ouvrir un fichier de sauvegarde": [
+  "Open a backup file",
+  "Sicherungsdatei öffnen",
+  "Aprire un file di backup",
+  "Avrir ina datoteca da segirezza"
+ ],
+ "Le code compte 16 caractères, par exemple 3F9A-0C21-B7E4-58D0.": [
+  "The code has 16 characters, for example 3F9A-0C21-B7E4-58D0.",
+  "Der Code hat 16 Zeichen, zum Beispiel 3F9A-0C21-B7E4-58D0.",
+  "Il codice ha 16 caratteri, ad esempio 3F9A-0C21-B7E4-58D0.",
+  "Il code ha 16 caracters, per exempel 3F9A-0C21-B7E4-58D0."
+ ],
+ "Code inconnu. Vérifiez les caractères ou téléversez votre fichier de sauvegarde.": [
+  "Unknown code. Check the characters or upload your backup file.",
+  "Unbekannter Code. Prüfen Sie die Zeichen oder laden Sie Ihre Sicherungsdatei hoch.",
+  "Codice sconosciuto. Verifichi i caratteri o carichi il Suo file di backup.",
+  "Code nunenconuschent. Controllai ils caracters u chargiai si Vossa datoteca da segirezza."
+ ],
+ "Autoévaluation reprise. Les prochaines modifications sont enregistrées avec ce code.": [
+  "Self-assessment resumed. Further changes are saved with this code.",
+  "Selbstbeurteilung fortgesetzt. Weitere Änderungen werden mit diesem Code gespeichert.",
+  "Autovalutazione ripresa. Le prossime modifiche vengono salvate con questo codice.",
+  "Autoevaluaziun cuntinuada. Las proximas midadas vegnan memorisadas cun quest code."
+ ],
+ "Reprise impossible pour le moment. Réessayez plus tard.": [
+  "Cannot resume right now. Try again later.",
+  "Fortsetzen im Moment nicht möglich. Versuchen Sie es später erneut.",
+  "Ripresa al momento impossibile. Riprovi più tardi.",
+  "Cuntinuar n’è actualmain betg pussaivel. Empruvai pli tard."
+ ],
+ "Fichier de sauvegarde ouvert.": [
+  "Backup file opened.",
+  "Sicherungsdatei geöffnet.",
+  "File di backup aperto.",
+  "Datoteca da segirezza averta."
+ ],
+ "Ce fichier n’est pas une sauvegarde CareWatch de la grille de maturité.": [
+  "This file is not a CareWatch maturity grid backup.",
+  "Diese Datei ist keine CareWatch-Sicherung des Reifegradrasters.",
+  "Questo file non è un backup CareWatch della griglia di maturità.",
+  "Questa datoteca n’è betg ina segirezza CareWatch da la grilla da maturitad."
+ ],
+ "Maturité en équité": [
+  "Equity maturity",
+  "Reifegrad in Chancengerechtigkeit",
+  "Maturità in equità",
+  "Maturitad en equitad"
  ]
 }
