@@ -2642,10 +2642,46 @@ function CareWatchRoot() {
   return <GardeAffichage><CareWatch alphaOk={unlocked} ouvrirAcces={() => setGatePro(true)} entrerPro={entrerPro} /></GardeAffichage>;
 }
 
+// Adresses des pages : carewat.ch/#/p/situations (espace patient), #/pro/formations, #/etab/etab-alertes, #/about (pages publiques).
+// Le bouton Retour du navigateur et du téléphone, le rafraîchissement et le partage d'un lien précis passent par ces adresses.
+// Aucune donnée personnelle dans l'adresse. Modération et administration restent hors adresse (connexion exigée).
+const CW_ESPACES_URL = { p: 'patient', pro: 'professional', etab: 'institution' };
+const CW_VUES_PUBLIQUES = ['about', 'pour-institutions', 'vos-donnees', 'methodology', 'faq', 'partners', 'opendata', 'opendata-spec', 'privacy'];
+const CW_VUES_PRIVEES = ['moderation', 'dashboard', 'admin-reports', 'users', 'inspections', 'admin-opendata', 'admin-config', 'admin-questions', 'admin-annuaire'];
+function cwLireAdresse() {
+  const m = /^#\/(?:(p|pro|etab)\/)?([a-z0-9-]+)\/?$/.exec(window.location.hash || '');
+  if (!m || CW_VUES_PRIVEES.includes(m[2])) return null;
+  const v = m[2];
+  const publique = v === 'landing' || CW_VUES_PUBLIQUES.includes(v) || v.endsWith('-public');
+  return { v, ut: m[1] ? CW_ESPACES_URL[m[1]] : (publique ? null : 'patient') };
+}
+function cwAdresse(v, ut) {
+  if (v === 'landing') return '';
+  const pref = Object.keys(CW_ESPACES_URL).find(k => CW_ESPACES_URL[k] === ut);
+  return '#/' + (pref ? pref + '/' : '') + v;
+}
+
 function CareWatch({ alphaOk, ouvrirAcces, entrerPro } = {}) {
-  const [view, setView] = useState(() => (/moderation|type=recovery|access_token=|error_code=/.test((window.location.hash || '') + (window.location.search || '')) ? 'moderation' : 'landing'));
+  const [view, setView] = useState(() => (/moderation|type=recovery|access_token=|error_code=/.test((window.location.hash || '') + (window.location.search || '')) ? 'moderation' : ((cwLireAdresse() || {}).v || 'landing')));
   const [legalDocRequest, setLegalDocRequest] = useState(null);
-  const [userType, setUserType] = useState(null);
+  const [userType, setUserType] = useState(() => { const a = cwLireAdresse(); return a && view !== 'moderation' ? a.ut : null; });
+  // Adresse tenue à jour : une entrée d'historique par page, pour le bouton Retour
+  useEffect(() => {
+    if (view === 'moderation' || userType === 'admin' || CW_VUES_PRIVEES.includes(view)) return;
+    const h = cwAdresse(view, userType);
+    if ((window.location.hash || '') === h) return;
+    if (/type=recovery|access_token=|error_code=/.test(window.location.hash || '')) return;
+    try { history.pushState(null, '', window.location.pathname + h); } catch (e) {}
+  }, [view, userType]);
+  useEffect(() => {
+    const retour = () => {
+      const a = cwLireAdresse();
+      if (!a) { if (!(window.location.hash || '')) { setView('landing'); } return; }
+      setUserType(a.ut); setView(a.v);
+    };
+    window.addEventListener('popstate', retour);
+    return () => window.removeEventListener('popstate', retour);
+  }, []);
   useEffect(() => { if (entrerPro) { setUserType('professional'); setView('professional-home'); } }, []);
 
   // Scroll to top on view change
