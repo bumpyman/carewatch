@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261215a';</script>
+    <script>window.CW_I18N_VERSION = '20261215b';</script>
     <script src="/i18n/i18n.js?v=20261214a"></script>
     
     <!-- React 18 -->
@@ -14591,6 +14591,7 @@ function MaturitePage({ mode, etabFixe }) {
       {onglet === 'pyramide' && (
         <Card className="p-4">
           {SelectEtab()}
+          {!etabMode && etab && <button type="button" onClick={() => setEtab('')} className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-teal-700 underline"><X className="w-4 h-4" />Aucun établissement, pyramide vide</button>}
           <p className="text-sm text-gray-700 mt-3 mb-2">{stadeGlobal !== null ? `${nomEtab ? nomEtab + ' · ' : ''}autoévaluation${demoActif ? ' (exemple fictif)' : (pub && pub.modifie_le ? ' publiée le ' + new Date(pub.modifie_le).toLocaleDateString('fr-CH') : '')} : stade ${stadeDeclare}, ${CW_MATURITE_STADES[stadeDeclare]} ; retenu après plafonnement par les données : ${stadeGlobal}, ${CW_MATURITE_STADES[stadeGlobal]}.` : (etabMode ? 'Répondez aux questions de l’autoévaluation pour voir votre stade sur la pyramide.' : 'Les sept stades de maturité se lisent du socle (0) au sommet (6).')}</p>
           <PyramideMaturite stadeDeclare={stadeDeclare} stadeGlobal={stadeGlobal} />
           {ancienne && <p className="text-sm text-gray-700 mt-2">Grille publiée avant l’ajout de la dimension « Partenariat avec les patient·e·s ». Six dimensions sur sept sont remplies.</p>}
