@@ -21682,5 +21682,17 @@
   "Ihre Beschreibung ist beigefügt.",
   "La Sua descrizione è allegata.",
   "Vossa descripziun è agiuntada."
+ ],
+ "Analyser {0} document{1}": [
+  "Analyse {0} document{1}",
+  "{0} Dokument(e) analysieren",
+  "Analizzare {0} documento/i",
+  "Analisar {0} document(s)"
+ ],
+ "Analyse en cours...": [
+  "Analysis in progress...",
+  "Analyse läuft...",
+  "Analisi in corso...",
+  "Analisa en lavur..."
  ]
 }
