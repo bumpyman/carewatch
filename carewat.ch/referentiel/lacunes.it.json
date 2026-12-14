@@ -1,0 +1,275 @@
+[
+ {
+  "id": "effet-sur-les-ecarts",
+  "titre": "Gli studi clinici misurano un effetto medio, raramente la riduzione delle disparità tra gruppi",
+  "en_clair": "Una misura può aiutare tutti senza ridurre la disparità tra i gruppi. Le revisioni sugli strumenti di supporto decisionale mostrano risultati migliori nelle persone svantaggiate. Una revisione del 2021 conclude tuttavia che non riducono le disuguaglianze. Gli studi sull'interpretariato, sull'alfabetizzazione, sulla navigazione o sul follow-up da parte della levatrice riportano raramente i risultati per lingua, origine o reddito.",
+  "fiches": [
+   "decision-partagee",
+   "navigation-patients",
+   "interpretariat-professionnel",
+   "teach-back",
+   "communication-litteratie",
+   "soins-maternite-respectueux",
+   "rappels-vaccination-rendez-vous",
+   "education-sante-culturellement-adaptee"
+  ],
+  "mesure_carewatch": "Le testimonianze dei pazienti con il questionario validato DMS (Discrimination in Medical Settings), ripartite per motivo, permettono di confrontare la disparità tra gruppi prima e dopo una misura, in un servizio che la applica e in un servizio di confronto.",
+  "references": [
+   {
+    "texte": "Yen RW, Smith J, Engel J et al. A Systematic Review and Meta-Analysis of Patient Decision Aids for Socially Disadvantaged Populations: Update from the International Patient Decision Aid Standards (IPDAS). Med Decis Making. 2021;41(7):870-896. doi 10.1177/0272989X211020317 PMID 34151614",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34151614/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Durand MA, Carpenter L, Dolan H et al. Do interventions designed to support shared decision-making reduce health inequalities? A systematic review and meta-analysis. PLoS One. 2014;9(4):e94670. doi 10.1371/journal.pone.0094670 PMID 24736389",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24736389/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "formations-sans-resultat-patient",
+  "titre": "Le formazioni cambiano le conoscenze e gli atteggiamenti, senza prove di effetti sulle cure ricevute",
+  "en_clair": "Le formazioni sui bias, sull'antirazzismo, sulla stigmatizzazione del peso o dei disturbi psichici, sull'ageismo e sull'accoglienza delle persone LGBTIQ misurano soprattutto conoscenze e atteggiamenti, poco tempo dopo. Una revisione Cochrane del 2026 sulla prevenzione delle molestie sessuali rileva solo effetti sulle conoscenze. Uno studio clinico in corso negli Stati Uniti misurerà per la prima volta la disparità di dolore dopo il parto tra donne nere e bianche dopo una formazione.",
+  "fiches": [
+   "formation-biais-implicites",
+   "formation-antiracisme",
+   "soins-culturellement-surs",
+   "stigmatisation-poids",
+   "stigmatisation-psychique-soignants",
+   "agisme-soins",
+   "accueil-lgbtiq",
+   "formation-initiale-equite",
+   "formation-temoins",
+   "soins-personnes-trans"
+  ],
+  "mesure_carewatch": "Le testimonianze DMS per motivo (peso, disturbi psichici, età, origine, identità di genere), raccolte prima e dopo una formazione nei servizi formati e in servizi di confronto, misurano l'effetto sulle cure vissute. Le osservazioni dei cittadini completano le testimonianze.",
+  "references": [
+   {
+    "texte": "Dalsbø TK, Greve RA, Jørgensen IL et al. Education and training interventions for healthcare workers to prevent sexual harassment. Cochrane Database Syst Rev. 2026;10(10):CD016096. doi 10.1002/14651858.CD016096.pub2 PMID 42861686",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42861686/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "harcelement-agressions-climat",
+  "titre": "Nessuno studio clinico solido sulla prevenzione delle molestie, delle aggressioni e del razzismo nei confronti del personale",
+  "en_clair": "Una revisione Cochrane sulle molestie sul lavoro giudica tutte le prove di qualità molto bassa. Una revisione Cochrane sulle formazioni contro le aggressioni da parte dei pazienti non rileva effetti sulle aggressioni a lungo termine. Una revisione Cochrane del 2023 rileva un effetto delle misure individuali contro lo stress, con certezza bassa. Le misure organizzative e il sostegno al personale bersaglio di razzismo non sono stati valutati da studi clinici.",
+  "fiches": [
+   "securite-psychologique",
+   "programme-speak-up",
+   "soutien-personnel-racisme",
+   "prevention-represailles",
+   "prevention-epuisement",
+   "culture-juste",
+   "visites-securite-direction"
+  ],
+  "mesure_carewatch": "Il questionario del personale sulla libertà di segnalare un errore senza timore e sulle ritorsioni, ripetuto per équipe, serve da misura di risultato. Permette di confrontare nel tempo équipe che applicano una misura con altre équipe.",
+  "references": [
+   {
+    "texte": "Gillen PA, Sinclair M, Kernohan WG et al. Interventions for prevention of bullying in the workplace. Cochrane Database Syst Rev. 2017;1(1):CD009778. doi 10.1002/14651858.CD009778.pub2 PMID 28134445",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28134445/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Geoffrion S, Hills DJ, Ross HM et al. Education and training for preventing and minimizing workplace aggression directed toward healthcare workers. Cochrane Database Syst Rev. 2020;9(9):CD011860. doi 10.1002/14651858.CD011860.pub2 PMID 32898304",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32898304/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Tamminga SJ, Emal LM, Boschman JS et al. Individual-level interventions for reducing occupational stress in healthcare workers. Cochrane Database Syst Rev. 2023;5(5):CD002892. doi 10.1002/14651858.CD002892.pub6 PMID 37169364",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37169364/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "suites-des-signalements",
+  "titre": "L'effetto del riscontro a chi presenta un reclamo e dei tempi di decisione non è misurato",
+  "en_clair": "Le guide chiedono di confermare la ricezione, di rispondere rapidamente e di affidare ogni azione a una persona con una scadenza. Nessuno studio misura l'effetto di un riscontro sistematico o di un tempo obiettivo sulla fiducia dei pazienti e del personale. A Ginevra, la Corte dei conti documenta tempi lunghi per i reclami giudicati in commissione.",
+  "fiches": [
+   "canal-signalement-retour",
+   "registre-decisions-actions",
+   "actions-correctives-fortes",
+   "plaintes-retour-plaignant",
+   "commissions-surveillance-delais",
+   "protection-lanceurs-alerte",
+   "mediation-patients"
+  ],
+  "mesure_carewatch": "Le segnalazioni e i tempi di decisione misurano il tempo tra una segnalazione e una decisione, e le segnalazioni riaperte. Il questionario del personale misura poi se le persone rinunciano a segnalare. Le due serie permettono di verificare se un tempo breve si accompagna a una maggiore fiducia.",
+  "references": [
+   {
+    "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Cour des comptes de Genève. Analyse de l'efficience de la Commission de surveillance des professions de la santé et des droits des patients (CSPSDP). Lettre-rapport du 10 octobre 2024.",
+    "url": "https://cdc-ge.ch/wp-content/uploads/2024/10/Rapport_CSPSDP_anonymise_Final.pdf",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "protocoles-standardises",
+  "titre": "Le disparità di triage e di trattamento del dolore sono misurate, l'effetto dei protocolli standardizzati no",
+  "en_clair": "Una meta-analisi mostra meno antidolorifici per i pazienti neri negli Stati Uniti. Alcuni studi vi rilevano anche triage meno urgenti. Nessuno studio clinico ha dimostrato che un protocollo standardizzato riduca queste disparità. Uno studio del 2026 rileva che le disparità persistono dopo l'introduzione di un protocollo di recupero rapido dopo chirurgia. Le stesse domande si pongono per i dispositivi medici, gli algoritmi e le parole della cartella del paziente.",
+  "fiches": [
+   "triage-douleur-equitable",
+   "langage-dossier-patient",
+   "dispositifs-medicaux-peau",
+   "algorithmes-ia-equitables"
+  ],
+  "mesure_carewatch": "Le testimonianze DMS per motivo (origine, colore della pelle, lingua) al pronto soccorso e dopo un intervento chirurgico, e le osservazioni dei cittadini, possono mostrare se un protocollo riduce la sensazione di essere trattati peggio. I dati di triage e di analgesia per gruppo restano da monitorare da parte della struttura.",
+  "references": [
+   {
+    "texte": "Baek A, Smith R, Coots LB et al. Effect of Enhanced Recovery After Surgery on Racial Inequalities in Prescribing Practices for Autologous Breast Reconstruction. J Reconstr Microsurg. 2026;42(4):298-305. doi 10.1055/a-2632-2565 PMID 40609547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40609547/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Meghani SH, Byun E, Gallagher RM. Time to take stock: a meta-analysis and systematic review of analgesic treatment disparities for pain in the United States. Pain Med. 2012;13(2):150-74. doi 10.1111/j.1526-4637.2011.01310.x PMID 22239747",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22239747/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "gouvernance-equite",
+  "titre": "Le misure di governance dell'equità non sono valutate",
+  "en_clair": "Sono raccomandati un o una responsabile dell'equità, un consiglio che vigila, un cruscotto, un audit o requisiti di accreditamento. Nessuno studio ne misura l'effetto sulle cure ricevute. La revisione Cochrane sulla pubblicazione degli indicatori rileva un effetto scarso o nullo sulle scelte, con certezza bassa.",
+  "fiches": [
+   "responsable-equite",
+   "conseil-supervision-equite",
+   "tableau-bord-equite",
+   "audit-equite",
+   "regles-arbitrage-desaccords",
+   "perennisation-mesures",
+   "exigences-equite-contrats",
+   "publication-indicateurs",
+   "suivi-national-equite",
+   "collecte-donnees-equite"
+  ],
+  "mesure_carewatch": "La griglia di maturità, le testimonianze DMS e i tempi di decisione monitorati nel tempo permettono di confrontare le strutture prima e dopo una misura di governance, ad esempio la nomina di un o una responsabile o l'adozione di un cruscotto.",
+  "references": [
+   {
+    "texte": "Metcalfe D, Rios Diaz AJ, Olufajo OA et al. Impact of public release of performance data on the behaviour of healthcare consumers and providers. Cochrane Database Syst Rev. 2018;9(9):CD004538. doi 10.1002/14651858.CD004538.pub3 PMID 30188566",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30188566/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "groupes-peu-etudies-suisse",
+  "titre": "Pochi dati svizzeri e gruppi quasi assenti dagli studi clinici",
+  "en_clair": "Gli studi clinici provengono soprattutto dagli Stati Uniti, dal Regno Unito e dall'Australia. Le persone sans-papiers, le persone con disabilità intellettiva, le persone trans, le minoranze religiose e le persone richiedenti l'asilo sono raramente incluse. La mediazione interculturale svizzera non è stata valutata da uno studio clinico.",
+  "fiches": [
+   "acces-soins-sans-papiers",
+   "handicap-intellectuel-autisme",
+   "soins-personnes-trans",
+   "spiritualite-fin-de-vie",
+   "sante-mentale-requerants-asile",
+   "agents-sante-communautaires-mediation",
+   "reperage-besoin-linguistique",
+   "reduire-obstacles-financiers"
+  ],
+  "mesure_carewatch": "Le testimonianze per motivo, la rinuncia alle cure dopo un'esperienza e le osservazioni dei cittadini forniscono dati svizzeri su questi gruppi, senza attendere uno studio clinico. Segnalano anche dove uno studio clinico sarebbe più utile.",
+  "references": [
+   {
+    "texte": "Winters M, Rechel B, de Jong L et al. A systematic review on the use of healthcare services by undocumented migrants in Europe. BMC Health Serv Res. 2018;18(1):30. doi 10.1186/s12913-018-2838-y PMID 29347933",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29347933/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Lewin S, Munabi-Babigumira S, Glenton C et al. Lay health workers in primary and community health care for maternal and child health and the management of infectious diseases. Cochrane Database Syst Rev. 2010;2010(3):CD004015. doi 10.1002/14651858.CD004015.pub3 PMID 20238326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20238326/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "equite-parcours-personnel",
+  "titre": "L'effetto delle misure RU sull'equità delle carriere non è dimostrato",
+  "en_clair": "I colloqui strutturati predicono bene la prestazione. Il loro effetto sull'equità delle scelte non è stato misurato in ambito sanitario. La trasparenza delle promozioni, il mentoring e il monitoraggio delle disparità si basano su un'impresa al di fuori delle cure, su indagini o su analisi di politiche.",
+  "fiches": [
+   "recrutement-structure",
+   "transparence-mutations-promotions",
+   "mentorat-personnes-racisees",
+   "suivi-equite-personnel",
+   "conflits-interets-parente",
+   "protection-grossesse-personnel"
+  ],
+  "mesure_carewatch": "Il questionario del personale, ripartito per professione e per profilo, misura se le persone osano segnalare un'ingiustizia di carriera e se temono ritorsioni. Ripetuto prima e dopo una riforma RU, fornisce una prima misura dell'effetto.",
+  "references": [
+   {
+    "texte": "Sackett PR, Zhang C, Berry CM et al. Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range. J Appl Psychol. 2022;107(11):2040-2068. doi 10.1037/apl0000994 PMID 34968080",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34968080/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Castilla EJ. Accounting for the Gap: A Firm Study Manipulating Organizational Accountability and Transparency in Pay Decisions. Organization Science. 2015;26(2):311-333. doi 10.1287/orsc.2014.0950 (métadonnées et résumé vérifiés via Crossref)",
+    "url": "https://doi.org/10.1287/orsc.2014.0950",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "renoncement-apres-discrimination",
+  "titre": "La rinuncia alle cure dopo una discriminazione è osservata in indagini, nessuna misura è stata valutata per ridurla",
+  "en_clair": "Una revisione di 70 studi rileva un legame tra il razzismo vissuto e il fatto di ritardare o di non ottenere cure, con pochi studi. In Francia, un'indagine su 21'761 persone mostra che la discriminazione vissuta nelle cure spiega fino a un terzo della differenza di rinuncia, ad esempio il 32 % per le persone provenienti dall'Africa subsahariana. In Germania, due terzi dei 3'246 adulti interpellati nel 2025 riferiscono almeno un'esperienza di discriminazione nelle cure, legata alla rinuncia. Questi studi descrivono un legame. Nessuno verifica una misura per ridurre questa rinuncia, e nessuno proviene dalla Svizzera.",
+  "fiches": [
+   "navigation-patients",
+   "reduire-obstacles-financiers",
+   "acces-soins-sans-papiers"
+  ],
+  "mesure_carewatch": "Ogni testimonianza chiede se la persona ha rinunciato a cure dopo l'esperienza. Per struttura, per servizio e per motivo, questa domanda fornisce una misura svizzera della rinuncia legata alla discriminazione, ripetuta prima e dopo una misura.",
+  "references": [
+   {
+    "texte": "Ben J, Cormack D, Harris R, Paradies Y. Racism and health service utilisation: A systematic review and meta-analysis. PLoS One. 2017;12(12):e0189900. doi 10.1371/journal.pone.0189900 PMID 29253855",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29253855/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Rivenbark JG, Ichou M. Discrimination in healthcare as a barrier to care: experiences of socially disadvantaged populations in France from a nationally representative survey. BMC Public Health. 2020;20(1):31. doi 10.1186/s12889-019-8124-z PMID 31918699",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31918699/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "von dem Knesebeck O, Dingoyan D, Makowski A, Klein J. Frequency of interpersonal discrimination experiences - differences between inpatient and outpatient care and associations with delayed and forgone care. Int J Equity Health. 2025;24(1):139. doi 10.1186/s12939-025-02512-4 PMID 40382570",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40382570/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ }
+]

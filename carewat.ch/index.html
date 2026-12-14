@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214f';</script>
+    <script>window.CW_I18N_VERSION = '20261214h';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -50,6 +50,9 @@
       .cw-menu-item:hover{background:rgba(255,255,255,.08);color:#fff}
       .cw-menu-actif,.cw-menu-actif:hover{background:#efe2bd;color:#0b2523;font-weight:600}
       .cw-menu-pied{border-top:1px solid rgba(239,226,189,.15)}
+      .cw-etapes-mat .cw-onglets { flex-wrap: wrap; gap: 6px; border-bottom: 0 !important; overflow: visible !important; }
+      .cw-etapes-mat .cw-onglets > button { flex-shrink: 0; margin: 0 !important; padding: 6px 12px !important; border: 1px solid #d1d5db !important; border-radius: 9999px; background: #fff; }
+      .cw-etapes-mat .cw-onglets > button[aria-selected=true] { background: #115e59; color: #fff !important; border-color: #115e59 !important; }
       .cw-menu :focus-visible{outline:3px solid #efe2bd;outline-offset:2px}
       .cw-entete-app .cw-h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:500;font-size:1.25rem;color:#0b2523}
       main#contenu.flex-1{background:#f4f2ec}
@@ -6999,6 +7002,8 @@ function ObservationCitoyenne() {
   const refSources = useRef(null);
   useEffect(() => { if (sourcesOuvertes && refSources.current) setTimeout(() => refSources.current.scrollIntoView({ behavior: 'smooth', block: 'start' }), 300); }, []);
   const [etab, setEtab] = useState('');
+  const [vueObs, setVueObs] = useState('preparer');
+  const allerGrille = () => { setVueObs('grille'); setTimeout(() => { const el = document.getElementById('cw-obs-vues'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); };
   const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
   const [profil, setProfil] = useState('');
   const [lieu, setLieu] = useState('');
@@ -7038,6 +7043,8 @@ function ObservationCitoyenne() {
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <EnteteVolet surtitre="Sous-veillance" titre="Observer un établissement" icone={Eye}>Patient·e, proche, auditeur·rice ou simple citoyen·ne: chacun·e peut vérifier sur place les engagements d’un établissement. CareWatch propose pour cela une grille d’observation, plus bas sur cette page. Une observation complète prend environ une heure. Vous pouvez aussi remplir seulement certaines parties de la grille.</EnteteVolet>
+      <div id="cw-obs-vues" style={{ scrollMarginTop: 16 }}><Onglets valeur={vueObs} onChange={setVueObs} options={[['preparer', '1. Avant la visite'], ['grille', '2. Remplir la grille']]} /></div>
+      {vueObs === 'preparer' && <>
       <h2 className="text-lg font-bold text-gray-900 mb-2">Marche à suivre</h2>
       <ol className="grid sm:grid-cols-3 gap-3 mb-5">{[[MapPin, 'Visitez', 'Où observer: dans les espaces ouverts au public. En chambre ou en consultation seulement si vous y êtes soigné·e ou accompagnant·e.'], [ClipboardList, 'Cochez', 'Cochez point par point Oui, Non ou Pas observé.'], [ShieldCheck, 'Envoyez', 'L’équipe CareWatch vérifie chaque observation. Dès 3 observations validées d’un même lieu, les résultats sont publiés sur la fiche de l’établissement. Si 3 observations répondent « Non » au même point, une alerte s’ouvre.']].map(([I, t, d], i) => (
         <li key={t} className="cw-etape-obs rounded-2xl border border-gray-200 bg-white p-3 sm:p-4"><span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0"><I className="w-5 h-5" /></span><span className="block"><span className="block font-semibold text-gray-900 text-sm">{i + 1}. {t}</span><span className="block text-sm text-gray-600 mt-0.5">{d}</span></span></li>))}</ol>
@@ -7082,7 +7089,10 @@ function ObservationCitoyenne() {
           <li><strong>Légal en Suisse.</strong> Observer un espace ouvert au public est permis. Photographier ou filmer une personne sans son accord peut porter atteinte à sa personnalité. <a className="underline" href="https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_28" target="_blank" rel="noopener noreferrer">Code civil, art. 28</a> L’établissement reste libre de demander à un·e visiteur·euse de quitter un lieu.</li>
         </ul>
       </details>
-      <h2 className="text-lg font-bold text-gray-900 mb-3 mt-6">Votre observation</h2>
+      <div className="mt-5"><Button onClick={allerGrille}>J’ai lu les règles, remplir la grille</Button></div>
+      </>}
+      {vueObs === 'grille' && <>
+      <h2 className="text-lg font-bold text-gray-900 mb-3">Votre observation</h2>
       <div className="mb-3"><ChoixEtablissement value={etab} onChange={setEtab} label="Quel établissement évaluez-vous?" /></div>
       <div className="grid sm:grid-cols-2 gap-3 mb-5">
         <Select label="Qui êtes-vous?" value={profil} onChange={setProfil} options={[{ value: '', label: 'Choisissez' }, ...CW_PROFILS_OBS.map(([v, l]) => ({ value: v, label: l }))]} />
@@ -7125,6 +7135,7 @@ function ObservationCitoyenne() {
           </div>)}
         {etat.startsWith('erreur:') && <p className="text-sm text-orange-800 mt-2">L’observation n’a pas pu être envoyée. {etat.slice(7)}</p>}
       </div>
+      </>}
     </div>
   );
 }
@@ -14180,6 +14191,9 @@ function MaturitePage({ mode, etabFixe }) {
   const [onglet, setOnglet] = useState(autoOuverte ? 'auto' : 'pyramide');
   const [demandeAcces, setDemandeAcces] = useState(false);
   const [dim, setDim] = useState(CW_MATURITE[0].id);
+  // Autoévaluation par étapes : début, six dimensions, résultat
+  const [etape, setEtape] = useState('debut');
+  const allerA = (e) => { setEtape(e); setTimeout(() => { const el = document.getElementById('cw-maturite-etapes'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); };
   const [etab, setEtab] = useState(etabFixe || '');
   const [tous, setTous] = useState(() => { try {
     let brut = JSON.parse(cwStore.get('cw_maturite') || '{}');
@@ -14333,7 +14347,7 @@ function MaturitePage({ mode, etabFixe }) {
       entetes: ['Dimension', 'Stade (0 à 6)', 'Description du stade', 'Prochain critère à remplir', 'Preuves et remarques'], largeurs: [34, 12, 18, 70, 50], lignes: CW_MATURITE.map(d => [d.titre, niveauxAff[d.id] || 0, CW_MATURITE_STADES[niveauxAff[d.id] || 0], (niveauxAff[d.id] || 0) < 6 ? d.stades[niveauxAff[d.id] || 0] : 'Stade le plus élevé atteint', notes[d.id] || '']) }]);
   };
 
-  const SelectEtab = () => etabMode ? null : (listePub.length ? <Select label={`Liste des établissements auto-évalués (${listePub.length})`} value={etab} onChange={setEtab} options={listePub.map(i => ({ value: i.etablissement_id, label: i.nom }))} /> : <p className="text-sm text-gray-600">Les autoévaluations publiées apparaîtront ici, en lecture seule.</p>);
+  const SelectEtab = () => etabMode ? null : (listePub.length ? <SearchableSelect label={`Établissements auto-évalués (${listePub.length})`} placeholder="Rechercher un établissement" value={etab} onChange={setEtab} options={listePub.map(i => ({ value: i.etablissement_id, label: i.nom }))} /> : <p className="text-sm text-gray-600">Les autoévaluations publiées apparaîtront ici, en lecture seule.</p>);
   return (
     <div className={etabMode ? '' : 'p-4 md:p-8 max-w-3xl mx-auto'}>
       {!etabMode && <div className="flex items-center gap-2 mb-1"><h2 className="text-2xl font-bold">Maturité en équité des soins</h2><span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">alpha</span></div>}
@@ -14370,14 +14384,20 @@ function MaturitePage({ mode, etabFixe }) {
       )}
       {onglet === 'auto' && (
         <div className="space-y-4">
+          <div id="cw-maturite-etapes" style={{ scrollMarginTop: 16 }}>
+            <div className="flex items-center justify-between text-sm text-gray-700 mb-1"><span>{(k => `${k} dimension${k > 1 ? 's' : ''} sur 6 remplie${k > 1 ? 's' : ''}`)(CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length)}</span></div>
+            <div className="h-2 rounded-full bg-gray-200 overflow-hidden" aria-hidden="true"><div className="h-full bg-teal-700" style={{ width: `${Math.round(100 * CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length / 6)}%` }} /></div>
+          </div>
+          <div className="cw-etapes-mat"><Onglets valeur={etape} onChange={allerA} options={[['debut', 'Début'], ...CW_MATURITE.map(d => [d.id, d.court + (niveauxAff[d.id] !== undefined ? ' ✓' : '')]), ['resultat', 'Résultat']]} /></div>
+          {etape === 'debut' && <>
           <Card className="p-4">
             <h3 className="font-semibold text-gray-900 mb-1">Comment remplir la grille</h3>
-            <ol className="list-decimal pl-5 text-sm text-gray-700 space-y-1">
-              <li>Pour chacune des six dimensions, cochez les critères déjà en place dans votre établissement, dans l’ordre. Un stade est atteint quand ses critères et ceux de tous les stades précédents sont remplis.</li>
-              <li>Notez les preuves: un document, une décision, une date. Elles serviront lors d’un audit ou d’un échange avec l’équipe CareWatch.</li>
-              <li>Le résultat indique, pour chaque dimension, le prochain critère à remplir et les mesures du référentiel qui aident à y arriver.</li>
+            <ol className="mt-2 space-y-2" style={{ listStyle: 'none', padding: 0 }}>
+              <li className="flex items-start gap-3 text-sm text-gray-700"><span aria-hidden="true" className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0" style={{ minWidth: 24 }}>1</span><span>Pour chacune des six dimensions, cochez les critères déjà en place dans votre établissement, dans l’ordre. Un stade est atteint quand ses critères et ceux de tous les stades précédents sont remplis.</span></li>
+              <li className="flex items-start gap-3 text-sm text-gray-700"><span aria-hidden="true" className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0" style={{ minWidth: 24 }}>2</span><span>Notez les preuves: un document, une décision, une date. Elles serviront lors d’un audit ou d’un échange avec l’équipe CareWatch.</span></li>
+              <li className="flex items-start gap-3 text-sm text-gray-700"><span aria-hidden="true" className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0" style={{ minWidth: 24 }}>3</span><span>Le résultat indique, pour chaque dimension, le prochain critère à remplir et les mesures du référentiel qui aident à y arriver.</span></li>
             </ol>
-            {!etabMode && <div className="mt-3"><Select label="Établissement évalué (facultatif)" value={etab} onChange={setEtab} options={[{ value: '', label: 'Sans établissement' }, ...DB.institutions.slice().sort((a, b) => a.fullName.localeCompare(b.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>}
+            {!etabMode && <div className="mt-3"><SearchableSelect label="Établissement évalué (facultatif)" placeholder="Rechercher un établissement" value={etab} onChange={setEtab} options={[{ value: '', label: 'Sans établissement' }, ...DB.institutions.slice().sort((a, b) => a.fullName.localeCompare(b.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>}
           </Card>
           <Card className="p-4">
             <h3 className="font-semibold text-gray-900 mb-1">Sauvegarde</h3>
@@ -14413,12 +14433,9 @@ function MaturitePage({ mode, etabFixe }) {
             </details>
             {msgReprise && <p role="status" className="text-sm text-teal-800 mt-2">{msgReprise}</p>}
           </Card>
-          <div>
-            <div className="flex items-center justify-between text-sm text-gray-700 mb-1"><span>{(k => `${k} dimension${k > 1 ? 's' : ''} sur 6 remplie${k > 1 ? 's' : ''}`)(CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length)}</span></div>
-            <div className="h-2 rounded-full bg-gray-200 overflow-hidden" aria-hidden="true"><div className="h-full bg-teal-700" style={{ width: `${Math.round(100 * CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length / 6)}%` }} /></div>
-          </div>
-          <Onglets valeur={dim} onChange={setDim} options={CW_MATURITE.map(d => [d.id, d.court + (niveauxAff[d.id] !== undefined ? ' ✓' : '')])} />
-          {CW_MATURITE.filter(d => d.id === dim).map((d, iDim) => {
+          <div className="flex flex-wrap gap-2"><Button onClick={() => allerA(CW_MATURITE.find(d => niveauxAff[d.id] === undefined)?.id || CW_MATURITE[0].id)}>{CW_MATURITE.some(d => niveauxAff[d.id] !== undefined) ? 'Continuer la grille' : 'Commencer la grille'}</Button></div>
+          </>}
+          {CW_MATURITE.filter(d => d.id === etape).map((d, iDim) => {
             const nv = niveauxAff[d.id];
             const atteint = nv || 0;
             const basculer = (i) => setNiveaux(p => ({ ...p, [d.id]: i < (p[d.id] || 0) ? i : i + 1 }));
@@ -14447,10 +14464,11 @@ function MaturitePage({ mode, etabFixe }) {
                 <textarea value={notes[d.id] || ''} onChange={e => setNote(d.id, e.target.value)} rows={3} placeholder="Par exemple: charte signée par la direction le 3 mars 2026, plan qualité 2027 p. 12" className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm" /></label>
               {nv !== undefined && atteint < 6 && <MesuresProposees declencheurs={mes.declencheurs || []} themes={mes.themes || []} ids={mes.ids || []} titre={`Mesures pour atteindre le stade ${atteint + 1}`} />}
               <div className="flex flex-wrap gap-2 mt-4">
-                {suivante ? <Button onClick={() => setDim(suivante.id)}>{`Dimension suivante: ${suivante.court}`}</Button> : <Button onClick={() => { const el = document.getElementById('cw-maturite-resultat'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>Voir le résultat</Button>}
+                {suivante ? <Button onClick={() => allerA(suivante.id)}>{`Dimension suivante: ${suivante.court}`}</Button> : <Button onClick={() => allerA('resultat')}>Voir le résultat</Button>}
               </div>
             </Card>);
           })}
+          {etape === 'resultat' && <>
           <Card className="p-4">
             <h3 id="cw-maturite-resultat" className="font-semibold text-gray-900 mb-3">Résultat</h3>
             {!complet && <p className="text-sm text-gray-500 mb-3">Répondez aux six dimensions pour obtenir le stade global.</p>}
@@ -14469,7 +14487,7 @@ function MaturitePage({ mode, etabFixe }) {
               <div className="mt-4">
                 <h4 className="font-semibold text-gray-900 mb-2">Priorités</h4>
                 <p className="text-sm text-gray-700 mb-2">Le stade global est celui de la dimension la plus faible. Les critères suivants le font progresser.</p>
-                <ul className="space-y-2">{CW_MATURITE.filter(d => (niveauxAff[d.id] || 0) === stadeDeclare).map(d => <li key={d.id} className="text-sm text-gray-800 border-l-4 border-teal-700 pl-3"><button type="button" className="font-semibold underline" onClick={() => setDim(d.id)}>{d.titre}</button>: {d.stades[stadeDeclare]}</li>)}</ul>
+                <ul className="space-y-2">{CW_MATURITE.filter(d => (niveauxAff[d.id] || 0) === stadeDeclare).map(d => <li key={d.id} className="text-sm text-gray-800 border-l-4 border-teal-700 pl-3"><button type="button" className="font-semibold underline" onClick={() => allerA(d.id)}>{d.titre}</button>: {d.stades[stadeDeclare]}</li>)}</ul>
               </div>
             )}
             <div className="flex flex-wrap gap-2 mt-4">
@@ -14481,6 +14499,7 @@ function MaturitePage({ mode, etabFixe }) {
             <DemandeAccesFenetre ouvert={demandeAcces} onClose={() => setDemandeAcces(false)} />
             {msgPub && <p role="status" className="text-sm text-teal-800 mt-3">{msgPub}</p>}
           </Card>
+          </>}
         </div>
       )}
     </div>

@@ -1,0 +1,275 @@
+[
+ {
+  "id": "effet-sur-les-ecarts",
+  "titre": "Die Studien messen eine durchschnittliche Wirkung, selten die Verringerung der Unterschiede zwischen Gruppen",
+  "en_clair": "Eine Massnahme kann allen helfen, ohne den Unterschied zwischen den Gruppen zu verringern. Die Übersichtsarbeiten zu Entscheidungshilfen zeigen bessere Resultate bei benachteiligten Menschen. Eine Übersichtsarbeit von 2021 kommt dennoch zum Schluss, dass sie Ungleichheiten nicht verringern. Die Studien zu Dolmetschen, Gesundheitskompetenz, Navigation oder Betreuung durch Hebammen berichten ihre Resultate selten nach Sprache, Herkunft oder Einkommen.",
+  "fiches": [
+   "decision-partagee",
+   "navigation-patients",
+   "interpretariat-professionnel",
+   "teach-back",
+   "communication-litteratie",
+   "soins-maternite-respectueux",
+   "rappels-vaccination-rendez-vous",
+   "education-sante-culturellement-adaptee"
+  ],
+  "mesure_carewatch": "Die Erfahrungsberichte von Patientinnen und Patienten mit dem validierten Fragebogen DMS (Discrimination in Medical Settings), nach Grund aufgeschlüsselt, erlauben es, den Unterschied zwischen Gruppen vor und nach einer Massnahme zu vergleichen, in einer Abteilung, die sie anwendet, und in einer Vergleichsabteilung.",
+  "references": [
+   {
+    "texte": "Yen RW, Smith J, Engel J et al. A Systematic Review and Meta-Analysis of Patient Decision Aids for Socially Disadvantaged Populations: Update from the International Patient Decision Aid Standards (IPDAS). Med Decis Making. 2021;41(7):870-896. doi 10.1177/0272989X211020317 PMID 34151614",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34151614/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Durand MA, Carpenter L, Dolan H et al. Do interventions designed to support shared decision-making reduce health inequalities? A systematic review and meta-analysis. PLoS One. 2014;9(4):e94670. doi 10.1371/journal.pone.0094670 PMID 24736389",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24736389/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "formations-sans-resultat-patient",
+  "titre": "Schulungen verändern Wissen und Haltungen, ohne Nachweis einer Wirkung auf die erhaltene Versorgung",
+  "en_clair": "Schulungen zu Vorurteilen, Antirassismus, Stigmatisierung von Gewicht oder psychischen Erkrankungen, Altersdiskriminierung und zum Umgang mit LGBTIQ-Personen messen vor allem Wissen und Haltungen, kurz danach. Eine Cochrane-Übersichtsarbeit von 2026 zur Prävention sexueller Belästigung findet nur Wirkungen auf das Wissen. Eine laufende Studie in den Vereinigten Staaten wird erstmals den Unterschied bei Schmerzen nach der Geburt zwischen schwarzen und weissen Frauen nach einer Schulung messen.",
+  "fiches": [
+   "formation-biais-implicites",
+   "formation-antiracisme",
+   "soins-culturellement-surs",
+   "stigmatisation-poids",
+   "stigmatisation-psychique-soignants",
+   "agisme-soins",
+   "accueil-lgbtiq",
+   "formation-initiale-equite",
+   "formation-temoins",
+   "soins-personnes-trans"
+  ],
+  "mesure_carewatch": "Die DMS-Erfahrungsberichte nach Grund (Gewicht, psychische Erkrankungen, Alter, Herkunft, Geschlechtsidentität), vor und nach einer Schulung in den geschulten Abteilungen und in Vergleichsabteilungen erhoben, messen die Wirkung auf die erlebte Versorgung. Die Beobachtungen von Bürgerinnen und Bürgern ergänzen die Erfahrungsberichte.",
+  "references": [
+   {
+    "texte": "Dalsbø TK, Greve RA, Jørgensen IL et al. Education and training interventions for healthcare workers to prevent sexual harassment. Cochrane Database Syst Rev. 2026;10(10):CD016096. doi 10.1002/14651858.CD016096.pub2 PMID 42861686",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42861686/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "harcelement-agressions-climat",
+  "titre": "Keine solide Studie zur Prävention von Belästigung, Übergriffen und Rassismus gegenüber dem Personal",
+  "en_clair": "Eine Cochrane-Übersichtsarbeit zu Mobbing am Arbeitsplatz beurteilt die gesamte Evidenz als von sehr geringer Qualität. Eine Cochrane-Übersichtsarbeit zu Schulungen gegen Übergriffe von Patientinnen und Patienten findet keine Wirkung auf Übergriffe langfristig. Eine Cochrane-Übersichtsarbeit von 2023 findet eine Wirkung individueller Massnahmen gegen Stress, mit geringer Vertrauenswürdigkeit. Organisatorische Massnahmen und die Unterstützung des von Rassismus betroffenen Personals wurden nicht in Studien evaluiert.",
+  "fiches": [
+   "securite-psychologique",
+   "programme-speak-up",
+   "soutien-personnel-racisme",
+   "prevention-represailles",
+   "prevention-epuisement",
+   "culture-juste",
+   "visites-securite-direction"
+  ],
+  "mesure_carewatch": "Der Personalfragebogen zur Freiheit, einen Fehler ohne Angst zu melden, und zu Repressalien, pro Team wiederholt, dient als Ergebnismass. Er erlaubt es, Teams, die eine Massnahme anwenden, über die Zeit mit anderen Teams zu vergleichen.",
+  "references": [
+   {
+    "texte": "Gillen PA, Sinclair M, Kernohan WG et al. Interventions for prevention of bullying in the workplace. Cochrane Database Syst Rev. 2017;1(1):CD009778. doi 10.1002/14651858.CD009778.pub2 PMID 28134445",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28134445/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Geoffrion S, Hills DJ, Ross HM et al. Education and training for preventing and minimizing workplace aggression directed toward healthcare workers. Cochrane Database Syst Rev. 2020;9(9):CD011860. doi 10.1002/14651858.CD011860.pub2 PMID 32898304",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32898304/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Tamminga SJ, Emal LM, Boschman JS et al. Individual-level interventions for reducing occupational stress in healthcare workers. Cochrane Database Syst Rev. 2023;5(5):CD002892. doi 10.1002/14651858.CD002892.pub6 PMID 37169364",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37169364/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "suites-des-signalements",
+  "titre": "Die Wirkung der Rückmeldung an die beschwerdeführende Person und der Entscheidungsfristen ist nicht gemessen",
+  "en_clair": "Die Leitfäden verlangen, den Eingang zu bestätigen, rasch zu antworten und jede Massnahme einer Person mit einer Frist zu übertragen. Keine Studie misst die Wirkung einer systematischen Rückmeldung oder einer Zielfrist auf das Vertrauen von Patientinnen und Patienten und Personal. In Genf dokumentiert der Rechnungshof lange Fristen bei den in der Kommission beurteilten Beschwerden.",
+  "fiches": [
+   "canal-signalement-retour",
+   "registre-decisions-actions",
+   "actions-correctives-fortes",
+   "plaintes-retour-plaignant",
+   "commissions-surveillance-delais",
+   "protection-lanceurs-alerte",
+   "mediation-patients"
+  ],
+  "mesure_carewatch": "Die Warnmeldungen und Entscheidungsfristen messen die Zeit zwischen einer Meldung und einem Entscheid sowie die wieder eröffneten Warnmeldungen. Der Personalfragebogen misst danach, ob die Personen auf eine Meldung verzichten. Die beiden Reihen erlauben es zu prüfen, ob eine kurze Frist mit mehr Vertrauen einhergeht.",
+  "references": [
+   {
+    "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Cour des comptes de Genève. Analyse de l'efficience de la Commission de surveillance des professions de la santé et des droits des patients (CSPSDP). Lettre-rapport du 10 octobre 2024.",
+    "url": "https://cdc-ge.ch/wp-content/uploads/2024/10/Rapport_CSPSDP_anonymise_Final.pdf",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "protocoles-standardises",
+  "titre": "Die Unterschiede bei Triage und Schmerzbehandlung sind gemessen, die Wirkung standardisierter Protokolle nicht",
+  "en_clair": "Eine Metaanalyse zeigt weniger Schmerzmittel für schwarze Patientinnen und Patienten in den Vereinigten Staaten. Studien finden dort auch weniger dringliche Triage-Einstufungen. Keine Studie hat gezeigt, dass ein standardisiertes Protokoll diese Unterschiede verringert. Eine Studie von 2026 findet, dass Unterschiede nach der Einführung eines Protokolls zur raschen Erholung nach Operationen fortbestehen. Dieselben Fragen stellen sich für Medizinprodukte, Algorithmen und die Wörter im Patientendossier.",
+  "fiches": [
+   "triage-douleur-equitable",
+   "langage-dossier-patient",
+   "dispositifs-medicaux-peau",
+   "algorithmes-ia-equitables"
+  ],
+  "mesure_carewatch": "Die DMS-Erfahrungsberichte nach Grund (Herkunft, Hautfarbe, Sprache) auf der Notfallstation und nach einer Operation sowie die Beobachtungen von Bürgerinnen und Bürgern können zeigen, ob ein Protokoll das Gefühl verringert, schlechter behandelt zu werden. Die Daten zu Triage und Schmerzbehandlung nach Gruppe muss die Einrichtung weiterhin verfolgen.",
+  "references": [
+   {
+    "texte": "Baek A, Smith R, Coots LB et al. Effect of Enhanced Recovery After Surgery on Racial Inequalities in Prescribing Practices for Autologous Breast Reconstruction. J Reconstr Microsurg. 2026;42(4):298-305. doi 10.1055/a-2632-2565 PMID 40609547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40609547/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Meghani SH, Byun E, Gallagher RM. Time to take stock: a meta-analysis and systematic review of analgesic treatment disparities for pain in the United States. Pain Med. 2012;13(2):150-74. doi 10.1111/j.1526-4637.2011.01310.x PMID 22239747",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22239747/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Oakcrum D, Ikejiaku P, McKinney JLG et al. Building Equitable Linkages with Interprofessional Education Valuing Everyone (BELIEVE): research protocol for a multisite step-wedge cluster randomized trial. BMC Pregnancy Childbirth. 2026;26(1):794. doi 10.1186/s12884-026-09195-x PMID 42174469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174469/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "gouvernance-equite",
+  "titre": "Die Massnahmen zur Governance der Chancengerechtigkeit sind nicht evaluiert",
+  "en_clair": "Eine verantwortliche Person für Chancengerechtigkeit, ein beaufsichtigendes Gremium, ein Dashboard, ein Audit oder Akkreditierungsanforderungen werden empfohlen. Keine Studie misst ihre Wirkung auf die erhaltene Versorgung. Die Cochrane-Übersichtsarbeit zur Veröffentlichung von Indikatoren findet wenig oder keine Wirkung auf die Wahl, mit geringer Vertrauenswürdigkeit.",
+  "fiches": [
+   "responsable-equite",
+   "conseil-supervision-equite",
+   "tableau-bord-equite",
+   "audit-equite",
+   "regles-arbitrage-desaccords",
+   "perennisation-mesures",
+   "exigences-equite-contrats",
+   "publication-indicateurs",
+   "suivi-national-equite",
+   "collecte-donnees-equite"
+  ],
+  "mesure_carewatch": "Das Reifegradraster, die DMS-Erfahrungsberichte und die über die Zeit verfolgten Entscheidungsfristen erlauben es, Einrichtungen vor und nach einer Governance-Massnahme zu vergleichen, zum Beispiel nach der Ernennung einer verantwortlichen Person oder der Einführung eines Dashboards.",
+  "references": [
+   {
+    "texte": "Metcalfe D, Rios Diaz AJ, Olufajo OA et al. Impact of public release of performance data on the behaviour of healthcare consumers and providers. Cochrane Database Syst Rev. 2018;9(9):CD004538. doi 10.1002/14651858.CD004538.pub3 PMID 30188566",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30188566/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Patrianakos J, Williams SC, Johnson B et al. The Journey Toward Health Care Equity: Accredited Hospitals' Alignment with Joint Commission Health Care Equity Standards Preimplementation. Health Equity. 2024;8(1):738-745. doi 10.1089/heq.2024.0036 PMID 40125362",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40125362/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "groupes-peu-etudies-suisse",
+  "titre": "Wenige Schweizer Daten und Gruppen, die in Studien fast fehlen",
+  "en_clair": "Die Studien stammen vor allem aus den Vereinigten Staaten, dem Vereinigten Königreich und Australien. Sans-Papiers, Menschen mit einer geistigen Behinderung, trans Menschen, religiöse Minderheiten und Asylsuchende werden selten eingeschlossen. Die interkulturelle Vermittlung in der Schweiz wurde nicht in einer Studie evaluiert.",
+  "fiches": [
+   "acces-soins-sans-papiers",
+   "handicap-intellectuel-autisme",
+   "soins-personnes-trans",
+   "spiritualite-fin-de-vie",
+   "sante-mentale-requerants-asile",
+   "agents-sante-communautaires-mediation",
+   "reperage-besoin-linguistique",
+   "reduire-obstacles-financiers"
+  ],
+  "mesure_carewatch": "Die Erfahrungsberichte nach Grund, der Verzicht auf Versorgung nach einer Erfahrung und die Beobachtungen von Bürgerinnen und Bürgern liefern Schweizer Daten zu diesen Gruppen, ohne auf eine Studie zu warten. Sie zeigen auch, wo eine Studie am nützlichsten wäre.",
+  "references": [
+   {
+    "texte": "Winters M, Rechel B, de Jong L et al. A systematic review on the use of healthcare services by undocumented migrants in Europe. BMC Health Serv Res. 2018;18(1):30. doi 10.1186/s12913-018-2838-y PMID 29347933",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29347933/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Lewin S, Munabi-Babigumira S, Glenton C et al. Lay health workers in primary and community health care for maternal and child health and the management of infectious diseases. Cochrane Database Syst Rev. 2010;2010(3):CD004015. doi 10.1002/14651858.CD004015.pub3 PMID 20238326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20238326/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Peek ME, Nunez-Smith M, Drum M et al. Adapting the everyday discrimination scale to medical settings: reliability and validity testing in a sample of African American patients. Ethn Dis. 2011;21(4):502-9. PMID 22428358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22428358/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "equite-parcours-personnel",
+  "titre": "Die Wirkung von HR-Massnahmen auf die Chancengerechtigkeit von Laufbahnen ist nicht nachgewiesen",
+  "en_clair": "Strukturierte Interviews sagen die Leistung gut voraus. Ihre Wirkung auf die Gerechtigkeit von Auswahlentscheiden wurde im Gesundheitswesen nicht gemessen. Die Transparenz bei Beförderungen, das Mentoring und die Verfolgung von Unterschieden beruhen auf einem Unternehmen ausserhalb des Gesundheitswesens, auf Umfragen oder auf Politikanalysen.",
+  "fiches": [
+   "recrutement-structure",
+   "transparence-mutations-promotions",
+   "mentorat-personnes-racisees",
+   "suivi-equite-personnel",
+   "conflits-interets-parente",
+   "protection-grossesse-personnel"
+  ],
+  "mesure_carewatch": "Der Personalfragebogen, nach Beruf und Profil aufgeschlüsselt, misst, ob die Personen es wagen, eine Ungerechtigkeit in der Laufbahn zu melden, und ob sie Repressalien befürchten. Vor und nach einer HR-Reform wiederholt, liefert er ein erstes Mass der Wirkung.",
+  "references": [
+   {
+    "texte": "Sackett PR, Zhang C, Berry CM et al. Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range. J Appl Psychol. 2022;107(11):2040-2068. doi 10.1037/apl0000994 PMID 34968080",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34968080/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Castilla EJ. Accounting for the Gap: A Firm Study Manipulating Organizational Accountability and Transparency in Pay Decisions. Organization Science. 2015;26(2):311-333. doi 10.1287/orsc.2014.0950 (métadonnées et résumé vérifiés via Crossref)",
+    "url": "https://doi.org/10.1287/orsc.2014.0950",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "renoncement-apres-discrimination",
+  "titre": "Der Verzicht auf Versorgung nach einer Diskriminierung wird in Umfragen beobachtet, keine Massnahme zu seiner Verringerung wurde evaluiert",
+  "en_clair": "Eine Übersichtsarbeit über 70 Studien findet einen Zusammenhang zwischen erlebtem Rassismus und dem Aufschieben oder Nichterhalten von Versorgung, mit wenigen Studien. In Frankreich zeigt eine Umfrage bei 21'761 Personen, dass die in der Versorgung erlebte Diskriminierung bis zu einem Drittel des Unterschieds beim Verzicht erklärt, zum Beispiel 32 % bei Menschen aus Subsahara-Afrika. In Deutschland berichten zwei Drittel der 3'246 im Jahr 2025 befragten Erwachsenen von mindestens einer Diskriminierungserfahrung in der Versorgung, die mit dem Verzicht zusammenhängt. Diese Studien beschreiben einen Zusammenhang. Keine testet eine Massnahme zur Verringerung dieses Verzichts, und keine stammt aus der Schweiz.",
+  "fiches": [
+   "navigation-patients",
+   "reduire-obstacles-financiers",
+   "acces-soins-sans-papiers"
+  ],
+  "mesure_carewatch": "Jeder Erfahrungsbericht fragt, ob die Person nach der Erfahrung auf Versorgung verzichtet hat. Nach Einrichtung, Abteilung und Grund liefert diese Frage ein Schweizer Mass für den Verzicht aufgrund von Diskriminierung, vor und nach einer Massnahme wiederholt.",
+  "references": [
+   {
+    "texte": "Ben J, Cormack D, Harris R, Paradies Y. Racism and health service utilisation: A systematic review and meta-analysis. PLoS One. 2017;12(12):e0189900. doi 10.1371/journal.pone.0189900 PMID 29253855",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29253855/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "Rivenbark JG, Ichou M. Discrimination in healthcare as a barrier to care: experiences of socially disadvantaged populations in France from a nationally representative survey. BMC Public Health. 2020;20(1):31. doi 10.1186/s12889-019-8124-z PMID 31918699",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31918699/",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "texte": "von dem Knesebeck O, Dingoyan D, Makowski A, Klein J. Frequency of interpersonal discrimination experiences - differences between inpatient and outpatient care and associations with delayed and forgone care. Int J Equity Health. 2025;24(1):139. doi 10.1186/s12939-025-02512-4 PMID 40382570",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40382570/",
+    "verifie_le": "2026-12-11"
+   }
+  ]
+ }
+]

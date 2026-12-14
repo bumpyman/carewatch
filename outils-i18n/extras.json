@@ -20632,5 +20632,53 @@
   "Sicherungsdatei",
   "File di backup",
   "Datoteca da segirezza"
+ ],
+ "Rechercher un établissement": [
+  "Search for an institution",
+  "Einrichtung suchen",
+  "Cercare una struttura",
+  "Tschertgar ina instituziun"
+ ],
+ "Établissements auto-évalués ({0})": [
+  "Self-assessed institutions ({0})",
+  "Selbst beurteilte Einrichtungen ({0})",
+  "Strutture autovalutate ({0})",
+  "Instituziuns autoevaluadas ({0})"
+ ],
+ "Début": [
+  "Start",
+  "Start",
+  "Inizio",
+  "Entschatta"
+ ],
+ "Continuer la grille": [
+  "Continue the grid",
+  "Raster fortsetzen",
+  "Continuare la griglia",
+  "Cuntinuar la grilla"
+ ],
+ "Commencer la grille": [
+  "Start the grid",
+  "Raster beginnen",
+  "Iniziare la griglia",
+  "Cumenzar la grilla"
+ ],
+ "1. Avant la visite": [
+  "1. Before the visit",
+  "1. Vor dem Besuch",
+  "1. Prima della visita",
+  "1. Avant la visita"
+ ],
+ "2. Remplir la grille": [
+  "2. Fill in the grid",
+  "2. Raster ausfüllen",
+  "2. Compilare la griglia",
+  "2. Emplenir la grilla"
+ ],
+ "J’ai lu les règles, remplir la grille": [
+  "I have read the rules, fill in the grid",
+  "Ich habe die Regeln gelesen, Raster ausfüllen",
+  "Ho letto le regole, compilare la griglia",
+  "Jau hai legì las reglas, emplenir la grilla"
  ]
 }
