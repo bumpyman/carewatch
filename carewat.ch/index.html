@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214c';</script>
+    <script>window.CW_I18N_VERSION = '20261214d';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -6537,12 +6537,12 @@ function FicheMesure({ f, ouverte }) {
 }
 
 // Mesures proposées automatiquement selon les déclencheurs (motif, indicateur, état d'alerte)
-function MesuresProposees({ declencheurs, max = 3, titre = 'Mesures recommandées', contexte = 'Fiches du référentiel, de la mesure la mieux démontrée à la moins démontrée. Chaque fiche explique comment mettre en place la mesure et résume les résultats des études.' }) {
+function MesuresProposees({ declencheurs = [], themes = [], ids = [], max = 3, titre = 'Mesures recommandées', contexte = 'Fiches du référentiel, de la mesure la mieux démontrée à la moins démontrée. Chaque fiche explique comment mettre en place la mesure et résume les résultats des études.' }) {
   const { setView } = useApp();
   const ref = useReferentiel();
   if (!ref || !ref.fiches.length) return null;
   const rang = { 'Efficace': 0, 'Probablement efficace': 1, 'Preuves mitigées': 2, 'Pratique recommandée sans évaluation': 3, 'Preuves faibles': 4 };
-  const l = ref.fiches.filter(f => Array.isArray(f.declencheurs) && f.declencheurs.some(x => declencheurs.includes(x)))
+  const l = ref.fiches.filter(f => ids.includes(f.id) || themes.includes(f.theme) || (Array.isArray(f.declencheurs) && f.declencheurs.some(x => declencheurs.includes(x))))
     .sort((a, b) => (rang[a.niveau] ?? 5) - (rang[b.niveau] ?? 5)).slice(0, max);
   if (!l.length) return null;
   return (
@@ -14046,6 +14046,15 @@ function AboutPage() {
 }
 // Grille de maturité en équité des soins : six dimensions, six stades, plus le stade 0. Publiée sous licence CC BY 4.0.
 const CW_MATURITE_VERSION = '0.3';
+// Fiches du référentiel proposées pour progresser dans chaque dimension de la grille
+const CW_MATURITE_MESURES = {
+  gouvernance: { declencheurs: ['maturite:gouvernance', 'alerte:sans_decision'] },
+  donnees: { ids: ['collecte-donnees-equite', 'publication-indicateurs'], declencheurs: ['indicateur:partenariat'] },
+  langue: { declencheurs: ['motif:language'] },
+  formation: { themes: ['formation'] },
+  signalement: { declencheurs: ['indicateur:securite_parler', 'indicateur:represailles', 'indicateur:renonce_declarer'] },
+  amelioration: { ids: ['plaintes-retour-plaignant', 'perennisation-mesures'], declencheurs: ['alerte:rouverte', 'alerte:en_retard'] },
+};
 const CW_MATURITE_STADES = ['Non démarré', 'Sensibilisé', 'Engagé', 'Organisé', 'Mesuré', 'Apprenant', 'Exemplaire'];
 const CW_MATURITE = [
   { id: 'gouvernance', court: 'Gouvernance', titre: 'Gouvernance et responsabilité', stades: [
@@ -14150,8 +14159,10 @@ function PyramideMaturite({ stadeDeclare, stadeGlobal, compact }) {
 // Autoévaluation de maturité : réservée aux établissements, résultats conservés sur l'appareil, par établissement.
 function MaturitePage({ mode, etabFixe }) {
   const etabMode = mode === 'etablissement';
-  const { DB, realStats, setView, showDemo } = useApp();
-  const [onglet, setOnglet] = useState(etabMode ? 'auto' : 'pyramide');
+  const { DB, realStats, setView, showDemo, userType } = useApp();
+  const autoOuverte = etabMode || userType === 'institution';
+  const [onglet, setOnglet] = useState(autoOuverte ? 'auto' : 'pyramide');
+  const [demandeAcces, setDemandeAcces] = useState(false);
   const [dim, setDim] = useState(CW_MATURITE[0].id);
   const [etab, setEtab] = useState(etabFixe || '');
   const [tous, setTous] = useState(() => { try {
@@ -14168,6 +14179,9 @@ function MaturitePage({ mode, etabFixe }) {
   const cle = etab || '_';
   const niveaux = tous[cle] || {};
   const setNiveaux = (fn) => setTous(prev => ({ ...prev, [cle]: typeof fn === 'function' ? fn(prev[cle] || {}) : fn }));
+  const cleNotes = cle + '#notes';
+  const notes = tous[cleNotes] || {};
+  const setNote = (id, v) => setTous(prev => ({ ...prev, [cleNotes]: { ...(prev[cleNotes] || {}), [id]: v } }));
   const [publiees, setPubliees] = useState([]);
   const [msgPub, setMsgPub] = useState('');
   const [busyPub, setBusyPub] = useState(false);
@@ -14180,7 +14194,7 @@ function MaturitePage({ mode, etabFixe }) {
   const listePub = demoActif ? demoPub : publiees;
   const pub = listePub.find(x => x.etablissement_id === etab);
   const graine = grainePour(etab);
-  const niveauxAff = etabMode ? niveaux : (pub && pub.niveaux ? pub.niveaux : {});
+  const niveauxAff = (etabMode || (autoOuverte && onglet === 'auto')) ? niveaux : (pub && pub.niveaux ? pub.niveaux : {});
   const stat = demoActif ? { verifies: 12 + (graine % 60), indice: 30 + (graine % 56) } : (etab && realStats && realStats.par_etablissement ? realStats.par_etablissement[etab] : null);
   const nomEtab = (DB.institutions.find(i => i.id === etab) || {}).fullName || (pub ? pub.nom : '');
   const publier = async () => {
@@ -14221,7 +14235,7 @@ function MaturitePage({ mode, etabFixe }) {
     const inst = DB.institutions.find(i => i.id === etab);
     cwXlsx(`carewatch_maturite_${new Date().toISOString().slice(0, 10)}.xlsx`, [{ nom: 'Maturité en équité', titre: 'Maturité en équité des soins', sousTitre: inst ? inst.fullName : '',
       infos: [['Établissement', inst ? inst.fullName : ''], ['Stade déclaré', stadeDeclare ?? ''], ['Stade maximal permis par les données CareWatch', obs.plafond], ['Raison', obs.motif], ['Stade retenu', stadeGlobal ?? ''], ['Version de la grille', CW_MATURITE_VERSION]],
-      entetes: ['Dimension', 'Stade (0 à 6)', 'Description du stade'], largeurs: [40, 14, 80], lignes: CW_MATURITE.map(d => [d.titre, niveauxAff[d.id] || 0, CW_MATURITE_STADES[niveauxAff[d.id] || 0]]) }]);
+      entetes: ['Dimension', 'Stade (0 à 6)', 'Description du stade', 'Prochain critère à remplir', 'Preuves et remarques'], largeurs: [34, 12, 18, 70, 50], lignes: CW_MATURITE.map(d => [d.titre, niveauxAff[d.id] || 0, CW_MATURITE_STADES[niveauxAff[d.id] || 0], (niveauxAff[d.id] || 0) < 6 ? d.stades[niveauxAff[d.id] || 0] : 'Stade le plus élevé atteint', notes[d.id] || '']) }]);
   };
 
   const SelectEtab = () => etabMode ? null : (listePub.length ? <Select label={`Liste des établissements auto-évalués (${listePub.length})`} value={etab} onChange={setEtab} options={listePub.map(i => ({ value: i.etablissement_id, label: i.nom }))} /> : <p className="text-sm text-gray-600">Les autoévaluations publiées apparaîtront ici, en lecture seule.</p>);
@@ -14230,7 +14244,7 @@ function MaturitePage({ mode, etabFixe }) {
       {!etabMode && <div className="flex items-center gap-2 mb-1"><h2 className="text-2xl font-bold">Maturité en équité des soins</h2><span className="px-2 py-0.5 rounded text-xs bg-amber-100 text-amber-800">alpha</span></div>}
       {!etabMode && <p className="text-gray-600 mb-4">Cet outil accompagne l’établissement qui vise le label « Établissement équitable ».</p>}
       
-      <Onglets valeur={onglet} onChange={setOnglet} options={etabMode ? [['pyramide', 'Pyramide'], ['auto', 'Autoévaluation'], ['grille', 'Grille']] : [['pyramide', 'Pyramide'], ['grille', 'Grille']]} />
+      <Onglets valeur={onglet} onChange={setOnglet} options={autoOuverte ? [['auto', 'Autoévaluation'], ['pyramide', 'Pyramide'], ['grille', 'Grille']] : [['pyramide', 'Pyramide'], ['grille', 'Grille']]} />
 
       {onglet === 'grille' && (
         <div className="space-y-4">
@@ -14261,19 +14275,56 @@ function MaturitePage({ mode, etabFixe }) {
       )}
       {onglet === 'auto' && (
         <div className="space-y-4">
-          {!etabMode && <Card className="p-4"><SelectEtab /></Card>}
-          <Onglets valeur={dim} onChange={setDim} options={CW_MATURITE.map(d => [d.id, d.court + (niveauxAff[d.id] !== undefined ? ' ✓' : '')])} />
-          {CW_MATURITE.filter(d => d.id === dim).map(d => (
-            <Card key={d.id} className="p-4">
-              <h3 className="font-semibold text-gray-900 mb-2">{d.titre}</h3>
-              <div className="space-y-1.5">
-                <button onClick={() => setNiveaux(p => ({ ...p, [d.id]: 0 }))} className={`w-full text-left p-2 rounded-lg border text-sm ${(niveauxAff[d.id] || 0) === 0 && niveauxAff[d.id] !== undefined ? 'bg-teal-50 border-teal-500' : 'bg-white border-gray-200'}`}><span className="font-semibold">0 · Non démarré</span> <span className="text-gray-600">Aucun critère rempli.</span></button>
-                {d.stades.map((c, i) => <button key={i} onClick={() => setNiveaux(p => ({ ...p, [d.id]: i + 1 }))} className={`w-full text-left p-2 rounded-lg border text-sm ${niveauxAff[d.id] === i + 1 ? 'bg-teal-50 border-teal-500' : 'bg-white border-gray-200'}`}><span className="font-semibold">{i + 1} · {CW_MATURITE_STADES[i + 1]}</span> <span className="text-gray-600">{c}</span></button>)}
-              </div>
-            </Card>
-          ))}
           <Card className="p-4">
-            <h3 className="font-semibold text-gray-900 mb-3">Résultat</h3>
+            <h3 className="font-semibold text-gray-900 mb-1">Comment remplir la grille</h3>
+            <ol className="list-decimal pl-5 text-sm text-gray-700 space-y-1">
+              <li>Pour chacune des six dimensions, cochez les critères déjà en place dans votre établissement, dans l’ordre. Un stade est atteint quand ses critères et ceux de tous les stades précédents sont remplis.</li>
+              <li>Notez les preuves: un document, une décision, une date. Elles serviront lors d’un audit ou d’un échange avec l’équipe CareWatch.</li>
+              <li>Le résultat indique, pour chaque dimension, le prochain critère à remplir et les mesures du référentiel qui aident à y arriver.</li>
+            </ol>
+            <p className="text-xs text-gray-600 mt-2">{etabMode ? 'Vos réponses restent sur cet appareil jusqu’à leur publication.' : 'Vos réponses restent sur cet appareil. Rien n’est envoyé à CareWatch.'}</p>
+            {!etabMode && <div className="mt-3"><Select label="Établissement évalué (facultatif)" value={etab} onChange={setEtab} options={[{ value: '', label: 'Sans établissement' }, ...DB.institutions.slice().sort((a, b) => a.fullName.localeCompare(b.fullName)).map(i => ({ value: i.id, label: i.fullName }))]} /></div>}
+          </Card>
+          <div>
+            <div className="flex items-center justify-between text-sm text-gray-700 mb-1"><span>{(k => `${k} dimension${k > 1 ? 's' : ''} sur 6 remplie${k > 1 ? 's' : ''}`)(CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length)}</span></div>
+            <div className="h-2 rounded-full bg-gray-200 overflow-hidden" aria-hidden="true"><div className="h-full bg-teal-700" style={{ width: `${Math.round(100 * CW_MATURITE.filter(d => niveauxAff[d.id] !== undefined).length / 6)}%` }} /></div>
+          </div>
+          <Onglets valeur={dim} onChange={setDim} options={CW_MATURITE.map(d => [d.id, d.court + (niveauxAff[d.id] !== undefined ? ' ✓' : '')])} />
+          {CW_MATURITE.filter(d => d.id === dim).map((d, iDim) => {
+            const nv = niveauxAff[d.id];
+            const atteint = nv || 0;
+            const basculer = (i) => setNiveaux(p => ({ ...p, [d.id]: i < (p[d.id] || 0) ? i : i + 1 }));
+            const idx = CW_MATURITE.findIndex(x => x.id === d.id);
+            const suivante = CW_MATURITE[idx + 1];
+            const mes = CW_MATURITE_MESURES[d.id] || {};
+            return (
+            <Card key={d.id} className="p-4">
+              <h3 className="font-semibold text-gray-900">{d.titre}</h3>
+              <p className="text-sm text-gray-700 mb-3">Stade atteint: <strong>{nv === undefined ? 'pas encore répondu' : <>{atteint} · <span>{CW_MATURITE_STADES[atteint]}</span></>}</strong></p>
+              <ol className="rounded-xl border border-gray-200 divide-y divide-gray-200 overflow-hidden">
+                {d.stades.map((c, i) => {
+                  const coche = i < atteint;
+                  const prochain = i === atteint && nv !== undefined;
+                  return (
+                  <li key={i} className={coche ? 'bg-gray-50' : 'bg-white'}>
+                    <label className="flex items-start gap-3 p-3 cursor-pointer">
+                      <input type="checkbox" checked={coche} onChange={() => basculer(i)} className="mt-1 w-5 h-5 flex-shrink-0" />
+                      <span className="text-sm text-gray-800"><span className="font-semibold">Stade {i + 1} · {CW_MATURITE_STADES[i + 1]}.</span> {c}{prochain && <span className="block text-xs font-semibold text-teal-800 mt-1">Prochain critère à remplir</span>}</span>
+                    </label>
+                  </li>);
+                })}
+              </ol>
+              <button type="button" onClick={() => setNiveaux(p => ({ ...p, [d.id]: 0 }))} className={`mt-2 text-sm underline ${nv === 0 ? 'text-gray-900 font-semibold' : 'text-teal-700'}`}>{nv === 0 ? '✓ Aucun critère en place pour l’instant' : 'Aucun critère en place pour l’instant'}</button>
+              <label className="block mt-4"><span className="block text-sm font-medium text-gray-700 mb-1">Preuves et remarques</span>
+                <textarea value={notes[d.id] || ''} onChange={e => setNote(d.id, e.target.value)} rows={3} placeholder="Par exemple: charte signée par la direction le 3 mars 2026, plan qualité 2027 p. 12" className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm" /></label>
+              {nv !== undefined && atteint < 6 && <MesuresProposees declencheurs={mes.declencheurs || []} themes={mes.themes || []} ids={mes.ids || []} titre={`Mesures pour atteindre le stade ${atteint + 1}`} />}
+              <div className="flex flex-wrap gap-2 mt-4">
+                {suivante ? <Button onClick={() => setDim(suivante.id)}>{`Dimension suivante: ${suivante.court}`}</Button> : <Button onClick={() => { const el = document.getElementById('cw-maturite-resultat'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>Voir le résultat</Button>}
+              </div>
+            </Card>);
+          })}
+          <Card className="p-4">
+            <h3 id="cw-maturite-resultat" className="font-semibold text-gray-900 mb-3">Résultat</h3>
             {!complet && <p className="text-sm text-gray-500 mb-3">Répondez aux six dimensions pour obtenir le stade global.</p>}
             {nomEtab && <p className="text-sm font-semibold text-gray-900 mb-2">{nomEtab}{demoActif ? ' · exemple fictif' : ''}</p>}
             <div className="grid gap-4" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
@@ -14286,11 +14337,20 @@ function MaturitePage({ mode, etabFixe }) {
               <div className="py-1.5 flex justify-between gap-3"><span className="text-gray-700">Stade maximal permis par les données CareWatch{etab ? '' : ' (établissement non choisi)'}</span><span className="font-semibold">{obs.plafond} <span className="text-gray-500 font-normal">· {obs.motif}</span></span></div>
               <div className="py-2 flex justify-between gap-3 text-base"><span className="font-semibold text-gray-900">Stade global</span><span className="font-bold text-teal-800">{stadeGlobal === null ? '-' : `${stadeGlobal} · ${CW_MATURITE_STADES[stadeGlobal]}`}</span></div>
             </div>
+            {complet && stadeDeclare < 6 && (
+              <div className="mt-4">
+                <h4 className="font-semibold text-gray-900 mb-2">Priorités</h4>
+                <p className="text-sm text-gray-700 mb-2">Le stade global est celui de la dimension la plus faible. Les critères suivants le font progresser.</p>
+                <ul className="space-y-2">{CW_MATURITE.filter(d => (niveauxAff[d.id] || 0) === stadeDeclare).map(d => <li key={d.id} className="text-sm text-gray-800 border-l-4 border-teal-700 pl-3"><button type="button" className="font-semibold underline" onClick={() => setDim(d.id)}>{d.titre}</button>: {d.stades[stadeDeclare]}</li>)}</ul>
+              </div>
+            )}
             <div className="flex flex-wrap gap-2 mt-4">
               {etabMode && <Button icon={FileText} onClick={publier} disabled={!complet || busyPub}>{busyPub ? 'Publication…' : 'Enregistrer et publier'}</Button>}
               <Button variant="outline" icon={FileText} onClick={exporter} disabled={!complet}>Télécharger (Excel)</Button>
-              {etabMode && <Button variant="outline" onClick={() => { if (window.confirm('Effacer les réponses de l’autoévaluation conservées sur cet appareil?')) setNiveaux({}); }}>Effacer</Button>}
+              {autoOuverte && <Button variant="outline" onClick={() => { if (window.confirm('Effacer les réponses de l’autoévaluation conservées sur cet appareil?')) { setNiveaux({}); setTous(prev => ({ ...prev, [cleNotes]: {} })); } }}>Effacer</Button>}
             </div>
+            {!etabMode && <p className="text-sm text-gray-700 mt-3">Pour publier votre autoévaluation et la comparer aux données mesurées de votre établissement, il faut un compte d’établissement. <button type="button" className="underline text-teal-700 font-semibold" onClick={() => setDemandeAcces(true)}>Demander un accès</button></p>}
+            <DemandeAccesFenetre ouvert={demandeAcces} onClose={() => setDemandeAcces(false)} />
             {msgPub && <p role="status" className="text-sm text-teal-800 mt-3">{msgPub}</p>}
           </Card>
         </div>

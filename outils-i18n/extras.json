@@ -20314,5 +20314,143 @@
   "Genehmigen und Konto vorbereiten",
   "Approvare e preparare l’account",
   "Approvar e preparar il conto"
+ ],
+ "Comment remplir la grille": [
+  "How to fill in the grid",
+  "So füllen Sie das Raster aus",
+  "Come compilare la griglia",
+  "Co emplenir la grilla"
+ ],
+ "Pour chacune des six dimensions, cochez les critères déjà en place dans votre établissement, dans l’ordre. Un stade est atteint quand ses critères et ceux de tous les stades précédents sont remplis.": [
+  "For each of the six dimensions, tick the criteria already in place in your institution, in order. A stage is reached when its criteria and those of all previous stages are met.",
+  "Kreuzen Sie für jede der sechs Dimensionen der Reihe nach die Kriterien an, die in Ihrer Einrichtung bereits erfüllt sind. Eine Stufe ist erreicht, wenn ihre Kriterien und die aller vorherigen Stufen erfüllt sind.",
+  "Per ciascuna delle sei dimensioni, spunti nell’ordine i criteri già presenti nella Sua struttura. Uno stadio è raggiunto quando i suoi criteri e quelli di tutti gli stadi precedenti sono soddisfatti.",
+  "Per mintga da las sis dimensiuns marcai en urden ils criteris ch’èn gia ademplids en Vossa instituziun. In stadi è cuntanschì, sche ses criteris e quels da tut ils stadis precedents èn ademplids."
+ ],
+ "Notez les preuves: un document, une décision, une date. Elles serviront lors d’un audit ou d’un échange avec l’équipe CareWatch.": [
+  "Note the evidence: a document, a decision, a date. It will be useful during an audit or a discussion with the CareWatch team.",
+  "Notieren Sie die Nachweise: ein Dokument, einen Entscheid, ein Datum. Sie dienen bei einem Audit oder einem Austausch mit dem CareWatch-Team.",
+  "Annoti le prove: un documento, una decisione, una data. Serviranno durante un audit o uno scambio con il team CareWatch.",
+  "Notai las cumprovas: in document, ina decisiun, ina data. Ellas servan tar in audit u in barat cun il team da CareWatch."
+ ],
+ "Le résultat indique, pour chaque dimension, le prochain critère à remplir et les mesures du référentiel qui aident à y arriver.": [
+  "The result shows, for each dimension, the next criterion to meet and the measures from the reference catalogue that help achieve it.",
+  "Das Ergebnis zeigt für jede Dimension das nächste zu erfüllende Kriterium und die Massnahmen aus dem Referenzkatalog, die dabei helfen.",
+  "Il risultato indica, per ogni dimensione, il prossimo criterio da soddisfare e le misure del catalogo che aiutano a raggiungerlo.",
+  "Il resultat mussa per mintga dimensiun il proxim criteri dad ademplir e las mesiras dal register che gidan da cuntanscher quel."
+ ],
+ "Vos réponses restent sur cet appareil jusqu’à leur publication.": [
+  "Your answers stay on this device until they are published.",
+  "Ihre Antworten bleiben bis zur Veröffentlichung auf diesem Gerät.",
+  "Le Sue risposte restano su questo dispositivo fino alla pubblicazione.",
+  "Vossas respostas restan sin quest apparat fin che ellas vegnan publitgadas."
+ ],
+ "Vos réponses restent sur cet appareil. Rien n’est envoyé à CareWatch.": [
+  "Your answers stay on this device. Nothing is sent to CareWatch.",
+  "Ihre Antworten bleiben auf diesem Gerät. Nichts wird an CareWatch gesendet.",
+  "Le Sue risposte restano su questo dispositivo. Nulla viene inviato a CareWatch.",
+  "Vossas respostas restan sin quest apparat. Nagut na vegn tramess a CareWatch."
+ ],
+ "Établissement évalué (facultatif)": [
+  "Institution assessed (optional)",
+  "Bewertete Einrichtung (freiwillig)",
+  "Struttura valutata (facoltativo)",
+  "Instituziun evaluada (facultativ)"
+ ],
+ "Sans établissement": [
+  "No institution",
+  "Ohne Einrichtung",
+  "Senza struttura",
+  "Senza instituziun"
+ ],
+ "{0} dimension{1} sur 6 remplie{2}": [
+  "{0} dimension{1} of 6 completed",
+  "{0} von 6 Dimensionen ausgefüllt",
+  "{0} dimensioni su 6 compilate",
+  "{0} da 6 dimensiuns emplenidas"
+ ],
+ "Stade atteint:": [
+  "Stage reached:",
+  "Erreichte Stufe:",
+  "Stadio raggiunto:",
+  "Stadi cuntanschì:"
+ ],
+ "pas encore répondu": [
+  "not answered yet",
+  "noch nicht beantwortet",
+  "non ancora risposto",
+  "anc betg respundì"
+ ],
+ "Stade": [
+  "Stage",
+  "Stufe",
+  "Stadio",
+  "Stadi"
+ ],
+ "Prochain critère à remplir": [
+  "Next criterion to meet",
+  "Nächstes zu erfüllendes Kriterium",
+  "Prossimo criterio da soddisfare",
+  "Proxim criteri dad ademplir"
+ ],
+ "Aucun critère en place pour l’instant": [
+  "No criterion in place yet",
+  "Noch kein Kriterium erfüllt",
+  "Nessun criterio ancora presente",
+  "Anc nagin criteri ademplì"
+ ],
+ "✓ Aucun critère en place pour l’instant": [
+  "✓ No criterion in place yet",
+  "✓ Noch kein Kriterium erfüllt",
+  "✓ Nessun criterio ancora presente",
+  "✓ Anc nagin criteri ademplì"
+ ],
+ "Preuves et remarques": [
+  "Evidence and remarks",
+  "Nachweise und Bemerkungen",
+  "Prove e osservazioni",
+  "Cumprovas e remartgas"
+ ],
+ "Par exemple: charte signée par la direction le 3 mars 2026, plan qualité 2027 p. 12": [
+  "For example: charter signed by management on 3 March 2026, quality plan 2027 p. 12",
+  "Zum Beispiel: von der Direktion am 3. März 2026 unterzeichnete Charta, Qualitätsplan 2027 S. 12",
+  "Ad esempio: carta firmata dalla direzione il 3 marzo 2026, piano qualità 2027 p. 12",
+  "Per exempel: charta suttascritta da la direcziun ils 3 da mars 2026, plan da qualitad 2027 p. 12"
+ ],
+ "Mesures pour atteindre le stade {0}": [
+  "Measures to reach stage {0}",
+  "Massnahmen, um Stufe {0} zu erreichen",
+  "Misure per raggiungere lo stadio {0}",
+  "Mesiras per cuntanscher il stadi {0}"
+ ],
+ "Dimension suivante: {0}": [
+  "Next dimension: {0}",
+  "Nächste Dimension: {0}",
+  "Dimensione successiva: {0}",
+  "Proxima dimensiun: {0}"
+ ],
+ "Voir le résultat": [
+  "See the result",
+  "Ergebnis anzeigen",
+  "Vedere il risultato",
+  "Mussar il resultat"
+ ],
+ "Priorités": [
+  "Priorities",
+  "Prioritäten",
+  "Priorità",
+  "Prioritads"
+ ],
+ "Le stade global est celui de la dimension la plus faible. Les critères suivants le font progresser.": [
+  "The overall stage is that of the weakest dimension. The following criteria raise it.",
+  "Die Gesamtstufe entspricht der schwächsten Dimension. Die folgenden Kriterien heben sie an.",
+  "Lo stadio globale è quello della dimensione più debole. I criteri seguenti lo fanno progredire.",
+  "Il stadi global è quel da la dimensiun la pli flaivla. Ils criteris suandants al fan avanzar."
+ ],
+ "Pour publier votre autoévaluation et la comparer aux données mesurées de votre établissement, il faut un compte d’établissement.": [
+  "To publish your self-assessment and compare it with your institution’s measured data, you need an institution account.",
+  "Um Ihre Selbstbeurteilung zu veröffentlichen und mit den gemessenen Daten Ihrer Einrichtung zu vergleichen, brauchen Sie ein Konto der Einrichtung.",
+  "Per pubblicare la Sua autovalutazione e confrontarla con i dati misurati della Sua struttura, serve un account di struttura.",
+  "Per publitgar Vossa autoevaluaziun e la cumparegliar cun las datas mesiradas da Vossa instituziun, dovrais Vus in conto d’instituziun."
  ]
 }
