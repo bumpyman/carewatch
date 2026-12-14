@@ -57,6 +57,7 @@
       .cw-repli > summary:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; border-radius: 1rem; }
       .cw-repli-action { display: inline-flex; align-items: center; gap: .25rem; font-size: .8125rem; font-weight: 600; color: #0f766e; flex-shrink: 0; }
       .cw-repli-fleche { transition: transform .2s; }
+      @media (max-width: 640px) { .cw-repli-action .cw-si-ferme, .cw-repli-action .cw-si-ouvert { display: none !important; } .cw-repli-fleche { width: 1.25rem; height: 1.25rem; } .cw-repli > summary h2, .cw-repli > summary h3 { font-size: 1.0625rem !important; } }
       .cw-repli[open] .cw-repli-fleche { transform: rotate(180deg); }
       .cw-repli .cw-si-ouvert, .cw-repli[open] .cw-si-ferme { display: none; }
       .cw-repli[open] .cw-si-ouvert { display: inline; }
@@ -3391,7 +3392,6 @@ function Landing() {
           <p className="text-sm text-gray-600 mt-3">{DB.institutions.filter(i => i.rating === 'no_data').length > 0 && <>{DB.institutions.filter(i => i.rating === 'no_data').length} établissements n’ont pas encore assez de témoignages vérifiés pour recevoir une note. </>}<button className="cw-lien underline" onClick={() => setView('methodology')}>Comment la note est calculée</button></p>
         </div>
       </section>
-      <PitchProbleme />
       <PitchParcours />
       <div className="bg-white"><div className="cwp-conteneur" style={{ paddingBottom: '2.5rem' }}>
         <button className="cwp-lien-projet" onClick={() => setView('about')}>Le projet en détail <ArrowRight className="w-4 h-4" /></button>
@@ -3401,6 +3401,9 @@ function Landing() {
         <div className="max-w-3xl mx-auto px-6 py-10">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Comprendre CareWatch</h2>
           <div className="space-y-3">
+            <Repli titre={<h3 className="text-lg font-semibold text-gray-900">Les iniquités de soins sont encore peu mesurées en Suisse</h3>}>
+              <div className="cw-pitch-replie"><PitchProbleme /></div>
+            </Repli>
             <Repli titre={<h3 className="text-lg font-semibold text-gray-900">Équité, inégalité, inéquité</h3>}>
               <dl className="space-y-3">
                 <div><dt className="font-semibold text-gray-900 inline">Inégalité. </dt><dd className="inline text-gray-700">Une différence mesurable entre des groupes, par exemple l’espérance de vie selon le revenu.</dd></div>
