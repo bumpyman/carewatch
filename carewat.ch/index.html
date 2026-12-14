@@ -2651,8 +2651,28 @@ function CareWatchRoot() {
 const CW_ESPACES_URL = { p: 'patient', pro: 'professional', etab: 'institution' };
 const CW_VUES_PUBLIQUES = ['about', 'pour-institutions', 'vos-donnees', 'methodology', 'faq', 'partners', 'opendata', 'opendata-spec', 'privacy'];
 const CW_VUES_PRIVEES = ['moderation', 'dashboard', 'admin-reports', 'users', 'inspections', 'admin-opendata', 'admin-config', 'admin-questions', 'admin-annuaire'];
+const CW_RE_ADRESSE = /^#\/(?:(p|pro|etab)\/)?([a-z0-9-]+)(?:\/([a-z0-9_-]+))?\/?$/;
+// Adresse sans l'onglet interne (troisième segment)
+const cwSansOnglet = (h) => { const m = CW_RE_ADRESSE.exec(h || ''); return m ? '#/' + (m[1] ? m[1] + '/' : '') + m[2] : (h || ''); };
+// Onglet interne d'une page dans l'adresse : #/p/legal-guide/documents. Rien dans l'adresse pour l'onglet par défaut.
+function useOngletUrl(defaut) {
+  const { view } = useApp();
+  const lire = () => { const m = CW_RE_ADRESSE.exec(window.location.hash || ''); return m && m[2] === view && m[3] ? m[3] : defaut; };
+  const [o, setO] = useState(lire);
+  useEffect(() => { const f = () => setO(lire()); window.addEventListener('popstate', f); return () => window.removeEventListener('popstate', f); }, [view]);
+  const changer = (v) => {
+    const val = typeof v === 'function' ? v(o) : v;
+    setO(val);
+    const m = CW_RE_ADRESSE.exec(window.location.hash || '');
+    if (!m || m[2] !== view) return;
+    const base = cwSansOnglet(window.location.hash);
+    const h = val && val !== defaut && /^[a-z0-9_-]+$/.test(val) ? base + '/' + val : base;
+    if (h !== window.location.hash) { try { history.pushState(null, '', window.location.pathname + h); } catch (e) {} }
+  };
+  return [o, changer];
+}
 function cwLireAdresse() {
-  const m = /^#\/(?:(p|pro|etab)\/)?([a-z0-9-]+)\/?$/.exec(window.location.hash || '');
+  const m = CW_RE_ADRESSE.exec(window.location.hash || '');
   if (!m || CW_VUES_PRIVEES.includes(m[2])) return null;
   const v = m[2];
   const publique = v === 'landing' || CW_VUES_PUBLIQUES.includes(v) || v.endsWith('-public');
@@ -2672,7 +2692,7 @@ function CareWatch({ alphaOk, ouvrirAcces, entrerPro } = {}) {
   useEffect(() => {
     if (view === 'moderation' || userType === 'admin' || CW_VUES_PRIVEES.includes(view)) return;
     const h = cwAdresse(view, userType);
-    if ((window.location.hash || '') === h) return;
+    if (cwSansOnglet(window.location.hash || '') === h) return;
     if (/type=recovery|access_token=|error_code=/.test(window.location.hash || '')) return;
     try { history.pushState(null, '', window.location.pathname + h); } catch (e) {}
   }, [view, userType]);
@@ -6756,7 +6776,7 @@ function ReferentielPage() {
   const [theme, setTheme] = useState('');
   const [q, setQ] = useState('');
   const [nAff, setNAff] = useState(4);
-  const [vue, setVue] = useState('mesures');
+  const [vue, setVue] = useOngletUrl('mesures');
   const fiches = ref ? ref.fiches : [];
   const n = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const roleRef = (CW_ROLES_ETAB.find(r => r.id === role) || {}).ref || role;
@@ -7055,7 +7075,7 @@ function EtabAlertesPage() {
 }
 
 function EtabRhPage() {
-  const [ongletRh, setOngletRh] = useState('resultats');
+  const [ongletRh, setOngletRh] = useOngletUrl('resultats');
   return (
     <div>
       <div className="p-4 md:p-8 pb-0 md:pb-0 max-w-4xl mx-auto">
@@ -7198,7 +7218,7 @@ function ObservationCitoyenne() {
   const refSources = useRef(null);
   useEffect(() => { if (sourcesOuvertes && refSources.current) { const p = refSources.current.closest(".cw-repli"); if (p) p.open = true; } if (sourcesOuvertes && refSources.current) setTimeout(() => refSources.current.scrollIntoView({ behavior: 'smooth', block: 'start' }), 300); }, []);
   const [etab, setEtab] = useState('');
-  const [vueObs, setVueObs] = useState('preparer');
+  const [vueObs, setVueObs] = useOngletUrl('preparer');
   const allerGrille = () => { setVueObs('grille'); setTimeout(() => { const el = document.getElementById('cw-obs-vues'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); };
   const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
   const [profil, setProfil] = useState('');
@@ -7371,7 +7391,7 @@ function EtabGouvernancePage() {
   const a = d && d.liste && etab ? (d.liste[etab] || { ouvertes: 0, sans_decision_90j: 0, cloturees: 0 }) : null;
   const m = mat.find(x => x.etablissement_id === etab);
   const v = x => (x == null ? '-' : x);
-  const [onglet, setOnglet] = useState('rapport');
+  const [onglet, setOnglet] = useOngletUrl('rapport');
   const telechargerGrille = () => {
     const lignes = [];
     CW_QUESTIONS_CONTROLE.forEach(g => g.q.forEach(x => lignes.push([g.titre, x, g.ou, '', ''])));
@@ -8005,7 +8025,7 @@ const CW_QUESTIONS_DEMO = [
 ];
 function QuestionsPage() {
   const { setView, showDemo } = useApp();
-  const [ongletQ, setOngletQ] = useState('poser');
+  const [ongletQ, setOngletQ] = useOngletUrl('poser');
   const [liste, setListe] = useState(null);
   const [q, setQ] = useState({ texte: '', profil: 'patient', accord: false, busy: false, envoye: false, erreur: '' });
   const [recherche, setRecherche] = useState('');
@@ -8738,7 +8758,7 @@ function RapportsPage() {
   const [filtresOuverts, setFiltresOuverts] = useState(false);
   const [large, setLarge] = useState(() => window.matchMedia('(min-width: 768px)').matches);
   useEffect(() => { const m = window.matchMedia('(min-width: 768px)'); const f = () => setLarge(m.matches); m.addEventListener('change', f); return () => m.removeEventListener('change', f); }, []);
-  const [onglet, setOnglet] = useState('synthese');
+  const [onglet, setOnglet] = useOngletUrl('synthese');
   const [croises, setCroises] = useState(null);
   useEffect(() => { if (!window.cwDb) return; (async () => { try { const { data } = await window.cwDb.rpc('motifs_croises_publics'); if (data && typeof data === 'object') setCroises(data); } catch (e) {} })(); }, []);
 
@@ -9703,7 +9723,7 @@ function MyReports() {
 function AccessCareView() {
   const { DB, setView, userType } = useApp();
   const [searchQuery, setSearchQuery] = useState('');
-  const [activeTab, setActiveTab] = useState('equipment');
+  const [activeTab, setActiveTab] = useOngletUrl('equipment');
   useScrollOnChange(activeTab);
   const [nTop, setNTop] = useState(6);
   const [selectedItem, setSelectedItem] = useState(null);
@@ -10494,7 +10514,7 @@ function DirectoryView() {
 
 function PLAFAModule() {
   const { setView, setLegalDocRequest, userType } = useApp();
-  const [activeTab, setActiveTab] = useState('journal');
+  const [activeTab, setActiveTab] = useOngletUrl('journal');
   useScrollOnChange(activeTab);
   const [entries, setEntries] = useState(() => { try { return JSON.parse(cwStore.get('cw_plafa') || '[]'); } catch (e) { return []; } });
   useEffect(() => { try { cwStore.set('cw_plafa', JSON.stringify(entries)); } catch (e) {} }, [entries]);
@@ -11602,7 +11622,7 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
 
 function LegalGuide() {
   const { setView, userType, reports, DB, legalDocRequest, setLegalDocRequest } = useApp();
-  const [activeTab, setActiveTab] = useState(legalDocRequest ? 'documents' : 'droits');
+  const [activeTab, setActiveTab] = useOngletUrl(legalDocRequest ? 'documents' : 'droits');
   useScrollOnChange(activeTab);
   const [expandedSection, setExpandedSection] = useState(null);
   const [expandedArticle, setExpandedArticle] = useState(null);
@@ -12469,7 +12489,7 @@ function RightsView() {
 function HelpView() {
   const { DB, ref, setView, userType } = useApp();
   const [cantonRecours, setCantonRecours] = useState('');
-  const [activeTab, setActiveTab] = useState('urgences');
+  const [activeTab, setActiveTab] = useOngletUrl('urgences');
   useScrollOnChange(activeTab);
 
   const urgencesEmbarquees = [
@@ -12687,7 +12707,7 @@ function HelpView() {
 function NewsView() {
   const { ref, setView, userType, user } = useApp();
   const [nNews, setNNews] = useState(3);
-  const [activeTab, setActiveTab] = useState('news');
+  const [activeTab, setActiveTab] = useOngletUrl('news');
   const veille = useVeille();
   const moderateur = !!(user && user.reel);
   const [veilleTout, setVeilleTout] = useState(false);
@@ -12826,7 +12846,7 @@ function NewsView() {
 
 function PeerSupportView() {
   const { showDemo, setView, userType } = useApp();
-  const [activeTab, setActiveTab] = useState('supporters');
+  const [activeTab, setActiveTab] = useOngletUrl('supporters');
   useScrollOnChange(activeTab);
   const [selectedSupporter, setSelectedSupporter] = useState(null);
   const [filterLang, setFilterLang] = useState('');
@@ -13039,7 +13059,7 @@ function PeerSupportView() {
 function FormationsView() {
   const { setView, userType } = useApp();
   const [nForm, setNForm] = useState(3);
-  const [activeTab, setActiveTab] = useState('catalogue');
+  const [activeTab, setActiveTab] = useOngletUrl('catalogue');
   useScrollOnChange(activeTab);
   const [registrations, setRegistrations] = useState([]);
   const [courrielInscription, setCourrielInscription] = useState('');
@@ -14449,7 +14469,7 @@ function MaturitePage({ mode, etabFixe }) {
   const etabMode = mode === 'etablissement';
   const { DB, realStats, setView, showDemo, userType, user } = useApp();
   const autoOuverte = etabMode || userType === 'institution' || !!(user && user.reel && user.role === 'admin');
-  const [onglet, setOnglet] = useState(autoOuverte ? 'auto' : 'pyramide');
+  const [onglet, setOnglet] = useOngletUrl(autoOuverte ? 'auto' : 'pyramide');
   const [demandeAcces, setDemandeAcces] = useState(false);
   const [dim, setDim] = useState(CW_MATURITE[0].id);
   // Autoévaluation par étapes : début, sept dimensions, résultat
@@ -16538,7 +16558,7 @@ function PublicPageContenu() {
   const { view, setView, DB } = useApp();
   const [openFaq, setOpenFaq] = useState(null);
   const [faqCat, setFaqCat] = useState(0);
-  const [activeTab, setActiveTab] = useState(view === 'opendata-spec' ? 'spec' : 'datasets');
+  const [activeTab, setActiveTab] = useOngletUrl(view === 'opendata-spec' ? 'spec' : 'datasets');
   
   useEffect(() => {
     if (view === 'opendata-spec') setActiveTab('spec');
