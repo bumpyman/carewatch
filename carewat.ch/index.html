@@ -14586,7 +14586,7 @@ function MaturitePage({ mode, etabFixe }) {
   useEffect(() => { if (etabMode && etabFixe && Object.keys(niveaux).length === 0) { const mienne = publiees.find(x => x.etablissement_id === etabFixe); if (mienne && mienne.niveaux) setNiveaux(mienne.niveaux); } }, [publiees]);
   const grainePour = (id) => [...(id || 'demo')].reduce((acc, c) => (acc * 31 + c.charCodeAt(0)) >>> 0, 7);
   const demoActif = !etabMode && showDemo && publiees.length === 0;
-  const demoPub = demoActif ? DB.institutions.filter(i => /HUG, Cluse|CHUV, Site principal|Riviera-Chablais|HFR, Fribourg|HNE, Pourtalès|Hôpital du Valais, Sion/.test(i.fullName)).map(i => { const g = grainePour(i.id); return { etablissement_id: i.id, nom: i.fullName, niveaux: Object.fromEntries(CW_MATURITE.map((d, k) => [d.id, Math.min(6, Math.max(1, 1 + (g % 5) + ((g >> (k + 2)) & 1)))])), modifie_le: null }; }).sort((x, y) => x.nom.localeCompare(y.nom)) : [];
+  const demoPub = demoActif ? DB.institutions.filter(i => ['ge-hug-cluse', 'vd-chuv', 'vd-riviera', 'fr-fribourg', 'ne-pourtales', 'vs-sion', 'ge-hug-enf', 'vs-martigny', 'ne-chaux'].includes(i.id)).map(i => { const g = grainePour(i.id); return { etablissement_id: i.id, nom: i.fullName, niveaux: Object.fromEntries(CW_MATURITE.map((d, k) => [d.id, Math.min(6, Math.max(1, 1 + (g % 5) + ((g >> (k + 2)) & 1)))])), modifie_le: null }; }).sort((x, y) => x.nom.localeCompare(y.nom)) : [];
   const listePub = demoActif ? demoPub : publiees;
   const pub = listePub.find(x => x.etablissement_id === etab);
   const graine = grainePour(etab);
