@@ -21772,5 +21772,17 @@
   "Kurdisch",
   "Curdo",
   "Curd"
+ ],
+ "{0} fiche{1}, dont {2} validée{3}": [
+  "{0} record{1}, {2} of them validated",
+  "{0} Einträge, davon {2} validiert",
+  "{0} schede, di cui {2} convalidate",
+  "{0} fitgas, da quellas {2} validadas"
+ ],
+ "{0} observation{1} validée{2}.": [
+  "{0} validated observation{1}.",
+  "{0} validierte Beobachtung(en).",
+  "{0} osservazione/i convalidata/e.",
+  "{0} observaziun(s) validada(s)."
  ]
 }
