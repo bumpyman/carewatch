@@ -21886,5 +21886,53 @@
   "Dashboard einer Einrichtung",
   "Cruscotto di un istituto",
   "Tabla da bord d’in institut"
+ ],
+ "Admissions": [
+  "Admissions",
+  "Aufnahme",
+  "Ammissioni",
+  "Admissiuns"
+ ],
+ "Unité de soins aigus": [
+  "Acute care unit",
+  "Akutstation",
+  "Unità di cure acute",
+  "Unitad da tgira acuta"
+ ],
+ "Psychiatrie de l’âge avancé": [
+  "Old-age psychiatry",
+  "Alterspsychiatrie",
+  "Psichiatria geriatrica",
+  "Psichiatria da la vegliadetgna"
+ ],
+ "Hôpital de jour": [
+  "Day hospital",
+  "Tagesklinik",
+  "Ospedale diurno",
+  "Ospital dal di"
+ ],
+ "Salle d’accouchement": [
+  "Delivery room",
+  "Gebärsaal",
+  "Sala parto",
+  "Sala da part"
+ ],
+ "Post-partum": [
+  "Postpartum",
+  "Wochenbett",
+  "Post-partum",
+  "Suenter il part"
+ ],
+ "Consultation prénatale": [
+  "Antenatal clinic",
+  "Schwangerschaftssprechstunde",
+  "Consultazione prenatale",
+  "Consultaziun prenatala"
+ ],
+ "Soins de longue durée": [
+  "Long-term care",
+  "Langzeitpflege",
+  "Cure di lunga durata",
+  "Tgira da lunga durada"
  ]
 }
