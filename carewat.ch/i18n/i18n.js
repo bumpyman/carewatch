@@ -22,7 +22,7 @@
   function stock(cle) { try { return window.localStorage.getItem(cle); } catch (e) { return null; } }
   function range(cle, v) { try { window.localStorage.setItem(cle, v); } catch (e) {} }
   function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
-  function canon(s) { return s.replace(/[ \u00A0]+([:;?!])/g, '$1'); }
+  function canon(s) { return s.replace(/™/g, '').replace(/[ \u00A0]+([:;?!])/g, '$1'); }
   function echapper(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 
   function compiler(donnees) {
@@ -83,7 +83,7 @@
       if (connu) res = tr.join(' ');
     }
     if (res === undefined) return fr;
-    return debut + res + fin;
+    return debut + res.replace(/™/g, '') + fin;
   }
 
   function ignore(el) {

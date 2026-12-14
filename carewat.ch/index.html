@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CareWatch™ - Plateforme participative pour l'équité des soins en Suisse romande</title>
+    <title>CareWatch - Plateforme participative pour l'équité des soins en Suisse romande</title>
     <meta name="description" content="Plateforme participative d'évaluation de l'équité dans les établissements de santé en Suisse romande.">
     
     <!-- Open Graph -->
-    <meta property="og:title" content="CareWatch™ - Plateforme participative pour l'équité des soins">
+    <meta property="og:title" content="CareWatch - Plateforme participative pour l'équité des soins">
     <meta property="og:description" content="Documentez, valorisez, améliorez l'équité des soins en Suisse romande.">
     <meta property="og:url" content="https://carewat.ch">
     <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261213h';</script>
+    <script>window.CW_I18N_VERSION = '20261214a';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -557,12 +557,15 @@
         .cwp-lien-projet { border: 1px solid #0f3d3a; color: #0f3d3a; font-weight: 600; padding: 0.75rem 1.5rem; }
         footer.bg-gray-100 { background: #f7f3ea; border-color: #e6dfd0; }
         @media (min-width: 768px) { .cwp-grille-3.cwp-grille-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        /* Signes « IA » retirés (14 déc. 2026) : surtitres en lettres normales, sans trait */
+        .cwp-hero-eyebrow, .cwp-surtitre { text-transform: none; letter-spacing: 0; font-size: 0.9375rem; }
+        .cwp-hero-eyebrow::before, .cwp-surtitre::before { content: none; }
     
 @media print { .cw-sans-impression, aside, header, nav { display: none !important; } }
 </style>
 </head>
 <body>
-    <div id="root"><div class="loading">Chargement de CareWatch™...</div></div>
+    <div id="root"><div class="loading">Chargement de CareWatch...</div></div>
     
     <script type="text/babel">
         
@@ -2190,7 +2193,7 @@ const CW_NDA_VERSION = '2026-09-03';
 
 const NDA_SECTIONS = [
   { t: '1. Objet', p: [
-    'Le présent accord encadre l’accès à la version alpha fermée de la plateforme CareWatch™ (carewat.ch), développée et exploitée par la Haute école de gestion de Genève (HEG-Genève, HES-SO), avec Unisanté pour l’épidémiologie et la recherche. L’accès est personnel, accordé sur invitation, à des fins d’essai et de retour d’expérience.',
+    'Le présent accord encadre l’accès à la version alpha fermée de la plateforme CareWatch (carewat.ch), développée et exploitée par la Haute école de gestion de Genève (HEG-Genève, HES-SO), avec Unisanté pour l’épidémiologie et la recherche. L’accès est personnel, accordé sur invitation, à des fins d’essai et de retour d’expérience.',
   ]},
   { t: '2. Informations confidentielles', p: [
     'Sont confidentiels: la plateforme et ses fonctionnalités, son apparence et ses textes, les indicateurs et résultats affichés, les témoignages ou fiches consultables, les codes d’invitation, les échanges avec l’équipe et tout défaut constaté.',
@@ -2265,7 +2268,7 @@ function NdaGate({ invitation, onSigne }) {
       <div className="max-w-2xl w-full">
         <div className="flex justify-center mb-3"><Logo size="xl" /></div>
         <h1 className="text-2xl font-extrabold text-gray-900 text-center mb-1">Accord de confidentialité</h1>
-        <p className="text-sm text-gray-600 text-center mb-5">Version de test CareWatch™ {CW_VERSION} · version de l’accord du {CW_NDA_VERSION}{invitation && invitation.attribue_a ? ` · invitation: ${invitation.attribue_a}` : ''}</p>
+        <p className="text-sm text-gray-600 text-center mb-5">Version de test CareWatch {CW_VERSION} · version de l’accord du {CW_NDA_VERSION}{invitation && invitation.attribue_a ? ` · invitation: ${invitation.attribue_a}` : ''}</p>
         <Card className="p-5 mb-4">
           <div onScroll={surDefilement} style={{ paddingRight: 8, maxHeight: '46vh', overflowY: 'auto' }}>
             {NDA_SECTIONS.map(s => (
@@ -2312,7 +2315,7 @@ function AlphaGate({ onUnlock, onRetour }) {
     }
     try {
       await fetch(CW_NOTIFIER_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ _subject: '[CareWatch™] Demande d’invitation', _template: 'table', _captcha: false, type: 'DEMANDE_INVITATION', email, nom: demande.nom.trim() || '-', organisation: demande.organisation.trim() || '-', message: demande.message.trim() || '-', statut: 'à examiner dans Accès et comptes' }) });
+        body: JSON.stringify({ _subject: '[CareWatch] Demande d’invitation', _template: 'table', _captcha: false, type: 'DEMANDE_INVITATION', email, nom: demande.nom.trim() || '-', organisation: demande.organisation.trim() || '-', message: demande.message.trim() || '-', statut: 'à examiner dans Accès et comptes' }) });
     } catch (e) {}
     setDemande(d => ({ ...d, busy: false, envoye: true }));
   };
@@ -2359,7 +2362,7 @@ function AlphaGate({ onUnlock, onRetour }) {
         <div className="flex justify-center mb-4">
           <Logo size="xl" />
         </div>
-        <h1 className="text-3xl font-extrabold text-gray-900 mb-2">CareWatch™</h1>
+        <h1 className="text-3xl font-extrabold text-gray-900 mb-2">CareWatch</h1>
         <p className="text-lg text-teal-600 font-medium mb-1">Plateforme participative pour l'équité des soins</p>
         <p className="text-base text-gray-700 font-semibold mb-2">Signalez. Observez. Améliorez les soins.</p>
         <p className="text-sm text-gray-400 mb-8">Version de test {CW_VERSION} · Accès sur invitation · Suisse romande</p>
@@ -2394,7 +2397,7 @@ function AlphaGate({ onUnlock, onRetour }) {
               { icon: '🗳️', text: 'Vos retours orientent directement la conception de la plateforme' },
               { icon: '🔬', text: 'Vous essayez les nouvelles fonctionnalités avant leur mise en ligne' },
               { icon: '📊', text: 'Participez à la co-construction des indicateurs d\'équité' },
-              { icon: '🏅', text: 'Reconnaissance « Pionnier·ère CareWatch™ » dans nos publications' },
+              { icon: '🏅', text: 'Reconnaissance « Pionnier·ère CareWatch » dans nos publications' },
               { icon: '🤝', text: 'Rejoignez un réseau de patient·e·s et professionnel·le·s engagé·e·s' },
             ].map((b, i) => (
               <div key={i} className="flex items-start gap-2.5">
@@ -3150,7 +3153,7 @@ function Landing() {
         <div className="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between">
           <button onClick={() => setView('landing')} className="flex items-center gap-2 hover:opacity-80 transition-opacity">
             <Logo />
-            <span className="text-xl font-bold text-gray-900">CareWatch™</span>
+            <span className="text-xl font-bold text-gray-900">CareWatch</span>
           </button>
           <div className="cw-entete-bureau items-center gap-1">
             {[
@@ -3278,10 +3281,7 @@ function Landing() {
               { icon: TrendingUp, color: 'indigo', n: '2', title: 'Mesurer', desc: 'Une note d’équité par établissement, à partir de témoignages vérifiés.' },
               { icon: ShieldCheck, color: 'amber', n: '3', title: 'Restituer', desc: 'Les données sont ouvertes, les établissements peuvent répondre et les indicateurs sont lisibles par tout le monde.' },
             ].map(s => (
-              <div key={s.n} className="flex items-start gap-5">
-                <div className={`w-12 h-12 rounded-2xl bg-${s.color}-100 flex items-center justify-center flex-shrink-0`}>
-                  <s.icon className={`w-6 h-6 text-${s.color}-600`} />
-                </div>
+              <div key={s.n} className="border-t-2 border-gray-900 pt-3">
                 <div>
                   <h3 className="text-xl font-bold text-gray-900 mb-1">{s.title}</h3>
                   <p className="text-base text-gray-600">{s.desc}</p>
@@ -3423,7 +3423,7 @@ function Landing() {
             <div className="flex-1">
               <div className="flex items-center gap-2.5 mb-3">
                 <Logo size="sm" />
-                <span className="font-bold text-lg text-gray-900">CareWatch™</span>
+                <span className="font-bold text-lg text-gray-900">CareWatch</span>
               </div>
               <p className="text-sm">Plateforme participative pour l'équité des soins<br />Suisse romande</p>
             </div>
@@ -3466,7 +3466,7 @@ function Landing() {
             </div>
           </div>
           <div className="border-t border-gray-300 pt-5 text-sm text-gray-500 text-center">
-            © 2026 CareWatch™ · Version de test {CW_VERSION} · Hébergé en Suisse · Données CC BY 4.0
+            © 2026 CareWatch · Version de test {CW_VERSION} · Hébergé en Suisse · Données CC BY 4.0
             {' · '}
             <button onClick={() => setView('privacy-public')} className="underline hover:text-teal-700">Confidentialité et mentions légales</button>
           </div>
@@ -3526,7 +3526,7 @@ function LoginModal() {
 
   const handleAdminLogin = () => {
     if (email === 'admin@carewat.ch' && password === 'admin1234') {
-      setUser({ email, name: 'Admin CareWatch™', role: 'admin' });
+      setUser({ email, name: 'Admin CareWatch', role: 'admin' });
       setUserType('admin');
       setShowLogin(false);
       setView('dashboard');
@@ -3605,12 +3605,12 @@ function LoginModal() {
 
   return (
     <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4" onClick={() => setShowLogin(false)}>
-      <Dialogue onClose={() => setShowLogin(false)} titre="Accéder à CareWatch™" className="bg-white rounded-2xl max-w-md w-full p-6 max-h-[92vh] overflow-y-auto">
+      <Dialogue onClose={() => setShowLogin(false)} titre="Accéder à CareWatch" className="bg-white rounded-2xl max-w-md w-full p-6 max-h-[92vh] overflow-y-auto">
         <div className="flex justify-between items-center mb-6">
           <div className="flex items-center gap-3">
             <Logo size="sm" />
             <h2 className="text-xl font-semibold">
-              {loginType === 'admin' ? 'Accès sur invitation' : loginType === 'retrouver' ? 'Retrouver mon signalement' : 'Accéder à CareWatch™'}
+              {loginType === 'admin' ? 'Accès sur invitation' : loginType === 'retrouver' ? 'Retrouver mon signalement' : 'Accéder à CareWatch'}
             </h2>
           </div>
           <button onClick={() => setShowLogin(false)} aria-label="Fermer" className="text-gray-400 hover:text-gray-600"><X className="w-5 h-5" /></button>
@@ -3939,7 +3939,7 @@ function AppShell() {
   useEffect(() => {
     const nom = (VUE_TITRES[view] || '').replace(/ \(démonstration\)$/, '');
     if (view !== 'feedback') window.cwVuePrecedente = nom || String(view);
-    document.title = (nom ? nom + ' · ' : '') + 'CareWatch™';
+    document.title = (nom ? nom + ' · ' : '') + 'CareWatch';
     if (premiereVue.current) premiereVue.current = false;
     else if (mainRef.current) mainRef.current.focus({ preventScroll: true });
     if (mainRef.current) {
@@ -4106,7 +4106,7 @@ function AppShell() {
       <aside aria-label="Menu" className={`cw-menu ${sidebarOpen ? 'w-60' : 'w-16'} flex-col hidden md:flex sticky top-0 h-screen`}>
         <button onClick={() => setView('landing')} className="cw-menu-logo p-4 flex items-center gap-3 flex-shrink-0 w-full">
           <Logo size="sm" />
-          {sidebarOpen && <span className="font-bold">CareWatch™</span>}
+          {sidebarOpen && <span className="font-bold">CareWatch</span>}
         </button>
         {sidebarOpen && <p className="cw-menu-espace px-5 pb-2 text-xs font-semibold uppercase tracking-wide">{userType === 'institution' ? 'Espace des responsables' : userType === 'professional' ? 'Espace professionnel' : userType === 'patient' ? 'Espace patient·e·s et proches' : 'Administration'}</p>}
         <nav aria-label="Navigation principale" className="flex-1 p-2 space-y-0.5 overflow-y-auto">
@@ -4145,7 +4145,7 @@ function AppShell() {
         <header className="cw-entete-app bg-white border-b px-4 md:px-8 py-3 flex items-center justify-between flex-shrink-0">
           <button onClick={() => setView('landing')} className="flex items-center gap-2 md:hidden hover:opacity-80 transition-opacity">
             <Logo size="sm" />
-            <span className="font-bold text-gray-900 text-sm">CareWatch™</span>
+            <span className="font-bold text-gray-900 text-sm">CareWatch</span>
           </button>
           <h1 className="font-semibold text-gray-900 cw-h1">{adminReel ? (view === 'institutions' ? 'Référentiels' : view === 'users' ? 'Accès et comptes' : view === 'admin-config' ? 'Mon compte' : view === 'admin-opendata' ? 'Données ouvertes' : (VUE_TITRES[view] || '').replace(/ \(démonstration\)$/, '')) : (VUE_TITRES[view] || '')}</h1>
           <SelecteurLangue className="ml-auto" />
@@ -4164,7 +4164,7 @@ function AppShell() {
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div className="flex items-center gap-2">
                   <Logo size="sm" />
-                  <span className="font-bold text-gray-900">CareWatch™</span>
+                  <span className="font-bold text-gray-900">CareWatch</span>
                   <span className="text-sm">Équité des soins</span>
                 </div>
                 <div className="flex flex-wrap items-center gap-3 text-sm">
@@ -4184,7 +4184,7 @@ function AppShell() {
                 </div>
               </div>
               <div className="border-t border-gray-300 mt-5 pt-4 text-xs text-gray-600 text-center">
-                © 2026 CareWatch™ · Hébergé en Suisse · Données CC BY 4.0
+                © 2026 CareWatch · Hébergé en Suisse · Données CC BY 4.0
               </div>
             </div>
           </footer>
@@ -4446,7 +4446,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
     if (severity > 0.6) {
       recommendations.push({ key: 'plainte', priority: 'high', icon: '⚖️', title: 'Plainte formelle', reason: 'Votre questionnaire indique une expérience de discrimination marquée. Vous avez le droit de saisir une autorité indépendante qui peut ouvrir une enquête.' });
     }
-    recommendations.push({ key: 'delegue', priority: 'carewatch', icon: '🤝', title: 'Délégué·e CareWatch™', reason: 'Un·e bénévole formé·e par CareWatch™ vous accompagne dans vos démarches: comprendre vos droits, préparer un dossier, choisir la bonne voie de recours. Service gratuit et confidentiel.' });
+    recommendations.push({ key: 'delegue', priority: 'carewatch', icon: '🤝', title: 'Délégué·e CareWatch', reason: 'Un·e bénévole formé·e par CareWatch vous accompagne dans vos démarches: comprendre vos droits, préparer un dossier, choisir la bonne voie de recours. Service gratuit et confidentiel.' });
     if (recommendations.length <= 2) {
       recommendations.push({ key: 'mediation', priority: 'standard', icon: '🗣️', title: 'Médiation', reason: 'La médiation est souvent un premier pas efficace pour faire entendre votre expérience et obtenir une réponse de l\u2019institution concernée.' });
     }
@@ -4461,12 +4461,12 @@ function OrientationRecours({ data, code, dms, isPro }) {
     // === DOSSIER EXPORTABLE ===
     const generateDossier = () => {
       const lines = [];
-      lines.push('RÉSUMÉ DE MON SIGNALEMENT, CareWatch™');
+      lines.push('RÉSUMÉ DE MON SIGNALEMENT, CareWatch');
       lines.push('═'.repeat(50));
       lines.push('');
       lines.push('Ce document est généré automatiquement à partir de');
-      lines.push('votre signalement CareWatch™. Vous pouvez le transmettre');
-      lines.push('à un·e délégué·e CareWatch™, un médiateur, une commission');
+      lines.push('votre signalement CareWatch. Vous pouvez le transmettre');
+      lines.push('à un·e délégué·e CareWatch, un médiateur, une commission');
       lines.push('de surveillance, un centre d\u2019aide aux victimes d\u2019infractions');
       lines.push('ou un·e avocat·e pour appuyer votre démarche.');
       lines.push('');
@@ -4524,16 +4524,16 @@ function OrientationRecours({ data, code, dms, isPro }) {
       lines.push('dans le navigateur puis immédiatement effacé.');
       lines.push('');
       lines.push('== NOTE ==');
-      lines.push('Ce document a été généré via CareWatch™ (carewat.ch).');
+      lines.push('Ce document a été généré via CareWatch (carewat.ch).');
       lines.push('Les données sont déclaratives et reflètent le vécu');
-      lines.push('subjectif du ou de la patient·e. CareWatch™ ne se');
+      lines.push('subjectif du ou de la patient·e. CareWatch ne se');
       lines.push('prononce pas sur la réalité des faits décrits.');
       return lines.join('\n');
     };
 
     // === RENDU ===
     const RESS_SECTIONS = [
-      { t: 'Délégué·e CareWatch™', d: 'Une personne de l’équipe peut vous accompagner dans vos démarches' },
+      { t: 'Délégué·e CareWatch', d: 'Une personne de l’équipe peut vous accompagner dans vos démarches' },
       { t: 'Vos droits et vos options', d: 'Le parcours recommandé selon votre description' },
       { t: 'Préparer mon dossier et mes courriers', d: 'Récapitulatif à télécharger et lettres types prêtes à envoyer' },
       { t: 'Toutes les démarches possibles', d: 'Médiation, plainte, accès au dossier médical: les démarches possibles dans chaque canton' },
@@ -4558,18 +4558,18 @@ function OrientationRecours({ data, code, dms, isPro }) {
         <p className="text-sm text-gray-600">Cinq sections à ouvrir selon vos besoins: touchez un titre.</p>
         {entete(0)}
         {ressPage === 0 && (<>
-        {/* BLOC 1 : Délégué·e CareWatch™, l'institution qui n'existait pas */}
+        {/* BLOC 1 : Délégué·e CareWatch, l'institution qui n'existait pas */}
         <div className="bg-gradient-to-br from-indigo-100 via-purple-50 to-indigo-50 rounded-2xl p-5 border-2 border-indigo-300 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-24 h-24 bg-indigo-200 rounded-bl-full opacity-30" />
           <div className="relative">
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-sm text-indigo-600 font-medium">Service CareWatch™</span>
+              <span className="text-sm text-indigo-600 font-medium">Service CareWatch</span>
             </div>
             <h3 className="font-bold text-indigo-900 text-lg mb-2 flex items-center gap-2">
               <Users className="w-5 h-5 text-indigo-600" />
-              Délégué·e CareWatch™
+              Délégué·e CareWatch
             </h3>
-            <p className="text-sm text-gray-700 mb-3">Plusieurs pays imposent par la loi une représentation des patient·e·s: France (loi Kouchner), Belgique (médiateur·rice·s), Suède et Finlande (Patientombudsman), Québec (Commissaire aux plaintes). En Suisse, il n’existe pas de dispositif équivalent. <strong>CareWatch™ comble cette lacune.</strong></p>
+            <p className="text-sm text-gray-700 mb-3">Plusieurs pays imposent par la loi une représentation des patient·e·s: France (loi Kouchner), Belgique (médiateur·rice·s), Suède et Finlande (Patientombudsman), Québec (Commissaire aux plaintes). En Suisse, il n’existe pas de dispositif équivalent. <strong>CareWatch comble cette lacune.</strong></p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-4">
               {[
                 { icon: '📋', label: 'Comprendre vos droits', desc: 'Un·e bénévole formé·e vous explique les voies de recours dans votre canton' },
@@ -4587,11 +4587,11 @@ function OrientationRecours({ data, code, dms, isPro }) {
               ))}
             </div>
             <div className="bg-white/80 rounded-xl p-3 border border-indigo-200 mb-3">
-              <p className="text-sm text-gray-700 mb-2"><strong className="text-indigo-800">Fonctionnement:</strong> Après votre signalement, vous pouvez être mis·e en contact avec un·e délégué·e CareWatch™: une personne bénévole, formée au droit des patient·e·s et indépendante des institutions. Gratuit et confidentiel.</p>
+              <p className="text-sm text-gray-700 mb-2"><strong className="text-indigo-800">Fonctionnement:</strong> Après votre signalement, vous pouvez être mis·e en contact avec un·e délégué·e CareWatch: une personne bénévole, formée au droit des patient·e·s et indépendante des institutions. Gratuit et confidentiel.</p>
               <p className="text-sm text-gray-600">Le ou la délégué·e vous aide à vous repérer et à faire valoir vos droits. Pour un conseil juridique: Pro Mente Sana ou un·e avocat·e.</p>
             </div>
-            <button onClick={() => { window.open('mailto:delegue@carewat.ch?subject=Demande%20de%20délégué·e%20CareWatch™%20-%20' + encodeURIComponent(code) + '&body=Bonjour,%0A%0AJe%20souhaite%20être%20accompagné·e%20par%20un·e%20délégué·e%20CareWatch™.%0A%0ACode%20de%20suivi%20:%20' + encodeURIComponent(code) + '%0ACanton%20:%20' + encodeURIComponent(cantonLabel) + '%0A%0AMerci.', '_blank'); }} className="w-full py-3 px-4 rounded-xl bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition-colors flex items-center justify-center gap-2 shadow-sm">
-              <Heart className="w-4 h-4" /> Demander un·e délégué·e CareWatch™
+            <button onClick={() => { window.open('mailto:delegue@carewat.ch?subject=Demande%20de%20délégué·e%20CareWatch%20-%20' + encodeURIComponent(code) + '&body=Bonjour,%0A%0AJe%20souhaite%20être%20accompagné·e%20par%20un·e%20délégué·e%20CareWatch.%0A%0ACode%20de%20suivi%20:%20' + encodeURIComponent(code) + '%0ACanton%20:%20' + encodeURIComponent(cantonLabel) + '%0A%0AMerci.', '_blank'); }} className="w-full py-3 px-4 rounded-xl bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition-colors flex items-center justify-center gap-2 shadow-sm">
+              <Heart className="w-4 h-4" /> Demander un·e délégué·e CareWatch
             </button>
             <p className="text-sm text-indigo-400 text-center mt-2">Ce service est en cours de mise en place. Une réponse vous parvient dans un délai de 48 à 72 heures.</p>
           </div>
@@ -4606,7 +4606,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
             <Shield className="w-5 h-5 text-gray-600" />
             Vos droits et vos options, {cantonLabel}
           </h3>
-          <p className="text-sm text-gray-700 mb-4">Voici les démarches les plus adaptées à votre description. Elles sont indépendantes de CareWatch™.</p>
+          <p className="text-sm text-gray-700 mb-4">Voici les démarches les plus adaptées à votre description. Elles sont indépendantes de CareWatch.</p>
 
           {/* PARCOURS RECOMMANDÉ, Escalade progressive */}
           <div className="bg-gradient-to-r from-teal-50 to-emerald-50 rounded-xl p-4 mb-4 border border-teal-200">
@@ -4629,7 +4629,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
                 </div>
               ))}
             </div>
-            <p className="text-sm text-teal-700 mt-3 bg-white/60 rounded-lg p-2 border border-teal-100">Chaque étape renforce la suivante: un dossier de médiation soigné peut appuyer une plainte formelle. <strong>Le ou la délégué·e CareWatch™ vous guide à chaque étape.</strong></p>
+            <p className="text-sm text-teal-700 mt-3 bg-white/60 rounded-lg p-2 border border-teal-100">Chaque étape renforce la suivante: un dossier de médiation soigné peut appuyer une plainte formelle. <strong>Le ou la délégué·e CareWatch vous guide à chaque étape.</strong></p>
           </div>
 
           {/* ONE-CLICK : Demande de médiation pré-remplie */}
@@ -4644,7 +4644,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
               'Date approximative: ' + (data.date || '[à préciser]') + '\n' +
               'Canton: ' + cantonLabel + '\n\n' +
               'Résumé de la situation :\n' +
-              '[Décrivez brièvement les faits, vous pouvez reprendre la description de votre signalement CareWatch™]\n\n' +
+              '[Décrivez brièvement les faits, vous pouvez reprendre la description de votre signalement CareWatch]\n\n' +
               'Conséquences pour vous :\n' +
               (data.impact || '[Décrivez les conséquences sur votre santé, votre confiance, votre parcours de soins]') + '\n\n' +
               'Je souhaiterais bénéficier d\'une médiation pour que cette situation soit entendue et, si possible, qu\'elle contribue à améliorer la prise en charge.\n\n' +
@@ -4654,7 +4654,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
               'Email : [Votre email]\n\n' +
               'Je vous remercie de votre attention et reste à votre disposition.\n\n' +
               'Cordialement,\n[Votre nom]\n\n' +
-              '---\nRéf. CareWatch™ : ' + code;
+              '---\nRéf. CareWatch : ' + code;
             const subject = 'Demande de médiation, expérience de soins';
             return (
             <div className="bg-blue-50 rounded-xl p-4 mb-4 border border-blue-200">
@@ -4691,7 +4691,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
               )}
               <p className="text-sm text-blue-600 text-center mt-2">{mediator.name}</p>
               <div className="mt-2 bg-white/70 rounded-lg p-2 border border-blue-100">
-                <p className="text-sm text-blue-800"><Lock className="w-3.5 h-3.5 inline mr-1" /><strong>Votre anonymat sur CareWatch™ est préservé.</strong> {hasEmail ? 'L’e-mail ne contient que les informations que vous choisissez de révéler. Utilisez une adresse e-mail dédiée si vous souhaitez rester anonyme.' : 'La lettre ne contient que des informations que vous choisissez de révéler.'}</p>
+                <p className="text-sm text-blue-800"><Lock className="w-3.5 h-3.5 inline mr-1" /><strong>Votre anonymat sur CareWatch est préservé.</strong> {hasEmail ? 'L’e-mail ne contient que les informations que vous choisissez de révéler. Utilisez une adresse e-mail dédiée si vous souhaitez rester anonyme.' : 'La lettre ne contient que des informations que vous choisissez de révéler.'}</p>
               </div>
             </div>
             );
@@ -4774,7 +4774,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
                 <button onClick={() => { navigator.clipboard?.writeText(generateDossier()); }} className="flex-1 py-2 px-3 rounded-lg bg-indigo-600 text-white text-xs font-medium hover:bg-indigo-700 transition-colors flex items-center justify-center gap-1.5">
                   <ClipboardList className="w-3.5 h-3.5" /> Copier
                 </button>
-                <button onClick={() => { const blob = new Blob([generateDossier()], {type: 'text/plain;charset=utf-8'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'CareWatch™_Dossier_' + code + '.txt'; a.click(); }} className="flex-1 py-2 px-3 rounded-lg bg-white text-indigo-700 text-xs font-medium border border-indigo-300 hover:bg-indigo-50 transition-colors flex items-center justify-center gap-1.5">
+                <button onClick={() => { const blob = new Blob([generateDossier()], {type: 'text/plain;charset=utf-8'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'CareWatch_Dossier_' + code + '.txt'; a.click(); }} className="flex-1 py-2 px-3 rounded-lg bg-white text-indigo-700 text-xs font-medium border border-indigo-300 hover:bg-indigo-50 transition-colors flex items-center justify-center gap-1.5">
                   <Download className="w-3.5 h-3.5" /> Télécharger (.txt)
                 </button>
               </div>
@@ -4955,7 +4955,7 @@ function OrientationRecours({ data, code, dms, isPro }) {
 
         </>)}
         {/* Note indépendance */}
-        <p className="text-sm text-gray-500 text-center px-4">Ces démarches sont indépendantes de CareWatch™ et ne reçoivent aucune donnée personnelle. Le service de délégué·e est un projet pilote: les bénévoles ne sont pas des juristes.</p>
+        <p className="text-sm text-gray-500 text-center px-4">Ces démarches sont indépendantes de CareWatch et ne reçoivent aucune donnée personnelle. Le service de délégué·e est un projet pilote: les bénévoles ne sont pas des juristes.</p>
       </div>
     );
 }
@@ -5103,7 +5103,7 @@ function NewReport() {
       const numero = reportData.numero || 'sans numéro (base injoignable)';
       const recontactDemande = reportData.acceptEmailContact === true || reportData.wantPeerSupport === true;
       const corps = {
-        _subject: `[CareWatch™]${modif} Signalement ${numero}`,
+        _subject: `[CareWatch]${modif} Signalement ${numero}`,
         _template: 'table',
         _captcha: false,
         type: reportData.isModification ? 'MODIFICATION_SIGNALEMENT' : 'NOUVEAU_SIGNALEMENT',
@@ -6198,7 +6198,7 @@ function NewReport() {
                 </div>
                 <div>
                   <p className="font-medium text-emerald-800 text-sm">Notification envoyée</p>
-                  <p className="text-emerald-600 text-xs">L'équipe CareWatch™ a été informée de votre signalement</p>
+                  <p className="text-emerald-600 text-xs">L'équipe CareWatch a été informée de votre signalement</p>
                 </div>
               </div>
             )}
@@ -6215,7 +6215,7 @@ function NewReport() {
               <p className="text-sm text-gray-600 mb-4">Voici la suite:</p>
               <div className="space-y-4">
                 {[
-                  { step: 1, title: 'Lecture et vérification', desc: 'Un membre de l\'équipe CareWatch™ peut lire votre témoignage dans les 72 heures. Il vérifie que le signalement est complet et cohérent. Votre ressenti est toujours respecté.', time: 'Sous 72h', status: 'active' },
+                  { step: 1, title: 'Lecture et vérification', desc: 'Un membre de l\'équipe CareWatch peut lire votre témoignage dans les 72 heures. Il vérifie que le signalement est complet et cohérent. Votre ressenti est toujours respecté.', time: 'Sous 72h', status: 'active' },
                   { step: 2, title: 'Anonymisation', desc: 'Votre code postal est déjà effacé (vérifié localement uniquement). Toute information permettant de vous identifier est retirée. Si votre témoignage décrit une situation trop spécifique (petit service, date précise), les détails sont généralisés par la modération pour qu\'il ne puisse pas être relié à une seule personne.', time: 'Modération', status: 'pending' },
                   { step: 3, title: 'Droit de réponse', desc: 'L\'établissement concerné est informé du signalement (sans vos données personnelles) et peut apporter son point de vue. Cela garantit l\'équité de la démarche.', time: 'Ensuite', status: 'pending' },
                   { step: 4, title: 'Agrégation et impact', desc: 'Après ce droit de réponse, votre témoignage rejoint ceux des autres usager·ère·s pour former des indicateurs d\'équité publics. L\'accumulation des voix crée le changement.', time: 'En continu', status: 'pending' },
@@ -6279,7 +6279,7 @@ function NewReport() {
             </>)}
 
             {pageConf === 2 && (<>
-            {/* ORIENTATION INTELLIGENTE POST-SIGNALEMENT, Romandie complète + Délégué·e CareWatch™ */}
+            {/* ORIENTATION INTELLIGENTE POST-SIGNALEMENT, Romandie complète + Délégué·e CareWatch */}
             <OrientationRecours data={data} code={code} dms={dms} isPro={isPro} />
             
             </>)}
@@ -8779,7 +8779,7 @@ function PositiveReport() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
-          _subject: `[CareWatch™]${modif} Retour positif ${(db && db.numero) || 'sans numéro (base injoignable)'}`,
+          _subject: `[CareWatch]${modif} Retour positif ${(db && db.numero) || 'sans numéro (base injoignable)'}`,
           _template: 'table',
           _captcha: false,
           type: isModification ? 'MODIFICATION_POSITIVE' : 'EXPERIENCE_POSITIVE',
@@ -9197,7 +9197,7 @@ function MyReports() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
-          _subject: `[CareWatch™] ⟳ MODIFICATION ${updated.numero || 'sans numéro'}`,
+          _subject: `[CareWatch] ⟳ MODIFICATION ${updated.numero || 'sans numéro'}`,
           _template: 'table',
           _captcha: false,
           type: 'MODIFICATION_SIGNALEMENT',
@@ -10216,7 +10216,7 @@ function PLAFAModule() {
 
   const exportJournal = () => {
     const data = {
-      metadata: { source: 'CareWatch™ - Module PLAFA', exported: new Date().toISOString(), entries_count: entries.length, trusted_person: trustedPerson.name ? trustedPerson : null, pre_documentation: preDocSaved ? preDoc : null },
+      metadata: { source: 'CareWatch - Module PLAFA', exported: new Date().toISOString(), entries_count: entries.length, trusted_person: trustedPerson.name ? trustedPerson : null, pre_documentation: preDocSaved ? preDoc : null },
       entries: entries.map(e => ({ timestamp: e.timestamp, type: e.type, type_label: entryTypes[e.type]?.label, content: e.content, hash: e.hash }))
     };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
@@ -10787,7 +10787,7 @@ function PLAFAModule() {
                 'La date et le numéro de la décision de placement',
                 'Le nom du/de la médecin ayant ordonné le PLAFA',
                 'Les raisons pour lesquelles vous contestez le placement',
-                'Votre journal CareWatch™ horodaté comme pièce jointe',
+                'Votre journal CareWatch horodaté comme pièce jointe',
                 'La pré-documentation si elle existe',
                 'Les coordonnées de votre personne de confiance',
                 'La demande explicite de levée du placement',
@@ -11034,7 +11034,7 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
           <Lock className="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" />
           <div>
             <p className="text-sm text-purple-900 font-bold">Analyse anonyme, sans données personnelles</p>
-            <p className="text-sm text-purple-800 mt-1">Vos documents vont directement à l'IA pour l'analyse, puis <strong>sont effacés</strong>. CareWatch™ <strong>n'a pas accès</strong> à vos documents ni aux résultats. L’analyse se fait en direct, sans enregistrement. Vos données ne quittent votre navigateur que pour être envoyées à l’IA, qui ne conserve rien après sa réponse.</p>
+            <p className="text-sm text-purple-800 mt-1">Vos documents vont directement à l'IA pour l'analyse, puis <strong>sont effacés</strong>. CareWatch <strong>n'a pas accès</strong> à vos documents ni aux résultats. L’analyse se fait en direct, sans enregistrement. Vos données ne quittent votre navigateur que pour être envoyées à l’IA, qui ne conserve rien après sa réponse.</p>
           </div>
         </div>
       </Card>
@@ -11228,7 +11228,7 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
               <div>
                 <p className="text-sm text-amber-900 font-bold">Avertissement</p>
                 <p className="text-sm text-amber-800 mt-1">Cette analyse est produite par une intelligence artificielle et ne constitue <strong>pas un avis juridique ou médical</strong>. Elle identifie des pistes à explorer avec un·e professionnel·le (avocat·e, médiateur·trice, association de patient·e·s). En cas de PLAFA, le délai de recours est de <strong>10 jours</strong> (art. 439 CC).</p>
-                <p className="text-xs text-amber-700 mt-2 flex items-center gap-1"><Lock className="w-3 h-3" /> Vos documents et cette analyse sont effacés à la fermeture. Aucune donnée n'a été transmise à CareWatch™.</p>
+                <p className="text-xs text-amber-700 mt-2 flex items-center gap-1"><Lock className="w-3 h-3" /> Vos documents et cette analyse sont effacés à la fermeture. Aucune donnée n'a été transmise à CareWatch.</p>
               </div>
             </div>
           </Card>
@@ -11341,20 +11341,20 @@ function LegalGuide() {
     const descStr = lastReport?.description || '[Décrivez ici les faits de manière factuelle]';
     const groundsStr = lastGroundLabels.length > 0 ? lastGroundLabels.join(', ') : '[motifs perçus]';
     const impactStr = lastReport?.impact || '[Décrivez les conséquences sur votre santé et votre parcours de soins]';
-    const codeRef = lastReport?.code ? `\nRéférence CareWatch™: ${lastReport.code}` : '';
+    const codeRef = lastReport?.code ? `\nRéférence CareWatch: ${lastReport.code}` : '';
 
     const templates = {
-      interne: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${instName}\nÀ l\u2019attention de la Direction\n${addrs.direction.split('\n').slice(2).join('\n')}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Réclamation, traitement discriminatoire perçu\n${codeRef}\n\nMadame, Monsieur,\n\nJe me permets de vous écrire afin de porter à votre connaissance des faits survenus le ${dateIncident} au sein de votre établissement, dans le service ${serviceStr}.\n\n1. EXPOSÉ DES FAITS\n\n${descStr}\n\n2. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de: ${groundsStr}.\n\nJe précise qu\u2019il s\u2019agit de mon ressenti en tant que patient·e. Je souhaite que ces faits soient examinés, sans porter d\u2019accusation.\n\n3. CONSÉQUENCES\n\n${impactStr}\n\n4. DEMANDES\n\nJe vous demande:\n- de prendre connaissance de cette réclamation et de l\u2019enregistrer conformément à votre procédure interne de gestion des plaintes;\n- de me fournir une réponse écrite dans un délai de 30 jours;\n- de prendre les mesures nécessaires pour éviter que de tels faits ne se reproduisent.\n\nJe me réserve le droit de saisir les autorités compétentes si cette réclamation ne devait pas recevoir de suite satisfaisante.\n\nJe vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Résumé de signalement CareWatch™ (le cas échéant)\n- [Autres pièces justificatives]`,
+      interne: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${instName}\nÀ l\u2019attention de la Direction\n${addrs.direction.split('\n').slice(2).join('\n')}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Réclamation, traitement discriminatoire perçu\n${codeRef}\n\nMadame, Monsieur,\n\nJe me permets de vous écrire afin de porter à votre connaissance des faits survenus le ${dateIncident} au sein de votre établissement, dans le service ${serviceStr}.\n\n1. EXPOSÉ DES FAITS\n\n${descStr}\n\n2. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de: ${groundsStr}.\n\nJe précise qu\u2019il s\u2019agit de mon ressenti en tant que patient·e. Je souhaite que ces faits soient examinés, sans porter d\u2019accusation.\n\n3. CONSÉQUENCES\n\n${impactStr}\n\n4. DEMANDES\n\nJe vous demande:\n- de prendre connaissance de cette réclamation et de l\u2019enregistrer conformément à votre procédure interne de gestion des plaintes;\n- de me fournir une réponse écrite dans un délai de 30 jours;\n- de prendre les mesures nécessaires pour éviter que de tels faits ne se reproduisent.\n\nJe me réserve le droit de saisir les autorités compétentes si cette réclamation ne devait pas recevoir de suite satisfaisante.\n\nJe vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Résumé de signalement CareWatch (le cas échéant)\n- [Autres pièces justificatives]`,
 
-      medcantonal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.medecin}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Signalement de dysfonctionnement, discrimination vécue dans les soins\n${codeRef}\n\nMonsieur le Médecin cantonal,\nMadame la Médecin cantonale,\n\nConformément aux dispositions de la loi cantonale sur la santé, je souhaite porter à votre connaissance les faits suivants.\n\n1. ÉTABLISSEMENT CONCERNÉ\n\n${instName}\nService: ${serviceStr}\nCanton: ${lastCantonLabel || '[Canton]'}\n\n2. FAITS\n\nLe ${dateIncident}, j\u2019ai vécu la situation suivante:\n\n${descStr}\n\n3. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de: ${groundsStr}.\n\nIl s\u2019agit de mon ressenti. Sans formuler d\u2019accusation, je signale une situation qui me paraît contraire aux droits des patient·e·s tels que garantis par la loi cantonale sur la santé.\n\n4. CONSÉQUENCES SUR MA PRISE EN CHARGE\n\n${impactStr}\n\n5. DÉMARCHES PRÉALABLES\n\n[Indiquez si vous avez déjà contacté l\u2019établissement, un médiateur, ou si c\u2019est votre première démarche.]\n\n6. DEMANDES\n\nJe vous demande:\n- d\u2019examiner ce signalement;\n- de prendre, le cas échéant, les mesures administratives appropriées;\n- de m\u2019informer de la suite donnée à ce signalement.\n\nJe reste à votre disposition pour tout complément d\u2019information.\n\nJe vous prie d\u2019agréer, Monsieur le Médecin cantonal / Madame la Médecin cantonale, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Résumé de signalement CareWatch™ (le cas échéant)\n- Copie de la réclamation interne et de la réponse de l\u2019établissement (le cas échéant)\n- [Autres pièces justificatives]`,
+      medcantonal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.medecin}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Signalement de dysfonctionnement, discrimination vécue dans les soins\n${codeRef}\n\nMonsieur le Médecin cantonal,\nMadame la Médecin cantonale,\n\nConformément aux dispositions de la loi cantonale sur la santé, je souhaite porter à votre connaissance les faits suivants.\n\n1. ÉTABLISSEMENT CONCERNÉ\n\n${instName}\nService: ${serviceStr}\nCanton: ${lastCantonLabel || '[Canton]'}\n\n2. FAITS\n\nLe ${dateIncident}, j\u2019ai vécu la situation suivante:\n\n${descStr}\n\n3. MOTIFS DE DISCRIMINATION PERÇUS\n\nJ\u2019estime avoir été traité·e de manière différenciée en raison de: ${groundsStr}.\n\nIl s\u2019agit de mon ressenti. Sans formuler d\u2019accusation, je signale une situation qui me paraît contraire aux droits des patient·e·s tels que garantis par la loi cantonale sur la santé.\n\n4. CONSÉQUENCES SUR MA PRISE EN CHARGE\n\n${impactStr}\n\n5. DÉMARCHES PRÉALABLES\n\n[Indiquez si vous avez déjà contacté l\u2019établissement, un médiateur, ou si c\u2019est votre première démarche.]\n\n6. DEMANDES\n\nJe vous demande:\n- d\u2019examiner ce signalement;\n- de prendre, le cas échéant, les mesures administratives appropriées;\n- de m\u2019informer de la suite donnée à ce signalement.\n\nJe reste à votre disposition pour tout complément d\u2019information.\n\nJe vous prie d\u2019agréer, Monsieur le Médecin cantonal / Madame la Médecin cantonale, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Résumé de signalement CareWatch (le cas échéant)\n- Copie de la réclamation interne et de la réponse de l\u2019établissement (le cas échéant)\n- [Autres pièces justificatives]`,
 
-      penal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.parquet}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Plainte pénale pour [discrimination raciale (art. 261bis CP) / injure (art. 177 CP) / contrainte (art. 181 CP), adaptez selon votre cas]\n${codeRef}\n\nMonsieur le Procureur,\nMadame la Procureure,\n\nPar la présente, je dépose plainte pénale contre:\n\n- [Nom du/de la professionnel·le si connu] et/ou\n- Inconnu·e(s) au sein de ${instName}, service ${serviceStr}\n\npour les infractions suivantes: [précisez les articles applicables].\n\n1. FAITS\n\nLe ${dateIncident}, dans le service ${serviceStr} de ${instName}:\n\n${descStr}\n\n2. QUALIFICATION PÉNALE\n\n[Adaptez selon votre situation:]\n- Art. 261bis CP (discrimination raciale) si propos ou actes discriminatoires fondés sur l\u2019appartenance raciale, ethnique ou religieuse, tenus devant des tiers\n- Art. 177 CP (injure) si propos méprisants\n- Art. 181 CP (contrainte) si vous avez été contraint·e d\u2019accepter ou de refuser un acte contre votre volonté\n- Art. 312 CP (abus d\u2019autorité) si l\u2019auteur est un fonctionnaire public\n\n3. PREUVES\n\n- Signalement CareWatch™${lastReport?.code? ' n° ' + lastReport.code: ''} (plateforme de veille en équité des soins)\n- [Témoins: noms et coordonnées]\n- [Documents médicaux]\n- [Photos, captures d\u2019écran]\n- [Autres]\n\n4. CONSTITUTION DE PARTIE PLAIGNANTE\n\nJe me constitue partie plaignante au sens de l\u2019art. 118 CPP et demande à être informé·e de toute décision relative à cette procédure.\n\n5. CONSÉQUENCES\n\n${impactStr}\n\nJe me réserve le droit de compléter cette plainte par des éléments supplémentaires.\n\nJe vous prie d\u2019agréer, Monsieur le Procureur / Madame la Procureure, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- [Liste des pièces]`,
+      penal: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.parquet}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Plainte pénale pour [discrimination raciale (art. 261bis CP) / injure (art. 177 CP) / contrainte (art. 181 CP), adaptez selon votre cas]\n${codeRef}\n\nMonsieur le Procureur,\nMadame la Procureure,\n\nPar la présente, je dépose plainte pénale contre:\n\n- [Nom du/de la professionnel·le si connu] et/ou\n- Inconnu·e(s) au sein de ${instName}, service ${serviceStr}\n\npour les infractions suivantes: [précisez les articles applicables].\n\n1. FAITS\n\nLe ${dateIncident}, dans le service ${serviceStr} de ${instName}:\n\n${descStr}\n\n2. QUALIFICATION PÉNALE\n\n[Adaptez selon votre situation:]\n- Art. 261bis CP (discrimination raciale) si propos ou actes discriminatoires fondés sur l\u2019appartenance raciale, ethnique ou religieuse, tenus devant des tiers\n- Art. 177 CP (injure) si propos méprisants\n- Art. 181 CP (contrainte) si vous avez été contraint·e d\u2019accepter ou de refuser un acte contre votre volonté\n- Art. 312 CP (abus d\u2019autorité) si l\u2019auteur est un fonctionnaire public\n\n3. PREUVES\n\n- Signalement CareWatch${lastReport?.code? ' n° ' + lastReport.code: ''} (plateforme de veille en équité des soins)\n- [Témoins: noms et coordonnées]\n- [Documents médicaux]\n- [Photos, captures d\u2019écran]\n- [Autres]\n\n4. CONSTITUTION DE PARTIE PLAIGNANTE\n\nJe me constitue partie plaignante au sens de l\u2019art. 118 CPP et demande à être informé·e de toute décision relative à cette procédure.\n\n5. CONSÉQUENCES\n\n${impactStr}\n\nJe me réserve le droit de compléter cette plainte par des éléments supplémentaires.\n\nJe vous prie d\u2019agréer, Monsieur le Procureur / Madame la Procureure, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- [Liste des pièces]`,
 
       mediation: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${addrs.mediation}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nObjet: Demande de médiation\n${codeRef}\n\nMadame, Monsieur,\n\nJe souhaite recourir à vos services de médiation suite à une situation vécue le ${dateIncident} au sein de ${instName} (service ${serviceStr}).\n\n1. RÉSUMÉ DE LA SITUATION\n\n${descStr}\n\n2. MON RESSENTI\n\nJ\u2019ai perçu un traitement différencié possiblement lié à: ${groundsStr}.\n\n3. MES ATTENTES ENVERS LA MÉDIATION\n\n- Être entendu·e et que mon vécu soit pris en compte\n- Comprendre les faits du point de vue de l\u2019institution\n- Trouver un terrain d\u2019entente et, si possible, des garanties pour la suite de ma prise en charge\n\nJe reste à votre disposition pour un premier entretien.\n\nJe vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}`,
 
       dossier: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n${u.email || '[Email]'}\n\n${instName}\nService des archives médicales\n[Adresse de l\u2019établissement]\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nEnvoi recommandé\n\nObjet: Demande d\u2019accès à mon dossier médical\n(art. 25 LPD; art. 40 let. f LPMéd; loi cantonale sur la santé)\n\nMadame, Monsieur,\n\nConformément à la loi fédérale sur la protection des données (nLPD, art. 25) et aux dispositions cantonales applicables, je vous demande par la présente de me transmettre une copie complète de mon dossier médical.\n\nIdentification:\n- Nom, prénom: ${expediteur}\n- Date de naissance: [Votre date de naissance]\n- Numéro de patient (si connu): [N° patient]\n- Période concernée: [du ... au ...]\n- Service(s) concerné(s): ${serviceStr}\n\nJe souhaite recevoir:\n☐ L\u2019intégralité du dossier médical (notes médicales, résultats d\u2019examens, imagerie, protocoles opératoires, courriers, rapports)\n☐ Les notes infirmières et transmissions\n☐ Les prescriptions et ordonnances\n☐ Tout autre document me concernant\n\nFormat souhaité: [copie papier / format électronique sécurisé]\n\nConformément à la loi, je vous rappelle que:\n- Vous disposez d\u2019un délai de 30 jours pour répondre à cette demande;\n- Le droit d\u2019accès ne peut être refusé que dans des cas très limités et motivés;\n- En cas de refus, je me réserve le droit de saisir le Préposé cantonal à la protection des données.\n\nJe vous remercie de votre diligence et vous prie d\u2019agréer, Madame, Monsieur, mes salutations distinguées.\n\n\n${expediteur}\n\nAnnexe: copie d\u2019une pièce d\u2019identité`,
 
-      plafa: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n\nTribunal de protection de l\u2019adulte et de l\u2019enfant\n${canton === 'GE'? 'Rue des Glacis-de-Rive 6\n1207 Genève': canton === 'VD'? 'Justice de paix du district de [votre district]\n[Adresse]': '[Tribunal compétent de votre canton]'}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nPar la voie la plus rapide, URGENT\n\nObjet: Recours contre une décision de placement à des fins d\u2019assistance (PLAFA)\n(art. 439 CC, délai de 10 jours)\n\nMadame la Présidente / Monsieur le Président,\n\nPar la présente, je forme recours contre la décision de placement à des fins d\u2019assistance me concernant, rendue le [DATE DE LA DÉCISION] par [NOM DU MÉDECIN / DE L\u2019AUTORITÉ].\n\n1. RECEVABILITÉ\n\nLe présent recours est formé dans le délai de 10 jours prévu par l\u2019art. 439 CC.\n- Date de la décision: [DATE]\n- Date de notification: [DATE]\n- Date du présent recours: ${dateStr}\n\n2. CONCLUSIONS\n\nJe conclus:\n- principalement, à la levée immédiate du placement;\n- subsidiairement, à l\u2019octroi de l\u2019effet suspensif et à mon audition personnelle.\n\n3. MOTIFS\n\n[Exposez les raisons pour lesquelles le placement n\u2019est pas ou plus justifié:]\n- Les conditions de l\u2019art. 426 CC ne sont pas (plus) remplies\n- [Mon état de santé ne justifie pas une privation de liberté]\n- [Des mesures moins restrictives sont possibles (traitement ambulatoire, aide à domicile)]\n- [Le principe de proportionnalité n\u2019est pas respecté]\n- [Autres motifs]\n\n4. DEMANDES ADDITIONNELLES\n\n- Je demande à être entendu·e personnellement (art. 450e CC)\n- Je demande la désignation d\u2019un·e avocat·e d\u2019office si nécessaire\n- Je demande que le tribunal statue dans les 5 jours ouvrables (art. 450e al. 3 CC)\n\n5. DOCUMENTATION PRÉALABLE\n\n[Si vous avez des directives anticipées, un journal CareWatch™, des attestations:]\n- Directives anticipées datées du [DATE]\n- Journal CareWatch™ (pièce jointe)\n- [Autres documents]\n\nJe vous prie d\u2019agréer, Madame la Présidente / Monsieur le Président, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Copie de la décision de placement contestée\n- [Directives anticipées]\n- [Certificats médicaux]\n- [Journal CareWatch™]`,
+      plafa: `${expediteur}\n${adresseExp}\n${u.tel || '[Téléphone]'}\n\nTribunal de protection de l\u2019adulte et de l\u2019enfant\n${canton === 'GE'? 'Rue des Glacis-de-Rive 6\n1207 Genève': canton === 'VD'? 'Justice de paix du district de [votre district]\n[Adresse]': '[Tribunal compétent de votre canton]'}\n\n${adresseExp.split('\n').pop()}, le ${dateStr}\n\nPar la voie la plus rapide, URGENT\n\nObjet: Recours contre une décision de placement à des fins d\u2019assistance (PLAFA)\n(art. 439 CC, délai de 10 jours)\n\nMadame la Présidente / Monsieur le Président,\n\nPar la présente, je forme recours contre la décision de placement à des fins d\u2019assistance me concernant, rendue le [DATE DE LA DÉCISION] par [NOM DU MÉDECIN / DE L\u2019AUTORITÉ].\n\n1. RECEVABILITÉ\n\nLe présent recours est formé dans le délai de 10 jours prévu par l\u2019art. 439 CC.\n- Date de la décision: [DATE]\n- Date de notification: [DATE]\n- Date du présent recours: ${dateStr}\n\n2. CONCLUSIONS\n\nJe conclus:\n- principalement, à la levée immédiate du placement;\n- subsidiairement, à l\u2019octroi de l\u2019effet suspensif et à mon audition personnelle.\n\n3. MOTIFS\n\n[Exposez les raisons pour lesquelles le placement n\u2019est pas ou plus justifié:]\n- Les conditions de l\u2019art. 426 CC ne sont pas (plus) remplies\n- [Mon état de santé ne justifie pas une privation de liberté]\n- [Des mesures moins restrictives sont possibles (traitement ambulatoire, aide à domicile)]\n- [Le principe de proportionnalité n\u2019est pas respecté]\n- [Autres motifs]\n\n4. DEMANDES ADDITIONNELLES\n\n- Je demande à être entendu·e personnellement (art. 450e CC)\n- Je demande la désignation d\u2019un·e avocat·e d\u2019office si nécessaire\n- Je demande que le tribunal statue dans les 5 jours ouvrables (art. 450e al. 3 CC)\n\n5. DOCUMENTATION PRÉALABLE\n\n[Si vous avez des directives anticipées, un journal CareWatch, des attestations:]\n- Directives anticipées datées du [DATE]\n- Journal CareWatch (pièce jointe)\n- [Autres documents]\n\nJe vous prie d\u2019agréer, Madame la Présidente / Monsieur le Président, l\u2019expression de mes salutations distinguées.\n\n\n${expediteur}\n\nPièces jointes:\n- Copie de la décision de placement contestée\n- [Directives anticipées]\n- [Certificats médicaux]\n- [Journal CareWatch]`,
     };
 
     return templates[type] || '';
@@ -11395,7 +11395,7 @@ function LegalGuide() {
     ]},
     { id: 'penal', cat: 'Droit pénal', articles: [
       { ref: 'Art. 261bis CP', title: 'Discrimination raciale', text: 'Quiconque, publiquement, incite à la haine ou à la discrimination envers une personne ou un groupe de personnes en raison de leur appartenance raciale, ethnique ou religieuse; quiconque propage publiquement une idéologie visant à rabaisser ou dénigrer de manière systématique ces personnes...', application: 'Condition de publicité: les propos doivent avoir été tenus devant des tiers (salle d\'attente, couloir, accueil). Les propos en tête-à-tête sont plus difficiles à poursuivre sous cet article. Ils peuvent relever de l\'atteinte à la personnalité (art. 28 CC).' },
-      { ref: 'Art. 173-177 CP', title: 'Diffamation, calomnie, injure', text: 'Protection de l\'honneur. La diffamation (art. 173) suppose l\'allégation de faits; la calomnie (art. 174) vise les allégations fausses connues comme telles; l\'injure (art. 177) est un jugement de valeur méprisant.', application: 'IMPORTANT pour CareWatch™: un signalement factuel et véridique n\'est pas diffamatoire. La preuve de la vérité (art. 173 ch. 2 CP) est un moyen de défense. Le signalement via CareWatch™ est anonymisé et ne constitue pas une "publication" au sens pénal.' },
+      { ref: 'Art. 173-177 CP', title: 'Diffamation, calomnie, injure', text: 'Protection de l\'honneur. La diffamation (art. 173) suppose l\'allégation de faits; la calomnie (art. 174) vise les allégations fausses connues comme telles; l\'injure (art. 177) est un jugement de valeur méprisant.', application: 'IMPORTANT pour CareWatch: un signalement factuel et véridique n\'est pas diffamatoire. La preuve de la vérité (art. 173 ch. 2 CP) est un moyen de défense. Le signalement via CareWatch est anonymisé et ne constitue pas une "publication" au sens pénal.' },
       { ref: 'Art. 181 CP', title: 'Contrainte', text: 'Quiconque, en usant de violence envers une personne ou en la menaçant d\'un dommage sérieux, ou en l\'entravant de quelque autre manière dans sa liberté d\'action, l\'oblige à faire, à ne pas faire ou à laisser faire un acte.', application: 'Applicable si un·e soignant·e vous contraint à accepter un traitement, ou si un·e supérieur·e vous empêche de signaler une discrimination.' },
       { ref: 'Art. 312 CP', title: 'Abus d\'autorité', text: 'Les membres d\'une autorité et les fonctionnaires qui, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite, ou dans le dessein de nuire à autrui, auront abusé des pouvoirs de leur charge, seront punis.', application: 'Applicable aux médecins hospitaliers publics qui abusent de leur pouvoir (PLAFA injustifié, traitement discriminatoire systématique, falsification de dossier).' },
     ]},
@@ -11422,7 +11422,7 @@ function LegalGuide() {
       cons: ['L\'établissement juge son propre personnel', 'Pas de force contraignante', 'Risque de réponse minimaliste'],
       template: true },
     { id: 'medcantonal', title: 'Plainte au médecin cantonal', icon: Stethoscope, difficulty: 'Modérée', cost: 'Gratuit', delai: 'Aucun délai fixé par la loi. Agissez dans un délai raisonnable.', duration: '1-6 mois',
-      steps: ['Rédigez un courrier détaillé au médecin cantonal de votre canton', 'Joignez les pièces justificatives (courriers, journal CareWatch™)', 'Le médecin cantonal peut ordonner une enquête', 'Il peut prononcer des mesures administratives'],
+      steps: ['Rédigez un courrier détaillé au médecin cantonal de votre canton', 'Joignez les pièces justificatives (courriers, journal CareWatch)', 'Le médecin cantonal peut ordonner une enquête', 'Il peut prononcer des mesures administratives'],
       pros: ['Autorité indépendante', 'Peut mener une enquête', 'Peut prononcer des sanctions administratives', 'Gratuit'],
       cons: ['Procédure administrative (pas pénale)', 'Pas de réparation financière directe', 'Délais variables selon les cantons'],
       template: true },
@@ -11456,7 +11456,7 @@ function LegalGuide() {
     { delai: '5 ans', desc: 'Prescription de l’action pénale pour discrimination raciale (art. 261bis CP)', type: 'penal', urgency: 'low', detail: 'Délai de prescription de l\'action pénale (poursuite d\'office).' },
     { delai: '7 ans', desc: 'Prescription pour abus d\'autorité (art. 312 CP)', type: 'penal', urgency: 'low', detail: 'Délai de prescription de l\'action pénale.' },
     { delai: '10 ans', desc: 'Prescription absolue de l’action en dommages-intérêts (art. 60 al. 1 CO)', type: 'civil', urgency: 'low', detail: 'Indépendamment de la connaissance du dommage.' },
-    { delai: '72h', desc: 'Délai de modération CareWatch™', type: 'carewatch', urgency: 'info', detail: 'Votre signalement CareWatch™ peut être lu dans les 72 heures.' },
+    { delai: '72h', desc: 'Délai de modération CareWatch', type: 'carewatch', urgency: 'info', detail: 'Votre signalement CareWatch peut être lu dans les 72 heures.' },
   ];
 
   const cantonalContacts = {
@@ -11517,18 +11517,18 @@ function LegalGuide() {
   };
 
   const proofStrategies = [
-    { title: 'Journal CareWatch™ horodaté', strength: 'Fort', desc: 'Vos entrées sont datées et portent une empreinte numérique unique. Ensemble, elles forment un faisceau d’indices. Plus les entrées sont régulières, plus le journal est crédible.', tips: ['Écrivez régulièrement, pas seulement lors des incidents', 'Soyez factuel·le: "Le Dr X m\'a dit Y" plutôt que "Le Dr X est raciste"', 'Notez l\'heure, le lieu, les personnes présentes', 'Exportez régulièrement votre journal'] },
+    { title: 'Journal CareWatch horodaté', strength: 'Fort', desc: 'Vos entrées sont datées et portent une empreinte numérique unique. Ensemble, elles forment un faisceau d’indices. Plus les entrées sont régulières, plus le journal est crédible.', tips: ['Écrivez régulièrement, pas seulement lors des incidents', 'Soyez factuel·le: "Le Dr X m\'a dit Y" plutôt que "Le Dr X est raciste"', 'Notez l\'heure, le lieu, les personnes présentes', 'Exportez régulièrement votre journal'] },
     { title: 'Les sept questions (DMS)', strength: 'Fort', desc: 'Ce questionnaire, appelé DMS (Discrimination in Medical Settings), est validé scientifiquement. Vos réponses mesurent votre expérience. Elles n’accusent personne.', tips: ['Répondez honnêtement à chaque question', 'Le DMS mesure une expérience subjective: il n\'y a pas de "mauvaise" réponse', 'Le score obtenu à ce questionnaire décrit votre ressenti. Il ne peut pas être qualifié de diffamatoire.'] },
     { title: 'Témoins', strength: 'Très fort', desc: 'Le témoignage de tiers (proches, autres patient·e·s, professionnel·le·s) est considéré comme une preuve directe par les tribunaux.', tips: ['Notez les noms et coordonnées des témoins potentiels', 'Demandez-leur s\'ils accepteraient de témoigner', 'Les témoignages écrits (attestations) ont une force probante moindre que les témoignages oraux'] },
     { title: 'Enregistrements', strength: 'Variable', desc: 'En Suisse, vous pouvez légalement enregistrer une conversation à laquelle vous participez (art. 179ter CP a contrario). En revanche, enregistrer en secret une conversation entre d’autres personnes est punissable.', tips: ['Vous pouvez enregistrer une conversation à laquelle vous participez', 'N\'enregistrez JAMAIS une conversation entre tiers', 'Si possible, prévenez la personne que vous enregistrez la conversation', 'Un enregistrement peut être écarté comme preuve illicite'] },
     { title: 'Documents écrits', strength: 'Fort', desc: 'Courriers, emails, rapports médicaux, factures, notes de sortie. Tout document écrit a une forte valeur probante.', tips: ['Conservez tous les documents médicaux', 'Faites vos demandes par écrit (courrier recommandé)', 'Gardez les accusés de réception', 'Photographiez les documents qu\'on refuse de vous remettre'] },
-    { title: 'Statistiques CareWatch™', strength: 'Contextuel', desc: 'Les données regroupées de CareWatch™ peuvent montrer des discriminations répétées dans un établissement. Elles peuvent renforcer votre cas individuel.', tips: ['Les statistiques ne prouvent pas votre cas individuel', 'Elles renforcent la crédibilité de votre récit', 'Elles aident à montrer que le problème touche tout l’établissement'] },
+    { title: 'Statistiques CareWatch', strength: 'Contextuel', desc: 'Les données regroupées de CareWatch peuvent montrer des discriminations répétées dans un établissement. Elles peuvent renforcer votre cas individuel.', tips: ['Les statistiques ne prouvent pas votre cas individuel', 'Elles renforcent la crédibilité de votre récit', 'Elles aident à montrer que le problème touche tout l’établissement'] },
   ];
 
   const diffamationDefense = [
     { title: 'Preuve de la vérité (art. 173 ch. 2 CP)', desc: 'Si vous prouvez la véracité de vos allégations de manière "totale, parfaite, indiscutable, complète et liée aux imputations diffamatoires dans toute leur portée", vous n\'êtes pas punissable.', difficulty: 'Cette preuve est très difficile à apporter. Il est donc essentiel de documenter les faits dès le début.' },
-    { title: 'Preuve de la bonne foi (art. 173 ch. 3 CP)', desc: 'Si vous prouvez avoir eu des raisons suffisantes de tenir vos allégations pour vraies ET que vous avez agi dans un intérêt légitime, vous n\'êtes pas punissable.', difficulty: 'Cette preuve est plus facile à apporter. Votre signalement CareWatch™ montre un intérêt public, et vos documents montrent que vous aviez des raisons suffisantes de croire vos propos. Ensemble, ils forment une bonne défense.' },
-    { title: 'Absence de publicité', desc: 'Le signalement CareWatch™ est anonymisé et ne constitue pas une "publication" au sens de l\'art. 261bis CP. Les données sont anonymes.', difficulty: 'Solide protection. Le système est conçu pour que les signalements individuels ne soient jamais publiés nominativement.' },
+    { title: 'Preuve de la bonne foi (art. 173 ch. 3 CP)', desc: 'Si vous prouvez avoir eu des raisons suffisantes de tenir vos allégations pour vraies ET que vous avez agi dans un intérêt légitime, vous n\'êtes pas punissable.', difficulty: 'Cette preuve est plus facile à apporter. Votre signalement CareWatch montre un intérêt public, et vos documents montrent que vous aviez des raisons suffisantes de croire vos propos. Ensemble, ils forment une bonne défense.' },
+    { title: 'Absence de publicité', desc: 'Le signalement CareWatch est anonymisé et ne constitue pas une "publication" au sens de l\'art. 261bis CP. Les données sont anonymes.', difficulty: 'Solide protection. Le système est conçu pour que les signalements individuels ne soient jamais publiés nominativement.' },
     { title: 'Exprimer un vécu plutôt qu’affirmer un fait', desc: 'Dire "je me suis senti·e discriminé·e" est l\'expression d\'un vécu subjectif, pas une allégation de fait. Le DMS mesure une expérience vécue, pas une vérité objective.', difficulty: 'Protection importante. Formulez en termes d\'expérience vécue, pas d\'accusation.' },
   ];
 
@@ -11770,7 +11770,7 @@ function LegalGuide() {
                 'Calculez le délai et programmez un rappel 5 jours avant l\'échéance',
                 'Privilégiez l\'envoi par courrier recommandé (preuve de date)',
                 'En cas de doute sur le point de départ du délai, consultez un·e avocat·e',
-                'Utilisez le journal CareWatch™ pour horodater vos démarches',
+                'Utilisez le journal CareWatch pour horodater vos démarches',
               ].map((tip, i) => (
                 <div key={i} className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-amber-600 mt-0.5 flex-shrink-0" />
@@ -11790,7 +11790,7 @@ function LegalGuide() {
               <FileText className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" />
               <div>
                 <p className="text-sm text-indigo-800">
-                  <strong>Générez un courrier juridique pré-rempli</strong> à partir de votre signalement CareWatch™.{lastReport ? ` Votre dernier signalement (${lastReport.code}) a été utilisé pour pré-remplir les documents.` : ' Effectuez d\u2019abord un signalement pour pré-remplir automatiquement les courriers.'}
+                  <strong>Générez un courrier juridique pré-rempli</strong> à partir de votre signalement CareWatch.{lastReport ? ` Votre dernier signalement (${lastReport.code}) a été utilisé pour pré-remplir les documents.` : ' Effectuez d\u2019abord un signalement pour pré-remplir automatiquement les courriers.'}
                 </p>
                 <p className="text-sm text-indigo-600 mt-1">Les documents générés restent sur votre appareil. Aucune donnée n'est envoyée. Relisez et complétez les champs entre [crochets] avant envoi.</p>
               </div>
@@ -11871,13 +11871,13 @@ function LegalGuide() {
                         <button onClick={() => { navigator.clipboard?.writeText(generateDocument(dt.id)); }} className="flex-1 py-2 px-3 rounded-lg bg-indigo-600 text-white text-xs font-medium hover:bg-indigo-700 transition-colors flex items-center justify-center gap-1.5">
                           <ClipboardList className="w-3.5 h-3.5" /> Copier
                         </button>
-                        <button onClick={() => { const blob = new Blob([generateDocument(dt.id)], {type: 'text/plain;charset=utf-8'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'CareWatch™_' + dt.id + '_' + new Date().toISOString().slice(0,10) + '.txt'; a.click(); }} className="flex-1 py-2 px-3 rounded-lg bg-white text-indigo-700 text-xs font-medium border border-indigo-300 hover:bg-indigo-50 transition-colors flex items-center justify-center gap-1.5">
+                        <button onClick={() => { const blob = new Blob([generateDocument(dt.id)], {type: 'text/plain;charset=utf-8'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'CareWatch_' + dt.id + '_' + new Date().toISOString().slice(0,10) + '.txt'; a.click(); }} className="flex-1 py-2 px-3 rounded-lg bg-white text-indigo-700 text-xs font-medium border border-indigo-300 hover:bg-indigo-50 transition-colors flex items-center justify-center gap-1.5">
                           <Download className="w-3.5 h-3.5" /> Télécharger (.txt)
                         </button>
                       </div>
                       <p className="text-sm text-gray-500 mt-2 flex items-start gap-1">
                         <AlertTriangle className="w-3 h-3 flex-shrink-0 mt-0.5" />
-                        Ce modèle ne constitue pas un conseil juridique. Relisez attentivement, complétez les champs entre [crochets], et consultez un·e avocat·e ou un·e délégué·e CareWatch™ en cas de doute.
+                        Ce modèle ne constitue pas un conseil juridique. Relisez attentivement, complétez les champs entre [crochets], et consultez un·e avocat·e ou un·e délégué·e CareWatch en cas de doute.
                       </p>
                     </div>
                   )}
@@ -11940,7 +11940,7 @@ function LegalGuide() {
             </h3>
             <Card className="p-4 bg-orange-50 border-orange-100 mb-3">
               <p className="text-sm text-orange-900">
-                <strong>Le risque:</strong> la personne mise en cause peut porter plainte contre vous pour diffamation (art. 173 CP). Les tribunaux exigent une preuve de la vérité « totale, parfaite, indiscutable, complète et liée aux imputations dans toute leur portée ». C’est une exigence très élevée. Voici comment CareWatch™ vous protège.
+                <strong>Le risque:</strong> la personne mise en cause peut porter plainte contre vous pour diffamation (art. 173 CP). Les tribunaux exigent une preuve de la vérité « totale, parfaite, indiscutable, complète et liée aux imputations dans toute leur portée ». C’est une exigence très élevée. Voici comment CareWatch vous protège.
               </p>
             </Card>
             <div className="space-y-3">
@@ -11961,7 +11961,7 @@ function LegalGuide() {
                 {[
                   'Décrivez toujours des faits, jamais des jugements: écrivez « il m’a dit X » plutôt que « il est raciste »',
                   'Utiliser le conditionnel ou la forme subjective ("j\'ai ressenti", "il m\'a semblé")',
-                  'Ne jamais nommer publiquement un·e professionnel·le (le signalement CareWatch™ est anonymisé)',
+                  'Ne jamais nommer publiquement un·e professionnel·le (le signalement CareWatch est anonymisé)',
                   'Conserver toutes les preuves de vos affirmations',
                   'Agir dans un intérêt légitime, comme l’amélioration du système, et non par vengeance',
                   'Si la personne visée porte plainte contre vous, ne faites aucune déclaration sans avocat·e',
@@ -11999,7 +11999,7 @@ function LegalGuide() {
                 ))}
               </div>
               <div className="bg-indigo-50 rounded-xl p-3">
-                <p className="text-sm text-indigo-800"><strong>Que faire tout de suite:</strong> Documentez tout dans votre journal CareWatch™. Demandez une copie du dossier médical (art. 25 LPD). Contactez un·e avocat·e et le Centre LAVI. Utilisez le module PLAFA si un placement est craint.</p>
+                <p className="text-sm text-indigo-800"><strong>Que faire tout de suite:</strong> Documentez tout dans votre journal CareWatch. Demandez une copie du dossier médical (art. 25 LPD). Contactez un·e avocat·e et le Centre LAVI. Utilisez le module PLAFA si un placement est craint.</p>
               </div>
             </Card>
           </div>
@@ -12104,7 +12104,7 @@ function RightsView() {
     { title: 'Droit de refuser un traitement', desc: 'Vous pouvez refuser un traitement après information.' },
     { title: 'Droit d\'accès au dossier', desc: 'Consulter et obtenir une copie de votre dossier médical.' },
     { title: 'Droit de changer de soignant·e', desc: 'Demander un·e autre professionnel·le si vous n\'êtes pas à l\'aise.' },
-    { title: 'Droit de porter plainte', desc: 'Signaler tout manquement auprès de l\'établissement ou via CareWatch™.' },
+    { title: 'Droit de porter plainte', desc: 'Signaler tout manquement auprès de l\'établissement ou via CareWatch.' },
   ];
 
   return (
@@ -12153,7 +12153,7 @@ function HelpView() {
     { name: 'Caritas Genève', fullName: 'Caritas Genève', phone: '+41 22 708 04 44', desc: 'Aide sociale, accompagnement santé pour personnes précarisées', url: 'https://caritas-geneve.ch', city: 'Genève' },
     { name: 'CSP Genève', fullName: 'Centre Social Protestant', phone: '+41 22 807 27 07', desc: 'Consultations juridiques, aide sociale', url: 'https://csp.ch', city: 'Genève' },
     { name: 'Resilia (KimboCare)', fullName: 'Resilia, santé préventive en entreprise', phone: '', desc: 'Accès à des soins préventifs pour les collaborateurs, financé par l’employeur', url: 'https://resilia.kimbocare.com', city: 'Genève' },
-    { name: 'Convivens Lab', fullName: 'Convivens Lab (HES-SO)', phone: '', desc: 'Coordination technique & scientifique CareWatch™', url: 'https://convivens.ch', city: 'Genève' },
+    { name: 'Convivens Lab', fullName: 'Convivens Lab (HES-SO)', phone: '', desc: 'Coordination technique & scientifique CareWatch', url: 'https://convivens.ch', city: 'Genève' },
   ];
   const depuisBase = (type) => (ref && Array.isArray(ref.organisations) && ref.organisations.some(o => o.type === type)) ? ref.organisations.filter(o => o.type === type) : null;
   const urgences = (depuisBase('urgence') || []).length ? depuisBase('urgence').map(o => ({ name: o.nom, phone: o.telephone || '', desc: o.description || '' })) : urgencesEmbarquees;
@@ -12358,7 +12358,7 @@ function NewsView() {
   useScrollOnChange(activeTab);
   
   const newsEmbarquees = [
-    { id: 1, date: '28 jan 2026', title: 'Lancement de CareWatch™ en Suisse romande', summary: 'La plateforme participative pour l\'équité des soins est désormais accessible dans tous les cantons romands. Plus de 50 établissements sont déjà référencés.', source: 'CareWatch™', type: 'announcement' },
+    { id: 1, date: '28 jan 2026', title: 'Lancement de CareWatch en Suisse romande', summary: 'La plateforme participative pour l\'équité des soins est désormais accessible dans tous les cantons romands. Plus de 50 établissements sont déjà référencés.', source: 'CareWatch', type: 'announcement' },
     { id: 2, date: '15 jan 2026', title: 'Rapport OBSAN: Iniquités dans les expériences de soins en Suisse', summary: 'Cette étude propose une analyse des iniquités relatives à l\'expérience de la qualité des soins. Les résultats montrent des disparités significatives selon l\'origine des patient·e·s.', source: 'OBSAN', type: 'research', url: 'https://www.obsan.admin.ch/fr/publications/2023-iniquites-dans-les-experiences-des-soins-en-suisse' },
     { id: 3, date: '10 jan 2026', title: 'Swiss Health Network for Equity: Accès aux soins pour toutes et tous', summary: 'Le réseau publie des recommandations pour adapter les services cliniques aux besoins de certains groupes de patient·e·s et renforcer le pouvoir d’agir des personnes défavorisées.', source: 'SHNE', type: 'policy', url: 'https://www.health-equity-network.ch/fr/themen/chancengleichheit-im-gesundheitswesen' },
     { id: 4, date: '5 jan 2026', title: 'BAG/OFSP: Équité dans le système de santé suisse', summary: 'La Confédération rappelle que le système de santé doit permettre à chacun de bénéficier de prestations adaptées, indépendamment de son sexe, origine ou statut socio-économique.', source: 'BAG', type: 'policy', url: 'https://www.bag.admin.ch/bag/fr/home/strategie-und-politik/nationale-gesundheitsstrategien/gesundheitliche-chancengleichheit.html' },
@@ -12462,7 +12462,7 @@ function NewsView() {
       {activeTab === 'publications' && (
         <div className="space-y-4">
           <Card className="p-6 bg-indigo-50 border-indigo-100">
-            <h3 className="font-medium text-indigo-900 mb-2">Publications CareWatch™</h3>
+            <h3 className="font-medium text-indigo-900 mb-2">Publications CareWatch</h3>
             <p className="text-sm text-indigo-700 mb-4">Rapports et analyses de la plateforme</p>
             <div className="space-y-3">
               {[
@@ -12759,7 +12759,7 @@ function FormationsView() {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
-            _subject: `[CareWatch™] Inscription formation : ${formation.title}`,
+            _subject: `[CareWatch] Inscription formation : ${formation.title}`,
             _captcha: false,
             courriel_reponse: courrielInscription.trim(),
             formation: formation.title,
@@ -12793,7 +12793,7 @@ function FormationsView() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
-          _subject: `[CareWatch™] Inscription parcours : ${p.title}`,
+          _subject: `[CareWatch] Inscription parcours : ${p.title}`,
           _captcha: false,
           courriel_reponse: courrielInscription.trim(),
           parcours: p.title,
@@ -13490,7 +13490,7 @@ function AdminOpenData() {
     let data, filename;
     if (type === 'full') {
       data = {
-        metadata: { source: 'Export des données (administration CareWatch™)', date: new Date().toISOString(), version: '1.0' },
+        metadata: { source: 'Export des données (administration CareWatch)', date: new Date().toISOString(), version: '1.0' },
         institutions: DB.institutions,
         services: DB.services,
         cantons: DB.cantons.map(c => ({ code: c, name: DB.cantonNames[c] })),
@@ -13797,15 +13797,15 @@ function AboutPage() {
   return (
     <div className="p-4 md:p-8 max-w-3xl mx-auto">
       <Button variant="ghost" onClick={() => setView('landing')} icon={ChevronLeft} className="mb-4">Retour</Button>
-      <h2 className="text-2xl font-bold mb-3">À propos de CareWatch™</h2>
-      <p className="text-sm text-gray-500 mb-5 flex items-center gap-1.5"><Lock className="w-3.5 h-3.5 text-teal-600" /> CareWatch™ est indépendant, anonyme et gratuit. Il n’est lié à aucun établissement ni assureur.</p>
+      <h2 className="text-2xl font-bold mb-3">À propos de CareWatch</h2>
+      <p className="text-sm text-gray-500 mb-5 flex items-center gap-1.5"><Lock className="w-3.5 h-3.5 text-teal-600" /> CareWatch est indépendant, anonyme et gratuit. Il n’est lié à aucun établissement ni assureur.</p>
 
       <div className="space-y-6">
 
         {/* Qui sommes-nous, en premier */}
         <Card className="p-6">
           <h3 className="text-lg font-semibold mb-4 flex items-center gap-2"><Users className="w-5 h-5 text-indigo-600" /> Qui sommes-nous</h3>
-          <p className="text-gray-600 mb-4">CareWatch™ est la plateforme participative pour l’équité des soins en Suisse romande, portée par des organisations engagées pour l’équité.</p>
+          <p className="text-gray-600 mb-4">CareWatch est la plateforme participative pour l’équité des soins en Suisse romande, portée par des organisations engagées pour l’équité.</p>
           <p className="text-gray-600 mb-4">La plateforme couvre la Suisse romande. Les ressources détaillées sont disponibles pour <strong>Genève et Vaud</strong>, et seront étendues aux autres cantons.</p>
           <div className="space-y-3">
             {[
@@ -13848,7 +13848,7 @@ function AboutPage() {
           </p>
           <div className="p-4 rounded-xl bg-white/80 border border-teal-200 mb-5">
             <p className="text-lg text-teal-800 font-medium leading-relaxed">
-              CareWatch™ transforme ces expériences en indicateurs publics, en particulier pour les personnes migrantes, sans papiers ou en situation de précarité.
+              CareWatch transforme ces expériences en indicateurs publics, en particulier pour les personnes migrantes, sans papiers ou en situation de précarité.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -13869,7 +13869,7 @@ function AboutPage() {
         <Card className="p-6">
           <h3 className="text-lg font-semibold mb-3">Le constat</h3>
           <p className="text-gray-600 mb-3">Selon l’Observatoire suisse de la santé, dans l’accès aux soins, « les données disponibles par caractéristiques sociales sont très limitées » (<a href={CWP_SOURCES.burla2025.url} target="_blank" rel="noopener noreferrer" className="underline">Burla, Obsan, 2025, p. 72</a>).</p>
-          <p className="text-gray-600 mb-3">Chaque année, des milliers de personnes vivent des inégalités d’accès ou de qualité des soins, largement non documentées. CareWatch™ crée cette mémoire collective.</p>
+          <p className="text-gray-600 mb-3">Chaque année, des milliers de personnes vivent des inégalités d’accès ou de qualité des soins, largement non documentées. CareWatch crée cette mémoire collective.</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
             {[
               { label: 'Participatif', desc: 'Les usager·ère·s et professionnel·le·s documentent les réalités du terrain' },
@@ -13918,27 +13918,27 @@ function AboutPage() {
           <div className="space-y-4">
             <div className="p-4 bg-indigo-50 rounded-xl">
               <details><summary className="font-bold text-indigo-900 cursor-pointer">Magnet Recognition (États-Unis)</summary>
-              <p className="text-gray-700 leading-relaxed mt-2">Un hôpital « Magnet » est reconnu pour l’excellence de ses pratiques infirmières et la qualité de son environnement de travail. Le programme américain (ANCC) repose sur des indicateurs mesurables: satisfaction des patient·e·s, conditions de travail, résultats cliniques. Les hôpitaux Magnet affichent une meilleure sécurité des soins et fidélisent mieux leur personnel. CareWatch™ s’inspire de cette approche.</p>
+              <p className="text-gray-700 leading-relaxed mt-2">Un hôpital « Magnet » est reconnu pour l’excellence de ses pratiques infirmières et la qualité de son environnement de travail. Le programme américain (ANCC) repose sur des indicateurs mesurables: satisfaction des patient·e·s, conditions de travail, résultats cliniques. Les hôpitaux Magnet affichent une meilleure sécurité des soins et fidélisent mieux leur personnel. CareWatch s’inspire de cette approche.</p>
               <a href="https://www.nursingworld.org/organizational-programs/magnet/about-magnet/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:text-indigo-700 font-medium flex items-center gap-1 mt-2 text-sm">Programme Magnet (ANCC) <ExternalLink className="w-3.5 h-3.5" /></a></details>
             </div>
             <div className="p-4 bg-teal-50 rounded-xl">
               <details><summary className="font-bold text-teal-900 cursor-pointer">Learning Health Systems (Suisse)</summary>
-              <p className="text-gray-700 leading-relaxed mt-2">Un système de santé apprenant fonctionne en cycle: les données de la pratique sont analysées, transformées en connaissances, puis réinjectées dans les soins. CareWatch™ applique cette logique aux expériences des patient·e·s: chaque témoignage alimente des indicateurs qui aident les établissements à progresser.</p>
+              <p className="text-gray-700 leading-relaxed mt-2">Un système de santé apprenant fonctionne en cycle: les données de la pratique sont analysées, transformées en connaissances, puis réinjectées dans les soins. CareWatch applique cette logique aux expériences des patient·e·s: chaque témoignage alimente des indicateurs qui aident les établissements à progresser.</p>
               <a href="https://www.slhs.ch/en/" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:text-teal-700 font-medium flex items-center gap-1 mt-2 text-sm">Swiss Learning Health System (SLHS) <ExternalLink className="w-3.5 h-3.5" /></a></details>
             </div>
             <div className="p-4 bg-amber-50 rounded-xl">
               <details><summary className="font-bold text-amber-900 cursor-pointer">Microsystèmes cliniques (Suède)</summary>
-              <p className="text-gray-700 leading-relaxed mt-2">En Suède, la qualité des soins repose sur les microsystèmes cliniques: de petites équipes qui mesurent leurs résultats, repèrent les problèmes et changent leurs pratiques à leur échelle. CareWatch™ leur fournit des données par service, pas seulement par établissement.</p>
+              <p className="text-gray-700 leading-relaxed mt-2">En Suède, la qualité des soins repose sur les microsystèmes cliniques: de petites équipes qui mesurent leurs résultats, repèrent les problèmes et changent leurs pratiques à leur échelle. CareWatch leur fournit des données par service, pas seulement par établissement.</p>
               <a href="https://www.microsystemfestival.com/" target="_blank" rel="noopener noreferrer" className="text-amber-600 hover:text-amber-700 font-medium flex items-center gap-1 mt-2 text-sm">Qulturum, Microsystem Festival (Jönköping) <ExternalLink className="w-3.5 h-3.5" /></a></details>
             </div>
             <div className="p-4 bg-orange-50 rounded-xl">
               <details><summary className="font-bold text-orange-900 cursor-pointer">Care Quality Commission, CQC (Royaume-Uni)</summary>
-              <p className="text-gray-700 leading-relaxed mt-2">La CQC inspecte et évalue tous les services de santé d’Angleterre selon cinq critères: sûrs, efficaces, bienveillants, adaptés, bien gouvernés. Ses rapports sont publics. CareWatch™ s’inspire de cette transparence.</p>
+              <p className="text-gray-700 leading-relaxed mt-2">La CQC inspecte et évalue tous les services de santé d’Angleterre selon cinq critères: sûrs, efficaces, bienveillants, adaptés, bien gouvernés. Ses rapports sont publics. CareWatch s’inspire de cette transparence.</p>
               <a href="https://www.cqc.org.uk/" target="_blank" rel="noopener noreferrer" className="text-orange-700 hover:text-orange-800 font-medium flex items-center gap-1 mt-2 text-sm">Care Quality Commission (CQC) <ExternalLink className="w-3.5 h-3.5" /></a></details>
             </div>
             <div className="p-4 bg-emerald-50 rounded-xl">
               <details><summary className="font-bold text-emerald-900 cursor-pointer">Représentant·e·s des usager·ère·s (France)</summary>
-              <p className="text-gray-700 leading-relaxed mt-2">En France, des représentant·e·s des usager·ère·s siègent dans les instances hospitalières et rapportent à la Haute Autorité de Santé pour la certification des établissements. CareWatch™ transpose cette logique en Suisse: un rôle actif des usager·ère·s dans l’évaluation de l’équité.</p>
+              <p className="text-gray-700 leading-relaxed mt-2">En France, des représentant·e·s des usager·ère·s siègent dans les instances hospitalières et rapportent à la Haute Autorité de Santé pour la certification des établissements. CareWatch transpose cette logique en Suisse: un rôle actif des usager·ère·s dans l’évaluation de l’équité.</p>
               <a href="https://www.has-sante.fr/jcms/c_431816/fr/representation-des-usagers" target="_blank" rel="noopener noreferrer" className="text-emerald-600 hover:text-emerald-700 font-medium flex items-center gap-1 mt-2 text-sm">HAS, Représentation des usagers <ExternalLink className="w-3.5 h-3.5" /></a></details>
             </div>
           </div>
@@ -14283,7 +14283,7 @@ function FeedbackPage() {
   return (
     <div className="p-4 md:p-8 max-w-2xl mx-auto">
       <h2 className="text-2xl font-bold mb-2">Bug ou avis</h2>
-      <p className="text-gray-700 mb-2">CareWatch™ est en version de test. Vos retours nous aident à l’améliorer. Un bug, une idée ou une faute dans un texte, tout nous intéresse.</p>
+      <p className="text-gray-700 mb-2">CareWatch est en version de test. Vos retours nous aident à l’améliorer. Un bug, une idée ou une faute dans un texte, tout nous intéresse.</p>
       <p className="text-sm text-gray-600 mb-5">Ce formulaire sert aux retours sur le site. Pour raconter une expérience de soins, utilisez « Signaler une discrimination ». Évitez d’y écrire des noms de personnes ou des données de santé.</p>
       <Card className="p-5">
         <form onSubmit={envoyer} className="space-y-5">
@@ -14511,14 +14511,14 @@ function MethodologyPage() {
         </Card>
         <Card className="p-6 bg-blue-50 border-blue-200">
           <h3 className="font-semibold mb-3 text-blue-900">5. Cartographie de l'accès aux soins</h3>
-          <p className="text-blue-800 text-sm mb-3">Au-delà de l'équité de traitement, CareWatch™ documente l'équité d'accès selon quatre axes:</p>
+          <p className="text-blue-800 text-sm mb-3">Au-delà de l'équité de traitement, CareWatch documente l'équité d'accès selon quatre axes:</p>
           <ul className="list-disc pl-6 text-blue-700 space-y-1 text-sm">
             <li><strong>Équipements spécialisés</strong>, Disponibilité de plateaux techniques avancés (accès vasculaire écho-guidé, aphérèse, imagerie haute résolution)</li>
             <li><strong>Maladies rares et négligées</strong>: consultations spécialisées pour les maladies du sang (drépanocytose, thalassémie), maladies du tissu conjonctif (Ehlers-Danlos, Marfan), troubles neurodéveloppementaux (TSA, TDAH, troubles dys), maladies auto-immunes (lupus, polyarthrite rhumatoïde), conditions chroniques négligées (COVID long, endométriose, fibromyalgie, syndrome de fatigue chronique), recensées grâce à ERN EuroBloodNet, ORPHANET et kosek</li>
             <li><strong>Programmes pour les populations vulnérables</strong>, Soins dédiés aux personnes migrantes, sans-papiers, en situation de précarité, ou ayant des besoins spécifiques</li>
             <li><strong>Interprétariat et médiation</strong>, Services d'interprétariat communautaire (Appartenances, Interpret) et médiation interculturelle intégrée</li>
           </ul>
-          <p className="text-sm text-blue-600 mt-3 italic">Sources: sites institutionnels, ERN EuroBloodNet, ORPHANET Suisse, partenaires CareWatch™. Données vérifiées trimestriellement.</p>
+          <p className="text-sm text-blue-600 mt-3 italic">Sources: sites institutionnels, ERN EuroBloodNet, ORPHANET Suisse, partenaires CareWatch. Données vérifiées trimestriellement.</p>
         </Card>
         <Card className="p-6">
           <h3 className="font-semibold mb-3">6. Boucle d’amélioration avec les établissements</h3>
@@ -14573,7 +14573,7 @@ function FAQPage() {
   const faqs = [
     { q: 'Que faites-vous avec les données recueillies?', a: 'Chaque témoignage, positif ou négatif, alimente quatre usages: recueillir et structurer les expériences du terrain, produire des indicateurs d’équité publics librement accessibles, outiller le plaidoyer des associations partenaires, et offrir aux établissements un miroir pour s’améliorer. Seules des données regroupées sont publiées, jamais des témoignages individuels. L’établissement ne voit jamais votre signalement. Avant publication, l’équipe généralise les détails trop précis.' },
     { q: 'Peut-on aussi partager un retour positif?', a: 'Oui. Les retours positifs mettent en valeur les équipes qui font bien les choses et comptent dans la note d’équité de l’établissement. Utilisez le bouton « Partager un retour positif » depuis votre espace. Comme pour un signalement, vous restez anonyme. Votre identité n’est pas demandée. Vous ne la donnez que si vous le choisissez, par exemple en laissant votre adresse e-mail.' },
-    { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch™ ne vous demande pas votre identité : l\'accès se fait par un code d\'invitation anonyme. Votre adresse IP n\'est pas conservée avec votre témoignage ; une empreinte non réversible limite les abus pendant 24 heures. Votre code postal est vérifié dans votre navigateur puis effacé. L\'établissement ne reçoit que des chiffres d’ensemble. Si votre témoignage décrit une situation trop précise (petit service, date précise), les détails sont généralisés avant publication (voir question suivante).' },
+    { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch ne vous demande pas votre identité : l\'accès se fait par un code d\'invitation anonyme. Votre adresse IP n\'est pas conservée avec votre témoignage ; une empreinte non réversible limite les abus pendant 24 heures. Votre code postal est vérifié dans votre navigateur puis effacé. L\'établissement ne reçoit que des chiffres d’ensemble. Si votre témoignage décrit une situation trop précise (petit service, date précise), les détails sont généralisés avant publication (voir question suivante).' },
     { q: 'Comment empêchez-vous qu\'on me reconnaisse à travers mon témoignage ?', a: 'Même sans votre nom, plusieurs détails précis réunis (date, petit service, motif rare) pourraient permettre de deviner qui a témoigné. Avant toute publication, l’équipe de modération généralise donc les détails trop précis. Par exemple, « 3 février » devient « février 2026 », et « Unité 4B de médecine interne » devient « Médecine interne ». Une vérification automatique est en préparation: elle contrôlera que chaque combinaison de détails publiés correspond à au moins 5 personnes. Votre témoignage complet est conservé pour l’analyse statistique. Les données publiques sont toujours généralisées. Le risque qu’on vous reconnaisse devient très faible. Aucun système ne peut toutefois garantir un anonymat absolu.' },
     { q: 'Comment sont stockées les données?', a: 'Le site est hébergé chez Infomaniak à Genève (certifié ISO 27001). Les signalements sont enregistrés dans une base de données Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos par l\'hébergeur. La base contient : votre récit et son impact, le canton, l\'établissement et le service, le type d\'incident, les motifs perçus, le score de ressenti, le résultat de cohérence géographique, vos choix de suivi, ainsi que le numéro du signalement et l\'empreinte (hachage) de votre code personnel. Votre adresse e-mail et votre adresse IP n\'y sont pas conservées ; une empreinte non réversible de l\'IP sert uniquement à limiter les abus, 24 heures au plus. La notification à l\'équipe part depuis l\'hébergement suisse du site. Les données regroupées sont publiées en open data (licence CC BY 4.0). Le détail figure dans la politique de confidentialité, conforme à la nLPD.' },
     { q: 'Quels mécanismes de sécurité sont en place?', a: 'Chiffrement : toutes les communications sont chiffrées en transit (HTTPS) et la base de données est chiffrée au repos par l\'hébergeur. Anonymat : votre identité n\'est pas demandée, l\'anonymat fait partie de la conception. Code personnel haché : votre code n\'est jamais stocké en clair, seule son empreinte l\'est, et il est indispensable pour lire, modifier ou retirer un signalement. Accès cloisonné : la base n\'est pas accessible directement depuis le navigateur, seules des fonctions contrôlées le sont, et seule l\'équipe de modération, tenue au secret par contrat, lit les récits. Journal : chaque opération (envoi, modification, retrait) est journalisée avec le numéro du signalement, sans information sur la personne. Vérification locale : le code postal est traité uniquement dans votre navigateur et n\'est jamais envoyé. Protection contre les abus : limites de fréquence côté base. Le détail figure dans la politique de confidentialité.' },
@@ -14583,12 +14583,12 @@ function FAQPage() {
     { q: 'L\'établissement peut-il contester ?', a: 'Oui, chaque établissement peut contester un signalement avec des éléments factuels. Le but est d’aider l’établissement à s’améliorer. La contestation porte uniquement sur des données anonymisées. L’établissement ne sait jamais qui a témoigné et ne peut pas vous identifier.' },
     { q: 'Comment un établissement est-il évalué?', a: 'Par une note d’équité de 0 à 100, calculée automatiquement à partir des seuls témoignages vérifiés par la modération, et seulement à partir de 5 témoignages vérifiés. La discrimination vécue en moyenne compte pour 70 % (questionnaire DMS: moins il y en a, plus la note est haute). La part de retours positifs compte pour 30 %. La formule est publique, sur la page Méthodologie, sans pondération cachée.' },
     { q: 'Qui peut accéder aux données?', a: 'Les données regroupées sont publiées en données ouvertes (licence CC BY 4.0). Tout le monde peut les utiliser: chercheur·euse·s, journalistes, associations, citoyen·ne·s. Les signalements individuels restent strictement anonymes et ne sont jamais publiés tels quels.' },
-    { q: 'Professionnel·le de santé, suis-je exposé·e à des représailles?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication, et votre employeur ne voit que des indicateurs globaux. De plus, le droit suisse protège les lanceurs et lanceuses d\'alerte : le CO art. 328 impose à l\'employeur de protéger votre personnalité, et le CO art. 336 qualifie d\'abusif tout licenciement faisant suite à un signalement de bonne foi. CareWatch™ vous fournit les bases légales et peut vous orienter vers un·e délégué·e pour vous accompagner.' },
-    { q: "À quoi sert le module « Accès aux soins »?", a: "En plus de documenter comment les patient·e·s sont traité·e·s, CareWatch™ recense l’accès aux soins spécialisés: équipements (par exemple pose de voie veineuse écho-guidée ou aphérèse), consultations pour les maladies rares (par exemple drépanocytose ou thalassémie), programmes pour les personnes vulnérables (personnes migrantes, sans papiers) et services d’interprétariat. Le but est de savoir si l’on est bien traité·e et si les soins dont on a besoin existent là où l’on vit." },
+    { q: 'Professionnel·le de santé, suis-je exposé·e à des représailles?', a: 'Non. Votre identité n\'est jamais demandée et votre adresse IP n\'est pas conservée avec votre témoignage. Les détails trop précis sont généralisés avant publication, et votre employeur ne voit que des indicateurs globaux. De plus, le droit suisse protège les lanceurs et lanceuses d\'alerte : le CO art. 328 impose à l\'employeur de protéger votre personnalité, et le CO art. 336 qualifie d\'abusif tout licenciement faisant suite à un signalement de bonne foi. CareWatch vous fournit les bases légales et peut vous orienter vers un·e délégué·e pour vous accompagner.' },
+    { q: "À quoi sert le module « Accès aux soins »?", a: "En plus de documenter comment les patient·e·s sont traité·e·s, CareWatch recense l’accès aux soins spécialisés: équipements (par exemple pose de voie veineuse écho-guidée ou aphérèse), consultations pour les maladies rares (par exemple drépanocytose ou thalassémie), programmes pour les personnes vulnérables (personnes migrantes, sans papiers) et services d’interprétariat. Le but est de savoir si l’on est bien traité·e et si les soins dont on a besoin existent là où l’on vit." },
     { q: 'D\'où proviennent les données d\'accès aux soins ?', a: 'Les informations proviennent des sites institutionnels des établissements, des réseaux européens de référence (ERN EuroBloodNet), d\'ORPHANET Suisse et de nos partenaires. Elles sont vérifiées régulièrement et mises à jour par notre équipe indépendante. Consulter ces données ne laisse aucune trace, votre navigation est anonyme.' },
-    { q: 'Les maladies rares et négligées ont-elles leur place dans CareWatch?', a: 'Oui. L’accès aux soins spécialisés est un enjeu majeur d’équité. Cela concerne les maladies du sang comme la drépanocytose, les syndromes d’Ehlers-Danlos (délai de diagnostic de 10 à 15 ans), l’endométriose (7 à 10 ans), le COVID long (feuille de route de l’Office fédéral de la santé publique en cours, peu de consultations dédiées), la polyarthrite rhumatoïde (souvent plus de 3 consultations avant le diagnostic), le trouble du déficit de l’attention (TDAH) chez l’adulte (sous-diagnostiqué chez les femmes), les troubles du spectre de l’autisme (listes d’attente de 12 à 24 mois) ou le syndrome de fatigue chronique (presque aucun spécialiste en Suisse). Rendre cette information visible est un premier pas vers l’équité. La liste de ces consultations se consulte de façon anonyme sur CareWatch™.' },
-    { q: 'Quelles extensions sont prévues pour la plateforme?', a: 'CareWatch™ évolue par phases. Phase 1 (actuelle) : établissements hospitaliers et cliniques de Suisse romande, avec précision au niveau du service, département, consultation ou unité. Phase 2 : offices AI, bureaux d\'expertise des assurances, institutions sociales et de protection de l\'enfance (SPMi, DGEJ, APEA/KESB), et services de soins à domicile (IMAD, CMS Vaud, etc.). Phase 3 : cabinets et professionnel·le·s de santé pluri-disciplinaires (physiothérapie, ergothérapie, ostéopathie, chiropraxie). L\'objectif est de couvrir l\'ensemble du parcours de soins, pas seulement l\'hôpital, avec les mêmes garanties de protection de l\'identité à chaque étape.' },
-    { q: 'Les hôpitaux n\'ont-ils pas déjà un système de signalement ?', a: 'Si. Chaque hôpital suisse dispose d’un système interne (CIRS, Critical Incident Reporting System). Ces systèmes ont toutefois des limites bien documentées. Au Royaume-Uni, le scandale de Mid Staffordshire (2005-2009) a montré que les signalements internes ne fonctionnent pas quand la culture de l’institution décourage la parole: des centaines de décès évitables n’avaient jamais été signalés. De plus, les systèmes internes ne couvrent pas les discriminations vécues. Personne ne remplit un formulaire CIRS pour signaler qu’on l’a fait attendre plus longtemps à cause de son accent. CareWatch™ est complémentaire: externe, indépendant, anonymisé (détails généralisés) et centré sur l’équité. Il mesure des aspects absents des dispositifs internes.' },
+    { q: 'Les maladies rares et négligées ont-elles leur place dans CareWatch?', a: 'Oui. L’accès aux soins spécialisés est un enjeu majeur d’équité. Cela concerne les maladies du sang comme la drépanocytose, les syndromes d’Ehlers-Danlos (délai de diagnostic de 10 à 15 ans), l’endométriose (7 à 10 ans), le COVID long (feuille de route de l’Office fédéral de la santé publique en cours, peu de consultations dédiées), la polyarthrite rhumatoïde (souvent plus de 3 consultations avant le diagnostic), le trouble du déficit de l’attention (TDAH) chez l’adulte (sous-diagnostiqué chez les femmes), les troubles du spectre de l’autisme (listes d’attente de 12 à 24 mois) ou le syndrome de fatigue chronique (presque aucun spécialiste en Suisse). Rendre cette information visible est un premier pas vers l’équité. La liste de ces consultations se consulte de façon anonyme sur CareWatch.' },
+    { q: 'Quelles extensions sont prévues pour la plateforme?', a: 'CareWatch évolue par phases. Phase 1 (actuelle) : établissements hospitaliers et cliniques de Suisse romande, avec précision au niveau du service, département, consultation ou unité. Phase 2 : offices AI, bureaux d\'expertise des assurances, institutions sociales et de protection de l\'enfance (SPMi, DGEJ, APEA/KESB), et services de soins à domicile (IMAD, CMS Vaud, etc.). Phase 3 : cabinets et professionnel·le·s de santé pluri-disciplinaires (physiothérapie, ergothérapie, ostéopathie, chiropraxie). L\'objectif est de couvrir l\'ensemble du parcours de soins, pas seulement l\'hôpital, avec les mêmes garanties de protection de l\'identité à chaque étape.' },
+    { q: 'Les hôpitaux n\'ont-ils pas déjà un système de signalement ?', a: 'Si. Chaque hôpital suisse dispose d’un système interne (CIRS, Critical Incident Reporting System). Ces systèmes ont toutefois des limites bien documentées. Au Royaume-Uni, le scandale de Mid Staffordshire (2005-2009) a montré que les signalements internes ne fonctionnent pas quand la culture de l’institution décourage la parole: des centaines de décès évitables n’avaient jamais été signalés. De plus, les systèmes internes ne couvrent pas les discriminations vécues. Personne ne remplit un formulaire CIRS pour signaler qu’on l’a fait attendre plus longtemps à cause de son accent. CareWatch est complémentaire: externe, indépendant, anonymisé (détails généralisés) et centré sur l’équité. Il mesure des aspects absents des dispositifs internes.' },
   ];
 
   return (
@@ -14605,7 +14605,7 @@ function FAQPage() {
       </div>
       <Card className="p-6 bg-teal-50 border-teal-200 mt-6">
         <h3 className="font-semibold text-teal-900 mb-2">Une question non traitée ici?</h3>
-        <p className="text-teal-700 mb-4">L'équipe CareWatch™ est disponible pour répondre à toute question.</p>
+        <p className="text-teal-700 mb-4">L'équipe CareWatch est disponible pour répondre à toute question.</p>
         <a href="mailto:contact@carewat.ch" className="inline-flex items-center gap-2 px-5 py-2.5 bg-teal-600 hover:bg-teal-700 text-white font-semibold rounded-xl transition-colors">
           <Mail className="w-4 h-4" /> Contacter l'équipe
         </a>
@@ -15752,7 +15752,7 @@ function OpenDataPage({ integre }) {
         </Bloc>
 
         <Bloc titre="5. Licence et bonnes pratiques">
-          <p className="text-sm text-gray-600 mb-2"><strong>Licence Creative Commons BY 4.0</strong> : réutilisation libre, y compris commerciale, avec attribution « CareWatch™, carewat.ch ».</p>
+          <p className="text-sm text-gray-600 mb-2"><strong>Licence Creative Commons BY 4.0</strong> : réutilisation libre, y compris commerciale, avec attribution « CareWatch, carewat.ch ».</p>
           <p className="text-sm text-gray-600">N’essayez pas de réidentifier des personnes à partir de ces données: c’est contraire à la licence, à la loi sur la protection des données et à l’esprit de la plateforme. Les seuils de publication existent pour cela.</p>
         </Bloc>
       </div>
@@ -15769,7 +15769,7 @@ const PRIVACY_MAJ = '2 septembre 2026';
 
 const PRIVACY_SECTIONS = [
   { title: '1. Qui est responsable du traitement?', body: [
-    'CareWatch™ est une plateforme participative indépendante, sans but lucratif, actif en Suisse romande. Le responsable du traitement au sens de la loi fédérale sur la protection des données (nLPD) est: [nom de l’entité ou de la personne responsable], [adresse postale]. Pour toute question relative à vos données: contact@carewat.ch.',
+    'CareWatch est une plateforme participative indépendante, sans but lucratif, actif en Suisse romande. Le responsable du traitement au sens de la loi fédérale sur la protection des données (nLPD) est: [nom de l’entité ou de la personne responsable], [adresse postale]. Pour toute question relative à vos données: contact@carewat.ch.',
     'Cette politique s’applique au site carewat.ch et à ses sous-pages. Si un terme technique vous échappe, écrivez-nous: nous répondons en langage clair.',
   ]},
   { title: '2. Notre principe: le minimum de données', body: [
@@ -15798,7 +15798,7 @@ const PRIVACY_SECTIONS = [
     'Site web: hébergé par Infomaniak Network SA, Genève (Suisse).',
     'Base de données des signalements: Supabase, projet hébergé à Zurich (Suisse, centre de données AWS eu-central-2). Supabase Inc. (États-Unis) fournit le service et agit comme sous-traitant, lié par un contrat de traitement des données. Les requêtes transitent par un réseau de distribution (Cloudflare) qui peut journaliser temporairement des métadonnées techniques, dont l’adresse IP, à des fins de sécurité.',
     'Notification à l’équipe: le contenu du signalement et, le cas échéant, votre adresse e-mail sont acheminés vers contact@carewat.ch par un courriel émis depuis l’hébergement Infomaniak du site, en Suisse. Aucun service tiers hors de Suisse n’intervient dans cette notification.',
-    'Accès humain: uniquement les membres de l’équipe CareWatch™ chargés de la modération, tenus au secret par contrat. Les établissements ne reçoivent que des éléments dépersonnalisés et regroupés, jamais votre récit. Nous ne vendons ni ne louons aucune donnée.',
+    'Accès humain: uniquement les membres de l’équipe CareWatch chargés de la modération, tenus au secret par contrat. Les établissements ne reçoivent que des éléments dépersonnalisés et regroupés, jamais votre récit. Nous ne vendons ni ne louons aucune donnée.',
   ]},
   { title: '8. Vos droits, et comment les exercer sans compte', body: [
     'Avec le numéro de signalement et le code personnel reçus à la fin de l’envoi, vous pouvez à tout moment, dans « Mes témoignages » puis « Gérer mon signalement »: consulter l’état de votre signalement, modifier chacune de vos autorisations, ou le retirer. Le retrait efface immédiatement le récit, l’impact, les réponses au questionnaire et les motifs. Seuls le numéro, le statut « retiré » et la date subsistent, comme trace de la suppression.',
@@ -15840,12 +15840,12 @@ const PRIVACY_SECTIONS = [
 ];
 
 const LEGAL_SECTIONS = [
-  { title: 'Éditeur', body: ['CareWatch™, [forme juridique et adresse postale], contact@carewat.ch. Responsable de la publication: [nom].'] },
+  { title: 'Éditeur', body: ['CareWatch, [forme juridique et adresse postale], contact@carewat.ch. Responsable de la publication: [nom].'] },
   { title: 'Hébergement', body: ['Site: Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève. Base de données: Supabase (voir la section 7 de la politique de confidentialité).'] },
-  { title: 'Nature du service', body: ['CareWatch™ recueille des témoignages d’expérience de soins et publie des chiffres d’ensemble. Il ne constitue ni un service d’urgence, ni un conseil médical ou juridique, ni une autorité de plainte. En cas d’urgence, composez le 144 (urgences médicales) ou le 117 (police). Pour une écoute, le 143 (La Main Tendue); pour toute violence subie, le 142 (ligne nationale d’aide aux victimes, gratuite et confidentielle, 24h/24).'] },
+  { title: 'Nature du service', body: ['CareWatch recueille des témoignages d’expérience de soins et publie des chiffres d’ensemble. Il ne constitue ni un service d’urgence, ni un conseil médical ou juridique, ni une autorité de plainte. En cas d’urgence, composez le 144 (urgences médicales) ou le 117 (police). Pour une écoute, le 143 (La Main Tendue); pour toute violence subie, le 142 (ligne nationale d’aide aux victimes, gratuite et confidentielle, 24h/24).'] },
   { title: 'Modération et droit de réponse', body: ['Chaque témoignage peut être lu par l’équipe dans les 72 heures. Les éléments permettant d’identifier une personne tierce sont retirés ou généralisés avant toute agrégation. L’établissement concerné peut apporter son point de vue sur des éléments dépersonnalisés. Un signalement délibérément faux peut engager la responsabilité de son auteur·e (art. 173 ss CP).'] },
-  { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch™ et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY 4.0: réutilisation libre, y compris commerciale, avec attribution.'] },
-  { title: 'Responsabilité', body: ['Les témoignages reflètent le vécu de leurs auteur·e·s. CareWatch™ n’en garantit pas l’exactitude factuelle et n’en tire aucune accusation individuelle. Les évaluations d’établissement affichées pendant la phase alpha sont des données de démonstration.'] },
+  { title: 'Propriété intellectuelle et licence des données', body: ['Les textes, la marque CareWatch et le code du site sont protégés. Les données regroupées publiées dans les données ouvertes sont mises à disposition sous licence Creative Commons BY 4.0: réutilisation libre, y compris commerciale, avec attribution.'] },
+  { title: 'Responsabilité', body: ['Les témoignages reflètent le vécu de leurs auteur·e·s. CareWatch n’en garantit pas l’exactitude factuelle et n’en tire aucune accusation individuelle. Les évaluations d’établissement affichées pendant la phase alpha sont des données de démonstration.'] },
   { title: 'Droit applicable et for', body: ['Droit suisse. For: [siège de l’entité].'] },
 ];
 
@@ -16002,7 +16002,7 @@ function PublicPage() {
   const { view } = useApp();
   useEffect(() => {
     const nom = CW_TITRES_PUBLICS[String(view).replace(/-public$/, '')];
-    if (nom) document.title = nom + ' · CareWatch™';
+    if (nom) document.title = nom + ' · CareWatch';
   }, [view]);
   return <main id="contenu" tabIndex={-1} style={{ outline: 'none' }}><PublicPageContenu /></main>;
 }
@@ -16037,7 +16037,7 @@ function PublicPageContenu() {
             <button onClick={() => setView('landing')} aria-label="Retour à l’accueil CareWatch" className="flex justify-center mb-4 hover:opacity-80 transition-opacity">
               <Logo size="xl" />
             </button>
-            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">CareWatch™</h1>
+            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">CareWatch</h1>
             <p className="text-lg text-teal-600 font-medium mb-4">Plateforme participative pour l'équité des soins</p>
             <p className="text-gray-600 max-w-2xl mx-auto">Une plateforme citoyenne et indépendante pour documenter, mesurer et améliorer l'équité dans les établissements de santé en Suisse romande.</p>
           </div>
@@ -16084,10 +16084,7 @@ function PublicPageContenu() {
               { icon: TrendingUp, title: 'Constructive', desc: 'L’objectif est d’aider chaque établissement à améliorer l’équité de ses soins.', color: 'indigo' },
             ].map(item => (
               <Card key={item.title} className="p-5">
-                <div className="flex items-start gap-3">
-                  <div className={`w-10 h-10 rounded-lg bg-${item.color}-100 flex items-center justify-center flex-shrink-0`}>
-                    <item.icon className={`w-5 h-5 text-${item.color}-600`} />
-                  </div>
+                <div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">{item.title}</h3>
                     <p className="text-sm text-gray-600">{item.desc}</p>
@@ -16103,27 +16100,27 @@ function PublicPageContenu() {
             <div className="space-y-5">
               <div className="p-5 bg-indigo-50 rounded-xl">
                 <details><summary className="font-bold text-indigo-900 text-lg cursor-pointer">Magnet Recognition (États-Unis)</summary>
-                <p className="text-gray-700 leading-relaxed mt-2">Un hôpital « Magnet » est reconnu pour l’excellence de ses pratiques infirmières et la qualité de son environnement de travail. Le programme américain (ANCC) repose sur des indicateurs mesurables: satisfaction des patient·e·s, conditions de travail, résultats cliniques. Les hôpitaux Magnet affichent une meilleure sécurité des soins et fidélisent mieux leur personnel. CareWatch™ s’inspire de cette approche.</p>
+                <p className="text-gray-700 leading-relaxed mt-2">Un hôpital « Magnet » est reconnu pour l’excellence de ses pratiques infirmières et la qualité de son environnement de travail. Le programme américain (ANCC) repose sur des indicateurs mesurables: satisfaction des patient·e·s, conditions de travail, résultats cliniques. Les hôpitaux Magnet affichent une meilleure sécurité des soins et fidélisent mieux leur personnel. CareWatch s’inspire de cette approche.</p>
                 <a href="https://www.nursingworld.org/organizational-programs/magnet/about-magnet/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:text-indigo-700 font-medium flex items-center gap-1 mt-2">Programme Magnet (ANCC) <ExternalLink className="w-4 h-4" /></a></details>
               </div>
               <div className="p-5 bg-teal-50 rounded-xl">
                 <details><summary className="font-bold text-teal-900 text-lg cursor-pointer">Learning Health Systems (Suisse)</summary>
-                <p className="text-gray-700 leading-relaxed mt-2">Un système de santé apprenant fonctionne en cycle: les données de la pratique sont analysées, transformées en connaissances, puis réinjectées dans les soins. CareWatch™ applique cette logique aux expériences des patient·e·s: chaque témoignage alimente des indicateurs qui aident les établissements à progresser.</p>
+                <p className="text-gray-700 leading-relaxed mt-2">Un système de santé apprenant fonctionne en cycle: les données de la pratique sont analysées, transformées en connaissances, puis réinjectées dans les soins. CareWatch applique cette logique aux expériences des patient·e·s: chaque témoignage alimente des indicateurs qui aident les établissements à progresser.</p>
                 <a href="https://www.slhs.ch/en/" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:text-teal-700 font-medium flex items-center gap-1 mt-2">Swiss Learning Health System (SLHS) <ExternalLink className="w-4 h-4" /></a></details>
               </div>
               <div className="p-5 bg-amber-50 rounded-xl">
                 <details><summary className="font-bold text-amber-900 text-lg cursor-pointer">Microsystèmes cliniques (Suède)</summary>
-                <p className="text-gray-700 leading-relaxed mt-2">En Suède, la qualité des soins repose sur les microsystèmes cliniques: de petites équipes qui mesurent leurs résultats, repèrent les problèmes et changent leurs pratiques à leur échelle. CareWatch™ leur fournit des données par service, pas seulement par établissement.</p>
+                <p className="text-gray-700 leading-relaxed mt-2">En Suède, la qualité des soins repose sur les microsystèmes cliniques: de petites équipes qui mesurent leurs résultats, repèrent les problèmes et changent leurs pratiques à leur échelle. CareWatch leur fournit des données par service, pas seulement par établissement.</p>
                 <a href="https://www.microsystemfestival.com/" target="_blank" rel="noopener noreferrer" className="text-amber-600 hover:text-amber-700 font-medium flex items-center gap-1 mt-2">Qulturum, Microsystem Festival (Jönköping) <ExternalLink className="w-4 h-4" /></a></details>
               </div>
               <div className="p-5 bg-orange-50 rounded-xl">
                 <details><summary className="font-bold text-orange-900 text-lg cursor-pointer">Care Quality Commission, CQC (Royaume-Uni)</summary>
-                <p className="text-gray-700 leading-relaxed mt-2">La CQC inspecte et évalue tous les services de santé d’Angleterre selon cinq critères: sûrs, efficaces, bienveillants, adaptés, bien gouvernés. Ses rapports sont publics. CareWatch™ s’inspire de cette transparence.</p>
+                <p className="text-gray-700 leading-relaxed mt-2">La CQC inspecte et évalue tous les services de santé d’Angleterre selon cinq critères: sûrs, efficaces, bienveillants, adaptés, bien gouvernés. Ses rapports sont publics. CareWatch s’inspire de cette transparence.</p>
                 <a href="https://www.cqc.org.uk/" target="_blank" rel="noopener noreferrer" className="text-orange-700 hover:text-orange-800 font-medium flex items-center gap-1 mt-2">Care Quality Commission (CQC) <ExternalLink className="w-4 h-4" /></a></details>
               </div>
               <div className="p-5 bg-emerald-50 rounded-xl">
                 <details><summary className="font-bold text-emerald-900 text-lg cursor-pointer">Représentant·e·s des usager·ère·s (France)</summary>
-                <p className="text-gray-700 leading-relaxed mt-2">En France, des représentant·e·s des usager·ère·s siègent dans les instances hospitalières et rapportent à la Haute Autorité de Santé pour la certification des établissements. CareWatch™ transpose cette logique en Suisse: un rôle actif des usager·ère·s dans l’évaluation de l’équité.</p>
+                <p className="text-gray-700 leading-relaxed mt-2">En France, des représentant·e·s des usager·ère·s siègent dans les instances hospitalières et rapportent à la Haute Autorité de Santé pour la certification des établissements. CareWatch transpose cette logique en Suisse: un rôle actif des usager·ère·s dans l’évaluation de l’équité.</p>
                 <a href="https://www.has-sante.fr/jcms/c_431816/fr/representation-des-usagers" target="_blank" rel="noopener noreferrer" className="text-emerald-600 hover:text-emerald-700 font-medium flex items-center gap-1 mt-2">HAS, Représentation des usagers <ExternalLink className="w-4 h-4" /></a></details>
               </div>
             </div>
@@ -16138,7 +16135,7 @@ function PublicPageContenu() {
               </div>
               <div>
                 <h2 className="text-xl font-bold text-blue-900 mb-2">Au-delà du traitement: l'accès aux soins</h2>
-                <p className="text-blue-800 mb-3">CareWatch™ documente aussi l’accès aux soins: les soins nécessaires sont-ils accessibles là où les personnes vivent?</p>
+                <p className="text-blue-800 mb-3">CareWatch documente aussi l’accès aux soins: les soins nécessaires sont-ils accessibles là où les personnes vivent?</p>
               </div>
             </div>
             <p className="text-sm text-blue-700 mb-3">Notre module « Accès aux soins spécialisés » cartographie quatre dimensions essentielles:</p>
@@ -16277,7 +16274,7 @@ function PublicPageContenu() {
             </div>
           </Card>
 
-          {/* Positionnement : ce que CareWatch™ n'est pas */}
+          {/* Positionnement : ce que CareWatch n'est pas */}
           <Card className="p-6 md:p-8 mb-6 bg-amber-50 border-amber-200">
             <div className="flex items-start gap-4 mb-4">
               <div className="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center flex-shrink-0">
@@ -16301,11 +16298,11 @@ function PublicPageContenu() {
                 <p className="text-sm text-gray-700">Interne à l'institution. Piloté par l'hôpital. Couvre les événements cliniques indésirables. Données non publiques.</p>
               </div>
               <div className="p-3 bg-white rounded-xl border border-teal-200">
-                <p className="text-sm font-bold text-teal-800 uppercase mb-1">CareWatch™ / Qualité des soins</p>
+                <p className="text-sm font-bold text-teal-800 uppercase mb-1">CareWatch / Qualité des soins</p>
                 <p className="text-sm text-gray-700">Externe et indépendant. Initié par l'usager·ère. Couvre les discriminations vécues dans l'expérience de soins. Données regroupées publiques.</p>
               </div>
             </div>
-            <p className="text-sm text-amber-800">Si un·e patient·e se sent traité·e différemment à cause de son origine, de son accent ou de son assurance, aucun formulaire CIRS ne retient cette expérience. CareWatch™ documente les angles morts des dispositifs actuels.</p>
+            <p className="text-sm text-amber-800">Si un·e patient·e se sent traité·e différemment à cause de son origine, de son accent ou de son assurance, aucun formulaire CIRS ne retient cette expérience. CareWatch documente les angles morts des dispositifs actuels.</p>
           </Card>
 
           {/* DMS */}
@@ -16345,7 +16342,7 @@ function PublicPageContenu() {
                 <p className="text-sm text-purple-600">La question « selon vous, pour quelle raison? »</p>
               </div>
             </div>
-            <p className="text-gray-600 mb-3">Quand on ressent une discrimination, la cause est souvent difficile à identifier: mon accent, ma couleur de peau, ma maladie? CareWatch™ invite à indiquer les <strong>motifs perçus</strong>, sans preuve à fournir et au conditionnel.</p>
+            <p className="text-gray-600 mb-3">Quand on ressent une discrimination, la cause est souvent difficile à identifier: mon accent, ma couleur de peau, ma maladie? CareWatch invite à indiquer les <strong>motifs perçus</strong>, sans preuve à fournir et au conditionnel.</p>
             <p className="text-gray-600 mb-4">En croisant des centaines de témoignages, ces perceptions révèlent des tendances collectives et orientent la prévention.</p>
             
             <div className="bg-purple-50 rounded-xl p-4 mb-4">
@@ -16506,7 +16503,7 @@ function PublicPageContenu() {
           { q: 'Combien de temps prend un signalement?', a: 'Entre 5 et 10 minutes. Le formulaire est guidé, anonyme, à votre rythme, vous pouvez prendre votre temps. L\'enregistrement vocal est aussi disponible si vous préférez raconter votre expérience oralement.' },
           { q: 'Puis-je modifier mon signalement après l\'avoir envoyé ?', a: 'Oui, à tout moment, avec le numéro et le code personnel reçus à la fin de l\'envoi. Dans « Mes témoignages », le bouton Modifier permet de corriger la description et l\'impact ; le témoignage repasse ensuite en relecture par l\'équipe. Vous pouvez aussi modifier vos autorisations ou retirer le témoignage dans « Gérer mon signalement ». Le numéro et le code suffisent.' },
           { q: 'Que se passe-t-il si je fais un faux signalement?', a: 'Les faux signalements sont détectables grâce à nos mécanismes de vérification (cohérence géographique, patterns suspects). Cette rigueur protège à la fois les établissements et les témoins de bonne foi : plus les données sont fiables, plus votre témoignage a du poids. Un signalement honnête, même subjectif, n\'est jamais considéré comme abusif. Votre témoignage est protégé et votre anonymat garanti.' },
-          { q: 'Les hôpitaux n\'ont-ils pas déjà un système de signalement ?', a: 'Si. Chaque hôpital suisse dispose d\'un système interne (CIRS). Mais ces systèmes présentent des limites bien documentées : au Royaume-Uni, le scandale de Mid Staffordshire a montré que des centaines de décès évitables n\'avaient jamais été signalés en interne, car la culture institutionnelle décourageait la parole. De plus, aucun formulaire interne ne couvre les discriminations vécues. CareWatch™ est complémentaire : externe, indépendant, anonymisé (détails généralisés), centré sur l\'équité de l\'expérience de soins.' },
+          { q: 'Les hôpitaux n\'ont-ils pas déjà un système de signalement ?', a: 'Si. Chaque hôpital suisse dispose d\'un système interne (CIRS). Mais ces systèmes présentent des limites bien documentées : au Royaume-Uni, le scandale de Mid Staffordshire a montré que des centaines de décès évitables n\'avaient jamais été signalés en interne, car la culture institutionnelle décourageait la parole. De plus, aucun formulaire interne ne couvre les discriminations vécues. CareWatch est complémentaire : externe, indépendant, anonymisé (détails généralisés), centré sur l\'équité de l\'expérience de soins.' },
         ]
       },
       {
@@ -16524,9 +16521,9 @@ function PublicPageContenu() {
         icon: Shield,
         color: 'indigo',
         items: [
-          { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch™ ne vous demande pas votre identité. L\'accès se fait par code d\'invitation, et votre adresse IP n\'est pas conservée avec votre témoignage. Le code postal est vérifié dans votre navigateur, sans être transmis. Votre récit, lui, est enregistré pour être lu par l\'équipe ; vous pouvez le retirer à tout moment avec votre numéro et votre code personnel. Avant publication, l\'équipe de modération généralise les détails trop spécifiques : par exemple, « 3 février » devient « février 2026 », ou « Unité 4B » devient « Médecine interne ». Un témoignage ne peut ainsi pas être relié à une seule personne.' },
+          { q: 'Mes données sont-elles anonymes?', a: 'Oui. CareWatch ne vous demande pas votre identité. L\'accès se fait par code d\'invitation, et votre adresse IP n\'est pas conservée avec votre témoignage. Le code postal est vérifié dans votre navigateur, sans être transmis. Votre récit, lui, est enregistré pour être lu par l\'équipe ; vous pouvez le retirer à tout moment avec votre numéro et votre code personnel. Avant publication, l\'équipe de modération généralise les détails trop spécifiques : par exemple, « 3 février » devient « février 2026 », ou « Unité 4B » devient « Médecine interne ». Un témoignage ne peut ainsi pas être relié à une seule personne.' },
           { q: 'Comment sont stockées et sécurisées les données?', a: 'Site hébergé chez Infomaniak à Genève (ISO 27001) ; base des signalements chez Supabase, à Zurich (Suisse, centre de données AWS eu-central-2), chiffrée au repos. Communications chiffrées (HTTPS). Anonymat intégré dès la conception. Code personnel stocké uniquement sous forme d\'empreinte. Base inaccessible directement depuis le navigateur. Journal des opérations sans donnée personnelle. Politique de confidentialité conforme à la nLPD en pied de page.' },
-          { q: 'Qui a accès aux signalements?', a: 'Uniquement l\'équipe de modération CareWatch™, sous strict accord de confidentialité. Les données publiques sont toujours des chiffres d’ensemble anonymes. Aucun signalement individuel n\'est publié. L\'établissement n\'en reçoit aucun. Même l\'équipe de modération ne peut pas vous identifier.' },
+          { q: 'Qui a accès aux signalements?', a: 'Uniquement l\'équipe de modération CareWatch, sous strict accord de confidentialité. Les données publiques sont toujours des chiffres d’ensemble anonymes. Aucun signalement individuel n\'est publié. L\'établissement n\'en reçoit aucun. Même l\'équipe de modération ne peut pas vous identifier.' },
           { q: 'Comment sont utilisées les données?', a: 'Pour calculer les évaluations des établissements, alimenter la recherche sur l’équité des soins et informer les politiques publiques. Toutes les données publiées sont des chiffres d’ensemble anonymes. Aucun témoignage n’est publié individuellement, et les détails sont généralisés. Licence CC BY 4.0.' },
         ]
       },
@@ -16536,7 +16533,7 @@ function PublicPageContenu() {
         color: 'amber',
         items: [
           { q: 'Comment sont calculées les notes des établissements?', a: 'Le niveau (Exemplaire, Satisfaisant, À améliorer, Insuffisant) découle directement de la note d’équité: 75 et plus, 50 à 74, 25 à 49, moins de 25. La note n’est calculée qu’à partir de 5 témoignages vérifiés, selon la seule formule publique. L’objectif est d’accompagner l’amélioration et de protéger les patient·e·s.' },
-          { q: 'Un établissement peut-il améliorer sa note?', a: 'Oui, c’est tout l’objectif. Les établissements peuvent s’engager dans une démarche d’amélioration, former leur personnel et voir leur note progresser. CareWatch™ sert à aider les établissements à s’améliorer, et les témoins restent anonymes. Chaque signalement contribue à des soins plus justes pour tout le monde.' },
+          { q: 'Un établissement peut-il améliorer sa note?', a: 'Oui, c’est tout l’objectif. Les établissements peuvent s’engager dans une démarche d’amélioration, former leur personnel et voir leur note progresser. CareWatch sert à aider les établissements à s’améliorer, et les témoins restent anonymes. Chaque signalement contribue à des soins plus justes pour tout le monde.' },
           { q: 'Que signifie chaque niveau d\'évaluation ?', a: 'Exemplaire: note de 75 ou plus. Satisfaisant: note de 50 à 74, des améliorations restent possibles. À améliorer: note de 25 à 49, des actions sont nécessaires. Insuffisant: note inférieure à 25, des actions correctives urgentes sont nécessaires. Ces niveaux reposent toujours sur au moins 5 témoignages vérifiés, jamais sur un seul témoignage. Votre signalement individuel n’est jamais identifiable.' },
         ]
       },
@@ -16546,7 +16543,7 @@ function PublicPageContenu() {
         color: 'indigo',
         items: [
           { q: 'Faut-il préciser le service en plus de l’établissement?', a: 'Un hôpital universitaire comme les HUG ou le CHUV compte des dizaines de services, et la qualité peut varier considérablement d\'un service à l\'autre. Préciser le contexte exact rend votre témoignage plus utile et plus protecteur : les équipes qui font bien leur travail ne sont pas pénalisées par les difficultés d\'un autre service. Votre témoignage reste anonyme quel que soit le niveau de détail.' },
-          { q: 'Quelles extensions sont prévues?', a: 'CareWatch™ évolue par phases. Phase 1 (actuelle) : établissements hospitaliers et cliniques de Suisse romande, avec précision au niveau du service, département, consultation ou unité. Phase 2 : offices AI, bureaux d\'expertise des assurances, institutions sociales et de protection de l\'enfance (SPMi, DGEJ, APEA/KESB), et services de soins à domicile (IMAD, CMS Vaud, etc.). Phase 3 : cabinets et professionnel·le·s de santé pluri-disciplinaires, physiothérapie, ergothérapie, ostéopathie, chiropraxie. L\'objectif est de couvrir l\'ensemble du parcours de soins, avec les mêmes garanties de protection de l\'identité à chaque étape.' },
+          { q: 'Quelles extensions sont prévues?', a: 'CareWatch évolue par phases. Phase 1 (actuelle) : établissements hospitaliers et cliniques de Suisse romande, avec précision au niveau du service, département, consultation ou unité. Phase 2 : offices AI, bureaux d\'expertise des assurances, institutions sociales et de protection de l\'enfance (SPMi, DGEJ, APEA/KESB), et services de soins à domicile (IMAD, CMS Vaud, etc.). Phase 3 : cabinets et professionnel·le·s de santé pluri-disciplinaires, physiothérapie, ergothérapie, ostéopathie, chiropraxie. L\'objectif est de couvrir l\'ensemble du parcours de soins, avec les mêmes garanties de protection de l\'identité à chaque étape.' },
           { q: 'Les maladies rares et le COVID long ont-ils leur place dans CareWatch?', a: 'Les patient·e·s atteint·e·s de maladies chroniques comme le COVID long, la drépanocytose ou la polyarthrite rhumatoïde rencontrent des difficultés majeures dans un système qui ne reconnaît pas toujours leur pathologie. Documenter ces parcours, en toute sécurité et anonymement, aide à identifier les lacunes et à faire bouger les choses. Votre expérience est précieuse, même si elle semble isolée.' },
           { q: 'Les offices AI et assurances seront-ils inclus?', a: 'Oui, en Phase 2, ainsi que les institutions sociales et de protection de l\'enfance. Les bureaux d\'expertise AI, les offices AI et les institutions comme le SPMi ou l\'APEA représentent des points de friction majeurs pour les patient·e·s et les familles. L\'intégration de ces acteurs permettra de documenter l\'ensemble du parcours, avec les mêmes garanties de protection de l\'identité et de protection contre les représailles.' },
         ]
@@ -16561,7 +16558,7 @@ function PublicPageContenu() {
           {/* Hero */}
           <div className="text-center mb-10">
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Questions fréquentes</h1>
-            <p className="text-gray-600 max-w-2xl mx-auto">Tout savoir sur CareWatch™, les signalements et les données.</p>
+            <p className="text-gray-600 max-w-2xl mx-auto">Tout savoir sur CareWatch, les signalements et les données.</p>
           </div>
 
           {/* FAQ : un onglet par thème, questions repliées */}
@@ -16596,7 +16593,7 @@ function PublicPageContenu() {
           <Card className="p-6 mt-8 bg-gradient-to-r from-teal-50 to-emerald-50 border-teal-200">
             <div className="text-center">
               <h3 className="font-semibold text-teal-900 mb-2">Vous n'avez pas trouvé votre réponse?</h3>
-              <p className="text-teal-700 text-sm mb-4">L'équipe CareWatch™ est disponible pour répondre à toute question.</p>
+              <p className="text-teal-700 text-sm mb-4">L'équipe CareWatch est disponible pour répondre à toute question.</p>
               <div className="flex justify-center">
               <Button variant="outline" icon={MessageCircle} onClick={() => window.location.href='mailto:contact@carewat.ch'} className="border-teal-500 text-teal-700 hover:bg-teal-100">
                 Nous contacter
