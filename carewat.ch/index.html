@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214n';</script>
+    <script>window.CW_I18N_VERSION = '20261214o';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -50,6 +50,7 @@
       .cw-menu-item:hover{background:rgba(255,255,255,.08);color:#fff}
       .cw-menu-actif,.cw-menu-actif:hover{background:#efe2bd;color:#0b2523;font-weight:600}
       .cw-menu-pied{border-top:1px solid rgba(239,226,189,.15)}
+      p, li, label { text-wrap: pretty; }
       .cw-etapes-mat .cw-onglets { flex-wrap: wrap; gap: 6px; border-bottom: 0 !important; overflow: visible !important; }
       .cw-etapes-mat .cw-onglets > button { flex-shrink: 0; margin: 0 !important; padding: 6px 12px !important; border: 1px solid #d1d5db !important; border-radius: 9999px; background: #fff; }
       .cw-etapes-mat .cw-onglets > button[aria-selected=true] { background: #115e59; color: #fff !important; border-color: #115e59 !important; }
@@ -975,7 +976,7 @@ function StorageNotice() {
 
 // Vues qui ne sont pas encore fonctionnelles : un avertissement clair est affiché en tête de chacune.
 const VUES_DEMO = {
-  'dossier-analysis': 'L’analyse par intelligence artificielle n’est pas encore active: le résultat affiché est un exemple fictif.',
+  'dossier-analysis': 'L’analyse par intelligence artificielle n’est pas encore active. Le résultat affiché est un exemple fictif.',
   'peer-support': 'Les pair·e·s aidant·e·s présenté·e·s ici sont fictif·ve·s. La prise de rendez-vous n’est pas encore ouverte.',
   'formations': 'Les formations présentées sont fictives. S’inscrire envoie seulement un message à l’équipe.',
   'directory': 'Cet annuaire est fictif, y compris les numéros de téléphone.',
@@ -991,11 +992,30 @@ const VUES_DEMO_SI_DEMO = {
   'rapports': 'Les rapports affichés contiennent des données fictives. Pour les masquer, décochez « Afficher les données de démonstration » sur la page d’accueil.',
   'institutions': 'Les évaluations affichées sont fictives. Pour les masquer, décochez « Afficher les données de démonstration » dans le bandeau d’avertissement.',
     };
+// Motifs croisés : part des signalements qui citent deux motifs ou plus, paires les plus fréquentes (dès 5)
+const cwMotifNom = (id) => { const o = typeof cwAlerteMotifObs === 'function' ? cwAlerteMotifObs(id) : null; if (o) return o; const g = discriminationGrounds.find(x => x.id === id); return g ? g.label : id; };
+function MotifsCroises({ x, className }) {
+  return (
+    <Card className={'p-4 ' + (className || '')}>
+      <h3 className="font-semibold mb-1">Motifs croisés</h3>
+      <p className="text-xs text-gray-600 mb-3">Une personne peut être discriminée pour plusieurs raisons à la fois. On compte ici les signalements qui citent deux motifs ou plus.</p>
+      {!x && <p className="text-sm text-gray-500">Moins de 5 signalements avec un motif: pas encore de résultat.</p>}
+      {x && <>
+        <p className="text-sm text-gray-800 mb-3"><span className="text-xl font-bold">{x.multi}</span> signalements sur {x.n} citent deux motifs ou plus ({Math.round(100 * x.multi / x.n)} %).</p>
+        {x.paires && x.paires.length > 0
+          ? <div className="space-y-1.5 text-sm">{x.paires.map(p => <div key={p.a + p.b} className="flex justify-between gap-2"><span className="text-gray-700">{cwMotifNom(p.a)} + {cwMotifNom(p.b)}</span><span className="font-semibold">{p.n}</span></div>)}</div>
+          : <p className="text-xs text-gray-500">Aucune paire de motifs ne réunit encore 5 signalements.</p>}
+        {x.spe_rep >= 5 && <p className="text-xs text-gray-600 mt-3">Dans un service spécialisé pour des personnes comme elles: {x.spe_oui} sur {x.spe_rep} réponses.</p>}
+      </>}
+    </Card>
+  );
+}
+
 const DemoNotice = ({ texte }) => (
   <div className="px-4 pt-4">
     <div className="p-3 rounded-xl bg-amber-50 border border-amber-200 flex items-start gap-2">
       <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
-      <p className="text-sm text-amber-800"><span className="font-semibold">Démonstration.</span> {texte}</p>
+      <p className="flex-1 min-w-0 text-sm text-amber-800"><span className="font-semibold">Démonstration.</span> {texte}</p>
     </div>
   </div>
 );
@@ -1316,7 +1336,7 @@ const discriminationGrounds = [
   { id: 'disability', label: 'Handicap (physique, sensoriel, cognitif)', category: 'Caractéristiques' },
   { id: 'chronic-illness', label: 'Maladie chronique ou rare', category: 'Caractéristiques' },
   { id: 'mental-health', label: 'Santé mentale ou trouble psychique', category: 'Caractéristiques' },
-  { id: 'weight', label: 'Poids ou apparence physique', category: 'Caractéristiques' },
+  { id: 'weight', label: 'Poids, corpulence ou apparence physique', category: 'Caractéristiques' },
   { id: 'socioeconomic', label: 'Statut socio-économique ou précarité', category: 'Situation' },
   { id: 'insurance', label: 'Type d’assurance (de base ou complémentaire)', category: 'Situation' },
   { id: 'pregnancy', label: 'Grossesse ou parentalité', category: 'Situation' },
@@ -5180,7 +5200,7 @@ function NewReport() {
   const rt = roleTexts[data.role] || roleTexts.victim;
 
   const incidentTypes = {
-    patient: ['Propos discriminatoires ou racistes', 'Refus de soins injustifié', 'Traitement différencié', 'Moqueries ou remarques déplacées', 'Attitude condescendante', 'Manque de respect', 'Non-écoute ou minimisation des symptômes', 'Stéréotypes ou préjugés', 'Temps d\'attente excessif', 'Accumulation de micro-agressions', 'Autre'],
+    patient: ['Propos discriminatoires ou racistes', 'Refus de soins injustifié', 'Traitement différencié', 'Moqueries ou remarques déplacées', 'Attitude condescendante', 'Manque de respect', 'Non-écoute ou minimisation des symptômes', 'Stéréotypes ou préjugés', 'Temps d\'attente excessif', 'Accumulation de micro-agressions', 'Mégenrage: prénom, pronom ou titre non respecté', 'Aménagement refusé pour un handicap', 'Autre'],
     professional: {
       patient: ['Propos racistes d\'un·e patient·e', 'Refus de soins par un·e patient·e', 'Agression verbale', 'Harcèlement', 'Autre'],
       colleague: ['Micro-agressions répétées', 'Exclusion ou mise à l\'écart', 'Remarques déplacées', 'Discrimination dans les tâches', 'Autre'],
@@ -5287,7 +5307,7 @@ function NewReport() {
         lecture_texte_complet: !!data.allowFullRead,
         accepte_recontact_email: !!data.acceptEmailContact,
       });
-      if (db && db.numero && (data.renoncement || data.interprete)) { try { const pc = {}; if (data.renoncement) pc.renoncement = data.renoncement; if (data.interprete) pc.interprete = data.interprete; await window.cwDb.rpc('recit_completer', { p_numero: db.numero, p_code: db.code, p: pc }); } catch (e) {} }
+      if (db && db.numero && (data.renoncement || data.interprete || data.specialise)) { try { const pc = {}; if (data.renoncement) pc.renoncement = data.renoncement; if (data.interprete) pc.interprete = data.interprete; if (data.specialise) pc.specialise = data.specialise; await window.cwDb.rpc('recit_completer', { p_numero: db.numero, p_code: db.code, p: pc }); } catch (e) {} }
       if (db && db.numero) { setNumero(db.numero); setCodePerso(db.code); newReport.numero = db.numero; setReports(prev => prev.map(r => r.id === newReport.id ? { ...r, numero: db.numero } : r)); }
       else setDbErreur((db && db.erreur) || 'connexion impossible');
     }
@@ -6001,6 +6021,7 @@ function NewReport() {
               {(isPro && data.source ? incidentTypes.professional[data.source] : incidentTypes.patient).map(type => (
                 <button key={type} onClick={() => setData({...data, incidentType: type, otherIncidentType: type === 'Autre' ? data.otherIncidentType : ''})} className={`w-full p-3 rounded-xl border-2 text-left transition-colors ${data.incidentType === type ? 'border-teal-500 bg-teal-50' : 'border-gray-200 hover:border-gray-300'}`}>
                   {type}
+                  {CW_AIDE_INCIDENT[type] && <span className="block text-xs text-gray-600 mt-1">{CW_AIDE_INCIDENT[type]}</span>}
                 </button>
               ))}
             </div>
@@ -6016,6 +6037,11 @@ function NewReport() {
                 />
               </div>
             )}
+            <div className="mt-5 p-4 rounded-xl border border-gray-200" role="group" aria-label="La situation a eu lieu dans un service spécialisé pour des personnes comme vous (facultatif)">
+              <p className="text-sm font-medium text-gray-800 mb-1">La situation a eu lieu dans un service spécialisé pour des personnes comme vous? (facultatif)</p>
+              <p className="text-xs text-gray-600 mb-3">Un service spécialisé accueille surtout des personnes qui partagent votre situation. Exemples: une consultation pour personnes trans, un service pour personnes sourdes, une consultation pour personnes migrantes.</p>
+              <div className="flex flex-wrap gap-2">{Object.entries(CW_SPECIALISE).map(([v, l]) => <button key={v} type="button" aria-pressed={data.specialise === v} onClick={() => setData(prev => ({ ...prev, specialise: prev.specialise === v ? '' : v }))} className={`px-3 py-1.5 rounded-full text-xs border ${data.specialise === v ? 'bg-teal-500 text-white border-teal-500' : 'bg-white text-gray-700 border-gray-200'}`}>{l}</button>)}</div>
+            </div>
           </div>
         )}
 
@@ -6443,6 +6469,12 @@ function NewReport() {
 // Espace établissement : indicateurs de son établissement (sans texte libre) et droit de réponse.
 const CW_RENONCEMENT = { oui: 'Oui', non: 'Non', ne_sait_pas: 'Ne sait pas' };
 // Refus d'interprète (langue des signes ou autre langue), compté par établissement
+const CW_SPECIALISE = { oui: 'Oui', non: 'Non', ne_sait_pas: 'Je ne sais pas' };
+// Explication sous les types de situation peu connus
+const CW_AIDE_INCIDENT = {
+  'Mégenrage: prénom, pronom ou titre non respecté': 'Après que vous l’avez indiqué, on vous appelle par un autre prénom, un autre pronom (il, elle, iel) ou un autre titre (Madame, Monsieur).',
+  'Aménagement refusé pour un handicap': 'On refuse une adaptation dont vous avez besoin: accès en fauteuil, boucle magnétique, document en facile à lire, plus de temps. Pour un·e interprète, une question vient plus loin.',
+};
 const CW_INTERPRETE = { refuse_lsf: 'Oui, en langue des signes', refuse_langue: 'Oui, dans une autre langue', non: 'Non', sans_objet: 'Je n’en avais pas besoin' };
 // ============================================================================
 // VOLET ÉTABLISSEMENTS : rôles, alertes publiques, ressources humaines, référentiel des mesures, rapport de gouvernance
@@ -7418,7 +7450,11 @@ function EspaceEtablissement() {
   const [msg, setMsg] = useState('');
   const [ongletEtab, setOngletEtab] = useState('tableau');
   const [interp, setInterp] = useState(null);
-  useEffect(() => { (async () => { try { const { data } = await window.cwDb.rpc('interprete_refus_publics'); if (data && typeof data === 'object') setInterp(data); } catch (e) {} })(); }, []);
+  const [croises, setCroises] = useState(null);
+  useEffect(() => { (async () => {
+    try { const { data } = await window.cwDb.rpc('interprete_refus_publics'); if (data && typeof data === 'object') setInterp(data); } catch (e) {}
+    try { const { data } = await window.cwDb.rpc('motifs_croises_publics'); if (data && typeof data === 'object') setCroises(data); } catch (e) {}
+  })(); }, []);
   const charger = async () => {
     setErreur('');
     const { data, error } = await window.cwDb.rpc('etab_tableau_de_bord');
@@ -7529,6 +7565,7 @@ function EspaceEtablissement() {
             {vis.length > 1 && <p className="text-xs text-gray-600 mb-1">Part de chaque motif parmi les signalements. Un motif réparti au hasard pèserait {Math.round(moy)} %. En rouge, les motifs au-dessus de cette part.</p>}
             {tb.par_motif.map(x => { const pc = !x.masque && tot ? Math.round(100 * x.n / tot) : null; return <div key={x.motif} className="flex justify-between gap-2"><span className="text-gray-700">{motifLibelle(x.motif)}</span><span className={`font-semibold ${pc != null && vis.length > 1 && pc > moy ? 'text-orange-800' : ''}`}>{x.masque ? 'masqué' : <>{x.n}{pc != null && <span className="font-normal text-gray-600"> ({pc} %)</span>}</>}</span></div>; })}</>); })()}</div>
         </Card>
+        <MotifsCroises x={croises && tb && croises[tb.etablissement_id]} />
         <Card className="p-4">
           <h3 className="font-semibold mb-3">Par mois</h3>
           <div className="space-y-1.5 text-sm">{tb.par_mois.map(x => <div key={x.mois} className="flex justify-between gap-2"><span className="text-gray-700">{x.mois}</span><span className="font-semibold">{x.n}{x.ressenti != null ? ` · ${Math.round(x.ressenti * 100)} %` : ''}</span></div>)}</div>
@@ -7751,6 +7788,17 @@ const CW_SITUATIONS = [
       'Vous pouvez venir avec une personne de confiance, qui vous soutient sans parler à votre place.',
       'Tout se fait par écrit sur CareWatch, sans téléphone.' ],
     ressources: ['Fédération suisse des sourds (SGB-FSS), conseil et défense des droits', 'PROCOM, interprétation en langue des signes et relais vidéo', 'HUG (Genève), accueil des personnes sourdes et malentendantes', 'Transgender Network Switzerland (TGNS), Fondation Agnodice (Lausanne), Fédération romande des associations LGBT', 'Centres de conseil contre le racisme, dans chaque canton romand (voir « Racisme, origine, religion »)', 'Inclusion Handicap, service juridique'] },
+  { id: 'poids', titre: 'Poids, corpulence, apparence', resume: 'Remarques sur votre poids, symptômes attribués d’office à votre corpulence, matériel trop petit pour vous.',
+    droits: [
+      'La Constitution garantit l’égalité devant la loi (art. 8). Votre poids ne justifie pas un examen moins complet.',
+      'Vos symptômes doivent être examinés pour eux-mêmes. Un conseil sur le poids ne remplace pas un diagnostic.',
+      'Un examen, y compris une pesée, demande votre accord.' ],
+    faire: [
+      'Si on attribue vos symptômes à votre poids sans vous examiner, demandez quels examens seraient faits pour une autre personne. Notez la réponse.',
+      'Demandez du matériel à votre taille: brassard de tension, blouse, table d’examen, fauteuil.',
+      'Vous pouvez demander à ne pas connaître le chiffre de la balance.',
+      'Dans le signalement, choisissez le motif « Poids, corpulence ou apparence physique ».' ],
+    ressources: ['Organisation suisse des patients (OSP), conseil sur les droits des patient·e·s', 'Service de médiation ou des plaintes de l’établissement'] },
   { id: 'psy', titre: 'Santé mentale, hospitalisation sous contrainte', resume: 'Vos symptômes physiques sont attribués à votre état psychique, ou vous êtes hospitalisé·e sans votre accord.',
     droits: [
       'Un placement à des fins d’assistance obéit à des conditions strictes du code civil; vous pouvez le contester devant le juge dans les dix jours.',
@@ -8577,6 +8625,8 @@ function RapportsPage() {
   const [large, setLarge] = useState(() => window.matchMedia('(min-width: 768px)').matches);
   useEffect(() => { const m = window.matchMedia('(min-width: 768px)'); const f = () => setLarge(m.matches); m.addEventListener('change', f); return () => m.removeEventListener('change', f); }, []);
   const [onglet, setOnglet] = useState('synthese');
+  const [croises, setCroises] = useState(null);
+  useEffect(() => { if (!window.cwDb) return; (async () => { try { const { data } = await window.cwDb.rpc('motifs_croises_publics'); if (data && typeof data === 'object') setCroises(data); } catch (e) {} })(); }, []);
 
   // Fiches publiques, lues une fois en mode réel
   useEffect(() => {
@@ -8710,6 +8760,7 @@ function RapportsPage() {
         <Tuile v={cwPct(synthese.ressenti)} l="Discrimination vécue" c="0 %: jamais vécue. 100 %: toujours vécue." />
         <Tuile v={partPositive == null ? '-' : `${partPositive} %`} l="Positifs" c="Part des retours positifs parmi les témoignages" />
       </div>
+      {!showDemo && <MotifsCroises className="mb-4" x={croises && (filtre.etab ? croises[filtre.etab] : croises._tous)} />}
       <Card className="p-4 mb-4">
         <h3 className="font-semibold mb-3">Résultats par établissement</h3>
         {parEtab.length === 0 ? <Vide texte="Les résultats par établissement s’affichent dès le premier témoignage vérifié." /> : <BarresH lignes={niveaux} format={v => `${v} établissement${v > 1 ? 's' : ''}`} largeurLibelle={200} />}

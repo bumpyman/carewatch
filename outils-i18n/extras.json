@@ -21184,5 +21184,167 @@
   "weniger als 5 Antworten auf diese Frage",
   "meno di 5 risposte a questa domanda",
   "main che 5 respostas a questa dumonda"
+ ],
+ "Mégenrage: prénom, pronom ou titre non respecté": [
+  "Misgendering: first name, pronoun or title not respected",
+  "Misgendering: Vorname, Pronomen oder Anrede nicht respektiert",
+  "Misgendering: nome, pronome o titolo non rispettati",
+  "Misgendering: prenum, pronom u titel betg respectà"
+ ],
+ "Aménagement refusé pour un handicap": [
+  "Disability accommodation refused",
+  "Anpassung bei Behinderung verweigert",
+  "Adattamento per una disabilità rifiutato",
+  "Adattaziun per in impediment refusada"
+ ],
+ "Après que vous l’avez indiqué, on vous appelle par un autre prénom, un autre pronom (il, elle, iel) ou un autre titre (Madame, Monsieur).": [
+  "After you have said which ones you use, you are called by another first name, another pronoun (he, she, they) or another title (Mr, Ms).",
+  "Obwohl Sie es mitgeteilt haben, werden Sie mit einem anderen Vornamen, einem anderen Pronomen (er, sie, they) oder einer anderen Anrede (Frau, Herr) angesprochen.",
+  "Dopo che lo ha indicato, La chiamano con un altro nome, un altro pronome (lui, lei, ləi) o un altro titolo (Signora, Signore).",
+  "Suenter che Vus avais indichà quai, As numnan ins cun in auter prenum, in auter pronom (el, ella, they) u in auter titel (Dunna, Signur)."
+ ],
+ "On refuse une adaptation dont vous avez besoin: accès en fauteuil, boucle magnétique, document en facile à lire, plus de temps. Pour un·e interprète, une question vient plus loin.": [
+  "An adaptation you need is refused: wheelchair access, hearing loop, easy-to-read document, more time. For an interpreter, there is a separate question later on.",
+  "Eine Anpassung, die Sie brauchen, wird verweigert: Zugang mit Rollstuhl, Induktionsschleife, Dokument in Leichter Sprache, mehr Zeit. Zur Dolmetschung folgt später eine eigene Frage.",
+  "Viene rifiutato un adattamento di cui ha bisogno: accesso in sedia a rotelle, anello magnetico, documento in lingua facile, più tempo. Per un o un’interprete, c’è una domanda più avanti.",
+  "Ina adattaziun che Vus duvrais vegn refusada: access cun sutga cun rodas, cuntur magnetic, document en lingua simpla, dapli temp. Per in interpret suonda pli tard ina dumonda separada."
+ ],
+ "La situation a eu lieu dans un service spécialisé pour des personnes comme vous? (facultatif)": [
+  "Did the situation happen in a service specialised in people like you? (optional)",
+  "Ist die Situation in einem Dienst passiert, der auf Menschen wie Sie spezialisiert ist? (freiwillig)",
+  "La situazione è avvenuta in un servizio specializzato per persone come Lei? (facoltativo)",
+  "È la situaziun capitada en in servetsch specialisà per persunas sco Vus? (facultativ)"
+ ],
+ "La situation a eu lieu dans un service spécialisé pour des personnes comme vous (facultatif)": [
+  "Did the situation happen in a service specialised in people like you (optional)",
+  "Ist die Situation in einem Dienst passiert, der auf Menschen wie Sie spezialisiert ist (freiwillig)",
+  "La situazione è avvenuta in un servizio specializzato per persone come Lei (facoltativo)",
+  "È la situaziun capitada en in servetsch specialisà per persunas sco Vus (facultativ)"
+ ],
+ "Un service spécialisé accueille surtout des personnes qui partagent votre situation. Exemples: une consultation pour personnes trans, un service pour personnes sourdes, une consultation pour personnes migrantes.": [
+  "A specialised service mainly serves people who share your situation. Examples: a clinic for trans people, a service for deaf people, a clinic for migrants.",
+  "Ein spezialisierter Dienst betreut vor allem Menschen in Ihrer Situation. Beispiele: eine Sprechstunde für trans Menschen, ein Dienst für gehörlose Menschen, eine Sprechstunde für Migrantinnen und Migranten.",
+  "Un servizio specializzato accoglie soprattutto persone che condividono la Sua situazione. Esempi: un ambulatorio per persone trans, un servizio per persone sorde, un ambulatorio per persone migranti.",
+  "In servetsch specialisà tgira oravant tut persunas en Vossa situaziun. Exempels: ina consultaziun per persunas trans, in servetsch per persunas surdas, ina consultaziun per persunas migrantas."
+ ],
+ "Je ne sais pas": [
+  "I don’t know",
+  "Ich weiss es nicht",
+  "Non lo so",
+  "Jau na sai betg"
+ ],
+ "Poids, corpulence ou apparence physique": [
+  "Weight, body size or physical appearance",
+  "Gewicht, Körperbau oder Aussehen",
+  "Peso, corporatura o aspetto fisico",
+  "Paisa, statura u apparientscha fisica"
+ ],
+ "Poids, corpulence, apparence": [
+  "Weight, body size, appearance",
+  "Gewicht, Körperbau, Aussehen",
+  "Peso, corporatura, aspetto",
+  "Paisa, statura, apparientscha"
+ ],
+ "Remarques sur votre poids, symptômes attribués d’office à votre corpulence, matériel trop petit pour vous.": [
+  "Remarks about your weight, symptoms automatically blamed on your body size, equipment too small for you.",
+  "Bemerkungen über Ihr Gewicht, Symptome, die automatisch Ihrem Körperbau zugeschrieben werden, zu kleines Material.",
+  "Commenti sul Suo peso, sintomi attribuiti d’ufficio alla Sua corporatura, materiale troppo piccolo per Lei.",
+  "Remartgas davart Vossa paisa, sintoms attribuids automaticamain a Vossa statura, material memia pitschen per Vus."
+ ],
+ "La Constitution garantit l’égalité devant la loi (art. 8). Votre poids ne justifie pas un examen moins complet.": [
+  "The Federal Constitution guarantees equality before the law (Art. 8). Your weight does not justify a less thorough examination.",
+  "Die Bundesverfassung garantiert die Rechtsgleichheit (Art. 8). Ihr Gewicht rechtfertigt keine weniger gründliche Untersuchung.",
+  "La Costituzione federale garantisce l’uguaglianza davanti alla legge (art. 8). Il Suo peso non giustifica un esame meno completo.",
+  "La Constituziun federala garantescha l’egualitad avant la lescha (art. 8). Vossa paisa na giustifitgescha betg ina examinaziun main cumpletta."
+ ],
+ "Vos symptômes doivent être examinés pour eux-mêmes. Un conseil sur le poids ne remplace pas un diagnostic.": [
+  "Your symptoms must be examined in their own right. Advice about weight does not replace a diagnosis.",
+  "Ihre Symptome müssen als solche untersucht werden. Ein Rat zum Gewicht ersetzt keine Diagnose.",
+  "I Suoi sintomi devono essere esaminati per sé stessi. Un consiglio sul peso non sostituisce una diagnosi.",
+  "Voss sintoms ston vegnir examinads per sasezs. In cussegl davart la paisa na remplazza betg ina diagnosa."
+ ],
+ "Un examen, y compris une pesée, demande votre accord.": [
+  "Any examination, including weighing, requires your consent.",
+  "Jede Untersuchung, auch das Wägen, braucht Ihre Zustimmung.",
+  "Ogni esame, compresa la pesatura, richiede il Suo consenso.",
+  "Mintga examinaziun, er il pesar, dovra Voss consentiment."
+ ],
+ "Si on attribue vos symptômes à votre poids sans vous examiner, demandez quels examens seraient faits pour une autre personne. Notez la réponse.": [
+  "If your symptoms are blamed on your weight without an examination, ask which tests would be done for someone else. Write down the answer.",
+  "Wenn Ihre Symptome ohne Untersuchung Ihrem Gewicht zugeschrieben werden, fragen Sie, welche Untersuchungen bei einer anderen Person gemacht würden. Notieren Sie die Antwort.",
+  "Se i Suoi sintomi vengono attribuiti al peso senza esaminarLa, chieda quali esami verrebbero fatti per un’altra persona. Annoti la risposta.",
+  "Sche Voss sintoms vegnan attribuids a Vossa paisa senza As examinar, dumandai tge examinaziuns che vegnissan fatgas per in’autra persuna. Notai la resposta."
+ ],
+ "Demandez du matériel à votre taille: brassard de tension, blouse, table d’examen, fauteuil.": [
+  "Ask for equipment in your size: blood pressure cuff, gown, examination table, chair.",
+  "Verlangen Sie Material in Ihrer Grösse: Blutdruckmanschette, Spitalhemd, Untersuchungsliege, Stuhl.",
+  "Chieda materiale della Sua taglia: bracciale per la pressione, camice, lettino, sedia.",
+  "Dumandai material en Vossa grondezza: manschetta da pressiun, camischa, maisa d’examinaziun, sutga."
+ ],
+ "Vous pouvez demander à ne pas connaître le chiffre de la balance.": [
+  "You can ask not to be told the number on the scale.",
+  "Sie können verlangen, die Zahl auf der Waage nicht zu erfahren.",
+  "Può chiedere di non conoscere il numero della bilancia.",
+  "Vus pudais dumandar da betg vegnir a savair la cifra da la stadera."
+ ],
+ "Dans le signalement, choisissez le motif « Poids, corpulence ou apparence physique ».": [
+  "In your report, choose the ground “Weight, body size or physical appearance”.",
+  "Wählen Sie in der Meldung den Grund «Gewicht, Körperbau oder Aussehen».",
+  "Nella segnalazione, scelga il motivo «Peso, corporatura o aspetto fisico».",
+  "En l’annunzia tschernai il motiv «Paisa, statura u apparientscha fisica»."
+ ],
+ "Organisation suisse des patients (OSP), conseil sur les droits des patient·e·s": [
+  "Swiss Patient Organisation (SPO), advice on patients’ rights",
+  "Schweizerische Patientenorganisation (SPO), Beratung zu Patientenrechten",
+  "Organizzazione svizzera dei pazienti (OSP), consulenza sui diritti dei pazienti",
+  "Organisaziun svizra dals pazients (OSP), cussegliaziun davart ils dretgs dals pazients"
+ ],
+ "Service de médiation ou des plaintes de l’établissement": [
+  "The institution’s mediation or complaints service",
+  "Ombuds- oder Beschwerdestelle der Einrichtung",
+  "Servizio di mediazione o dei reclami della struttura",
+  "Servetsch da mediaziun u da recurs da l’instituziun"
+ ],
+ "L’analyse par intelligence artificielle n’est pas encore active. Le résultat affiché est un exemple fictif.": [
+  "Artificial intelligence analysis is not active yet. The result shown is a fictitious example.",
+  "Die Analyse mit künstlicher Intelligenz ist noch nicht aktiv. Das angezeigte Ergebnis ist ein fiktives Beispiel.",
+  "L’analisi con intelligenza artificiale non è ancora attiva. Il risultato mostrato è un esempio fittizio.",
+  "L’analisa cun intelligenza artifiziala n’è anc betg activa. Il resultat mussà è in exempel fictiv."
+ ],
+ "Motifs croisés": [
+  "Combined grounds",
+  "Kombinierte Gründe",
+  "Motivi combinati",
+  "Motivs cumbinads"
+ ],
+ "Une personne peut être discriminée pour plusieurs raisons à la fois. On compte ici les signalements qui citent deux motifs ou plus.": [
+  "A person can face discrimination for several reasons at once. This counts reports that cite two or more grounds.",
+  "Ein Mensch kann aus mehreren Gründen gleichzeitig diskriminiert werden. Gezählt werden hier Meldungen mit zwei oder mehr Gründen.",
+  "Una persona può essere discriminata per più motivi allo stesso tempo. Qui si contano le segnalazioni che citano due motivi o più.",
+  "Ina persuna po vegnir discriminada per plirs motivs a medem temp. Qua vegnan quintadas las annunzias che numnan dus motivs u dapli."
+ ],
+ "Moins de 5 signalements avec un motif: pas encore de résultat.": [
+  "Fewer than 5 reports with a ground: no result yet.",
+  "Weniger als 5 Meldungen mit einem Grund: noch kein Ergebnis.",
+  "Meno di 5 segnalazioni con un motivo: ancora nessun risultato.",
+  "Main che 5 annunzias cun in motiv: anc nagin resultat."
+ ],
+ "signalements sur {0} citent deux motifs ou plus ({1} %).": [
+  "reports out of {0} cite two or more grounds ({1} %).",
+  "von {0} Meldungen nennen zwei oder mehr Gründe ({1} %).",
+  "segnalazioni su {0} citano due motivi o più ({1} %).",
+  "annunzias da {0} numnan dus motivs u dapli ({1} %)."
+ ],
+ "Aucune paire de motifs ne réunit encore 5 signalements.": [
+  "No pair of grounds has reached 5 reports yet.",
+  "Noch kein Paar von Gründen erreicht 5 Meldungen.",
+  "Nessuna coppia di motivi raggiunge ancora 5 segnalazioni.",
+  "Anc nagin pèr da motivs na cuntanscha 5 annunzias."
+ ],
+ "Dans un service spécialisé pour des personnes comme elles: {0} sur {1} réponses.": [
+  "In a service specialised in people like them: {0} out of {1} answers.",
+  "In einem auf Menschen wie sie spezialisierten Dienst: {0} von {1} Antworten.",
+  "In un servizio specializzato per persone come loro: {0} su {1} risposte.",
+  "En in servetsch specialisà per persunas sco ellas: {0} da {1} respostas."
  ]
 }
