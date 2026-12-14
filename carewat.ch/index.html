@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214m';</script>
+    <script>window.CW_I18N_VERSION = '20261214n';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -5287,7 +5287,7 @@ function NewReport() {
         lecture_texte_complet: !!data.allowFullRead,
         accepte_recontact_email: !!data.acceptEmailContact,
       });
-      if (db && db.numero && data.renoncement) { try { await window.cwDb.rpc('recit_completer', { p_numero: db.numero, p_code: db.code, p: { renoncement: data.renoncement } }); } catch (e) {} }
+      if (db && db.numero && (data.renoncement || data.interprete)) { try { const pc = {}; if (data.renoncement) pc.renoncement = data.renoncement; if (data.interprete) pc.interprete = data.interprete; await window.cwDb.rpc('recit_completer', { p_numero: db.numero, p_code: db.code, p: pc }); } catch (e) {} }
       if (db && db.numero) { setNumero(db.numero); setCodePerso(db.code); newReport.numero = db.numero; setReports(prev => prev.map(r => r.id === newReport.id ? { ...r, numero: db.numero } : r)); }
       else setDbErreur((db && db.erreur) || 'connexion impossible');
     }
@@ -5862,6 +5862,10 @@ function NewReport() {
                 placeholder="Comment cette situation vous a-t-elle affecté·e? Émotionnellement, physiquement, dans votre parcours de soins..." 
                 rows={3} 
               />
+            </div>
+            <div className="pt-2" role="group" aria-label="On vous a refusé un·e interprète, en langue des signes ou dans une autre langue (facultatif)">
+              <p className="text-sm font-medium text-gray-700 mb-2">On vous a refusé un·e interprète, en langue des signes ou dans une autre langue? (facultatif)</p>
+              <div className="flex flex-wrap gap-2">{Object.entries(CW_INTERPRETE).map(([v, l]) => <button key={v} type="button" aria-pressed={data.interprete === v} onClick={() => setData(prev => ({ ...prev, interprete: prev.interprete === v ? '' : v }))} className={`px-3 py-1.5 rounded-full text-xs border ${data.interprete === v ? 'bg-teal-500 text-white border-teal-500' : 'bg-white text-gray-700 border-gray-200'}`}>{l}</button>)}</div>
             </div>
             <div className="pt-2">
               <p className="text-sm font-medium text-gray-700 mb-2">Avez-vous renoncé à des soins ensuite? (facultatif)</p>
@@ -6438,6 +6442,8 @@ function NewReport() {
 
 // Espace établissement : indicateurs de son établissement (sans texte libre) et droit de réponse.
 const CW_RENONCEMENT = { oui: 'Oui', non: 'Non', ne_sait_pas: 'Ne sait pas' };
+// Refus d'interprète (langue des signes ou autre langue), compté par établissement
+const CW_INTERPRETE = { refuse_lsf: 'Oui, en langue des signes', refuse_langue: 'Oui, dans une autre langue', non: 'Non', sans_objet: 'Je n’en avais pas besoin' };
 // ============================================================================
 // VOLET ÉTABLISSEMENTS : rôles, alertes publiques, ressources humaines, référentiel des mesures, rapport de gouvernance
 // Architecture : docs/Architecture_volet_Etablissements.md
@@ -7411,6 +7417,8 @@ function EspaceEtablissement() {
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
   const [ongletEtab, setOngletEtab] = useState('tableau');
+  const [interp, setInterp] = useState(null);
+  useEffect(() => { (async () => { try { const { data } = await window.cwDb.rpc('interprete_refus_publics'); if (data && typeof data === 'object') setInterp(data); } catch (e) {} })(); }, []);
   const charger = async () => {
     setErreur('');
     const { data, error } = await window.cwDb.rpc('etab_tableau_de_bord');
@@ -7492,6 +7500,7 @@ function EspaceEtablissement() {
         <Tuile v={t.leadership != null ? t.leadership + ' / 10' : '-'} l="Soutien reçu de sa ou son responsable, selon le personnel (0 à 10)" c="Accord avec la phrase « Ma ou mon responsable se met au service de l’équipe »" />
         <Tuile v={t.partenariat_patients != null ? t.partenariat_patients + ' / 10' : '-'} l="Partenariat de soins" c={t.n_part_patients ? `vu par les patient·e·s, ${t.n_part_patients} réponses` : 'pas encore assez de réponses pour afficher un résultat'} />
         <Tuile v={t.partenariat_personnel != null ? t.partenariat_personnel + ' / 10' : '-'} l="Partenariat, vu par le personnel" c={t.n_part_personnel ? `${t.n_part_personnel} réponses du personnel` : 'pas encore assez de réponses pour afficher un résultat'} />
+        {(() => { const x = interp && tb && interp[tb.etablissement_id]; return <Tuile v={x ? String(x.refus_lsf + x.refus_langue) : '-'} l="Interprète refusé" c={x ? `${x.refus_lsf} en langue des signes, ${x.refus_langue} dans une autre langue, sur ${x.besoin} personnes qui en avaient besoin` : 'moins de 5 réponses à cette question'} />; })()}
       </div>
 
       <Card className="p-4 mb-4">

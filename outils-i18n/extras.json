@@ -21136,5 +21136,53 @@
   "Lesbische, schwule, bi, trans, nicht-binäre, intergeschlechtliche oder queere Menschen: unangebrachte Äusserungen, missachteter Vorname oder missachtetes Pronomen, Untersuchungen oder Fragen ohne Bezug zum Konsultationsgrund.",
   "Persone lesbiche, gay, bi, trans, non binarie, intersex o queer: commenti fuori luogo, nome o pronome ignorati, esami o domande senza rapporto con il motivo della consultazione.",
   "Persunas lesbicas, gays, bi, trans, betg binaras, intersexualas u queer: remartgas deplazzadas, prenum u pronom ignorà, examinaziuns u dumondas senza connex cun il motiv da la consultaziun."
+ ],
+ "Oui, en langue des signes": [
+  "Yes, in sign language",
+  "Ja, in Gebärdensprache",
+  "Sì, in lingua dei segni",
+  "Gea, en lingua da segns"
+ ],
+ "Oui, dans une autre langue": [
+  "Yes, in another language",
+  "Ja, in einer anderen Sprache",
+  "Sì, in un’altra lingua",
+  "Gea, en in’autra lingua"
+ ],
+ "Je n’en avais pas besoin": [
+  "I did not need one",
+  "Ich brauchte keine",
+  "Non ne avevo bisogno",
+  "Jau n’aveva betg basegn"
+ ],
+ "On vous a refusé un·e interprète, en langue des signes ou dans une autre langue? (facultatif)": [
+  "Were you refused an interpreter, in sign language or in another language? (optional)",
+  "Wurde Ihnen eine Dolmetschung verweigert, in Gebärdensprache oder in einer anderen Sprache? (freiwillig)",
+  "Le è stato rifiutato un o un’interprete, in lingua dei segni o in un’altra lingua? (facoltativo)",
+  "As han ins refusà ina interpreta u in interpret, en lingua da segns u en in’autra lingua? (facultativ)"
+ ],
+ "On vous a refusé un·e interprète, en langue des signes ou dans une autre langue (facultatif)": [
+  "Were you refused an interpreter, in sign language or in another language (optional)",
+  "Wurde Ihnen eine Dolmetschung verweigert, in Gebärdensprache oder in einer anderen Sprache (freiwillig)",
+  "Le è stato rifiutato un o un’interprete, in lingua dei segni o in un’altra lingua (facoltativo)",
+  "As han ins refusà ina interpreta u in interpret, en lingua da segns u en in’autra lingua (facultativ)"
+ ],
+ "Interprète refusé": [
+  "Interpreter refused",
+  "Dolmetschung verweigert",
+  "Interprete rifiutato",
+  "Interpret refusà"
+ ],
+ "{0} en langue des signes, {1} dans une autre langue, sur {2} personnes qui en avaient besoin": [
+  "{0} in sign language, {1} in another language, out of {2} people who needed one",
+  "{0} in Gebärdensprache, {1} in einer anderen Sprache, von {2} Personen, die eine Dolmetschung brauchten",
+  "{0} in lingua dei segni, {1} in un’altra lingua, su {2} persone che ne avevano bisogno",
+  "{0} en lingua da segns, {1} en in’autra lingua, da {2} persunas che avevan basegn"
+ ],
+ "moins de 5 réponses à cette question": [
+  "fewer than 5 answers to this question",
+  "weniger als 5 Antworten auf diese Frage",
+  "meno di 5 risposte a questa domanda",
+  "main che 5 respostas a questa dumonda"
  ]
 }
