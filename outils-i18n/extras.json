@@ -21629,12 +21629,6 @@
   "Punti verificati dall’analisi",
   "Puncts verifitgads da l’analisa"
  ],
- ", avec votre description": [
-  ", with your description",
-  ", mit Ihrer Beschreibung",
-  ", con la Sua descrizione",
-  ", cun Vossa descripziun"
- ],
  "Choisir le courrier": [
   "Choose the letter",
   "Brief auswählen",
@@ -21659,10 +21653,34 @@
   "Vedere la lettera",
   "Vesair la brev"
  ],
- "Un courrier pré-rempli{0}, qui reste sur votre appareil. Relisez et complétez les [crochets] avant envoi.": [
-  "A pre-filled letter{0}, which stays on your device. Review it and fill in the [brackets] before sending.",
-  "Ein vorausgefüllter Brief{0}, der auf Ihrem Gerät bleibt. Prüfen Sie ihn und ergänzen Sie die [Klammern] vor dem Versand.",
-  "Una lettera precompilata{0}, che resta sul Suo dispositivo. La rilegga e completi le [parentesi] prima dell’invio.",
-  "Ina brev preimplenida{0}, che resta sin Voss apparat. Legai ella ed emplenì las [parantesas] avant la trametter."
+ "Un courrier pré-rempli avec votre dernier signalement ({0}), qui reste sur votre appareil.": [
+  "A letter pre-filled with your latest report ({0}), which stays on your device.",
+  "Ein mit Ihrer letzten Meldung ({0}) vorausgefüllter Brief, der auf Ihrem Gerät bleibt.",
+  "Una lettera precompilata con la Sua ultima segnalazione ({0}), che resta sul Suo dispositivo.",
+  "Ina brev preimplenida cun Voss ultim annunzi ({0}), che resta sin Voss apparat."
+ ],
+ "Un courrier pré-rempli, qui reste sur votre appareil.": [
+  "A pre-filled letter, which stays on your device.",
+  "Ein vorausgefüllter Brief, der auf Ihrem Gerät bleibt.",
+  "Una lettera precompilata, che resta sul Suo dispositivo.",
+  "Ina brev preimplenida, che resta sin Voss apparat."
+ ],
+ "Relisez et complétez les [crochets] avant envoi.": [
+  "Review it and fill in the [brackets] before sending.",
+  "Prüfen Sie ihn und ergänzen Sie die [Klammern] vor dem Versand.",
+  "La rilegga e completi le [parentesi] prima dell’invio.",
+  "Legai ella ed emplenì las [parantesas] avant la trametter."
+ ],
+ "Documents prêts: {0}.": [
+  "Documents ready: {0}.",
+  "Bereite Dokumente: {0}.",
+  "Documenti pronti: {0}.",
+  "Documents pronts: {0}."
+ ],
+ "Votre description est jointe.": [
+  "Your description is attached.",
+  "Ihre Beschreibung ist beigefügt.",
+  "La Sua descrizione è allegata.",
+  "Vossa descripziun è agiuntada."
  ]
 }

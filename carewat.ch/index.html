@@ -18,8 +18,8 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214w';</script>
-    <script src="/i18n/i18n.js?v=20261022d"></script>
+    <script>window.CW_I18N_VERSION = '20261214x';</script>
+    <script src="/i18n/i18n.js?v=20261214a"></script>
     
     <!-- React 18 -->
     <script crossorigin src="/vendor/react.min.js"></script>
@@ -11382,7 +11382,7 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
 
           {/* What it checks */}
           {etapeDA === 3 && <>
-          <p className="text-sm text-gray-700">{files.length} document{files.length > 1 ? 's' : ''} prêt{files.length > 1 ? 's' : ''}{context.trim() ? ', avec votre description' : ''}.</p>
+          <p className="text-sm text-gray-700">{`Documents prêts: ${files.length}.`} {context.trim() ? 'Votre description est jointe.' : ''}</p>
           <Repli className="bg-gray-50" titre={<h3 className="font-semibold text-gray-900">Points vérifiés par l’analyse</h3>}>
             <div className="grid grid-cols-2 gap-2">
               {[
@@ -12083,7 +12083,7 @@ function LegalGuide() {
       {/* GÉNÉRER UN COURRIER */}
       {activeTab === 'documents' && (
         <div className="space-y-4">
-          <p className="text-sm text-gray-600">Un courrier pré-rempli{lastReport ? ` avec votre dernier signalement (${lastReport.code})` : ''}, qui reste sur votre appareil. Relisez et complétez les [crochets] avant envoi.</p>
+          <p className="text-sm text-gray-600">{lastReport ? `Un courrier pré-rempli avec votre dernier signalement (${lastReport.code}), qui reste sur votre appareil.` : 'Un courrier pré-rempli, qui reste sur votre appareil.'} {'Relisez et complétez les [crochets] avant envoi.'}</p>
           <EtapesFormulaire etape={etapeDoc} titres={['Choisir le courrier', 'Canton et coordonnées', 'Relire et télécharger']} />
           {etapeDoc === 1 && (
             <div className="space-y-2">
@@ -12148,7 +12148,7 @@ function LegalGuide() {
                           <span className="text-sm text-gray-500">Canton : {DB.cantonNames?.[selectedCanton] || 'Genève'}</span>
                         </div>
                       </div>
-                      <pre className="bg-gray-50 rounded-xl p-4 text-sm text-gray-700 whitespace-pre-wrap font-mono max-h-80 overflow-y-auto border border-gray-200 mb-3">{generateDocument(docType)}</pre>
+                      <pre translate="no" lang="fr" className="bg-gray-50 rounded-xl p-4 text-sm text-gray-700 whitespace-pre-wrap font-mono max-h-80 overflow-y-auto border border-gray-200 mb-3">{generateDocument(docType)}</pre>
                       <div className="flex gap-2">
                         <button onClick={() => { navigator.clipboard?.writeText(generateDocument(docType)); }} className="flex-1 py-2 px-3 rounded-lg bg-indigo-600 text-white text-xs font-medium hover:bg-indigo-700 transition-colors flex items-center justify-center gap-1.5">
                           <ClipboardList className="w-3.5 h-3.5" /> Copier

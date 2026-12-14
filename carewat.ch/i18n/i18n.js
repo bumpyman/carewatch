@@ -58,6 +58,8 @@
   function chercher(coeur) {
     var res = dico[coeur];
     if (res !== undefined) return res;
+    // Texte long (un courrier, un rapport) : pas de gabarit, sinon la recherche peut bloquer la page
+    if (coeur.length > 400) return undefined;
     for (var i = 0; i < motifs.length; i++) {
       var m = motifs[i].re.exec(coeur);
       if (m) {
