@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261215c';</script>
+    <script>window.CW_I18N_VERSION = '20261215d';</script>
     <script src="/i18n/i18n.js?v=20261214a"></script>
     
     <!-- React 18 -->
@@ -1006,11 +1006,14 @@ const VUES_DEMO = {
   'users': 'La gestion des comptes utilisateurs n’est pas encore disponible.',
 };
 const VUES_DEMO_SI_DEMO = {
+  'etab-alertes': 'Les alertes affichées sont fictives. Pour les masquer, décochez « Afficher les données de démonstration » sur la page d’accueil.',
+  'etab-gouvernance': 'Les chiffres d’alertes affichés sont fictifs. Pour les masquer, décochez « Afficher les données de démonstration » sur la page d’accueil.',
   'rapports': 'Les rapports affichés contiennent des données fictives. Pour les masquer, décochez « Afficher les données de démonstration » sur la page d’accueil.',
   'institutions': 'Les évaluations affichées sont fictives. Pour les masquer, décochez « Afficher les données de démonstration » dans le bandeau d’avertissement.',
     };
 // Motifs croisés : part des signalements qui citent deux motifs ou plus, paires les plus fréquentes (dès 5)
 const cwMotifNom = (id) => { const o = typeof cwAlerteMotifObs === 'function' ? cwAlerteMotifObs(id) : null; if (o) return o; const g = discriminationGrounds.find(x => x.id === id); return g ? g.label : id; };
+const CW_MOTIFS_CROISES_DEMO = { n: 214, multi: 63, spe_oui: 11, spe_rep: 42, paires: [{ a: 'ethnicity', b: 'language', n: 19 }, { a: 'nationality', b: 'socioeconomic', n: 12 }, { a: 'gender', b: 'ethnicity', n: 9 }, { a: 'disability', b: 'language', n: 7 }, { a: 'gender', b: 'religion', n: 6 }] };
 function MotifsCroises({ x, className }) {
   return (
     <Card className={'p-4 ' + (className || '')}>
@@ -3895,7 +3898,7 @@ function InstitutionModal({ institution: inst, onClose }) {
           </div>
         </div>
 
-        {!showDemo && <ResultatsObservation etab={inst.id} />}
+        <ResultatsObservation etab={inst.id} />
         {/* Stats */}
         {!showDemo && (
           <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
@@ -6981,8 +6984,15 @@ function EtabAccueil() {
 }
 
 function useAlertesPubliques() {
+  const { showDemo, DB } = useApp();
   const [d, setD] = useState(null);
   useEffect(() => { (async () => { try { const { data, error } = await window.cwDb.rpc('alertes_publiques'); setD(error ? { absent: true } : { liste: data || {} }); } catch (e) { setD({ absent: true }); } })(); }, []);
+  if (showDemo) {
+    const ids = (DB.institutions || []).map(i => i.id).filter((id, i) => i % 6 === 0).slice(0, 9);
+    const liste = {};
+    ids.forEach((id, i) => { liste[id] = { ouvertes: 1 + (i * 7) % 4, sans_decision_90j: i % 3 === 0 ? 1 : 0, cloturees: (i * 5) % 6 }; });
+    return { liste, demo: true };
+  }
   return d;
 }
 
@@ -7143,15 +7153,22 @@ const cwObsPoint = (cle) => { const m = /^d(\d+)q(\d+)$/.exec(cle || ''); if (!m
 const cwAlerteService = (s) => typeof s === 'string' && s.startsWith('lieu:') ? (CW_LIEUX_OBS.find(x => x[0] === s.slice(5)) || ['', s.slice(5)])[1] + ' (observation sur place)' : s;
 const cwAlerteMotifObs = (m) => typeof m === 'string' && m.startsWith('obs:') ? '« Non » au point: ' + (cwObsPoint(m.slice(4)) || m.slice(4)) : null;
 // Résultats publics des observations sur place d’un établissement, par lieu et par partie de la grille.
+function cwObservationsDemo(etab) {
+  const g = [...String(etab || 'demo')].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const lieu = (n, decal) => { const points = {}; CW_GRILLE_OBSERVATION.forEach(([, l], i) => l.forEach((x, j) => { const k = (g + decal + i * 7 + j * 13) % 10; const oui = Math.max(0, n - (k < 3 ? Math.ceil(n * 0.6) : k < 6 ? 1 : 0)); points[cwObsCle(i, j)] = { oui, non: n - oui }; })); return { n, points }; };
+  return { n: 9, lieux: { accueil_principal: lieu(5, 0), urgences: lieu(4, 3) }, demo: true };
+}
 function ResultatsObservation({ etab, titre = true }) {
-  const [pub, setPub] = useState(null);
-  useEffect(() => { setPub(null); if (!etab || !window.cwDb) return; window.cwDb.rpc('observations_publiques', { p_etab: etab }).then(({ data, error }) => setPub(error ? { absent: true } : data)).catch(() => setPub({ absent: true })); }, [etab]);
+  const { showDemo } = useApp();
+  const [pub0, setPub] = useState(null);
+  const pub = showDemo && etab ? cwObservationsDemo(etab) : pub0;
+  useEffect(() => { setPub(null); if (showDemo || !etab || !window.cwDb) return; window.cwDb.rpc('observations_publiques', { p_etab: etab }).then(({ data, error }) => setPub(error ? { absent: true } : data)).catch(() => setPub({ absent: true })); }, [etab, showDemo]);
   if (!pub || pub.absent) return null;
   const lieux = Object.entries(pub.lieux || {});
   const pc = (o, n) => (o + n) ? Math.round(100 * o / (o + n)) : null;
   return (
     <div className="rounded-2xl border border-teal-200 bg-teal-50 p-4 text-sm">
-      {titre && <p className="font-bold text-teal-900 mb-1 flex items-center gap-2"><Eye className="w-4 h-4 flex-shrink-0" />Résultats des observations sur place</p>}
+      {titre && <p className="font-bold text-teal-900 mb-1 flex items-center gap-2"><Eye className="w-4 h-4 flex-shrink-0" />Résultats des observations sur place{pub.demo && <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">exemple fictif</span>}</p>}
       {!pub.n ? <p className="text-teal-900">Aucune observation validée ces 12 derniers mois. Les résultats d’un lieu sont publiés dès 3 observations validées.</p> : lieux.map(([lx, v]) => {
         const nomLieu = (CW_LIEUX_OBS.find(x => x[0] === lx) || ['', lx])[1];
         if (v.n < 3) return <p key={lx} className="mt-2 text-teal-900"><span className="font-medium">{nomLieu}</span>: {v.n} observation{v.n > 1 ? 's' : ''} validée{v.n > 1 ? 's' : ''}. Les résultats seront publiés dès 3.</p>;
@@ -8857,7 +8874,7 @@ function RapportsPage() {
         <Tuile v={cwPct(synthese.ressenti)} l="Discrimination vécue" c="0 %: jamais vécue. 100 %: toujours vécue." />
         <Tuile v={partPositive == null ? '-' : `${partPositive} %`} l="Positifs" c="Part des retours positifs parmi les témoignages" />
       </div>
-      {!showDemo && <MotifsCroises className="mb-4" x={croises && (filtre.etab ? croises[filtre.etab] : croises._tous)} />}
+      <MotifsCroises className="mb-4" x={showDemo ? CW_MOTIFS_CROISES_DEMO : croises && (filtre.etab ? croises[filtre.etab] : croises._tous)} />
       <Card className="p-4 mb-4">
         <h3 className="font-semibold mb-3">Résultats par établissement</h3>
         {parEtab.length === 0 ? <Vide texte="Les résultats par établissement s’affichent dès le premier témoignage vérifié." /> : <BarresH lignes={niveaux} format={v => `${v} établissement${v > 1 ? 's' : ''}`} largeurLibelle={200} />}
@@ -10146,6 +10163,13 @@ const CW_ANNUAIRE_DEMO = [
   { id: 'demo-3', nom: 'Dre Fatou Ndiaye', specialite: 'Gynécologie et obstétrique', ville: 'Genève', canton: 'GE', langues: ['FR', 'Wolof', 'EN'], source_url: null, valide: true, telephone: '+41 22 xxx xx xx', nb: 7, criteres: { consentement: 7, intimite: 6, identite: 6, lgbtiqa: 5, ecoute: 5, douleur: 4, precarite: 2 }, formations: [{ id: 'df4', theme: 'trauma', organisme: 'Haute école partenaire', annee: 2025, attestee: true, mentions: 2, preuve_url: null }, { id: 'df5', theme: 'lgbtiqa', organisme: 'Association partenaire', annee: 2025, attestee: false, mentions: 2, preuve_url: null }] },
   { id: 'demo-4', nom: 'Dr Samuel Okonkwo', specialite: 'Psychiatrie', ville: 'Fribourg', canton: 'FR', langues: ['FR', 'Igbo', 'EN'], source_url: null, valide: false, telephone: null, nb: 2, criteres: { ecoute: 2, sante_mentale: 2, suivi: 1, lgbtiqa: 1 }, formations: [] },
   { id: 'demo-5', nom: 'Dre Marie-Claire Habimana', specialite: 'Médecine générale', ville: 'Neuchâtel', canton: 'NE', langues: ['FR', 'Kinyarwanda', 'EN'], source_url: null, valide: false, telephone: null, nb: 1, criteres: { precarite: 1, tarifs: 1, interprete: 1, migration: 1 }, formations: [{ id: 'df6', theme: 'accueil', organisme: null, annee: null, attestee: false, mentions: 1, preuve_url: null }] },
+  { id: 'demo-6', nom: 'Dre Ana Lúcia Ferreira', specialite: 'Médecine générale', ville: 'Sion', canton: 'VS', langues: ['FR', 'PT', 'ES'], source_url: null, valide: true, telephone: '+41 27 xxx xx xx', nb: 11, criteres: { interprete: 9, explications: 8, precarite: 7, migration: 6, tarifs: 5, ecoute: 5 }, formations: [{ id: 'df7', theme: 'migration', organisme: 'Haute école partenaire', annee: 2024, attestee: true, mentions: 2, preuve_url: null }] },
+  { id: 'demo-7', nom: 'Dr Arben Krasniqi', specialite: 'Cardiologie', ville: 'Lausanne', canton: 'VD', langues: ['FR', 'Albanais', 'DE'], source_url: null, valide: true, telephone: '+41 21 xxx xx xx', nb: 6, criteres: { explications: 6, temps: 5, decision: 4, proches: 3 }, formations: [] },
+  { id: 'demo-8', nom: 'Dre Tharsika Sivakumar', specialite: 'Pédiatrie', ville: 'Bienne', canton: 'BE', langues: ['FR', 'DE', 'Tamoul'], source_url: null, valide: true, telephone: '+41 32 xxx xx xx', nb: 8, criteres: { proches: 7, ecoute: 7, interprete: 5, chronique: 4, douleur: 3 }, formations: [{ id: 'df8', theme: 'interculturel', organisme: 'Association partenaire', annee: 2025, attestee: true, mentions: 1, preuve_url: null }] },
+  { id: 'demo-9', nom: 'Christine Rochat, infirmière', specialite: 'Soins à domicile', ville: 'Porrentruy', canton: 'JU', langues: ['FR', 'LSF'], source_url: null, valide: true, telephone: '+41 32 xxx xx xx', nb: 5, criteres: { handicap: 5, accessible: 4, temps: 4, ecoute: 3 }, formations: [{ id: 'df9', theme: 'handicap', organisme: 'Haute école partenaire', annee: 2023, attestee: true, mentions: 2, preuve_url: null }] },
+  { id: 'demo-10', nom: 'Dr Mehmet Yılmaz', specialite: 'Psychiatrie et psychothérapie', ville: 'Genève', canton: 'GE', langues: ['FR', 'Turc', 'Kurde', 'EN'], source_url: null, valide: true, telephone: '+41 22 xxx xx xx', nb: 10, criteres: { sante_mentale: 9, confidentialite: 7, migration: 6, ecoute: 6, religions: 3 }, formations: [{ id: 'df10', theme: 'trauma', organisme: 'Haute école partenaire', annee: 2024, attestee: true, mentions: 3, preuve_url: null }] },
+  { id: 'demo-11', nom: 'Dre Camila Rojas', specialite: 'Endocrinologie', ville: 'Fribourg', canton: 'FR', langues: ['FR', 'ES', 'DE'], source_url: null, valide: false, telephone: null, nb: 3, criteres: { poids: 3, chronique: 2, explications: 2 }, formations: [] },
+  { id: 'demo-12', nom: 'Dr Lucas Meier', specialite: 'Médecine générale', ville: 'La Chaux-de-Fonds', canton: 'NE', langues: ['FR', 'DE', 'EN'], source_url: null, valide: true, telephone: '+41 32 xxx xx xx', nb: 7, criteres: { lgbtiqa: 6, identite: 6, consentement: 5, confidentialite: 4 }, formations: [{ id: 'df11', theme: 'lgbtiqa', organisme: 'Association partenaire', annee: 2025, attestee: true, mentions: 2, preuve_url: null }] },
 ];
 const cwInitiales = (nom) => String(nom || '').replace(/^(docteure?|dre?|professeure?|prof|pre?|mme|madame|monsieur)\.?\s+/i, '').split(/\s+/).filter(Boolean).slice(0, 2).map(m => m[0].toUpperCase()).join('');
 const cwAnnuaireErreur = (e) => /schema cache|could not find the function/i.test((e && e.message) || '') ? 'L’annuaire participatif ouvrira après la prochaine mise à jour de la base.' : cwTraduireErreur(e);

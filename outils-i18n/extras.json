@@ -21718,5 +21718,59 @@
   "Keine Einrichtung, leere Pyramide",
   "Nessun istituto, piramide vuota",
   "Nagin institut, piramida vida"
+ ],
+ "Les alertes affichées sont fictives. Pour les masquer, décochez « Afficher les données de démonstration » sur la page d’accueil.": [
+  "The alerts shown are fictitious. To hide them, uncheck “Show demonstration data” on the home page.",
+  "Die angezeigten Warnungen sind fiktiv. Um sie auszublenden, deaktivieren Sie auf der Startseite «Demonstrationsdaten anzeigen».",
+  "Le allerte mostrate sono fittizie. Per nasconderle, deselezioni «Mostra i dati dimostrativi» nella pagina iniziale.",
+  "Las alarmas mussadas èn fictivas. Per las zuppentar, deactivai «Mussar datas da demonstraziun» sin la pagina principala."
+ ],
+ "Les chiffres d’alertes affichés sont fictifs. Pour les masquer, décochez « Afficher les données de démonstration » sur la page d’accueil.": [
+  "The alert figures shown are fictitious. To hide them, uncheck “Show demonstration data” on the home page.",
+  "Die angezeigten Warnungszahlen sind fiktiv. Um sie auszublenden, deaktivieren Sie auf der Startseite «Demonstrationsdaten anzeigen».",
+  "I numeri delle allerte mostrati sono fittizi. Per nasconderli, deselezioni «Mostra i dati dimostrativi» nella pagina iniziale.",
+  "Las cifras d’alarmas mussadas èn fictivas. Per las zuppentar, deactivai «Mussar datas da demonstraziun» sin la pagina principala."
+ ],
+ "Soins à domicile": [
+  "Home care",
+  "Spitex",
+  "Cure a domicilio",
+  "Tgira a chasa"
+ ],
+ "Psychiatrie et psychothérapie": [
+  "Psychiatry and psychotherapy",
+  "Psychiatrie und Psychotherapie",
+  "Psichiatria e psicoterapia",
+  "Psichiatria e psicoterapia"
+ ],
+ "Christine Rochat, infirmière": [
+  "Christine Rochat, nurse",
+  "Christine Rochat, Pflegefachfrau",
+  "Christine Rochat, infermiera",
+  "Christine Rochat, tgirunza"
+ ],
+ "Albanais": [
+  "Albanian",
+  "Albanisch",
+  "Albanese",
+  "Albanais"
+ ],
+ "Tamoul": [
+  "Tamil",
+  "Tamilisch",
+  "Tamil",
+  "Tamil"
+ ],
+ "Turc": [
+  "Turkish",
+  "Türkisch",
+  "Turco",
+  "Tirc"
+ ],
+ "Kurde": [
+  "Kurdish",
+  "Kurdisch",
+  "Curdo",
+  "Curd"
  ]
 }
