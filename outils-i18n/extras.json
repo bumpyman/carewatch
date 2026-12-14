@@ -20680,5 +20680,17 @@
   "Ich habe die Regeln gelesen, Raster ausfüllen",
   "Ho letto le regole, compilare la griglia",
   "Jau hai legì las reglas, emplenir la grilla"
+ ],
+ "Quitter rapidement le site (touche Échap deux fois)": [
+  "Leave the site quickly (press Esc twice)",
+  "Seite schnell verlassen (zweimal Esc drücken)",
+  "Lasciare rapidamente il sito (premere Esc due volte)",
+  "Bandunar svelt la pagina (smatgar duas giadas Esc)"
+ ],
+ "Code à 6 chiffres": [
+  "6-digit code",
+  "6-stelliger Code",
+  "Codice a 6 cifre",
+  "Code da 6 cifras"
  ]
 }

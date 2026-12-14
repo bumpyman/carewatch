@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261214h';</script>
+    <script>window.CW_I18N_VERSION = '20261214i';</script>
     <script src="/i18n/i18n.js?v=20261022d"></script>
     
     <!-- React 18 -->
@@ -53,6 +53,8 @@
       .cw-etapes-mat .cw-onglets { flex-wrap: wrap; gap: 6px; border-bottom: 0 !important; overflow: visible !important; }
       .cw-etapes-mat .cw-onglets > button { flex-shrink: 0; margin: 0 !important; padding: 6px 12px !important; border: 1px solid #d1d5db !important; border-radius: 9999px; background: #fff; }
       .cw-etapes-mat .cw-onglets > button[aria-selected=true] { background: #115e59; color: #fff !important; border-color: #115e59 !important; }
+      .cw-fichier-cache { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+      label:focus-within:has(.cw-fichier-cache) { outline:3px solid #0d9488; outline-offset:2px; }
       .cw-menu :focus-visible{outline:3px solid #efe2bd;outline-offset:2px}
       .cw-entete-app .cw-h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:500;font-size:1.25rem;color:#0b2523}
       main#contenu.flex-1{background:#f4f2ec}
@@ -1884,7 +1886,7 @@ const Stars = ({ rating }) => {
   );
 };
 
-const Button = ({ children, variant = 'primary', size = 'md', icon: Icon, onClick, disabled, className = '' }) => {
+const Button = ({ children, variant = 'primary', size = 'md', icon: Icon, onClick, disabled, className = '', type = 'button', autoFocus }) => {
   const variants = {
     primary: 'bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white shadow-md hover:shadow-lg active:scale-[0.98]',
     secondary: 'bg-gray-100 hover:bg-gray-200 text-gray-700 border border-gray-200 shadow-sm active:scale-[0.98]',
@@ -1900,7 +1902,7 @@ const Button = ({ children, variant = 'primary', size = 'md', icon: Icon, onClic
     lg: 'px-6 py-3 text-lg',
   };
   return (
-    <button onClick={onClick} disabled={disabled} className={`${variants[variant]} ${sizes[size]} rounded-xl font-medium flex items-center justify-center gap-2 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none ${className}`}>
+    <button type={type} autoFocus={autoFocus} onClick={onClick} disabled={disabled} className={`${variants[variant]} ${sizes[size]} rounded-xl font-medium flex items-center justify-center gap-2 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none ${className}`}>
       {Icon && <Icon className={size === 'xs' ? 'w-3.5 h-3.5' : size === 'sm' ? 'w-4 h-4' : 'w-5 h-5'} />}
       {children}
     </button>
@@ -1913,7 +1915,7 @@ const Card = ({ children, className = '', onClick, hover = true }) => (
   </div>
 );
 
-const Input = ({ label, type = 'text', value, onChange, placeholder, required, error, className = '', autoComplete }) => {
+const Input = ({ label, type = 'text', value, onChange, placeholder, required, error, className = '', autoComplete, onEnter, autoFocus, ariaLabel }) => {
   const id = React.useId();
   return (
   <div className={className}>
@@ -1927,6 +1929,9 @@ const Input = ({ label, type = 'text', value, onChange, placeholder, required, e
       type={type}
       value={value}
       onChange={e => onChange(e.target.value)}
+      onKeyDown={onEnter ? (e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); onEnter(); } }) : undefined}
+      autoFocus={autoFocus}
+      aria-label={label ? undefined : (ariaLabel || placeholder)}
       placeholder={placeholder}
       className={`w-full px-4 py-3 rounded-xl border-2 ${error ? 'border-orange-300 focus:border-orange-700 bg-orange-50' : required && !value ? 'border-amber-200 focus:border-teal-500 bg-amber-50/30 focus:bg-white' : 'border-gray-100 focus:border-teal-500 bg-gray-50 focus:bg-white'} outline-none transition-all duration-200`}
     />
@@ -1998,14 +2003,25 @@ const SearchableSelect = ({ label, value, onChange, options, groups, placeholder
     ? filteredGroups.reduce((sum, g) => sum + g.items.length, 0)
     : (filteredOptions ? filteredOptions.length : 0);
 
+  const boutonPrincipal = () => ref.current && ref.current.querySelector('button');
   const handleSelect = (val) => {
     onChange(val);
     setOpen(false);
     setQuery('');
+    setTimeout(() => { const b = boutonPrincipal(); if (b) b.focus(); }, 0);
+  };
+  const optionsDom = () => ref.current ? [...ref.current.querySelectorAll('[data-cw-option]')] : [];
+  const clavierListe = (e) => {
+    if (!open) return;
+    const l = optionsDom(); if (!l.length) return;
+    const i = l.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown') { e.preventDefault(); l[Math.min(i + 1, l.length - 1)].focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); if (i <= 0) { const q = ref.current.querySelector('input'); if (q) q.focus(); } else l[i - 1].focus(); }
+    else if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); l[0].click(); }
   };
 
   return (
-    <div className={className} ref={ref} onKeyDown={e => { if (e.key === 'Escape' && open) { e.preventDefault(); setOpen(false); const b = ref.current && ref.current.querySelector('button'); if (b) b.focus(); } }}>
+    <div className={className} ref={ref} onBlur={e => { if (open && e.relatedTarget && ref.current && !ref.current.contains(e.relatedTarget)) setOpen(false); }} onKeyDown={e => { if (e.key === 'Escape' && open) { e.preventDefault(); e.stopPropagation(); setOpen(false); const b = boutonPrincipal(); if (b) b.focus(); return; } clavierListe(e); }}>
       {label && <label id={id + '-l'} className="block text-sm font-semibold text-gray-800 mb-2">{label}{required && <span className="text-orange-700 ml-1 font-bold">*</span>}</label>}
       <div className="relative">
         <button type="button" aria-haspopup="true" aria-expanded={open} aria-labelledby={label ? id + '-l' : undefined} onClick={() => { setOpen(!open); setQuery(''); }}
@@ -2035,7 +2051,7 @@ const SearchableSelect = ({ label, value, onChange, options, groups, placeholder
                     const lbl = typeof item === 'string' ? item : item.label;
                     const isActive = val === value;
                     return (
-                      <button key={val} aria-current={isActive ? 'true' : undefined} onClick={() => handleSelect(val)}
+                      <button type="button" data-cw-option="1" key={val} aria-current={isActive ? 'true' : undefined} onClick={() => handleSelect(val)}
                         className={`w-full text-left px-4 py-3 text-sm transition-colors flex items-center justify-between ${isActive ? 'bg-teal-50 text-teal-800 font-medium' : 'hover:bg-gray-50 text-gray-800'}`}>
                         <span>{lbl}</span>
                         {isActive && <CheckCircle className="w-4 h-4 text-teal-600 flex-shrink-0" />}
@@ -2049,7 +2065,7 @@ const SearchableSelect = ({ label, value, onChange, options, groups, placeholder
                 const lbl = typeof o === 'string' ? o : o.label;
                 const isActive = val === value;
                 return (
-                  <button key={val} aria-current={isActive ? 'true' : undefined} onClick={() => handleSelect(val)}
+                  <button type="button" data-cw-option="1" key={val} aria-current={isActive ? 'true' : undefined} onClick={() => handleSelect(val)}
                     className={`w-full text-left px-4 py-3 text-sm transition-colors flex items-center justify-between ${isActive ? 'bg-teal-50 text-teal-800 font-medium' : 'hover:bg-gray-50 text-gray-800'}`}>
                     <span>{lbl}</span>
                     {isActive && <CheckCircle className="w-4 h-4 text-teal-600 flex-shrink-0" />}
@@ -2107,11 +2123,36 @@ const Dialogue = ({ onClose, titre, className, children }) => {
       if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
       else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
     };
+    // Si l'élément qui a le focus disparaît, le focus revient dans la fenêtre
+    const perdu = (e) => { if (e.relatedTarget) return; setTimeout(() => { if (document.contains(el) && (!document.activeElement || document.activeElement === document.body)) { const l = cibles(); (l[0] || el).focus(); } }, 0); };
     el.addEventListener('keydown', touche);
-    return () => { el.removeEventListener('keydown', touche); if (prec && prec.focus && document.contains(prec)) { try { prec.focus(); } catch (x) {} } };
+    el.addEventListener('focusout', perdu);
+    return () => { el.removeEventListener('keydown', touche); el.removeEventListener('focusout', perdu); if (prec && prec.focus && document.contains(prec)) { try { prec.focus(); } catch (x) {} } };
   }, []);
   return <div ref={ref} role="dialog" aria-modal="true" aria-label={titre} tabIndex={-1} className={className} onClick={e => e.stopPropagation()}>{children}</div>;
 };
+
+// Focus perdu : quand le bouton qui avait le focus disparaît ou devient inactif (étape suivante, onglet, fermeture),
+// le focus passe au titre de la partie qui l'entourait, pour que Tab continue au bon endroit.
+(function () {
+  if (window.cwFocusGarde) return; window.cwFocusGarde = true;
+  document.addEventListener('focusout', (e) => {
+    if (e.relatedTarget) return;
+    const t = e.target; if (!t || !t.parentElement) return;
+    const chaine = []; for (let a = t.parentElement; a && a !== document.body; a = a.parentElement) chaine.push(a);
+    setTimeout(() => {
+      const actif = document.activeElement;
+      if (actif && actif !== document.body) return;
+      if (document.contains(t) && !t.disabled) return;
+      if (document.querySelector('[role="dialog"]') && !chaine.some(a => a.getAttribute && a.getAttribute('role') === 'dialog')) return;
+      const anc = chaine.find(a => document.contains(a)); if (!anc) return;
+      const titre = [...anc.querySelectorAll('h1, h2, h3')].find(h => h.offsetParent !== null);
+      const cible = titre || anc;
+      if (!cible.hasAttribute('tabindex')) cible.setAttribute('tabindex', '-1');
+      try { cible.focus({ preventScroll: true }); } catch (x) {}
+    }, 0);
+  }, true);
+})();
 
 const Modal = ({ isOpen, onClose, title, children, size = 'md' }) => {
   if (!isOpen) return null;
@@ -2160,15 +2201,15 @@ function DemandeAccesFenetre({ ouvert, onClose }) {
       {etat === 'fait' ? (
         <div className="space-y-3">
           <p className="text-gray-800"><strong>Demande envoyée.</strong> L’équipe vérifie votre fonction, puis vous envoie un code d’accès à {d.email.trim()}.</p>
-          <Button onClick={fermer} className="w-full">Fermer</Button>
+          <Button onClick={fermer} className="w-full" autoFocus>Fermer</Button>
         </div>
       ) : (
         <div className="space-y-3">
           <p className="text-sm text-gray-700">Pour les responsables d’établissements, les autorités et les organisations de la société civile. Le compte donne accès aux résultats de votre établissement, service par service, et au droit de réponse.</p>
-          <Input label="Nom et prénom" autoComplete="name" value={d.nom} onChange={v => setD({ ...d, nom: v })} required />
-          <Input label="Fonction" value={d.fonction} onChange={v => setD({ ...d, fonction: v })} placeholder="Par exemple: responsable qualité" />
-          <Input label="Établissement ou organisation" value={d.organisation} onChange={v => setD({ ...d, organisation: v })} required />
-          <Input label="Adresse e-mail professionnelle" type="email" autoComplete="email" value={d.email} onChange={v => setD({ ...d, email: v })} required />
+          <Input label="Nom et prénom" autoComplete="name" value={d.nom} onChange={v => setD({ ...d, nom: v })} required onEnter={() => { if (etat !== 'envoi') envoyer(); }} />
+          <Input label="Fonction" value={d.fonction} onChange={v => setD({ ...d, fonction: v })} placeholder="Par exemple: responsable qualité" onEnter={() => { if (etat !== 'envoi') envoyer(); }} />
+          <Input label="Établissement ou organisation" value={d.organisation} onChange={v => setD({ ...d, organisation: v })} required onEnter={() => { if (etat !== 'envoi') envoyer(); }} />
+          <Input label="Adresse e-mail professionnelle" type="email" autoComplete="email" value={d.email} onChange={v => setD({ ...d, email: v })} required onEnter={() => { if (etat !== 'envoi') envoyer(); }} />
           <label className="block"><span className="block text-sm font-medium text-gray-700 mb-1">Message (facultatif)</span><textarea value={d.message} onChange={e => setD({ ...d, message: e.target.value })} rows={3} className="w-full px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none" /></label>
           {erreur && <p role="alert" className="text-sm text-orange-800">{erreur}</p>}
           <Button onClick={envoyer} disabled={etat === 'envoi'} className="w-full">{etat === 'envoi' ? 'Envoi…' : 'Envoyer la demande'}</Button>
@@ -3649,8 +3690,8 @@ function LoginModal() {
   const champsRetrouver = (
     <>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2">
-        <Input label="Numéro" value={numeroAcces} onChange={v => setNumeroAcces(v.toUpperCase())} placeholder="CW-2026-00012" />
-        <Input label="Code personnel" type="password" value={codeAcces} onChange={v => setCodeAcces(v.toUpperCase())} placeholder="ABCD234EFG" />
+        <Input label="Numéro" value={numeroAcces} onChange={v => setNumeroAcces(v.toUpperCase())} placeholder="CW-2026-00012" onEnter={() => { if (!busyAcces) retrouverSignalement(); }} />
+        <Input label="Code personnel" type="password" value={codeAcces} onChange={v => setCodeAcces(v.toUpperCase())} placeholder="ABCD234EFG" onEnter={() => { if (!busyAcces) retrouverSignalement(); }} />
       </div>
       <Button variant="outline" onClick={retrouverSignalement} disabled={busyAcces} className="w-full" icon={Search}>{busyAcces ? 'Vérification…' : 'Retrouver mon signalement'}</Button>
     </>
@@ -3705,16 +3746,16 @@ function LoginModal() {
 
         {/* Admin, login required */}
         {loginType === 'admin' && (
-          <div className="space-y-4" onKeyDown={e => { if (e.key === 'Enter') validerAdmin(); }}>
+          <div className="space-y-4" onKeyDown={e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT' && !busyAdmin && email.trim() && (etatEmail === 'autorise' ? codeAccesAdmin.trim() : etatEmail === 'compte_sans_mdp' ? true : password)) { e.preventDefault(); validerAdmin(); } }}>
             <p className="text-sm text-gray-700">Pour les comptes d’administration, de modération et d’établissement. Le reste du site est ouvert à tout le monde, sans compte.</p>
-            <Input label="E-mail" type="email" autoComplete="email" value={email} onChange={setEmail} placeholder="prenom@carewat.ch" />
+            <Input label="E-mail" type="email" autoComplete="email" value={email} onChange={setEmail} placeholder="prenom@carewat.ch" autoFocus />
             {etatEmail === 'compte_sans_mdp' && (
               <div className="p-3 rounded-xl bg-teal-50 border border-teal-100 text-sm text-teal-900"><strong>Votre compte est créé. Vous n’avez pas encore choisi de mot de passe.</strong> Cliquez sur « Se connecter »: un code vous est envoyé par e-mail, puis vous choisissez votre mot de passe.</div>
             )}
             {etatEmail === 'autorise' ? (
               <>
                 <div className="p-3 rounded-xl bg-teal-50 border border-teal-100 text-sm text-teal-900"><strong>Première connexion.</strong> Saisissez le code d’accès reçu par e-mail; vous choisirez ensuite votre mot de passe.</div>
-                <Input label="Code d’accès" value={codeAccesAdmin} onChange={v => setCodeAccesAdmin(v.toUpperCase())} placeholder="8 caractères" />
+                <Input label="Code d’accès" value={codeAccesAdmin} onChange={v => setCodeAccesAdmin(v.toUpperCase())} placeholder="8 caractères" autoFocus />
               </>
             ) : etatEmail === 'compte_sans_mdp' ? null : (
               <>
@@ -7551,8 +7592,8 @@ function VerificationPro({ numero, code }) {
       ) : (
         <>
           <p className="text-xs text-amber-900 mb-2">Code envoyé par e-mail. Nous gardons le domaine, sans l’adresse.</p>
-          {etape === 'email' && <div className="flex flex-col sm:flex-row gap-2"><input type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="prenom.nom@hopital.ch" className="flex-1 px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm" /><Button size="sm" onClick={envoyer} disabled={busy}>{busy ? 'Envoi…' : 'Recevoir un code'}</Button></div>}
-          {etape === 'code' && <div className="flex flex-col sm:flex-row gap-2"><input type="text" inputMode="numeric" value={codeV} onChange={e => setCodeV(e.target.value)} placeholder="Code à 6 chiffres" className="flex-1 px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm" /><Button size="sm" onClick={confirmer} disabled={busy}>{busy ? 'Vérification…' : 'Confirmer'}</Button></div>}
+          {etape === 'email' && <div className="flex flex-col sm:flex-row gap-2"><input type="email" aria-label="Adresse e-mail professionnelle" value={email} onChange={e => setEmail(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && !busy) { e.preventDefault(); envoyer(); } }} placeholder="prenom.nom@hopital.ch" className="flex-1 px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm" /><Button size="sm" onClick={envoyer} disabled={busy}>{busy ? 'Envoi…' : 'Recevoir un code'}</Button></div>}
+          {etape === 'code' && <div className="flex flex-col sm:flex-row gap-2"><input type="text" inputMode="numeric" autoFocus aria-label="Code à 6 chiffres" value={codeV} onChange={e => setCodeV(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && !busy) { e.preventDefault(); confirmer(); } }} placeholder="Code à 6 chiffres" className="flex-1 px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none text-sm" /><Button size="sm" onClick={confirmer} disabled={busy}>{busy ? 'Vérification…' : 'Confirmer'}</Button></div>}
           {msg && <p role="alert" className="text-sm text-orange-800 mt-2">{msg}</p>}
         </>
       )}
@@ -7907,8 +7948,8 @@ function AdminQuestions({ signaler }) {
     <div className="space-y-4">
       <h2 className="font-semibold">Questions reçues{enAttente.length ? ` (${enAttente.length} sans réponse)` : ''}</h2>
       {enAttente.length === 0 && <p className="text-sm text-gray-500">Aucune question en attente.</p>}
-      {enAttente.map(x => <Bloc key={x.id} x={x} />)}
-      {repondues.length > 0 && <><h2 className="font-semibold mt-6">Répondues</h2>{repondues.map(x => <Bloc key={x.id} x={x} />)}</>}
+      {enAttente.map(x => <React.Fragment key={x.id}>{Bloc({ x })}</React.Fragment>)}
+      {repondues.length > 0 && <><h2 className="font-semibold mt-6">Répondues</h2>{repondues.map(x => <React.Fragment key={x.id}>{Bloc({ x })}</React.Fragment>)}</>}
     </div>
   );
 }
@@ -8029,7 +8070,7 @@ function AdminAnnuaire({ signaler }) {
 }
 
 // Sortie rapide : quitte le site vers une page neutre et remplace l'entrée d'historique.
-// Boutons flottants : retour en haut de page, témoigner, quitter le site (touche Échap).
+// Boutons flottants : retour en haut de page, témoigner, quitter le site (touche Échap deux fois, pour éviter une sortie par erreur).
 function BoutonsFlottants({ temoigner, libelle }) {
   const [haut, setHaut] = useState(false);
   const [masque, setMasque] = useState(false);
@@ -8056,7 +8097,8 @@ function BoutonsFlottants({ temoigner, libelle }) {
   const remonter = () => { conteneurs().forEach(c => { try { c.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { if (c.scrollTop !== undefined) c.scrollTop = 0; } }); };
   useEffect(() => {
     const mesurer = () => { const y = Math.max(window.scrollY || 0, ...[...document.querySelectorAll('main, .overflow-y-auto')].map(e => e.scrollTop || 0)); setHaut(y > 400); };
-    const touche = (e) => { if (e.key === 'Escape' && !e.defaultPrevented) { const t = e.target; const saisie = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT'); if (!saisie) quitter(); } };
+    let dernierEchap = 0;
+    const touche = (e) => { if (e.key === 'Escape' && !e.defaultPrevented) { const t = e.target; const saisie = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT'); if (saisie) return; const m = Date.now(); if (m - dernierEchap < 1200) quitter(); else dernierEchap = m; } };
     document.addEventListener('scroll', mesurer, true);
     window.addEventListener('keydown', touche);
     mesurer();
@@ -8066,7 +8108,7 @@ function BoutonsFlottants({ temoigner, libelle }) {
     <div ref={cont} className="fixed z-40 right-3 flex flex-col items-end gap-2" style={{ bottom: 88, opacity: masque ? 0 : 1, pointerEvents: masque ? 'none' : 'auto' }}>
       {haut && <button type="button" onClick={remonter} title="Retour en haut de la page" aria-label="Retour en haut" className="w-10 h-10 rounded-full bg-white border border-gray-300 text-gray-700 shadow-lg flex items-center justify-center text-lg font-bold">↑</button>}
       {temoigner && <button type="button" onClick={temoigner} className="cw-flot-temoigner rounded-full bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 shadow-lg">{libelle || 'Signaler une discrimination'}</button>}
-      <button type="button" onClick={quitter} title="Quitter rapidement le site (touche Échap)" className="rounded-full bg-gray-900 text-white text-xs font-semibold px-3 py-2 shadow-lg flex items-center justify-center gap-1.5"><X className="w-5 h-5 cw-quit-icone" aria-hidden="true" /><span className="cw-quit-txt">Quitter le site<span className="cw-echap"> (Échap)</span></span></button>
+      <button type="button" onClick={quitter} title="Quitter rapidement le site (touche Échap deux fois)" className="rounded-full bg-gray-900 text-white text-xs font-semibold px-3 py-2 shadow-lg flex items-center justify-center gap-1.5"><X className="w-5 h-5 cw-quit-icone" aria-hidden="true" /><span className="cw-quit-txt">Quitter le site<span className="cw-echap"> (Échap)</span></span></button>
     </div>
   );
 }
@@ -9760,11 +9802,11 @@ function AccessCareView() {
 
       {/* Desktop: side-by-side. Mobile: catalog or detail, not both */}
       <div className="hidden md:grid md:grid-cols-3 gap-4">
-        <div className="md:col-span-1"><CatalogPanel /></div>
-        <div className="md:col-span-2"><DetailPanel /></div>
+        <div className="md:col-span-1">{CatalogPanel()}</div>
+        <div className="md:col-span-2">{DetailPanel()}</div>
       </div>
       <div className="md:hidden">
-        {showMobileDetail ? <DetailPanel /> : <CatalogPanel />}
+        {showMobileDetail ? DetailPanel() : CatalogPanel()}
       </div>
 
       <div className="mt-6 bg-gray-100 rounded-xl p-4 border border-gray-200">
@@ -11136,7 +11178,7 @@ FORMAT DE RÉPONSE, Réponds UNIQUEMENT en JSON valide (pas de markdown, pas de 
               <p className="font-medium text-purple-700">Ajouter des documents</p>
               <p className="text-sm text-gray-500 mt-1">PDF, photos, texte (.txt, .docx), max {maxFiles} fichiers</p>
               <p className="text-xs text-purple-500 mt-1 flex items-center justify-center gap-1"><Lock className="w-3 h-3" /> Rien n'est stocké, analyse anonyme</p>
-              <input type="file" multiple accept="image/*,application/pdf,.txt,.docx,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document" onChange={handleFiles} className="hidden" />
+              <input type="file" multiple accept="image/*,application/pdf,.txt,.docx,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document" onChange={handleFiles} className="cw-fichier-cache" />
             </label>
 
             {files.length > 0 && (
@@ -14376,7 +14418,7 @@ function MaturitePage({ mode, etabFixe }) {
 
       {onglet === 'pyramide' && (
         <Card className="p-4">
-          <SelectEtab />
+          {SelectEtab()}
           <p className="text-sm text-gray-700 mt-3 mb-2">{stadeGlobal !== null ? `${nomEtab ? nomEtab + ' · ' : ''}autoévaluation${demoActif ? ' (exemple fictif)' : (pub && pub.modifie_le ? ' publiée le ' + new Date(pub.modifie_le).toLocaleDateString('fr-CH') : '')} : stade ${stadeDeclare}, ${CW_MATURITE_STADES[stadeDeclare]} ; retenu après plafonnement par les données : ${stadeGlobal}, ${CW_MATURITE_STADES[stadeGlobal]}.` : (etabMode ? 'Répondez aux questions de l’autoévaluation pour voir votre stade sur la pyramide.' : 'Les sept stades de maturité se lisent du socle (0) au sommet (6).')}</p>
           <PyramideMaturite stadeDeclare={stadeDeclare} stadeGlobal={stadeGlobal} />
           {stadeGlobal !== null && <p className="text-xs text-gray-500 mt-2">Étage plein: stade atteint. Contour pointillé: stade déclaré par l’établissement, pas encore confirmé par les données CareWatch ({obs.motif}). Étage pâle: stade encore à atteindre.</p>}
@@ -14422,7 +14464,7 @@ function MaturitePage({ mode, etabFixe }) {
             <details className="mt-3">
               <summary className="text-sm font-semibold text-teal-700 cursor-pointer">{compte ? 'Fichier de sauvegarde' : 'Reprendre une autoévaluation'}</summary>
               {!compte && <div className="mt-2 flex flex-wrap items-end gap-2">
-                <label className="text-sm text-gray-700"><span className="block mb-1">Code de reprise</span><input value={codeSaisi} onChange={e => setCodeSaisi(e.target.value)} placeholder="XXXX-XXXX-XXXX-XXXX" className="px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none font-mono" translate="no" /></label>
+                <label className="text-sm text-gray-700"><span className="block mb-1">Code de reprise</span><input value={codeSaisi} onChange={e => setCodeSaisi(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); reprendre(); } }} placeholder="XXXX-XXXX-XXXX-XXXX" className="px-3 py-2 rounded-xl border-2 border-gray-200 focus:border-teal-500 focus:outline-none font-mono" translate="no" /></label>
                 <Button variant="outline" onClick={reprendre}>Reprendre</Button>
               </div>}
               <div className="flex flex-wrap gap-2 mt-3">
@@ -15558,7 +15600,7 @@ function ModerationPage({ integre }) {
   if (etape === 'connexion' && otpAttendu) return cadre(
     <Card className="p-5 space-y-4">
       <p className="text-sm text-gray-700"><strong>Code envoyé à {email.trim()}.</strong> Il peut mettre une à deux minutes à arriver; regardez aussi les courriers indésirables. Si vous avez reçu plusieurs e-mails, utilisez le dernier.</p>
-      <Input label="Code reçu par e-mail (6 à 10 chiffres)" autoComplete="one-time-code" value={otpCode} onChange={v => setOtpCode(v.replace(/\D/g, '').slice(0, 10))} placeholder="12345678" />
+      <Input label="Code reçu par e-mail (6 à 10 chiffres)" autoComplete="one-time-code" value={otpCode} onChange={v => setOtpCode(v.replace(/\D/g, '').slice(0, 10))} placeholder="12345678" autoFocus onEnter={() => { if (!busy && otpCode.length >= 6) validerOtp(); }} />
       <Button onClick={validerOtp} disabled={busy || otpCode.length < 6} className="w-full">Valider</Button>
       <button onClick={renvoyerOtp} disabled={busy || attenteRenvoi > 0} className={`text-sm w-full text-center ${attenteRenvoi > 0 ? 'text-gray-400' : 'text-teal-700 underline'}`}>{attenteRenvoi > 0 ? `Renvoyer un code possible dans ${attenteRenvoi} s` : 'Renvoyer un code'}</button>
       <button onClick={() => { setOtpAttendu(null); setOtpCode(''); setMsg(''); setLoginType('admin'); setShowLogin(true); setView('landing'); }} className="text-sm text-teal-700 underline w-full text-center">Revenir à la connexion</button>
@@ -15572,7 +15614,7 @@ function ModerationPage({ integre }) {
       <p className="text-sm text-gray-700"><strong>Premier accès: activez le second facteur.</strong> Scannez ce code avec une application d’authentification (Aegis, FreeOTP, Google Authenticator, Microsoft Authenticator…), puis saisissez le code à 6 chiffres qu’elle affiche.</p>
       {qr && qr.qr_code && <img src={qr.qr_code} alt="Code QR à scanner" className="mx-auto bg-white p-2 rounded-xl border" style={{ width: 192, height: 192 }} />}
       {qr && qr.secret && <p className="text-xs text-gray-500 text-center">Saisie manuelle: <span className="font-mono">{qr.secret}</span></p>}
-      <Input label="Code à 6 chiffres affiché par l’application (pas celui de l’e-mail)" autoComplete="one-time-code" value={code} onChange={setCode} placeholder="123456" />
+      <Input label="Code à 6 chiffres affiché par l’application (pas celui de l’e-mail)" autoComplete="one-time-code" value={code} onChange={setCode} placeholder="123456" autoFocus onEnter={() => { if (!busy && code.trim().length >= 6) validerCode(); }} />
       <Button onClick={validerCode} disabled={busy || code.trim().length < 6} className="w-full">Activer et se connecter</Button>
     </Card>
   );
@@ -15580,7 +15622,7 @@ function ModerationPage({ integre }) {
   if (etape === 'mfa-code') return cadre(
     <Card className="p-5 space-y-4">
       <p className="text-sm text-gray-700"><strong>Étape 2 sur 2.</strong> Saisissez le code à 6 chiffres de votre application d’authentification.</p>
-      <Input label="Code à 6 chiffres affiché par l’application (pas celui de l’e-mail)" autoComplete="one-time-code" value={code} onChange={setCode} placeholder="123456" />
+      <Input label="Code à 6 chiffres affiché par l’application (pas celui de l’e-mail)" autoComplete="one-time-code" value={code} onChange={setCode} placeholder="123456" autoFocus onEnter={() => { if (!busy && code.trim().length >= 6) validerCode(); }} />
       <Button onClick={validerCode} disabled={busy || code.trim().length < 6} className="w-full">Vérifier</Button>
     </Card>
   );
@@ -15588,8 +15630,8 @@ function ModerationPage({ integre }) {
   const formulaireMdp = (titre, texte) => (
     <Card className="p-5 space-y-4">
       <p className="text-sm text-gray-700"><strong>{titre}</strong> {texte}</p>
-      <Input label="Nouveau mot de passe (12 caractères au moins)" type="password" autoComplete="new-password" value={mdp1} onChange={setMdp1} placeholder="••••••••••••" />
-      <Input label="Confirmer le nouveau mot de passe" type="password" autoComplete="new-password" value={mdp2} onChange={setMdp2} placeholder="••••••••••••" />
+      <Input label="Nouveau mot de passe (12 caractères au moins)" type="password" autoComplete="new-password" value={mdp1} onChange={setMdp1} placeholder="••••••••••••" autoFocus />
+      <Input label="Confirmer le nouveau mot de passe" type="password" autoComplete="new-password" value={mdp2} onChange={setMdp2} placeholder="••••••••••••" onEnter={() => { if (!busy && mdp1.length >= 12 && mdp2) changerMdp(); }} />
       <Button onClick={changerMdp} disabled={busy || mdp1.length < 12 || !mdp2} className="w-full">Enregistrer le nouveau mot de passe</Button>
     </Card>
   );
