@@ -1,6 +1,6 @@
 {
  "edition": 3,
- "revise_le": "2026-12-11",
+ "revise_le": "2026-12-15",
  "licence": "CC BY 4.0",
  "fiches": [
   {
@@ -1267,25 +1267,25 @@
     {
      "texte": "Jones A, Blake J, Adams M et al. Interventions promoting employee \"speaking-up\" within healthcare workplaces: A systematic narrative review of the international literature. Health Policy. 2021;125(3):375-384. doi 10.1016/j.healthpol.2020.12.016 PMID 33526279",
      "url": "https://pubmed.ncbi.nlm.nih.gov/33526279/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Schwappach D, Richard A. Speak up-related climate and its association with healthcare workers' speaking up and withholding voice behaviours: a cross-sectional survey in Switzerland. BMJ Qual Saf. 2018;27(10):827-835. doi 10.1136/bmjqs-2017-007388 PMID 29572300",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29572300/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Okuyama A, Wagner C, Bijnen B. Speaking up for patient safety by hospital-based health care professionals: a literature review. BMC Health Serv Res. 2014;14:61. doi 10.1186/1472-6963-14-61 PMID 24507747",
      "url": "https://pubmed.ncbi.nlm.nih.gov/24507747/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Fondation Sécurité des patients Suisse. Speak up. Page officielle.",
      "url": "https://patientensicherheit.ch/fr/recherche-developpement/securite-des-patients-speak-up/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "securite-psychologique",
     "canal-signalement-retour",
@@ -1295,15 +1295,20 @@
     {
      "texte": "La Fondation Sécurité des patients Suisse conduit un programme Speak up et propose des outils pour exprimer les préoccupations de sécurité.",
      "url": "https://patientensicherheit.ch/fr/recherche-developpement/securite-des-patients-speak-up/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
-     "texte": "En Angleterre, le National Guardian's Office forme et soutient un réseau de Freedom to Speak Up Guardians dans les établissements du NHS.",
-     "url": "https://nationalguardian.org.uk/about-us/",
-     "verifie_le": "2026-12-11"
+     "texte": "En Angleterre, des Freedom to Speak Up Guardians écoutent les préoccupations du personnel dans les établissements du NHS. NHS England soutient ce réseau depuis le 1er juillet 2026, après la fermeture du National Guardian's Office.",
+     "url": "https://www.nhsemployers.org/articles/freedom-speak",
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-15",
+     "note": "Mise à jour de l'exemple anglais après la fermeture du National Guardian's Office. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "culture-juste",
@@ -1863,15 +1868,15 @@
     {
      "texte": "National Patient Safety Foundation. RCA2: Improving Root Cause Analyses and Actions to Prevent Harm. Boston, 2015 (hébergé par l'IHI).",
      "url": "https://www.ihi.org/sites/default/files/RCA2_ImprovingRootCauseAnalysesandActionstoPreventHarm.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
      "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "actions-correctives-fortes",
     "canal-signalement-retour",
@@ -1896,27 +1901,32 @@
     "maturite:gouvernance"
    ],
    "niveau": "Pratique recommandée sans évaluation",
-   "pourquoi": "Le guide RCA2 propose une hiérarchie des actions et rappelle qu'une analyse sans actions mises en œuvre et mesurées ne sert à rien. Une revue sur les formations aux biais implicites montre le peu d'effet durable des mesures éducatives seules.",
+   "pourquoi": "Le guide RCA2 propose une hiérarchie des actions et rappelle qu'une analyse sans actions mises en œuvre et mesurées ne sert à rien. Une méta-analyse de 492 études sur les procédures pour changer les biais implicites trouve des effets souvent faibles, surtout mesurés à court terme, et très peu de changement des comportements.",
    "limites": "La hiérarchie des actions repose sur l'expérience d'autres secteurs à risque.",
    "references": [
     {
      "texte": "National Patient Safety Foundation. RCA2: Improving Root Cause Analyses and Actions to Prevent Harm. Boston, 2015 (hébergé par l'IHI).",
      "url": "https://www.ihi.org/sites/default/files/RCA2_ImprovingRootCauseAnalysesandActionstoPreventHarm.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Forscher PS, Lai CK, Axt JR et al. A meta-analysis of procedures to change implicit measures. J Pers Soc Psychol. 2019;117(3):522-559. doi 10.1037/pspa0000160 PMID 31192631",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31192631/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "registre-decisions-actions",
     "perennisation-mesures"
    ],
    "exemples": [],
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-15",
+     "note": "Description plus exacte de la méta-analyse sur les biais implicites (492 études). Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "regles-arbitrage-desaccords",
@@ -1936,35 +1946,35 @@
    ],
    "niveau": "Pratique recommandée sans évaluation",
    "pourquoi": "Aucune étude n'évalue directement des règles d'arbitrage écrites en milieu hospitalier. Une revue sur la supervision par les conseils souligne l'importance d'objectifs clairs et mesurables. Une revue sur la prise de parole montre le poids des hiérarchies et des relations entre métiers.",
-   "limites": "Cette fiche s'appuie sur des principes de gouvernance plus que sur des preuves d'effet.",
+   "limites": "Cette fiche s'appuie sur des principes de gouvernance plus que sur des preuves d'effet. L'étude sur la gestion des conflits porte sur les tensions entre l'équipe et les familles, et non entre responsables.",
    "references": [
     {
      "texte": "Millar R, Mannion R, Freeman T et al. Hospital board oversight of quality and patient safety: a narrative review and synthesis of recent empirical research. Milbank Q. 2013;91(4):738-70. doi 10.1111/1468-0009.12032 PMID 24320168",
      "url": "https://pubmed.ncbi.nlm.nih.gov/24320168/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Jones A, Blake J, Adams M et al. Interventions promoting employee \"speaking-up\" within healthcare workplaces: A systematic narrative review of the international literature. Health Policy. 2021;125(3):375-384. doi 10.1016/j.healthpol.2020.12.016 PMID 33526279",
      "url": "https://pubmed.ncbi.nlm.nih.gov/33526279/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "BDO SA. Analyse des aspects de gouvernance générale et opérationnels du Conseil d'établissement et de la Direction générale de l'Hôpital intercantonal Riviera-Chablais Vaud-Valais. Rapport mandaté par les cantons de Vaud et du Valais, 21 août 2020.",
      "url": "https://vd.ch/fileadmin/user_upload/accueil/fichiers_pdf/2020_ao%C3%BBt_actus/HRC_-_Analyse_des_aspects_de_gouvernance_g%C3%A9n%C3%A9rale_et_op%C3%A9rationnels__Rapport_de_BDO.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Forbat L, Barclay S. Reducing healthcare conflict: outcomes from using the conflict management framework. Arch Dis Child. 2019;104(4):328-332. doi 10.1136/archdischild-2018-315647 PMID 30154178",
      "url": "https://pubmed.ncbi.nlm.nih.gov/30154178/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Commission fédérale pour la qualité (CFQ). Renforcer la leadership pour la qualité dans le système de santé suisse. Recommandation. Berne, juin 2025.",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "registre-decisions-actions",
     "conseil-supervision-equite"
@@ -1973,13 +1983,17 @@
     {
      "texte": "En 2020, un audit de gouvernance commandé par les cantons de Vaud et du Valais juge flous les liens hiérarchiques entre médecins cadres, direction médicale, direction générale et conseil d'établissement de l'Hôpital Riviera-Chablais. Il note des visions divergentes dans la direction générale et recommande de préciser ces liens.",
      "url": "https://vd.ch/fileadmin/user_upload/accueil/fichiers_pdf/2020_ao%C3%BBt_actus/HRC_-_Analyse_des_aspects_de_gouvernance_g%C3%A9n%C3%A9rale_et_op%C3%A9rationnels__Rapport_de_BDO.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "revisions": [
     {
      "date": "2026-12-11",
      "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de l'exemple de l'Hôpital Riviera-Chablais, constaté dans un audit mandaté par deux cantons. Aucun article de presse lisible trouvé."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "Précision sur l'étude de gestion des conflits, qui porte sur les conflits entre l'équipe et les familles. Niveau inchangé."
     }
    ],
    "etapes": [
@@ -2026,24 +2040,24 @@
      "type": "guide",
      "url": "https://www.mcgill.ca/myhealthyworkplace/files/myhealthyworkplace/raci_fr.pdf",
      "description": "Fiche en français des ressources humaines de l'Université McGill pour construire un tableau des responsabilités, étape par étape.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "CFQ, Renforcer la leadership pour la qualité",
      "type": "recommandation",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
      "description": "Recommandation fédérale de 2025. Elle demande un recrutement transparent des cadres et des mesures de qualité définies avec les personnes concernées.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
     {
-     "texte": "Cadre de gestion des conflits utilisé lors des transmissions quotidiennes, dans un service d'oncologie pédiatrique britannique. Les conflits signalés baissent de 64% entre le début et le suivi.",
+     "texte": "Cadre de gestion des conflits utilisé lors des transmissions quotidiennes, dans un service d'oncologie pédiatrique britannique. Les conflits signalés entre l'équipe et les patient·e·s ou leurs familles baissent de 64% entre le début et le suivi.",
      "references": [
       {
        "texte": "Forbat L, Barclay S. Reducing healthcare conflict: outcomes from using the conflict management framework. Arch Dis Child. 2019;104(4):328-332. doi 10.1136/archdischild-2018-315647 PMID 30154178",
        "url": "https://pubmed.ncbi.nlm.nih.gov/30154178/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
@@ -2079,35 +2093,35 @@
     {
      "texte": "Jha A, Epstein A. Hospital governance and the quality of care. Health Aff (Millwood). 2010;29(1):182-7. doi 10.1377/hlthaff.2009.0297 PMID 19897509",
      "url": "https://pubmed.ncbi.nlm.nih.gov/19897509/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Millar R, Mannion R, Freeman T et al. Hospital board oversight of quality and patient safety: a narrative review and synthesis of recent empirical research. Milbank Q. 2013;91(4):738-70. doi 10.1111/1468-0009.12032 PMID 24320168",
      "url": "https://pubmed.ncbi.nlm.nih.gov/24320168/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Braithwaite J, Herkes J, Ludlow K et al. Association between organisational and workplace cultures, and patient outcomes: systematic review. BMJ Open. 2017;7(11):e017708. doi 10.1136/bmjopen-2017-017708 PMID 29122796",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29122796/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Commission fédérale pour la qualité (CFQ). Renforcer la leadership pour la qualité dans le système de santé suisse. Recommandation. Berne, juin 2025.",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Martin GP, Chew S, Dixon-Woods M. Uncovering, creating or constructing problems? Enacting a new role to support staff who raise concerns about quality and safety in the English National Health Service. Health (London). 2021;25(6):757-774. doi 10.1177/1363459319901296 PMID 31984819",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31984819/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Direction de la santé du canton de Zurich. Stellungnahme zum Bericht der vom Spitalrat des USZ eingesetzten unabhängigen Untersuchungskommission UK 16-20. Communiqué, 5 mai 2026.",
      "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "tableau-bord-equite",
     "registre-decisions-actions",
@@ -2117,13 +2131,17 @@
     {
      "texte": "La Direction de la santé du canton de Zurich écrit en mai 2026 que la sécurité des patient·e·s de la clinique de chirurgie cardiaque de l'Hôpital universitaire de Zurich n'était pas toujours garantie de 2016 à 2020. Elle juge grave l'erreur d'appréciation du conseil de l'hôpital au printemps 2020.",
      "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "revisions": [
     {
      "date": "2026-12-11",
      "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de la recommandation de la CFQ (2025) et de l'exemple zurichois, constaté par le canton."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "Mise à jour après la fermeture du National Guardian's Office, avec la page de NHS Employers. Niveau inchangé."
     }
    ],
    "etapes": [
@@ -2170,21 +2188,21 @@
      "type": "guide",
      "url": "https://www.ihi.org/resources/white-papers/framework-effective-board-governance-health-system-quality",
      "description": "Cadre de l'IHI (2018) pour la supervision de la qualité par les conseils, avec un outil d'auto-évaluation. Téléchargement après un formulaire.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "CFQ, Renforcer la leadership pour la qualité",
      "type": "recommandation",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
      "description": "Recommandation fédérale de 2025 sur la responsabilité de la direction pour la qualité et la sécurité.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
-     "nom": "National Guardian's Office",
+     "nom": "NHS Employers, Freedom to Speak Up",
      "type": "guide",
-     "url": "https://nationalguardian.org.uk/",
-     "description": "Ressources anglaises sur les Freedom to Speak Up Guardians, avec formations et guides. Le bureau ferme le 30 juin 2026 et une partie de ses activités passe à NHS England.",
-     "verifie_le": "2026-12-11"
+     "url": "https://www.nhsemployers.org/articles/freedom-speak",
+     "description": "Page anglaise sur les Freedom to Speak Up Guardians, avec des conseils pour la direction et des liens vers les guides. Le National Guardian's Office a fermé à la fin de juin 2026. NHS England soutient les Guardians depuis le 1er juillet 2026.",
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
@@ -2194,12 +2212,12 @@
       {
        "texte": "Hughes H. Freedom to speak up - the role of freedom to speak up guardians and the National Guardian's Office in England. Future Healthc J. 2019;6(3):186-189. doi 10.7861/fhj.2019-0031 PMID 31660523",
        "url": "https://pubmed.ncbi.nlm.nih.gov/31660523/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       },
       {
        "texte": "Martin GP, Chew S, Dixon-Woods M. Uncovering, creating or constructing problems? Enacting a new role to support staff who raise concerns about quality and safety in the English National Health Service. Health (London). 2021;25(6):757-774. doi 10.1177/1363459319901296 PMID 31984819",
        "url": "https://pubmed.ncbi.nlm.nih.gov/31984819/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
@@ -2217,7 +2235,7 @@
      "date": "2026-05-05",
      "url": "https://www.srf.ch/news/schweiz/neuer-untersuchungsbericht-unispital-zuerich-bestaetigt-schwere-fehler-in-der-herzchirurgie",
      "constat": "Selon SRF, l'enquête indépendante compte 68 à 74 décès de plus qu'attendu sur 4500 opérations de chirurgie cardiaque à l'Hôpital universitaire de Zurich. Trois membres du conseil de l'hôpital ont démissionné.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ]
   },
@@ -2250,30 +2268,30 @@
     {
      "texte": "Valderrama G, Fronk A, Overmann K et al. To Keep Us on Track: An Equity Dashboard for the Pediatric Emergency Department. Hosp Pediatr. 2025;15(12):978-985. doi 10.1542/hpeds.2025-008427 PMID 41242532",
      "url": "https://pubmed.ncbi.nlm.nih.gov/41242532/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
      "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Yi S, Burke C, Reilly A et al. Designing and developing a digital equity dashboard for the emergency department. J Am Coll Emerg Physicians Open. 2023;4(4):e12997. doi 10.1002/emp2.12997 PMID 37397184",
      "url": "https://pubmed.ncbi.nlm.nih.gov/37397184/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Kheyfets A, Vitek K, Conklin C et al. Development of a Maternal Equity Safety Bundle to Eliminate Racial Inequities in Massachusetts. Obstet Gynecol. 2023;142(4):831-839. doi 10.1097/AOG.0000000000005322 PMID 37734090",
      "url": "https://pubmed.ncbi.nlm.nih.gov/37734090/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Grand Conseil de Genève. QUE 2257-A. Réponse du Conseil d'État à la question écrite urgente sur des faits racistes au département de réadaptation et de gériatrie des HUG. 19 novembre 2025.",
      "url": "https://ge.ch/grandconseil/data/texte/QUE02257A.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "prems-stratifies",
     "conseil-supervision-equite",
@@ -2283,13 +2301,17 @@
     {
      "texte": "En novembre 2025, le Conseil d'État genevois indique que les Hôpitaux universitaires de Genève n'ont pas de statistiques consolidées sur les discriminations liées à la couleur de peau, à l'orientation sexuelle, au salaire ou à la carrière. Ils n'ont pas de statistiques sur l'origine des collaborateur·rice·s.",
      "url": "https://ge.ch/grandconseil/data/texte/QUE02257A.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "revisions": [
     {
      "date": "2026-12-11",
      "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout de l'exemple genevois, constaté par le Conseil d'État."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "Correction du nombre d'indicateurs du rapport de l'OFSP et de l'Obsan (plus de 30). Niveau inchangé."
     }
    ],
    "etapes": [
@@ -2330,21 +2352,21 @@
      "type": "logiciel",
      "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
      "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "OFSP et Obsan, rapport sur les iniquités en santé 2025",
      "type": "rapport",
      "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
-     "description": "Rapport suisse qui analyse 30 indicateurs de santé par groupe. Utile pour choisir des variables comparables.",
-     "verifie_le": "2026-12-11"
+     "description": "Rapport suisse qui analyse plus de 30 indicateurs de santé par groupe. Utile pour choisir des variables comparables.",
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "ANQ, mesures nationales de la qualité",
      "type": "questionnaire validé",
      "url": "https://www.anq.ch/fr/",
      "description": "Mesures obligatoires de la qualité dans les hôpitaux suisses, dont l'expérience des patient·e·s.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
@@ -2354,7 +2376,7 @@
       {
        "texte": "Yi S, Burke C, Reilly A et al. Designing and developing a digital equity dashboard for the emergency department. J Am Coll Emerg Physicians Open. 2023;4(4):e12997. doi 10.1002/emp2.12997 PMID 37397184",
        "url": "https://pubmed.ncbi.nlm.nih.gov/37397184/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     },
@@ -2364,7 +2386,7 @@
       {
        "texte": "Kheyfets A, Vitek K, Conklin C et al. Development of a Maternal Equity Safety Bundle to Eliminate Racial Inequities in Massachusetts. Obstet Gynecol. 2023;142(4):831-839. doi 10.1097/AOG.0000000000005322 PMID 37734090",
        "url": "https://pubmed.ncbi.nlm.nih.gov/37734090/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
@@ -2382,7 +2404,7 @@
      "date": "2025-12-18",
      "url": "https://www.swissinfo.ch/fre/le-meilleur-du-contenu-ssr/en-mati%c3%a8re-de-sant%c3%a9-certaines-cat%c3%a9gories-de-personnes-sont-d%c3%a9savantag%c3%a9es/90652921",
      "constat": "Selon l'article, le rapport de l'Obsan analyse 30 indicateurs. Les personnes avec un handicap, sans papiers ou racisées sont mal couvertes par les données.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ]
   },
@@ -2409,25 +2431,25 @@
     {
      "texte": "Kalev A, Dobbin F, Kelly E. Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies. American Sociological Review. 2006;71(4):589-617. doi 10.1177/000312240607100404 (métadonnées et résumé vérifiés via Crossref)",
      "url": "https://doi.org/10.1177/000312240607100404",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Wyatt R, Laderman M, Botwinick L, Mate K, Whittington J. Achieving Health Equity: A Guide for Health Care Organizations. IHI White Paper. Cambridge, MA, 2016.",
      "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Weissman JS, Adler RR, Ilkhani S et al. The Rise of the Hospital Chief Equity Officer-A National Survey of Early Experiences and Attributes. J Gen Intern Med. 2025;40(11):2523-2536. doi 10.1007/s11606-025-09453-2 PMID 40050555",
      "url": "https://pubmed.ncbi.nlm.nih.gov/40050555/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Tan-McGrory A, Bey A, Cowden JD et al. Establishing a Health Equity Office: The Importance of Recentering Equity. Health Equity. 2024;8(1):538-553. doi 10.1089/heq.2024.0004 PMID 40125359",
      "url": "https://pubmed.ncbi.nlm.nih.gov/40125359/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "conseil-supervision-equite",
     "formation-antiracisme",
@@ -2478,14 +2500,14 @@
      "type": "guide",
      "url": "https://www.ihi.org/resources/white-papers/achieving-health-equity-guide-health-care-organizations",
      "description": "Guide de l'Institute for Healthcare Improvement sur les cinq composantes de l'équité dans un établissement.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
      "type": "logiciel",
      "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
      "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
@@ -2495,7 +2517,7 @@
       {
        "texte": "Tan-McGrory A, Bey A, Cowden JD et al. Establishing a Health Equity Office: The Importance of Recentering Equity. Health Equity. 2024;8(1):538-553. doi 10.1089/heq.2024.0004 PMID 40125359",
        "url": "https://pubmed.ncbi.nlm.nih.gov/40125359/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
@@ -2531,35 +2553,35 @@
     {
      "texte": "Wiltsey Stirman S, Kimberly J, Cook N et al. The sustainability of new programs and innovations: a review of the empirical literature and recommendations for future research. Implement Sci. 2012;7:17. doi 10.1186/1748-5908-7-17 PMID 22417162",
      "url": "https://pubmed.ncbi.nlm.nih.gov/22417162/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Lennox L, Maher L, Reed J. Navigating the sustainability landscape: a systematic review of sustainability approaches in healthcare. Implement Sci. 2018;13(1):27. doi 10.1186/s13012-017-0707-4 PMID 29426341",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29426341/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Braithwaite J, Herkes J, Ludlow K et al. Association between organisational and workplace cultures, and patient outcomes: systematic review. BMJ Open. 2017;7(11):e017708. doi 10.1136/bmjopen-2017-017708 PMID 29122796",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29122796/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Zurynski Y, Ludlow K, Testa L et al. Built to last? Barriers and facilitators of healthcare program sustainability: a systematic integrative review. Implement Sci. 2023;18(1):62. doi 10.1186/s13012-023-01315-x PMID 37957669",
      "url": "https://pubmed.ncbi.nlm.nih.gov/37957669/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Braithwaite J, Ludlow K, Testa L et al. Built to last? The sustainability of healthcare system improvements, programmes and interventions: a systematic integrative review. BMJ Open. 2020;10(6):e036453. doi 10.1136/bmjopen-2019-036453 PMID 32487579",
      "url": "https://pubmed.ncbi.nlm.nih.gov/32487579/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Direction de la santé du canton de Zurich. Stellungnahme zum Bericht der vom Spitalrat des USZ eingesetzten unabhängigen Untersuchungskommission UK 16-20. Communiqué, 5 mai 2026.",
      "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "registre-decisions-actions",
     "actions-correctives-fortes",
@@ -2569,7 +2591,7 @@
     {
      "texte": "Après des audits externes en 2020, le canton de Zurich a révisé la loi sur l'Hôpital universitaire et l'ordonnance sur les conseils d'hôpitaux. En 2026, il modifie encore cette ordonnance et demande à l'hôpital de rendre compte régulièrement de la mise en œuvre des recommandations.",
      "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "revisions": [
@@ -2622,14 +2644,14 @@
      "type": "questionnaire validé",
      "url": "https://sustaintool.org/psat/",
      "description": "Outil de l'Université Washington à Saint-Louis pour évaluer la capacité d'un programme à durer, sur 8 domaines comme le financement, les partenariats et l'évaluation.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "Clinical Sustainability Assessment Tool (CSAT)",
      "type": "questionnaire validé",
      "url": "https://sustaintool.org/csat/",
      "description": "Version clinique du même outil, sur 7 domaines comme l'engagement du personnel, l'intégration au travail et le suivi.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
@@ -2639,7 +2661,7 @@
       {
        "texte": "Direction de la santé du canton de Zurich. Stellungnahme zum Bericht der vom Spitalrat des USZ eingesetzten unabhängigen Untersuchungskommission UK 16-20. Communiqué, 5 mai 2026.",
        "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/05/stellungnahme-zum-bericht-der-vom-spitalrat-des-usz-eingesetzten-unabhaengigen-untersuchungskommission-uk-16-20.html",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
@@ -2657,7 +2679,7 @@
      "date": "2026-05-05",
      "url": "https://www.srf.ch/news/schweiz/neuer-untersuchungsbericht-unispital-zuerich-bestaetigt-schwere-fehler-in-der-herzchirurgie",
      "constat": "Selon SRF, l'enquête de 2026 sur l'Hôpital universitaire de Zurich porte sur des faits de 2016 à 2020. L'hôpital annonce un registre des liens d'intérêts et un service de conseil pour les personnes touchées.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ]
   },
@@ -3398,7 +3420,7 @@
    "titre": "Collecter les données d'équité avec le consentement des patient·e·s",
    "theme": "gouvernance",
    "probleme": "Sans données sur la langue, l'origine, le genre ou la situation sociale, un établissement ne voit pas les écarts de soins entre groupes.",
-   "en_pratique": "Demander à chaque patient·e quelques données sociodémographiques, avec des catégories courtes et une option ne pas répondre. Expliquer à quoi servent les données et qui y a accès. Laisser la personne répondre elle-même, sur papier ou à l'écran, de manière confidentielle. Former le personnel d'accueil. Séparer ces données du dossier clinique quand elles servent au suivi de l'équité. Publier les résultats seulement par groupes assez grands pour protéger l'anonymat.",
+   "en_pratique": "Demander à chaque patient·e quelques données sociodémographiques, avec des catégories courtes et une option ne pas répondre. Expliquer à quoi servent les données et qui y a accès. Laisser la personne choisir entre répondre seule, sur papier ou à l'écran, et répondre à un·e professionnel·le, toujours de manière confidentielle. Former le personnel d'accueil. Séparer ces données du dossier clinique quand elles servent au suivi de l'équité. Publier les résultats seulement par groupes assez grands pour protéger l'anonymat.",
    "pour_qui": [
     "direction",
     "qualite",
@@ -3416,36 +3438,36 @@
     "motif:socioeconomic"
    ],
    "niveau": "Pratique recommandée sans évaluation",
-   "pourquoi": "Au Canada, 95% de 549 patient·e·s d'un centre de cancérologie acceptent qu'on recueille leur langue, leur lieu de naissance, leur genre, leur formation et leur handicap, et 82% à 94% leur origine, leur situation sociale ou leur orientation sexuelle. Aux urgences américaines, 10,3% des patient·e·s refuseraient de donner leur orientation sexuelle, alors que 77,8% des clinicien·ne·s pensaient qu'ils et elles refuseraient. Les patient·e·s préfèrent un questionnaire confidentiel à une question posée oralement. En Suisse, l'OFSP juge les données sociales sur le recours aux soins très limitées et demande de mieux saisir l'orientation sexuelle et l'identité de genre.",
+   "pourquoi": "Au Canada, 95% de 549 patient·e·s d'un centre de cancérologie acceptent qu'on recueille leur langue, leur lieu de naissance, leur genre, leur formation et leur handicap, et 82% à 94% leur origine, leur situation sociale ou leur orientation sexuelle. Aux urgences américaines, 10,3% des patient·e·s refuseraient de donner leur orientation sexuelle, alors que 77,8% des clinicien·ne·s pensaient qu'ils et elles refuseraient. Les préférences sur le mode de collecte varient. Dans l'étude canadienne, 71% préfèrent un entretien en face à face avec un·e professionnel·le de santé. Dans une clinique universitaire de santé des femmes, les 231 répondant·e·s préfèrent en grande majorité un questionnaire confidentiel, à l'écran ou sur papier, pour les questions sur l'orientation sexuelle et l'identité de genre. En Suisse, l'OFSP juge les données sociales sur le recours aux soins très limitées et demande de mieux saisir l'orientation sexuelle et l'identité de genre.",
    "limites": "Ces études mesurent l'acceptation de la collecte et non son effet sur l'équité des soins. Dans l'étude canadienne, la moitié des répondant·e·s acceptent le stockage dans le dossier électronique.",
    "references": [
     {
      "texte": "Bender JL, Tong E, An E et al. Collecting Data on the Social Determinants of Health to Advance Health Equity in Cancer Care in Canada: Patient and Community Perspectives. Curr Oncol. 2025;32(7):406. doi 10.3390/curroncol32070406 PMID 40710215",
      "url": "https://pubmed.ncbi.nlm.nih.gov/40710215/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Haider AH, Schneider EB, Kodadek LM et al. Emergency Department Query for Patient-Centered Approaches to Sexual Orientation and Gender Identity : The EQUALITY Study. JAMA Intern Med. 2017;177(6):819-828. doi 10.1001/jamainternmed.2017.0906 PMID 28437523",
      "url": "https://pubmed.ncbi.nlm.nih.gov/28437523/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Deutsch MB, Plasencia N. Patient Attitudes on Collection of Sexual Orientation and Gender Identity Data in a Women's Health Clinic with an Embedded Transgender Medicine Program. LGBT Health. 2023;10(7):552-559. doi 10.1089/lgbt.2021.0381 PMID 37103964",
      "url": "https://pubmed.ncbi.nlm.nih.gov/37103964/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Office fédéral de la santé publique (OFSP), Obsan. La santé accessible à toutes et tous ? Rapport sur les iniquités en matière de santé en Suisse. 2025.",
      "url": "https://www.bag.admin.ch/dam/it/sd-web/QKgVcH1L5wWE/Sant%C3%A9%20accessible%20%C3%A0%20toutes%20et%20tous_Rapport%20sur%20iniquit%C3%A9s%20en%20mati%C3%A8re%20de%20sant%C3%A9%20en%20Suisse_2025.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Office fédéral de la santé publique (OFSP). La santé des personnes LGBT. Page officielle.",
      "url": "https://www.bag.admin.ch/fr/la-sante-des-personnes-lgbt",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "tableau-bord-equite",
     "prems-stratifies",
@@ -3492,43 +3514,38 @@
      "type": "guide",
      "url": "https://www.lgbtqiahealtheducation.org/publication/do-ask-do-tell-talking-to-your-provider-about-being-lgbt/",
      "description": "Guide du Fenway Institute pour parler de l'orientation sexuelle et de l'identité de genre en consultation.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "Accountable Health Communities screening tool",
      "type": "questionnaire validé",
      "url": "https://www.cms.gov/priorities/innovation/files/worksheets/ahcm-screeningtool.pdf",
      "description": "Questionnaire court des CMS sur le logement, l'alimentation, le transport, les factures et la sécurité.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "OMS, Health Equity Assessment Toolkit (HEAT)",
      "type": "logiciel",
      "url": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
      "description": "Logiciel gratuit de l'OMS pour analyser et présenter les inégalités de santé par groupe.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "ANQ, mesures nationales de la qualité",
      "type": "questionnaire validé",
      "url": "https://www.anq.ch/fr/",
      "description": "Mesures obligatoires de la qualité dans les hôpitaux suisses, dont l'expérience des patient·e·s.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
     {
-     "texte": "Questionnaire auto-administré sur tablette en salle d'attente. Les patient·e·s y préfèrent une saisie confidentielle à une question orale sur l'orientation sexuelle.",
+     "texte": "Questionnaire rempli par la personne elle-même, à l'écran ou sur papier. Dans une clinique universitaire de santé des femmes, les répondant·e·s préfèrent en grande majorité ce mode confidentiel à un entretien oral pour les questions sur l'orientation sexuelle et l'identité de genre.",
      "references": [
-      {
-       "texte": "Haider AH, Schneider EB, Kodadek LM et al. Emergency Department Query for Patient-Centered Approaches to Sexual Orientation and Gender Identity : The EQUALITY Study. JAMA Intern Med. 2017;177(6):819-828. doi 10.1001/jamainternmed.2017.0906 PMID 28437523",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/28437523/",
-       "verifie_le": "2026-12-11"
-      },
       {
        "texte": "Deutsch MB, Plasencia N. Patient Attitudes on Collection of Sexual Orientation and Gender Identity Data in a Women's Health Clinic with an Embedded Transgender Medicine Program. LGBT Health. 2023;10(7):552-559. doi 10.1089/lgbt.2021.0381 PMID 37103964",
        "url": "https://pubmed.ncbi.nlm.nih.gov/37103964/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
@@ -3539,7 +3556,12 @@
     "frequence": "chaque trimestre",
     "indicateur_carewatch": "maturite:gouvernance"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-15",
+     "note": "Correction sur le mode de collecte. L'étude canadienne trouve une préférence de 71% pour le face à face, l'étude en clinique de santé des femmes une préférence pour un questionnaire confidentiel. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "algorithmes-ia-equitables",
@@ -3564,36 +3586,41 @@
     "motif:socioeconomic"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Aux États-Unis, un algorithme très utilisé prédisait les coûts au lieu des besoins. À score égal, les patient·e·s noir·e·s étaient plus malades, et corriger ce biais faisait passer leur part dans le programme d'aide de 17,7% à 46,5%. Une revue systématique de l'AHRQ conclut que les algorithmes peuvent réduire, maintenir ou aggraver les écarts, et décrit sept stratégies de correction. Le consensus STANDING Together, construit avec plus de 350 personnes de 58 pays, donne 29 recommandations sur la transparence des données d'entraînement. L'OMS a publié six principes pour une IA en santé au service de toutes et tous.",
+   "pourquoi": "Aux États-Unis, un algorithme très utilisé prédisait les coûts au lieu des besoins. À score égal, les patient·e·s noir·e·s étaient plus malades, et corriger ce biais faisait passer leur part dans le programme d'aide de 17,7% à 46,5%. Une revue systématique de l'AHRQ conclut que les algorithmes peuvent réduire, maintenir ou aggraver les écarts, et décrit sept stratégies de correction. Le consensus STANDING Together, construit avec plus de 350 personnes de 58 pays, donne 29 recommandations sur la transparence des données d'entraînement. L'OMS a publié six principes pour une IA en santé au service de toutes et tous. Une revue systématique de 2026 examine 33 études sur des outils d'IA explicable pour l'aide à la décision clinique. Aucune ne rapporte d'audit d'équité formel entre groupes de population.",
    "limites": "La revue de l'AHRQ s'appuie surtout sur des études de modélisation, très liées au contexte. Aucune étude n'a mesuré l'effet d'un audit d'équité sur les résultats de santé.",
    "references": [
     {
      "texte": "Obermeyer Z, Powers B, Vogeli C et al. Dissecting racial bias in an algorithm used to manage the health of populations. Science. 2019;366(6464):447-453. doi 10.1126/science.aax2342 PMID 31649194",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Siddique SM, Tipton K, Leas B et al. The Impact of Health Care Algorithms on Racial and Ethnic Disparities : A Systematic Review. Ann Intern Med. 2024;177(4):484-496. doi 10.7326/M23-2960 PMID 38467001",
      "url": "https://pubmed.ncbi.nlm.nih.gov/38467001/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Alderman JE, Palmer J, Laws E et al. Tackling algorithmic bias and promoting transparency in health datasets: the STANDING Together consensus recommendations. Lancet Digit Health. 2025;7(1):e64-e88. doi 10.1016/S2589-7500(24)00224-3 PMID 39701919",
      "url": "https://pubmed.ncbi.nlm.nih.gov/39701919/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Organisation mondiale de la santé. Ethics and governance of artificial intelligence for health. 2021.",
      "url": "https://www.who.int/publications/i/item/9789240029200",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Ganta T, Kia A, Parchure P et al. Fairness in Predicting Cancer Mortality Across Racial Subgroups. JAMA Netw Open. 2024;7(7):e2421290. doi 10.1001/jamanetworkopen.2024.21290 PMID 38985468",
      "url": "https://pubmed.ncbi.nlm.nih.gov/38985468/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
+    },
+    {
+     "texte": "Gandhi NV, Gandhi VC, Alsawadi MS et al. Trustworthy Explainable Artificial Intelligence for Clinical Decision Support Systems: A Systematic Review of Methods, Validation, and Deployment Readiness. AI. 2026;7(12):528. doi 10.3390/ai7120528 (résumé lu sur OpenAlex)",
+     "url": "https://doi.org/10.3390/ai7120528",
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "dispositifs-medicaux-peau",
     "collecte-donnees-equite",
@@ -3608,7 +3635,7 @@
      "date": "2019-10-24",
      "url": "https://www.statnews.com/2019/10/24/widely-used-algorithm-hospitals-racial-bias/",
      "constat": "Selon STAT, un algorithme courant classait des patient·e·s blanc·he·s comme plus malades que des patient·e·s noir·e·s aussi malades.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "titre": "Intelligence artificielle et discrimination: la protection en Suisse est faible",
@@ -3616,7 +3643,7 @@
      "date": "2025-11-23",
      "url": "https://www.swissinfo.ch/fre/ia-suisse/intelligence-artificielle-et-discrimination-la-protection-en-suisse-est-faible/90379069",
      "constat": "Selon swissinfo, les algorithmes peuvent discriminer par des données neutres en apparence, comme le code postal ou le nom. Une analyse juge les garanties juridiques suisses insuffisantes.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "titre": "Mal employée, l'intelligence artificielle risque d'accentuer les inégalités des systèmes de santé",
@@ -3624,7 +3651,7 @@
      "date": "2019-09-25",
      "url": "https://www.heidi.news/sciences/l-intelligence-artificielle-risque-d-accentuer-les-inegalites-des-systemes-de-sante-si-elle-est-mal-employee",
      "constat": "Heidi.news relaie une étude montrant le manque d'équité d'un algorithme qui calcule des scores de risque médical.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "etapes": [
@@ -3665,28 +3692,28 @@
      "type": "grille",
      "url": "https://www.datadiversity.org/",
      "description": "29 recommandations sur la transparence et la diversité des données de santé utilisées par l'IA.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "Algorithmic impact assessment in healthcare",
      "type": "modèle",
      "url": "https://www.adalovelaceinstitute.org/project/algorithmic-impact-assessment-healthcare/",
      "description": "Modèle d'étude d'impact algorithmique de l'Ada Lovelace Institute, testé avec le NHS.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "OMS, Ethics and governance of AI for health",
      "type": "guide",
      "url": "https://www.who.int/publications/i/item/9789240029200",
      "description": "Six principes et recommandations pour une IA en santé.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "Equity in medical devices, independent review",
      "type": "guide",
      "url": "https://www.gov.uk/government/publications/equity-in-medical-devices-independent-review-final-report/equity-in-medical-devices-independent-review-quick-read",
      "description": "Revue britannique avec recommandations pour les oxymètres, l'IA et la génomique.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
@@ -3696,7 +3723,7 @@
       {
        "texte": "Ada Lovelace Institute. Algorithmic impact assessment in healthcare.",
        "url": "https://www.adalovelaceinstitute.org/project/algorithmic-impact-assessment-healthcare/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     },
@@ -3706,7 +3733,7 @@
       {
        "texte": "Fumarco L, Harrell BJ, Button P et al. Gender Identity-, Race-, and Ethnicity-Based Discrimination in Access to Mental Health Care. Am J Health Econ. 2024;10(2):182-214. doi 10.1086/728931 PMID 41142655",
        "url": "https://pubmed.ncbi.nlm.nih.gov/41142655/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
@@ -3717,7 +3744,12 @@
     "frequence": "chaque année",
     "indicateur_carewatch": "maturite:gouvernance"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-15",
+     "note": "Ajout d'une revue systématique de 2026 sur l'IA explicable (33 études, aucun audit d'équité formel rapporté). Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "dispositifs-medicaux-peau",
@@ -5347,26 +5379,31 @@
     "indicateur:renoncement"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Une méta-analyse de 2026 trouve que la stigmatisation du poids est un médiateur important entre poids et santé physique et mentale. Une méta-analyse chez des étudiant·e·s en santé trouve un petit effet des formations sur les préjugés conscients (g = -0,31), sans effet sur les préjugés implicites. Une autre méta-analyse chez des soignant·e·s trouve une baisse petite à modérée des préjugés (g = -0,38).",
+   "pourquoi": "Une revue systématique de 41 études, publiée en 2026, trouve que la stigmatisation du poids contribue au lien entre le poids et la santé physique et mentale. Une méta-analyse de 2026 sur des essais randomisés chez des professionnel·le·s et des étudiant·e·s en santé trouve une baisse modérée des préjugés conscients (g = -0,72), sans effet démontré sur les préjugés implicites (g = -0,17). La revue compte 15 essais et 2390 personnes, dont 10 essais dans la méta-analyse. Deux méta-analyses antérieures trouvent des effets plus petits, chez des étudiant·e·s en santé (g = -0,31) et chez des étudiant·e·s et professionnel·le·s de santé (g = -0,38).",
    "limites": "Les études mesurent les attitudes et non les soins reçus. Le lien entre stigmatisation et santé repose surtout sur des études transversales.",
    "references": [
     {
      "texte": "McGarity-Shipley EC, Hebert BJ, Dumasal CM et al. Does Weight Stigma Contribute to the Relationship Between Body Weight and Health? A Systematic Review and Meta-Analysis. Obes Rev. 2026:e70275. doi 10.1111/obr.70275 PMID 43166908",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43166908/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
-     "texte": "Jayawickrama RS, Hill B, O'Connor M et al. Efficacy of interventions aimed at reducing explicit and implicit weight bias in healthcare students: A systematic review and meta-analysis. Obes Rev. 2025;26(2):e13847. doi 10.1111/j.2044-8309.1989.tb00844.x PMID 39379318",
+     "texte": "Jayawickrama RS, Hill B, O'Connor M et al. Efficacy of interventions aimed at reducing explicit and implicit weight bias in healthcare students: A systematic review and meta-analysis. Obes Rev. 2025;26(2):e13847. doi 10.1111/obr.13847 PMID 39379318",
      "url": "https://pubmed.ncbi.nlm.nih.gov/39379318/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Moore CH, Oliver TL, Randolph J et al. Interventions for reducing weight bias in healthcare providers: An interprofessional systematic review and meta-analysis. Clin Obes. 2022;12(6):e12545. doi 10.1111/cob.12545 PMID 35946476",
      "url": "https://pubmed.ncbi.nlm.nih.gov/35946476/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
+    },
+    {
+     "texte": "Nasser SN, Silva TA, Rodrigues ACM et al. Weight Bias Reduction in Healthcare Professionals and Students: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Clin Obes. 2027;17(1). doi 10.1111/cob.70134 PMID 43172672",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43172672/",
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "langage-dossier-patient",
     "formation-biais-implicites",
@@ -5459,7 +5496,12 @@
     "frequence": "chaque année",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-15",
+     "note": "Ajout d'une méta-analyse d'essais randomisés de 2026 sur les préjugés liés au poids. Description plus exacte des autres revues et correction d'un DOI. Niveau inchangé, car les études mesurent les attitudes et non les soins reçus."
+    }
+   ]
   },
   {
    "id": "soins-maternite-respectueux",
@@ -10817,30 +10859,30 @@
     {
      "texte": "Toffolutti V, Reeves A, McKee M et al. Outsourcing cleaning services increases MRSA incidence: Evidence from 126 english acute trusts. Soc Sci Med. 2017;174:64-69. doi 10.1016/j.socscimed.2016.12.015 PMID 28012431",
      "url": "https://pubmed.ncbi.nlm.nih.gov/28012431/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Zuberi DM, Ptashnick MB. The deleterious consequences of privatization and outsourcing for hospital support work: the experiences of contracted-out hospital cleaners and dietary aids in Vancouver, Canada. Soc Sci Med. 2011;72(6):907-11. doi 10.1016/j.socscimed.2010.12.024 PMID 21324410",
      "url": "https://pubmed.ncbi.nlm.nih.gov/21324410/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Koranyi I, Jonsson J, Rönnblad T et al. Precarious employment and occupational accidents and injuries - a systematic review. Scand J Work Environ Health. 2018;44(4):341-350. doi 10.5271/sjweh.3720 PMID 29443355",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29443355/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Gastaldi S, Accorgi D, D'Ancona F. Tools and strategies for monitoring hospital environmental hygiene services. J Hosp Infect. 2025;159:52-61. doi 10.1016/j.jhin.2025.01.011 PMID 39922501",
      "url": "https://pubmed.ncbi.nlm.nih.gov/39922501/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "texte": "Bureau fédéral de l'égalité entre femmes et hommes. Directive sur les contrôles de l'égalité salariale dans les marchés publics de la Confédération, version 2024.1. 2024.",
      "url": "https://www.ebg.admin.ch/dam/fr/sd-web/yD2trEU4uWvk/FR_Richtlinie_EBG_Version_2024.1.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-15",
    "mesures_liees": [
     "exigences-equite-contrats",
     "integration-personnel-etranger-interimaire",
@@ -10852,7 +10894,7 @@
     {
      "texte": "Fin 2020, les Hôpitaux universitaires de Genève ont revu les critères de leurs appels d'offres de nettoyage pour donner plus de poids aux moyens humains, à la durabilité et à la capacité de l'entreprise.",
      "url": "https://www.hug.ch/durabilite/realisations/nettoyage-ecoresponsable",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "presse": [
@@ -10862,7 +10904,7 @@
      "date": "2019-09-15",
      "url": "https://lecourrier.ch/2019/09/15/le-personnel-de-nettoyage-sort-de-lombre/",
      "constat": "Selon Le Courrier, des nettoyeuses ont manifesté devant l'hôpital cantonal de Genève en juin 2019 pour demander la réinternalisation du nettoyage. La branche emploie environ 17'000 personnes en Suisse romande, en majorité des femmes peu qualifiées.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "etapes": [
@@ -10909,21 +10951,21 @@
      "type": "modèle",
      "url": "https://www.bkb.admin.ch/dam/fr/sd-web/0qOIClHA7UQi/20260120_Selbstdeklaration_fr_clean_Januar%202026_frm.pdf",
      "description": "Formulaire sur la protection des travailleur·euse·s, les conditions de travail et l'égalité salariale, qui engage aussi les sous-traitants.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "Canton de Vaud, aspects sociaux des marchés publics",
      "type": "guide",
      "url": "https://www.vd.ch/etat-droit-finances/marches-publics/aspects-sociaux-et-environnementaux-des-marches-publics/aspects-sociaux-des-marches-publics",
      "description": "Explique les conditions sociales de participation, les contrôles et les règles sur la sous-traitance.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     },
     {
      "nom": "BFEG, directive sur les contrôles de l'égalité salariale dans les marchés publics",
      "type": "guide",
      "url": "https://www.ebg.admin.ch/dam/fr/sd-web/yD2trEU4uWvk/FR_Richtlinie_EBG_Version_2024.1.pdf",
      "description": "Décrit les contrôles avec Logib et les sanctions possibles pour les soumissionnaires.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-15"
     }
    ],
    "innovations": [
@@ -10933,7 +10975,7 @@
       {
        "texte": "Gastaldi S, Accorgi D, D'Ancona F. Tools and strategies for monitoring hospital environmental hygiene services. J Hosp Infect. 2025;159:52-61. doi 10.1016/j.jhin.2025.01.011 PMID 39922501",
        "url": "https://pubmed.ncbi.nlm.nih.gov/39922501/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-15"
       }
      ]
     }
