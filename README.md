@@ -68,18 +68,30 @@ Quelle que soit la pile retenue, l'application respecte neuf contraintes qui gar
 8. Simplicité défendable, toute dépendance ajoutée se justifie en revue.
 9. Licence libre et neutralité, code sous AGPL-3.0.
 
-### Organisation recommandée du dépôt
+### Organisation du dépôt
 
 ```
 carewatch/                  dépôt ombrelle (ce dépôt)
 ├── README.md
 ├── CITATION.cff            métadonnées de citation
-├── .zenodo.json           métadonnées d'archivage Zenodo
+├── .zenodo.json            métadonnées d’archivage Zenodo
 ├── LICENSE                 AGPL-3.0
-├── docs/                   cahiers des charges et architecture
-│   ├── CW-CDC-V1-OBS-2026.docx
-│   └── CW-CDC-V2-NAV-2026.docx
-└── prototype/             code du prototype carewat.ch (référence)
+├── .github/workflows/      mise en ligne automatique chez Infomaniak à chaque fusion dans main
+├── carewat.ch/             prototype en ligne (référence fonctionnelle)
+│   ├── index.html          application React en un seul fichier
+│   ├── i18n/               moteur de traduction et textes en allemand, italien, romanche, anglais
+│   ├── api/                actualités et notification à l’équipe
+│   ├── opendata/           contrat OpenAPI des données ouvertes
+│   ├── policy/             base de référence des politiques publiques
+│   ├── referentiel/        référentiel des lacunes et des problèmes, en cinq langues
+│   ├── sage/               portail SaGe du Volet 4
+│   ├── seuils/             page des seuils d’alerte
+│   └── vendor/, static/    bibliothèques et feuilles de style
+├── sql/                    scripts de la base Supabase (tables, fonctions, droits), à exécuter dans l’éditeur SQL
+├── docs/                   audits, notes de cadrage, grille de maturité et sources du référentiel
+├── infomaniak/             exemple de configuration de l’envoi de courriels
+├── outils-i18n/            outils pour produire les traductions
+└── outils-veille/          scripts de veille scientifique (PubMed, OpenAlex)
 
 carewatch-observatoire/     dépôt du Volet 1 (équipe 1)
 carewatch-navigation/       dépôt du Volet 2 (équipe 2)
@@ -127,7 +139,7 @@ CareWatch place les patientes et les patients au centre, dans une approche de re
 
 ## Comment citer
 
-Ce dépôt est archivé sur Zenodo avec un identifiant permanent (DOI). Le DOI concept (10.5281/zenodo.22284894, badge ci-dessous) pointe toujours vers la dernière version publiée. La dernière version archivée est la v0.4.8-alpha, publiée le 9 décembre 2026, avec son propre DOI de version.
+Ce dépôt est archivé sur Zenodo avec un identifiant permanent (DOI). Le DOI concept (10.5281/zenodo.22284894, badge ci-dessous) pointe toujours vers la dernière version publiée. La dernière version archivée est la v0.4.9-alpha, publiée le 17 décembre 2026, avec son propre DOI de version.
 
 > Issom, D.-Z. (2026). *CareWatch : observatoire participatif de l'équité des soins en Suisse romande* (v0.4.8-alpha). Zenodo. https://doi.org/10.5281/zenodo.25020018
 
