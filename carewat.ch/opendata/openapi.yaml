@@ -7,7 +7,7 @@ info:
     **Accès libre** pour les données publiques (100 requêtes/heure).  
     **Clé API gratuite** pour un accès étendu (10'000 requêtes/jour) — contactez contact@carewat.ch.
     
-    Données sous licence **CC BY-NC-SA 4.0**.
+    Données sous licence **CC BY 4.0**.
     
     Citation recommandée :  
     `CareWatch - Observatoire participatif de l'équité des soins. (2026). [Dataset]. Disponible sur : https://data.carewat.ch`
@@ -17,8 +17,8 @@ info:
     email: contact@carewat.ch
     url: https://carewat.ch
   license:
-    name: CC BY-NC-SA 4.0
-    url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    name: CC BY 4.0
+    url: https://creativecommons.org/licenses/by/4.0/
 
 servers:
   - url: https://api.carewat.ch/v1
