@@ -85,7 +85,7 @@ Attention. La citation « Il manque des données qui documentent l'équité dans
 
 ## Réalisations à ce jour (vérifiables)
 - Six versions publiques de test, de 0.4.0-alpha (3 septembre 2026) à 0.4.5-alpha (7 novembre 2026), https://github.com/bumpyman/carewatch/releases
-- Code source ouvert sous licence AGPL-3.0, données ouvertes sous licence CC BY-NC-SA 4.0, archivage Zenodo (DOI de concept 10.5281/zenodo.22284894).
+- Code source ouvert sous licence AGPL-3.0, données ouvertes sous licence CC BY 4.0, archivage Zenodo (DOI de concept 10.5281/zenodo.22284894).
 - Site en cinq langues (français, allemand, italien, anglais, romanche), carewat.ch.
 - Signalement, retour positif, modération, note d'équité, fiches résumées et données ouvertes : opérationnels (page « État du projet »).
 - Droit de réponse des établissements, tableau de bord par établissement, grille de maturité : en test.
