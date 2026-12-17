@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/vendor/tailwind.css">
 
     <!-- Traduction : de, it, rm, en (textes dans /i18n/*.json) -->
-    <script>window.CW_I18N_VERSION = '20261215g';</script>
+    <script>window.CW_I18N_VERSION = '20261217a';</script>
     <script src="/i18n/i18n.js?v=20261214a"></script>
     
     <!-- React 18 -->
@@ -272,6 +272,7 @@
         .bg-slate-500, .bg-slate-600, .bg-slate-700, .hover\:bg-slate-500:hover, .hover\:bg-slate-600:hover, .hover\:bg-slate-700:hover, .hover\:bg-slate-800:hover { background-color: #334155 !important; }
         .text-\[10px\] { font-size: 0.75rem !important; }
         @media (hover: none), (max-width: 767px) { .cw-echap { display: none; } }
+        .cw-ecran > * + * { margin-top: 1.75rem; }
         .cw-entete-bureau { display: none; }
         .cw-entete-menu { display: flex; }
         .cw-entete-menu-bloc { display: block; }
@@ -923,6 +924,12 @@ const cwSoumettre = async (payload) => {
     console.error('Base CareWatch:', e);
     return { erreur: cwTraduireErreur(e) };
   }
+};
+
+// Mesure du parcours : envoie « +1 » à l'arrivée sur une étape, sans identifiant, sans cookie et sans contenu.
+// Un échec (réseau, fonction absente) ne change rien pour la personne.
+const cwCompterEtape = (parcours, etape) => {
+  try { if (window.cwDb) window.cwDb.rpc('parcours_compter', { p_parcours: parcours, p_etape: etape }).then(() => {}, () => {}); } catch (e) {}
 };
 
 const cwDmsScore = (dms) => {
@@ -2332,7 +2339,7 @@ function MobileNav({ items, view, setView, handleLogout }) {
 // ============================================
 // ALPHA FERMÉE : version, accord de confidentialité et signature électronique
 // ============================================
-const CW_VERSION = '0.4.8-alpha';
+const CW_VERSION = '0.4.9-alpha';
 const CW_NDA_VERSION = '2026-09-03';
 
 const NDA_SECTIONS = [
@@ -3218,7 +3225,7 @@ function PitchRealisations() {
   const chiffres = [
     { v: DB.institutions.length, l: 'établissements référencés' },
     { v: cantons, l: 'cantons romands' },
-    { v: 9, l: 'versions de test publiées' },
+    { v: 10, l: 'versions de test publiées' },
     { v: 5, l: 'langues' },
   ];
   if (!showDemo && realStats && typeof realStats.recus === 'number') chiffres.push({ v: realStats.recus, l: 'témoignages reçus' });
@@ -5182,6 +5189,18 @@ function NewReport() {
   const [showAllPaths, setShowAllPaths] = useState(false);
   const [showDossier, setShowDossier] = useState(false);
   const isPro = userType === 'professional';
+  // Écrans : chaque écran réunit plusieurs étapes d'origine (numérotées comme dans la liste « steps » ci-dessous).
+  const GROUPES = isPro ? [[0, 1, 2], [3, 4], [5], [6], [7], [8, 9], [10]] : [[0, 1, 2], [3, 4], [5], [6], [7, 8], [9, 10], [11]];
+  const NOMS_ECRANS = isPro ? ['Votre récit', 'Où et quand', 'La situation', 'Les motifs perçus', 'Aide et ressources', 'Suivi et envoi', 'Confirmation'] : ['Votre récit', 'Où et quand', 'La situation', 'Les motifs perçus', 'Votre vécu et l’aide disponible', 'Suivi et envoi', 'Confirmation'];
+  const gi = Math.max(0, GROUPES.findIndex(g => g.includes(step)));
+  const vis = (n) => GROUPES[gi].includes(n);
+  // Chaque écran est compté une fois par ouverture du formulaire, même si la personne revient en arrière.
+  const etapesComptees = useRef(new Set());
+  useEffect(() => {
+    if (etapesComptees.current.has(gi)) return;
+    etapesComptees.current.add(gi);
+    cwCompterEtape(isPro ? 'signalement_pro' : 'signalement', gi + 1);
+  }, [gi]);
 
   const steps = isPro
     ? ['Charte', 'Source', 'Témoignage', 'Lieu', 'Moment', 'Incident', 'Motifs perçus', 'Aide et ressources', 'Suivi', 'Autorisations', 'Confirmation']
@@ -5192,14 +5211,15 @@ function NewReport() {
   // Ce qui manque pour passer à l'étape suivante, dit en clair sous les boutons
   const champsManquants = () => {
     const m = [];
-    if (step === 0) { if (!data.postalCode) m.push('indiquez votre code postal'); if (!data.charterAccepted) m.push('acceptez la charte'); }
-    if (step === 1) { if (!isPro && !data.role) m.push('choisissez votre rôle'); if (isPro && !data.source) m.push('indiquez la source'); }
-    if (step === 2 && (data.description || '').trim().length < CW_DESC_MIN) m.push('décrivez la situation en 20 caractères au moins');
-    if (step === 3) { if (!data.canton) m.push('choisissez le canton'); else if (!data.institution) m.push('choisissez l’établissement'); else if (!data.service) m.push('indiquez le service ou département'); }
-    if (step === 4 && !data.dateType) m.push('choisissez le type de période');
-    if (step === 5 && (!data.incidentType || (data.incidentType === 'Autre' && !data.otherIncidentType))) m.push('choisissez le type de situation');
-    if (step === 6) { if ((data.grounds || []).length === 0) m.push('choisissez au moins un motif'); else if ((data.grounds || []).includes('other-ground') && !data.otherGround) m.push('précisez le motif « autre »'); }
-    if (step === S.suivi && data.acceptEmailContact && !emailValide(data.email)) m.push('indiquez une adresse e-mail valide');
+    if (vis(0)) { if (!data.postalCode) m.push('indiquez votre code postal'); if (!data.charterAccepted) m.push('acceptez la charte'); }
+    if (vis(1)) { if (!isPro && !data.role) m.push('choisissez votre rôle'); if (isPro && !data.source) m.push('indiquez la source'); }
+    if (vis(2) && (data.description || '').trim().length < CW_DESC_MIN) m.push('décrivez la situation en 20 caractères au moins');
+    if (vis(3)) { if (!data.canton) m.push('choisissez le canton'); else if (!data.institution) m.push('choisissez l’établissement'); else if (!data.service) m.push('indiquez le service ou département'); }
+    if (vis(4) && !data.dateType) m.push('choisissez le type de période');
+    if (vis(5) && (!data.incidentType || (data.incidentType === 'Autre' && !data.otherIncidentType))) m.push('choisissez le type de situation');
+    if (vis(6)) { if ((data.grounds || []).length === 0) m.push('choisissez au moins un motif'); else if ((data.grounds || []).includes('other-ground') && !data.otherGround) m.push('précisez le motif « autre »'); }
+    if (vis(S.suivi) && data.acceptEmailContact && !emailValide(data.email)) m.push('indiquez une adresse e-mail valide');
+    if (vis(7) && !isPro && Object.keys(dms).length < dmsQuestions.length) m.push('répondez à toutes les questions');
     return m;
   };
 
@@ -5756,17 +5776,17 @@ function NewReport() {
       <div className="mb-6">
         <div className="flex items-center gap-2 mb-2">
           <div className="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
-            <div className="h-full bg-teal-500 rounded-full transition-all duration-500" style={{ width: `${((step) / (steps.length - 1)) * 100}%` }} />
+            <div className="h-full bg-teal-500 rounded-full transition-all duration-500" style={{ width: `${(gi / (GROUPES.length - 1)) * 100}%` }} />
           </div>
-          <span className="text-base text-gray-700 font-semibold flex-shrink-0">{step + 1}/{steps.length}</span>
+          <span className="text-base text-gray-700 font-semibold flex-shrink-0">{gi + 1}/{GROUPES.length}</span>
         </div>
-        <p className="text-base text-gray-600 text-center font-medium">{steps[step]}</p>
+        <p className="text-base text-gray-600 text-center font-medium">{NOMS_ECRANS[gi]}</p>
       </div>
       <AideImmediate />
 
-      <Card className="p-6">
+      <Card className="p-6 cw-ecran">
         {/* Step 0: Charte */}
-        {step === 0 && (
+        {vis(0) && (
           <div>
             <div className="mb-4">
               <h2 className="text-xl font-bold text-gray-900 mb-1">Avant de commencer</h2>
@@ -5822,7 +5842,7 @@ function NewReport() {
         )}
 
         {/* Step 1: Rôle (patient) ou Source (pro) */}
-        {step === 1 && !isPro && (
+        {vis(1) && !isPro && (
           <div>
             <h2 className="text-lg font-semibold mb-4">Vous êtes:</h2>
             <div className="grid grid-cols-3 gap-3">
@@ -5840,7 +5860,7 @@ function NewReport() {
           </div>
         )}
 
-        {step === 1 && isPro && (
+        {vis(1) && isPro && (
           <div>
             <h2 className="text-lg font-semibold mb-2">Source de la discrimination</h2>
             <p className="text-sm text-gray-600 mb-4">Qui est à l’origine de la discrimination?</p>
@@ -5860,12 +5880,9 @@ function NewReport() {
         )}
 
         {/* Step 2: Témoignage (nouveau - après rôle/source) */}
-        {step === 2 && (
+        {vis(2) && (
           <div className="space-y-5">
-            <div className="text-center mb-6">
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-400 to-indigo-500 flex items-center justify-center mx-auto mb-3 shadow-lg">
-                <MessageCircle className="w-7 h-7 text-white" />
-              </div>
+            <div className="text-center mb-3">
               <h2 className="text-xl font-bold text-gray-900 mb-2">{rt.step2Title}</h2>
               <p className="text-gray-600 text-sm">{rt.step2Sub}</p>
             </div>
@@ -5883,19 +5900,17 @@ function NewReport() {
               <div className="grid grid-cols-2 gap-3">
                 <button 
                   onClick={() => setData({...data, inputMode: 'text'})} 
-                  className={`p-4 rounded-xl border-2 transition-all ${data.inputMode !== 'audio' ? 'border-teal-500 bg-teal-50 shadow-sm' : 'border-gray-200 hover:border-gray-300'}`}
+                  className={`p-3 rounded-xl border-2 transition-all ${data.inputMode !== 'audio' ? 'border-teal-500 bg-teal-50 shadow-sm' : 'border-gray-200 hover:border-gray-300'}`}
                 >
-                  <FileText className={`w-6 h-6 mx-auto mb-2 ${data.inputMode !== 'audio' ? 'text-teal-600' : 'text-gray-400'}`} />
-                  <p className={`text-sm font-medium ${data.inputMode !== 'audio' ? 'text-teal-700' : 'text-gray-600'}`}>Écrire</p>
-                  <p className="text-sm text-gray-700 mt-1">Rédigez votre témoignage</p>
+                  <FileText className={`w-5 h-5 mx-auto mb-1 ${data.inputMode !== 'audio' ? 'text-teal-600' : 'text-gray-400'}`} />
+                  <p className={`text-sm font-medium ${data.inputMode !== 'audio' ? 'text-teal-700' : 'text-gray-600'}`}>Écrire mon témoignage</p>
                 </button>
                 <button 
                   onClick={() => setData({...data, inputMode: 'audio'})} 
-                  className={`p-4 rounded-xl border-2 transition-all ${data.inputMode === 'audio' ? 'border-teal-500 bg-teal-50 shadow-sm' : 'border-gray-200 hover:border-gray-300'}`}
+                  className={`p-3 rounded-xl border-2 transition-all ${data.inputMode === 'audio' ? 'border-teal-500 bg-teal-50 shadow-sm' : 'border-gray-200 hover:border-gray-300'}`}
                 >
-                  <MessageCircle className={`w-6 h-6 mx-auto mb-2 ${data.inputMode === 'audio' ? 'text-teal-600' : 'text-gray-400'}`} />
-                  <p className={`text-sm font-medium ${data.inputMode === 'audio' ? 'text-teal-700' : 'text-gray-600'}`}>Enregistrer</p>
-                  <p className="text-sm text-gray-700 mt-1">Parlez, on transcrit</p>
+                  <MessageCircle className={`w-5 h-5 mx-auto mb-1 ${data.inputMode === 'audio' ? 'text-teal-600' : 'text-gray-400'}`} />
+                  <p className={`text-sm font-medium ${data.inputMode === 'audio' ? 'text-teal-700' : 'text-gray-600'}`}>Parler, le texte s’écrit tout seul</p>
                 </button>
               </div>
             </div>
@@ -5943,6 +5958,8 @@ function NewReport() {
               </div>
             )}
 
+            <Repli titre={<h3 className="font-semibold">Compléter, si vous le souhaitez (facultatif)</h3>}>
+              <div className="space-y-4">
             {/* Conseil : le dossier reste chez la personne, aucun fichier n'est collecté */}
             <Card className="p-4 bg-teal-50 border-teal-100">
               <p className="text-sm font-semibold text-teal-900 mb-1">Constituer votre dossier</p>
@@ -5966,11 +5983,13 @@ function NewReport() {
               <p className="text-sm font-medium text-gray-700 mb-2">Avez-vous renoncé à des soins ensuite? (facultatif)</p>
               <div className="flex flex-wrap gap-2">{Object.entries(CW_RENONCEMENT).map(([v, l]) => <button key={v} onClick={() => setData(prev => ({ ...prev, renoncement: prev.renoncement === v ? '' : v }))} className={`px-3 py-1.5 rounded-full text-xs border ${data.renoncement === v ? 'bg-teal-500 text-white border-teal-500' : 'bg-white text-gray-700 border-gray-200'}`}>{l}</button>)}</div>
             </div>
+              </div>
+            </Repli>
           </div>
         )}
 
         {/* Step 3: Lieu (avec date optionnelle) */}
-        {step === 3 && (
+        {vis(3) && (
           <div className="space-y-4">
             <h2 className="text-lg font-semibold mb-1">Où cela s'est-il passé?</h2>
             
@@ -6039,7 +6058,7 @@ function NewReport() {
         )}
 
         {/* Step 4: Moment */}
-        {step === 4 && (
+        {vis(4) && (
           <div className="space-y-4">
             <h2 className="text-lg font-semibold mb-1">Quand cela s'est-il passé?</h2>
             <p className="text-sm text-gray-600">Une estimation suffit.</p>
@@ -6088,7 +6107,7 @@ function NewReport() {
         )}
 
         {/* Step 4: Type d'incident */}
-        {step === 5 && (
+        {vis(5) && (
           <div>
             <h2 className="text-lg font-semibold mb-4">Type de situation</h2>
             <p className="text-sm text-gray-600 mb-4">{rt.step4Sub}</p>
@@ -6121,7 +6140,7 @@ function NewReport() {
         )}
 
         {/* Step 5: Motifs de discrimination */}
-        {step === 6 && (
+        {vis(6) && (
           <div>
             <h2 className="text-lg font-semibold mb-2">Motifs perçus de discrimination</h2>
             
@@ -6195,7 +6214,7 @@ function NewReport() {
         )}
 
         {/* Step 6: DMS (patient only) */}
-        {step === 7 && !isPro && (
+        {vis(7) && !isPro && (
           <div>
             <h2 className="text-lg font-semibold mb-2">{dmsTitle.h}</h2>
             <p className="text-sm text-gray-600 mb-4">{dmsTitle.p}</p>
@@ -6205,7 +6224,7 @@ function NewReport() {
                   <p className="text-sm mb-2">{i+1}. {q}</p>
                   <div role="radiogroup" aria-label={q} className="flex flex-wrap gap-1.5">
                     {['Jamais', 'Rarement', 'Parfois', 'Souvent', 'Toujours'].map(opt => (
-                      <button key={opt} role="radio" aria-checked={dms[i] === opt} tabIndex={dms[i] === opt || (!dms[i] && opt === 'Jamais') ? 0 : -1} onClick={() => setDms({...dms, [i]: opt})} className={`py-1.5 px-3 rounded-lg text-xs font-medium transition-colors ${dms[i] === opt ? 'bg-teal-500 text-white shadow-sm' : 'bg-white border hover:bg-gray-50'}`}>
+                      <button key={opt} role="radio" aria-checked={dms[i] === opt} tabIndex={dms[i] === opt || (!dms[i] && opt === 'Jamais') ? 0 : -1} onClick={() => setDms(prev => ({...prev, [i]: opt}))} className={`py-1.5 px-3 rounded-lg text-xs font-medium transition-colors ${dms[i] === opt ? 'bg-teal-500 text-white shadow-sm' : 'bg-white border hover:bg-gray-50'}`}>
                         {opt}
                       </button>
                     ))}
@@ -6217,7 +6236,7 @@ function NewReport() {
         )}
 
         {/* Aide et ressources - Patient·e */}
-        {step === S.aide && !isPro && (
+        {vis(S.aide) && !isPro && (
           <div className="space-y-4">
             <h2 className="text-lg font-semibold mb-1">Aide et ressources</h2>
             <p className="text-sm text-gray-600">Structures indépendantes, sans transmission de vos données.</p>
@@ -6264,7 +6283,7 @@ function NewReport() {
         )}
 
         {/* Aide et ressources - Professionnel·le */}
-        {step === S.aide && isPro && (
+        {vis(S.aide) && isPro && (
           <div className="space-y-4">
             <h2 className="text-lg font-semibold mb-1">Aide et ressources</h2>
             
@@ -6321,7 +6340,7 @@ function NewReport() {
         )}
 
         {/* Suivi */}
-        {step === S.suivi && (
+        {vis(S.suivi) && (
           <div className="space-y-4">
             <h2 className="text-lg font-semibold mb-1">Suivi</h2>
             <p className="text-sm text-gray-600">Deux questions facultatives, sans effet sur le traitement.</p>
@@ -6330,7 +6349,7 @@ function NewReport() {
         )}
 
         {/* Autorisations et envoi */}
-        {step === S.autorisations && (
+        {vis(S.autorisations) && (
           <div className="space-y-4">
             <h2 className="text-lg font-semibold mb-1">Autorisations et envoi</h2>
             <SuiviCheckboxes data={data} setData={setData} partie="autorisations" />
@@ -6513,19 +6532,20 @@ function NewReport() {
         )}
         {step < steps.length - 1 && (
           <div className="flex justify-between mt-3 pt-4 border-t">
-            <Button variant="ghost" onClick={() => step === 0 ? setView(userType === 'professional' ? 'professional-home' : 'patient-home') : setStep(step - 1)} icon={ChevronLeft}>{step === 0 ? 'Retour' : 'Précédent'}</Button>
-            {step < steps.length - 2 ? (
-              <Button onClick={() => setStep(step + 1)} disabled={
-                (step === 0 && (!data.postalCode || !data.charterAccepted)) ||
-                (step === 1 && !isPro && !data.role) ||
-                (step === 1 && isPro && !data.source) ||
-                (step === 2 && (data.description || '').trim().length < CW_DESC_MIN) ||
-                (step === 3 && (!data.canton || !data.institution || !data.service)) ||
-                (step === 4 && !data.dateType) ||
-                (step === 5 && (!data.incidentType || (data.incidentType === 'Autre' && !data.otherIncidentType))) ||
-                (step === 6 && (data.grounds || []).length === 0) ||
-                (step === 6 && (data.grounds || []).includes('other-ground') && !data.otherGround) ||
-                (step === S.suivi && data.acceptEmailContact && !emailValide(data.email))
+            <Button variant="ghost" onClick={() => gi === 0 ? setView(userType === 'professional' ? 'professional-home' : 'patient-home') : setStep(GROUPES[gi - 1][0])} icon={ChevronLeft}>{gi === 0 ? 'Retour' : 'Précédent'}</Button>
+            {gi < GROUPES.length - 2 ? (
+              <Button onClick={() => setStep(GROUPES[gi + 1][0])} disabled={
+                (vis(0) && (!data.postalCode || !data.charterAccepted)) ||
+                (vis(1) && !isPro && !data.role) ||
+                (vis(1) && isPro && !data.source) ||
+                (vis(2) && (data.description || '').trim().length < CW_DESC_MIN) ||
+                (vis(3) && (!data.canton || !data.institution || !data.service)) ||
+                (vis(4) && !data.dateType) ||
+                (vis(5) && (!data.incidentType || (data.incidentType === 'Autre' && !data.otherIncidentType))) ||
+                (vis(6) && (data.grounds || []).length === 0) ||
+                (vis(6) && (data.grounds || []).includes('other-ground') && !data.otherGround) ||
+                (vis(S.suivi) && data.acceptEmailContact && !emailValide(data.email)) ||
+                (vis(7) && !isPro && Object.keys(dms).length < dmsQuestions.length)
               }>Suivant <ChevronRight className="w-5 h-5" /></Button>
             ) : (
               <Button onClick={submit}>Envoyer le signalement</Button>
