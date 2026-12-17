@@ -21994,5 +21994,59 @@
   "beantworten Sie alle Fragen",
   "risponda a tutte le domande",
   "respundai a tut las dumondas"
+ ],
+ "Accès de l’équipe à vos données": [
+  "The team’s access to your data",
+  "Zugriff des Teams auf Ihre Daten",
+  "Accesso del team ai suoi dati",
+  "Access da la equipa a Vossas datas"
+ ],
+ "L’équipe de modération voit votre récit, le canton, l’établissement, le service et le type de situation.": [
+  "The moderation team sees your account, the canton, the institution, the department and the type of situation.",
+  "Das Moderationsteam sieht Ihren Bericht, den Kanton, die Einrichtung, die Abteilung und die Art der Situation.",
+  "Il team di moderazione vede il suo racconto, il cantone, la struttura, il servizio e il tipo di situazione.",
+  "La equipa da moderaziun vesa Voss raquint, il chantun, l’instituziun, il servetsch e la sort da situaziun."
+ ],
+ "Elle ne connaît pas votre nom et ne voit pas votre adresse IP.": [
+  "It does not know your name and cannot see your IP address.",
+  "Es kennt Ihren Namen nicht und sieht Ihre IP-Adresse nicht.",
+  "Non conosce il suo nome e non vede il suo indirizzo IP.",
+  "Ella na enconuscha betg Voss num e na vesa betg Vossa adressa IP."
+ ],
+ "Elle voit votre adresse e-mail seulement si vous demandez à être recontacté·e.": [
+  "It sees your email address only if you ask to be contacted again.",
+  "Es sieht Ihre E-Mail-Adresse nur, wenn Sie um eine Kontaktaufnahme bitten.",
+  "Vede il suo indirizzo e-mail solo se chiede di essere ricontattato/a.",
+  "Ella vesa Voss’adressa dad e-mail mo sche Vus dumandais da vegnir cuntatgà/cuntatgada."
+ ],
+ "Les détails qui peuvent vous identifier": [
+  "Details that can identify you",
+  "Details, die Sie erkennbar machen können",
+  "I dettagli che possono identificarla",
+  "Las detagls che pon Vus identifitgar"
+ ],
+ "Un détail de votre récit peut suffire à vous reconnaître, par exemple une date précise, un petit service ou un événement rare.": [
+  "A single detail in your account can be enough to recognise you, for example an exact date, a small department or a rare event.",
+  "Ein einziges Detail in Ihrem Bericht kann genügen, um Sie zu erkennen, zum Beispiel ein genaues Datum, eine kleine Abteilung oder ein seltenes Ereignis.",
+  "Un solo dettaglio del suo racconto può bastare per riconoscerla, per esempio una data precisa, un piccolo servizio o un evento raro.",
+  "In sulet detagl en Voss raquint po bastar per Vus renconuscher, per exempel ina data exacta, in pitschen servetsch u in eveniment rar."
+ ],
+ "La modération relit votre récit et généralise ces détails avant toute publication.": [
+  "The moderators re-read your account and make these details more general before anything is published.",
+  "Die Moderation liest Ihren Bericht erneut und verallgemeinert diese Details vor jeder Veröffentlichung.",
+  "La moderazione rilegge il suo racconto e rende più generici questi dettagli prima di ogni pubblicazione.",
+  "La moderaziun lai danovamain Voss raquint e generalisescha questas detagls avant mintga publicaziun."
+ ],
+ "N’écrivez pas de noms de personnes.": [
+  "Do not write the names of people.",
+  "Schreiben Sie keine Namen von Personen.",
+  "Non scriva nomi di persone.",
+  "Na scrivai nagins names da persunas."
+ ],
+ "Votre signalement est conservé un an après son dépôt, puis effacé.": [
+  "Your report is kept for one year after it is submitted, then erased.",
+  "Ihre Meldung wird ein Jahr nach der Einreichung aufbewahrt und dann gelöscht.",
+  "La sua segnalazione viene conservata per un anno dal momento del deposito, poi cancellata.",
+  "Voss’annunzia vegn mantegnida in onn suenter ch’ella è vegnida inoltrada, lura stizzada."
  ]
 }
