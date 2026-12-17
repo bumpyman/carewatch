@@ -72,9 +72,9 @@ Le stade 2 exige donc des actes : participation à des ateliers, charte signée,
 
 1. Un canal interne de plainte existe et les patient·e·s en sont informé·e·s.
 2. Les équipes s’engagent à signaler et à soutenir les personnes qui signalent ; chaque cadre s’engage à répondre sans représailles et en reçoit un retour.
-3. Le canal interne permet d’indiquer un motif de discrimination ; accusé de réception sous dix jours ; protection écrite contre les représailles, y compris pour les personnes qui signalent de façon anonyme.
+3. Le canal interne permet d’indiquer un motif de discrimination. Un accusé de réception est envoyé sous dix jours. Une protection écrite contre les représailles existe. Elle s’applique de la même façon aux personnes qui signalent de façon anonyme. Le règlement dit par écrit qui peut connaître l’identité d’une personne qui se fait connaître, et quelles informations restent confidentielles. Pendant l’examen d’un signalement, un organe indépendant de la hiérarchie directe donne son avis avant tout déplacement, toute sanction ou tout licenciement de la personne qui signale. Elle peut demander l’éloignement de la personne visée plutôt que le sien.
 4. Un canal externe indépendant est reconnu ; l’établissement répond aux témoignages vérifiés dans les 14 jours.
-5. Chaque signalement convergent fait l’objet d’une analyse des causes ; retour d’information aux personnes ; délais suivis en interne.
+5. Lorsque plusieurs signalements concordent, les causes sont analysées. Les personnes concernées reçoivent un retour. Les délais sont suivis en interne. Chaque année, l’établissement publie le nombre de signalements par type (par exemple racisme, harcèlement sexuel, autre discrimination) et la suite donnée (classé, mesure prise, sanction, en cours), avec le délai moyen de traitement. Aucun chiffre inférieur à cinq n’est publié.
 6. Personnel et patient·e·s déclarent leur confiance dans le dispositif (enquête annuelle) ; taux de réponse et actions publiés.
 
 ### 6. Réponse et amélioration
