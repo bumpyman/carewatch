@@ -37,3 +37,10 @@ Une entrée par jour, la plus récente en haut. Thèmes à relire à tour de rô
 **Cherché sans résultat**: preuve d'effet d'un registre des décisions, de règles d'arbitrage ou d'un audit d'équité des algorithmes sur les résultats de santé, dans les nouveautés du jour. Les pages de NHS England sur Freedom to Speak Up ne renvoient aucun texte au robot.
 
 **Limites**: articles lus par leur résumé, sans le texte complet.
+
+
+## 2026-12-17
+
+**Presse ajoutée**: article de Blick du 17 décembre 2026 (« HUG: Harcèlement sexuel et racisme dénoncés dans 4 témoignages », Solène Monney), lu en entier le jour même. Il apporte une source aux fiches « Racisme envers le personnel soignant » et « Lanceur·euse·s d’alerte peu protégé·e·s », et aux mesures « Soutenir le personnel visé par du racisme, y compris de patient·e·s », « Protéger les lanceur·euse·s d’alerte, y compris anonymes » et « Prévenir et sanctionner les représailles ». Les faits individuels sont des affirmations d’un syndicat, rapportées comme telles. Aucun chiffre de l’article n’est repris comme chiffre clé (43 signalements pour le syndicat, 40 dans un autre article de Blick).
+
+**Niveaux changés**: aucun.
