@@ -273,6 +273,9 @@
         .text-\[10px\] { font-size: 0.75rem !important; }
         @media (hover: none), (max-width: 767px) { .cw-echap { display: none; } }
         .cw-ecran > * + * { margin-top: 1.75rem; }
+        /* En-tête sur toute la largeur : logo au bord gauche, menu au bord droit. */
+        .cw-entete-barre { width: 100%; }
+        @media (min-width: 1280px) { .cw-entete-barre { padding-left: 2rem; padding-right: 2rem; } }
         .cw-entete-bureau { display: none; }
         .cw-entete-menu { display: flex; }
         .cw-entete-menu-bloc { display: block; }
@@ -3358,7 +3361,7 @@ function Landing() {
 
         {/* HEADER */}
         <header className="bg-white/95 backdrop-blur-md border-b border-gray-100">
-        <div className="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between">
+        <div className="cw-entete-barre px-5 py-3 flex items-center justify-between">
           <button onClick={() => setView('landing')} className="flex items-center gap-2 hover:opacity-80 transition-opacity">
             <Logo />
             <span className="text-xl font-bold text-gray-900">CareWatch</span>
