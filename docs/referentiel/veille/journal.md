@@ -2,6 +2,49 @@
 
 Une entrée par jour, la plus récente en haut. Thèmes à relire à tour de rôle: gouvernance, climat, rh, formation, autorites, patients (en plusieurs jours, 47 fiches).
 
+## 2026-12-27
+
+**Thème relu**: climat (11 fiches). Thème suivant proposé: rh. Aucune relecture entre le 16 et le 26 décembre.
+
+**Requêtes lancées**: 64 requêtes PubMed depuis le 15 décembre 2026 (419 articles nouveaux, 1 référence introuvable). 295 références suivies sur OpenAlex (54 revues nouvelles). 11 recherches ciblées sur PubMed pour le thème climat, sans limite à la période. Titres parcourus. Les articles trouvés par les seules requêtes de formation ont été triés par mots-clés du titre.
+
+**Articles examinés (résumé lu)**
+
+- Retenus: PMID 43195801, 38695906, 37169364, 40273220, 40992773, et 37827728 (extraits du texte complet, car PubMed n'a pas de résumé).
+- À reprendre: PMID 38423844 et 40597278 (alerte par les soignant·e·s, climat), 43168296 (guide coréen de culture juste, texte complet à lire), 41169801 (absences et départs du personnel infirmier, titre seul lu, rh), 43240537 (simulation et compétence interculturelle, titre seul lu, formation), 43225633 (mentorat de femmes, titre seul lu, rh), 43211416 (étudiant·e·s neurodivergent·e·s, titre seul lu, formation).
+- Non retenu: PMID 41248499 (mesures individuelles contre l'épuisement). Un correctif a paru en avril 2026 (PMID 41554130) et son contenu n'est pas lisible librement. La revue Cochrane est citée à la place.
+- Sans changement pour une fiche: PMID 43219560, 43230426, 43224649, 43193975, 43236085, 43236125, 43227783, 43200151, 43219217, 43229634, 37385740, 37285864, 40574456, 43000232, 41108634 et doi 10.1108/ijhcqa-01-2026-0017.
+- Écartées sur le titre: les revues OpenAlex au préfixe doi 10.65759, sans nom de revue dans la notice.
+
+**Fiches ajoutées**: aucune. Aucun article lu ne justifie une mesure nouvelle.
+
+**Compléments**
+
+- Prévenir l'épuisement professionnel (Probablement efficace): PMID 38695906 (22 études contrôlées sur l'organisation du travail) et PMID 37169364 (revue Cochrane, 117 études).
+- Organiser des visites de terrain de la direction (Preuves faibles): PMID 37827728 (12 études).
+- Accuser réception et informer de la suite donnée (Preuves faibles): PMID 43195801 (72 publications).
+- Construire la sécurité psychologique des équipes (Preuves mitigées): PMID 40273220 (9 études).
+- Instaurer une culture juste après une erreur (Preuves faibles): PMID 40992773 (23 études). Description de l'outil suisse complétée.
+
+**Corrections**
+
+- Prévenir la violence de patient·e·s et de proches envers le personnel: la revue Cochrane (PMID 32898304) donne des résultats de faible certitude. La fiche était trop affirmative.
+- Construire la sécurité psychologique des équipes: les 51 équipes de l'étude de 1999 travaillent dans une entreprise industrielle.
+
+**Liens**
+
+- Cassé et remplacé: page de la Point of Care Foundation, fermée en 2025. Le Schwartz Center a repris le programme.
+- Cassé et remplacé: PMID 40550149, retiré de PubMed (fiche « formation-temoins »). Le DOI répond et la notice Crossref concorde. Le reste de cette fiche n'a pas été relu, sa date de révision ne change pas.
+- Accès refusé aux robots: Blick et Tribune de Genève (date de vérification inchangée), doi.org/10.2307/2666999 et doi.org/10.1051/matecconf/201927301007 (notices et résumés relus par Crossref).
+- Tous les autres liens des 11 fiches répondent.
+
+**Niveaux changés**: aucun.
+
+**Cherché sans résultat**: revue récente sur le racisme de patient·e·s envers le personnel, essai sur la protection des lanceur·euse·s d'alerte, méta-analyse de 2025 ou 2026 sur la désescalade.
+
+**Limites**: articles lus par leur résumé, sauf mention contraire. Les pages de presse sont contrôlées sur les chiffres et les faits principaux.
+
+
 ## 2026-12-15
 
 **Thème relu**: gouvernance (10 fiches). Thème suivant proposé: climat.

@@ -1,6 +1,6 @@
 {
  "edition": 3,
- "revise_le": "2026-12-17",
+ "revise_le": "2026-12-27",
  "licence": "CC BY 4.0",
  "fiches": [
   {
@@ -993,9 +993,9 @@
      "verifie_le": "2026-12-11"
     },
     {
-     "texte": "Polick C, Harding C, Lee E et al. Interdisciplinary Upstander Intervention Training to Address Bias in Clinical Encounters. Acad Med. 2025;100(12):1562. doi 10.1097/ACM.0000000000006130 PMID 40550149",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/40550149/",
-     "verifie_le": "2026-12-11"
+     "texte": "Polick C, Harding C, Lee E et al. Interdisciplinary Upstander Intervention Training to Address Bias in Clinical Encounters. Acad Med. 2025;100(12):1562. doi 10.1097/ACM.0000000000006130 (métadonnées vérifiées via Crossref)",
+     "url": "https://doi.org/10.1097/ACM.0000000000006130",
+     "verifie_le": "2026-12-27"
     }
    ],
    "revise_le": "2026-12-11",
@@ -1005,7 +1005,12 @@
     "simulation-communication"
    ],
    "exemples": [],
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-27",
+     "note": "Lien d'une référence remplacé, la notice PubMed n'existe plus. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "simulation-communication",
@@ -1061,41 +1066,46 @@
     "indicateur:epuisement"
    ],
    "niveau": "Preuves mitigées",
-   "pourquoi": "In studi fundamental da 51 equipas collia la segirezza psicologica cun cumportaments d'emprender. Ina analisa en la sanadad identifitgescha il sustegn dals quadros e la qualitad da las relaziuns sco facturs centrals. Ina analisa da las intervenziuns chatta resultats inconstants, limitads tras la mancanza da mesiras objectivas.",
+   "pourquoi": "In studi fundamental da 51 equipas d'ina interpresa industriala collia la segirezza psicologica cun cumportaments d'emprender. Ina analisa en la sanadad identifitgescha il sustegn dals quadros e la qualitad da las relaziuns sco facturs centrals. Ina analisa da las intervenziuns chatta resultats inconstants, limitads tras la mancanza da mesiras objectivas. Ina analisa da 9 studis davart la segirezza da las pazientas e dals pazients chatta in connex en 5 studis, senza conclusiun clera.",
    "limites": "Las intervenziuns puramain educativas midan pauc las disas da taschentar ch'èn bain ancuradas.",
    "references": [
     {
      "texte": "Edmondson A. Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly. 1999;44(2):350-383. doi 10.2307/2666999 (métadonnées et résumé vérifiés via Crossref)",
      "url": "https://doi.org/10.2307/2666999",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "O'donovan R, Mcauliffe E. A systematic review of factors that enable psychological safety in healthcare teams. Int J Qual Health Care. 2020;32(4):240-250. doi 10.1093/intqhc/mzaa025 PMID 32232323",
      "url": "https://pubmed.ncbi.nlm.nih.gov/32232323/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "O'Donovan R, McAuliffe E. A systematic review exploring the content and outcomes of interventions to improve psychological safety, speaking up and voice behaviour. BMC Health Serv Res. 2020;20(1):101. doi 10.1186/s12913-020-4931-2 PMID 32041595",
      "url": "https://pubmed.ncbi.nlm.nih.gov/32041595/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Taylor C, Xyrichis A, Leamy MC et al. Can Schwartz Center Rounds support healthcare staff with emotional challenges at work, and how do they compare with other interventions aimed at providing similar support? A systematic review and scoping reviews. BMJ Open. 2018;8(10):e024254. doi 10.1136/bmjopen-2018-024254 PMID 30341142",
      "url": "https://pubmed.ncbi.nlm.nih.gov/30341142/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Franklin BJ, Gandhi TK, Bates DW et al. Impact of multidisciplinary team huddles on patient safety: a systematic review and proposed taxonomy. BMJ Qual Saf. 2020;29(10):1-2. doi 10.1136/bmjqs-2019-009911 PMID 32265256",
      "url": "https://pubmed.ncbi.nlm.nih.gov/32265256/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Commission fédérale pour la qualité (CFQ). Renforcer la leadership pour la qualité dans le système de santé suisse. Recommandation. Berne, juin 2025.",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
+    },
+    {
+     "texte": "Montgomery A, Chalili V, Lainidi O et al. Psychological safety and patient safety: A systematic and narrative review. PLoS One. 2025;20(4):e0322215. doi 10.1371/journal.pone.0322215 PMID 40273220",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40273220/",
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "programme-speak-up",
     "culture-juste",
@@ -1106,6 +1116,10 @@
     {
      "date": "2026-12-11",
      "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé."
+    },
+    {
+     "date": "2026-12-27",
+     "note": "Ajout d'une revue de 2025 sur les résultats pour les patient·e·s (PMID 40273220). L'étude de 1999 porte sur une entreprise industrielle, la fiche le précise. Mise à jour d'un outil après la fermeture de la Point of Care Foundation. Niveau inchangé."
     }
    ],
    "etapes": [
@@ -1150,30 +1164,30 @@
     {
      "nom": "Schwartz Rounds",
      "type": "program",
-     "url": "https://www.theschwartzcenter.org/programs/schwartz-rounds/",
+     "url": "https://theschwartzcenter.org/schwartz-rounds/",
      "description": "Program dal Schwartz Center. Sesidas manadas da persunas furmadas, nua ch'il persunal discurra da la dimensiun emoziunala da la lavur. Tenor il center l'utiliseschan dapli che 700 organisaziuns.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
-     "nom": "Point of Care Foundation, Schwartz Rounds",
+     "nom": "Schwartz Rounds en il Reginavel Unì ed en l'Irlanda",
      "type": "guida",
-     "url": "https://www.pointofcarefoundation.org.uk/our-work/schwartz-rounds/",
-     "description": "Organisaziun che sustegna ils Schwartz Rounds en il Reginavel Unì ed en l'Irlanda dapi il 2009. Guida d'organisaziun ed evaluaziun publitgada il 2018.",
-     "verifie_le": "2026-12-11"
+     "url": "https://theschwartzcenter.org/the-point-of-care-foundation/",
+     "description": "La Point of Care Foundation ha serrà il 2025. Dapi lura metta il Schwartz Center a disposiziun licenzas, furmaziun e resursas a las instituziuns dal Reginavel Unì e da l'Irlanda.",
+     "verifie_le": "2026-12-27"
     },
     {
      "nom": "IHI Framework for Improving Joy in Work",
      "type": "guida",
      "url": "https://www.ihi.org/library/white-papers/ihi-framework-improving-joy-work",
      "description": "Guida da l'Institute for Healthcare Improvement (2017). Ella cumenza cun dumandar las equipas tge chaussas ch'èn impurtantas per ellas. Telechargiament suenter in formular.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "nom": "CFQ, Rinforzar il leadership per la qualitad",
      "type": "recumandaziun",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/47lZU84X36p7/Empfehlungen%20Leadership%20FR.pdf",
      "description": "Recumandaziun federala dal 2025. Ella pretenda ina cultura, en la quala ins discurra avertamain dals sbagls, cumenzond cun ils quadros.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "innovations": [
@@ -1183,12 +1197,12 @@
       {
        "texte": "Taylor C, Xyrichis A, Leamy MC et al. Can Schwartz Center Rounds support healthcare staff with emotional challenges at work, and how do they compare with other interventions aimed at providing similar support? A systematic review and scoping reviews. BMJ Open. 2018;8(10):e024254. doi 10.1136/bmjopen-2018-024254 PMID 30341142",
        "url": "https://pubmed.ncbi.nlm.nih.gov/30341142/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       },
       {
        "texte": "Maben J, Taylor C, Reynolds E et al. Realist evaluation of Schwartz rounds® for enhancing the delivery of compassionate healthcare: understanding how they work, for whom, and in what contexts. BMC Health Serv Res. 2021;21(1):709. doi 10.1186/s12913-021-06483-4 PMID 34275468",
        "url": "https://pubmed.ncbi.nlm.nih.gov/34275468/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       }
      ]
     },
@@ -1198,12 +1212,12 @@
       {
        "texte": "Grace MA, O'Malley R. Using In Situ Simulation to Identify Latent Safety Threats in Emergency Medicine: A Systematic Review. Simul Healthc. 2024;19(4):243-253. doi 10.1097/SIH.0000000000000748 PMID 37725494",
        "url": "https://pubmed.ncbi.nlm.nih.gov/37725494/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       },
       {
        "texte": "Silvagni D, Spada S, Berveglieri V et al. Sim-SEA: Integrating Significant Event Audit and In Situ Simulation to Support Patient Safety Learning and Organizational Change-A Prospective Single-Center Pilot Study in Pediatric Emergency Care. Healthcare (Basel). 2026;14(21). doi 10.3390/healthcare14213810 PMID 43028830",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43028830/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       }
      ]
     },
@@ -1213,7 +1227,7 @@
       {
        "texte": "Franklin BJ, Gandhi TK, Bates DW et al. Impact of multidisciplinary team huddles on patient safety: a systematic review and proposed taxonomy. BMJ Qual Saf. 2020;29(10):1-2. doi 10.1136/bmjqs-2019-009911 PMID 32265256",
        "url": "https://pubmed.ncbi.nlm.nih.gov/32265256/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       }
      ]
     }
@@ -1231,7 +1245,7 @@
      "date": "2020-08-29",
      "url": "https://www.srf.ch/news/schweiz/patientensicherheit-im-fokus-fehlende-fehlerkultur-in-vielen-schweizer-spitaelern",
      "constat": "Selon SRF, les erreurs restent un tabou dans de nombreux hôpitaux suisses. Moins de la moitié des hôpitaux utilisent le système volontaire de déclaration CIRS.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "Skandal in USZ-Herzklinik - Problematische Eingriffe und Todesfälle: Bericht belegt Vorwürfe",
@@ -1239,7 +1253,7 @@
      "date": "2026-05-05",
      "url": "https://www.srf.ch/news/schweiz/neuer-untersuchungsbericht-unispital-zuerich-bestaetigt-schwere-fehler-in-der-herzchirurgie",
      "constat": "Selon SRF, un médecin lanceur d'alerte a informé les autorités et les médias en 2020. L'Hôpital universitaire de Zurich prévoit un système de signalement des abus.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ]
   },
@@ -1267,25 +1281,25 @@
     {
      "texte": "Jones A, Blake J, Adams M et al. Interventions promoting employee \"speaking-up\" within healthcare workplaces: A systematic narrative review of the international literature. Health Policy. 2021;125(3):375-384. doi 10.1016/j.healthpol.2020.12.016 PMID 33526279",
      "url": "https://pubmed.ncbi.nlm.nih.gov/33526279/",
-     "verifie_le": "2026-12-15"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Schwappach D, Richard A. Speak up-related climate and its association with healthcare workers' speaking up and withholding voice behaviours: a cross-sectional survey in Switzerland. BMJ Qual Saf. 2018;27(10):827-835. doi 10.1136/bmjqs-2017-007388 PMID 29572300",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29572300/",
-     "verifie_le": "2026-12-15"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Okuyama A, Wagner C, Bijnen B. Speaking up for patient safety by hospital-based health care professionals: a literature review. BMC Health Serv Res. 2014;14:61. doi 10.1186/1472-6963-14-61 PMID 24507747",
      "url": "https://pubmed.ncbi.nlm.nih.gov/24507747/",
-     "verifie_le": "2026-12-15"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Fondation Sécurité des patients Suisse. Speak up. Page officielle.",
      "url": "https://patientensicherheit.ch/fr/recherche-developpement/securite-des-patients-speak-up/",
-     "verifie_le": "2026-12-15"
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-15",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "securite-psychologique",
     "canal-signalement-retour",
@@ -1295,12 +1309,12 @@
     {
      "texte": "La Fondation Sécurité des patients Suisse maina in program Speak up e porscha utensils per exprimer las quitads areguard la segirezza.",
      "url": "https://patientensicherheit.ch/fr/recherche-developpement/securite-des-patients-speak-up/",
-     "verifie_le": "2026-12-15"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "En Engalterra taidlan ils Freedom to Speak Up Guardians las quitads dal persunal en las instituziuns dal NHS. NHS England sustegna questa rait dapi il 1. da fanadur 2026, suenter la serrada dal National Guardian's Office.",
      "url": "https://www.nhsemployers.org/articles/freedom-speak",
-     "verifie_le": "2026-12-15"
+     "verifie_le": "2026-12-27"
     }
    ],
    "revisions": [
@@ -1329,41 +1343,46 @@
     "maturite:gouvernance"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Ina analisa da la purtada dal 2026 registrescha intervenziuns da cultura gista e restaurativa e pretenda meglras metodas d'evaluaziun. In studi en in trust dal NHS descriva, suenter il passadi ad ina cultura gista e restaurativa, main suspensiuns e licenziaziuns e dapli annunzias d'eveniments. La Cumissiun federala per la qualitad recumonda da proteger ils sistems d'annunzia dals sbagls.",
-   "limites": "Las datas davart l'effect derivan surtut da studis avant-suenter senza gruppa da controlla.",
+   "pourquoi": "Ina analisa da la purtada dal 2026 registrescha intervenziuns da cultura gista e restaurativa e pretenda meglras metodas d'evaluaziun. In studi en in trust dal NHS descriva, suenter il passadi ad ina cultura gista e restaurativa, main suspensiuns e licenziaziuns e dapli annunzias d'eveniments. La Cumissiun federala per la qualitad recumonda da proteger ils sistems d'annunzia dals sbagls. Ina analisa narrativa dal 2025 cun 23 studis rapporta dapli annunzias, ina meglra cultura da segirezza e main eveniments nungiavischads.",
+   "limites": "Las datas davart l'effect derivan surtut da studis avant-suenter senza gruppa da controlla. Las definiziuns e las mesiraziuns varieschan d'in studi a l'auter.",
    "references": [
     {
      "texte": "Brown K, Danby G, D'Souza N et al. Just culture and restorative just culture in healthcare settings: a scoping review of interventions, activities, factors and outcomes. BMC Health Serv Res. 2026;26(1). doi 10.1186/s12913-026-14095-z PMID 41612347",
      "url": "https://pubmed.ncbi.nlm.nih.gov/41612347/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Kaur M, De Boer RJ, Oates A, Rafferty J, Dekker S. Restorative Just Culture: a Study of the Practical and Economic Effects of Implementing Restorative Justice in an NHS Trust. MATEC Web of Conferences. 2019;273:01007. doi 10.1051/matecconf/201927301007 (métadonnées et résumé vérifiés via Crossref)",
      "url": "https://doi.org/10.1051/matecconf/201927301007",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Commission fédérale pour la qualité (CFQ). Promotion de la culture juste dans le système de santé suisse. Recommandation. Berne, juin 2025.",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/dRz2-CuI5zRj/Empfehlungen_Just-Culture_EQK_FR.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Fondation Sécurité des patients Suisse. Just Culture. Page officielle.",
      "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Ong TSK, Goh CN, Tan EKYE et al. Second Victim Syndrome Among Healthcare Professionals: A Systematic Review of Interventions and Outcomes. J Healthc Leadersh. 2025;17:225-239. doi 10.2147/JHL.S526565 PMID 40485771",
      "url": "https://pubmed.ncbi.nlm.nih.gov/40485771/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Schrøder K, Bovil T, Jørgensen JS et al. Evaluation of'the Buddy Study', a peer support program for second victims in healthcare: a survey in two Danish hospital departments. BMC Health Serv Res. 2022;22(1):566. doi 10.1186/s12913-022-07973-9 PMID 35477365",
      "url": "https://pubmed.ncbi.nlm.nih.gov/35477365/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
+    },
+    {
+     "texte": "McKay C, Innes S, Hope J et al. Just culture in healthcare settings: A narrative review of implementation practices and outcomes. Australas Psychiatry. 2025;33(6):941-948. doi 10.1177/10398562251382461 PMID 40992773",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40992773/",
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "securite-psychologique",
     "canal-signalement-retour",
@@ -1373,18 +1392,22 @@
     {
      "texte": "In trust dal NHS per la sanadad psichica e per la tgira en la communitad ha introducì il 2016 ina cultura gista e d'emprender per reverifitgar sia reacziun ad incidents ed a reclamaziuns cunter il persunal.",
      "url": "https://doi.org/10.1051/matecconf/201927301007",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "La Fondation Sécurité des patients Suisse ha realisà in studi da fattibladad davart la cultura gista, per incumbensa da la Cumissiun federala per la qualitad.",
      "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "revisions": [
     {
      "date": "2026-12-11",
      "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé."
+    },
+    {
+     "date": "2026-12-27",
+     "note": "Ajout d'une revue narrative de 2025 sur 23 études (PMID 40992773). Outils de la Fondation Sécurité des patients Suisse complétés. Niveau inchangé."
     }
    ],
    "etapes": [
@@ -1425,14 +1448,14 @@
      "type": "recumandaziun",
      "url": "https://www.bag.admin.ch/dam/fr/sd-web/dRz2-CuI5zRj/Empfehlungen_Just-Culture_EQK_FR.pdf",
      "description": "Recumandaziun da la Cumissiun federala per la qualitad (2025), cun mesiras per la Confederaziun, ils chantuns e las instituziuns.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "nom": "Fondation Sécurité des patients Suisse, Just Culture",
      "type": "guida",
      "url": "https://patientensicherheit.ch/fr/recherche-developpement/just-culture-fr/",
-     "description": "Pagina da la fundaziun cun il studi da fattibladad davart la cultura gista realisà per la CFQ.",
-     "verifie_le": "2026-12-11"
+     "description": "Pagina da la fundaziun cun il studi da fattibladad davart la cultura gista realisà per la CFQ. Ella porscha er models da madirezza ed instruments en tudestg.",
+     "verifie_le": "2026-12-27"
     }
    ],
    "innovations": [
@@ -1442,12 +1465,12 @@
       {
        "texte": "Ong TSK, Goh CN, Tan EKYE et al. Second Victim Syndrome Among Healthcare Professionals: A Systematic Review of Interventions and Outcomes. J Healthc Leadersh. 2025;17:225-239. doi 10.2147/JHL.S526565 PMID 40485771",
        "url": "https://pubmed.ncbi.nlm.nih.gov/40485771/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       },
       {
        "texte": "Schrøder K, Bovil T, Jørgensen JS et al. Evaluation of'the Buddy Study', a peer support program for second victims in healthcare: a survey in two Danish hospital departments. BMC Health Serv Res. 2022;22(1):566. doi 10.1186/s12913-022-07973-9 PMID 35477365",
        "url": "https://pubmed.ncbi.nlm.nih.gov/35477365/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       }
      ]
     },
@@ -1457,12 +1480,12 @@
       {
        "texte": "Brown K, Danby G, D'Souza N et al. Just culture and restorative just culture in healthcare settings: a scoping review of interventions, activities, factors and outcomes. BMC Health Serv Res. 2026;26(1). doi 10.1186/s12913-026-14095-z PMID 41612347",
        "url": "https://pubmed.ncbi.nlm.nih.gov/41612347/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       },
       {
        "texte": "Kaur M, De Boer RJ, Oates A, Rafferty J, Dekker S. Restorative Just Culture: a Study of the Practical and Economic Effects of Implementing Restorative Justice in an NHS Trust. MATEC Web of Conferences. 2019;273:01007. doi 10.1051/matecconf/201927301007 (métadonnées et résumé vérifiés via Crossref)",
        "url": "https://doi.org/10.1051/matecconf/201927301007",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       }
      ]
     }
@@ -1480,7 +1503,7 @@
      "date": "2022-03-30",
      "url": "https://www.cbsnews.com/news/radonda-vaught-nurse-guilty-death-wrong-drug-dangerous-precedent-nurses/",
      "constat": "Aux États-Unis, une infirmière qui avait déclaré elle-même son erreur est condamnée pénalement. Des organisations de soins craignent moins de déclarations honnêtes.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "Patientensicherheit im Fokus - Fehlende Fehlerkultur in vielen Schweizer Spitälern",
@@ -1488,7 +1511,7 @@
      "date": "2020-08-29",
      "url": "https://www.srf.ch/news/schweiz/patientensicherheit-im-fokus-fehlende-fehlerkultur-in-vielen-schweizer-spitaelern",
      "constat": "Selon SRF, environ un tiers des hôpitaux suisses n'ont pas de processus pour déclarer même les incidents graves.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ]
   },
@@ -1517,25 +1540,25 @@
     {
      "texte": "Directive (UE) 2019/1937 sur la protection des personnes qui signalent des violations du droit de l'Union, article 6 (copie officielle sur legislation.gov.uk).",
      "url": "https://www.legislation.gov.uk/eudr/2019/1937/article/6",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Contrôle fédéral des finances (CDF). Plateforme de signalement (whistleblowing). Page officielle.",
      "url": "https://www.efk.admin.ch/en/whistleblowing",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Mannion R, Davies HT. Cultures of Silence and Cultures of Voice: The Role of Whistleblowing in Healthcare Organisations. Int J Health Policy Manag. 2015;4(8):503-5. doi 10.15171/ijhpm.2015.120 PMID 26340388",
      "url": "https://pubmed.ncbi.nlm.nih.gov/26340388/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Jackson D, Hickman LD, Hutchinson M et al. Whistleblowing: An integrative literature review of data-based studies involving nurses. Contemp Nurse. 2014;48(2):240-52. doi 10.1080/10376178.2014.11081946 PMID 25549718",
      "url": "https://pubmed.ncbi.nlm.nih.gov/25549718/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-17",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "canal-signalement-retour",
     "prevention-represailles",
@@ -1545,7 +1568,7 @@
     {
      "texte": "La Controlla federala da finanzas porscha ina plattafurma d'annunzia externa e segirada che accepta annunzias anonimas.",
      "url": "https://www.efk.admin.ch/en/whistleblowing",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "revisions": [
@@ -1569,7 +1592,7 @@
      "date": "2020-05-30",
      "url": "https://www.rts.ch/info/regions/autres-cantons/11363665-lhopital-de-zurich-licencie-un-lanceur-dalerte-qui-a-denonce-des-fraudes.html",
      "constat": "Selon la RTS, un médecin qui avait alerté sa direction sur des abus a été licencié avec effet immédiat, alors qu'une enquête externe avait confirmé les faits.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "À Genève, les lanceurs d'alerte en EMS sont sans filet de protection",
@@ -1599,28 +1622,38 @@
     "indicateur:securite_parler"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Ina analisa davart ils sistems d'annunzia d'incidents identifitgescha 15 pretensiuns per ina resposta effizienta e smatga sin acziuns currectivas sveltas per serrar il circul. La directiva europeica 2019/1937 fixescha ina conferma da recepziun entaifer 7 dis ed ina resposta entaifer maximalmain trais mais.",
+   "pourquoi": "Ina analisa davart ils sistems d'annunzia d'incidents identifitgescha 15 pretensiuns per ina resposta effizienta e smatga sin acziuns currectivas sveltas per serrar il circul. La directiva europeica 2019/1937 fixescha ina conferma da recepziun entaifer 7 dis ed ina resposta entaifer maximalmain trais mais. Ina analisa dal 2026 cun 72 publicaziuns or da la tgira da basa numna la mancanza da resposta e la tema d'in chasti tranter ils obstachels principals per annunziar.",
    "limites": "Las cumprovas directas davart l'effect da la resposta restan limitadas.",
    "references": [
     {
      "texte": "Benn J, Koutantji M, Wallace L et al. Feedback from incident reporting: information and action to improve patient safety. Qual Saf Health Care. 2009;18(1):11-21. doi 10.1136/qshc.2007.024166 PMID 19204126",
      "url": "https://pubmed.ncbi.nlm.nih.gov/19204126/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Directive (UE) 2019/1937, chapitre II, article 9 sur les canaux de signalement internes (copie officielle sur legislation.gov.uk).",
      "url": "https://www.legislation.gov.uk/eudr/2019/1937/chapter/II/data.htm?view=plain",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
+    },
+    {
+     "texte": "Jiang J, Hu Y, Xu D et al. Patient Safety Incident Reporting and Learning in Primary Care: A Scoping Review. J Multidiscip Healthc. 2026;19:650839. doi 10.2147/JMDH.S650839 PMID 43195801",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43195801/",
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "registre-decisions-actions",
     "protection-lanceurs-alerte",
     "plaintes-retour-plaignant"
    ],
    "exemples": [],
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-27",
+     "note": "Ajout d'une revue de 2026 sur les déclarations d'incidents en soins de premier recours (PMID 43195801). Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "soutien-personnel-racisme",
@@ -1648,20 +1681,20 @@
     {
      "texte": "Wheeler M, de Bourmont S, Paul-Emile K et al. Physician and Trainee Experiences With Patient Bias. JAMA Intern Med. 2019;179(12):1678-1685. doi 10.1001/jamainternmed.2019.4122 PMID 31657839",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31657839/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Paul-Emile K, Critchfield JM, Wheeler M et al. Addressing Patient Bias Toward Health Care Workers: Recommendations for Medical Centers. Ann Intern Med. 2020;173(6):468-473. doi 10.7326/M20-0176 PMID 32658573",
      "url": "https://pubmed.ncbi.nlm.nih.gov/32658573/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Commission fédérale contre le racisme (CFR). Réseau de centres de conseil pour les victimes du racisme. Page officielle.",
      "url": "https://www.ekr.admin.ch/prestations/f259.html",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-17",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "formation-temoins",
     "prevention-epuisement",
@@ -1671,7 +1704,7 @@
     {
      "texte": "La Rait da posts da cussegliaziun per victimas dal racissem, project cuminaivel da humanrights.ch e da la CFR, publitgescha mintga onn in rapport davart ils incidents registrads.",
      "url": "https://www.ekr.admin.ch/prestations/f259.html",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "revisions": [
@@ -1695,7 +1728,7 @@
      "date": "2026-02-18",
      "url": "https://www.rts.ch/info/regions/geneve/2026/article/racisme-aux-hug-120-employes-du-departement-de-geriatrie-temoignent-29155775.html",
      "constat": "Selon la RTS, plus de 120 collaborateur·rice·s d'un département d'un hôpital universitaire genevois se disent victimes de racisme dans un sondage interne. L'établissement annonce un renforcement du signalement et du suivi.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "Des cas de racisme confirmés au sein du département de gériatrie des Hôpitaux universitaires de Genève",
@@ -1703,7 +1736,7 @@
      "date": "2026-02-18",
      "url": "https://www.letemps.ch/suisse/geneve/des-cas-de-racisme-confirmes-au-sein-du-departement-de-geriatrie-des-hopitaux-universitaires-de-geneve",
      "constat": "Selon Le Temps, un quart des employé·e·s du département disent avoir subi du racisme ou de la xénophobie au travail, et 44% des employé·e·s de couleur.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "Über 120 Rassismusfälle in Genfer Spitalabteilung",
@@ -1711,7 +1744,7 @@
      "date": "2026-02-21",
      "url": "https://www.srf.ch/news/dialog/umfrage-ueber-120-rassismusfaelle-in-genfer-spitalabteilung",
      "constat": "Selon la SRF, 120 personnes sur 487 répondant·e·s, soit environ un quart, disent avoir subi du racisme dans ce sondage interne.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "Rassismus gehört in der Schweiz zum Pflegealltag",
@@ -1719,7 +1752,7 @@
      "date": "2024-02-10",
      "url": "https://www.nzz.ch/schweiz/rassismus-gehoert-zum-pflegealltag-ld.1791745",
      "constat": "Selon la NZZ, le personnel étranger des hôpitaux et des homes subit régulièrement l'hostilité de patient·e·s.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ]
   },
@@ -1746,20 +1779,20 @@
     {
      "texte": "Directive (UE) 2019/1937, article 19 sur l'interdiction des représailles (copie officielle sur legislation.gov.uk).",
      "url": "https://www.legislation.gov.uk/eudr/2019/1937/article/19",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Jackson D, Hickman LD, Hutchinson M et al. Whistleblowing: An integrative literature review of data-based studies involving nurses. Contemp Nurse. 2014;48(2):240-52. doi 10.1080/10376178.2014.11081946 PMID 25549718",
      "url": "https://pubmed.ncbi.nlm.nih.gov/25549718/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Mannion R, Davies HT. Cultures of Silence and Cultures of Voice: The Role of Whistleblowing in Healthcare Organisations. Int J Health Policy Manag. 2015;4(8):503-5. doi 10.15171/ijhpm.2015.120 PMID 26340388",
      "url": "https://pubmed.ncbi.nlm.nih.gov/26340388/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-17",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "protection-lanceurs-alerte",
     "culture-juste",
@@ -1787,7 +1820,7 @@
      "date": "2020-05-30",
      "url": "https://www.rts.ch/info/regions/autres-cantons/11363665-lhopital-de-zurich-licencie-un-lanceur-dalerte-qui-a-denonce-des-fraudes.html",
      "constat": "Selon la RTS, un médecin qui avait alerté sa direction sur des abus a été licencié avec effet immédiat, alors qu'une enquête externe avait confirmé les faits.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "À Genève, les lanceurs d'alerte en EMS sont sans filet de protection",
@@ -1815,22 +1848,32 @@
     "alerte:sans_decision"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Ina analisa sistematica da tschintg studis quantitativs e trais qualitativs collia questas visitas cun ina meglieraziun da la cultura da segirezza e dal dialog tranter persunal da tgira e quadros. L'effect dependa da la preschientscha dal persunal da tgira e da la cuntinuaziun.",
-   "limites": "Ils studis èn pauc numerus ed i èn vegnidas rapportadas attitudas cuntraproductivas da quadros.",
+   "pourquoi": "Ina analisa sistematica da tschintg studis quantitativs e trais qualitativs collia questas visitas cun ina meglieraziun da la cultura da segirezza e dal dialog tranter persunal da tgira e quadros. L'effect dependa da la preschientscha dal persunal da tgira e da la cuntinuaziun. Ina analisa dal 2023 cun 12 studis, da quels 2 emprovas randomisadas, chatta er in connex positiv cun l'organisaziun da la lavur e la cultura da segirezza. Visitas che cuntinueschan sur in temp pli lung e che vegnan suandadas d'ina resposta a las equipas paran dad esser pli nizzaivlas.",
+   "limites": "Ils studis èn pauc numerus ed i èn vegnidas rapportadas attitudas cuntraproductivas da quadros. L'effect sin la sanadad da las pazientas e dals pazients n'è betg cumprovà.",
    "references": [
     {
      "texte": "Girerd-Genessay I, Michel P. [Should we establish patient safety leadership walkrounds? A systematic review]. Rev Epidemiol Sante Publique. 2015;63(5):315-23. doi 10.1016/j.respe.2015.08.005 PMID 26386636",
      "url": "https://pubmed.ncbi.nlm.nih.gov/26386636/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
+    },
+    {
+     "texte": "Foster M, Shultz B, Mazur L. Impact of leadership walkarounds on operational, cultural and clinical outcomes: a systematic review. BMJ Open Qual. 2023;12(4):e002284. doi 10.1136/bmjoq-2023-002284 PMID 37827728",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37827728/",
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "securite-psychologique",
     "registre-decisions-actions"
    ],
    "exemples": [],
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-27",
+     "note": "Ajout d'une revue systématique de 2023 sur 12 études (PMID 37827728). Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "prevention-epuisement",
@@ -1848,22 +1891,37 @@
     "indicateur:leadership"
    ],
    "niveau": "Probablement efficace",
-   "pourquoi": "Ina meta-analisa da 15 emprovas e 37 studis da cohorta tar medias e medis mussa ina reducziun da la stanclentscha generala da 54 % sin 44 %. Las mesiras individualas ed organisatoricas reduceschan omaduas la stanclentscha.",
-   "limites": "Las datas sa refereschan a medias e medis e l'effect tar ils auters mastergns sto anc vegnir confermà.",
+   "pourquoi": "Ina meta-analisa da 15 emprovas e 37 studis da cohorta tar medias e medis mussa ina reducziun da la stanclentscha generala da 54% sin 44%. Las mesiras individualas ed organisatoricas reduceschan omaduas la stanclentscha. Ina analisa da 22 studis controllads en la sanadad, surtut en ospitals, chatta ina reducziun da la stanclentscha en 11 da 13 studis. Las cumprovas èn fermas per midadas da las incumbensas e moderadas per uraris flexibels. Ina survista Cochrane da 117 studis concluda che las mesiras individualas pudessan reducir il stress enfin ad 1 onn, cun ina tschertezza bassa.",
+   "limites": "Ils studis pertutgan surtut medias, medis e persunal da tgira en ospitals. L'effect tar ils auters mastergns sto anc vegnir confermà. L'effect da las mesiras individualas suenter 1 onn è fitg intschert.",
    "references": [
     {
      "texte": "West CP, Dyrbye LN, Erwin PJ et al. Interventions to prevent and reduce physician burnout: a systematic review and meta-analysis. Lancet. 2016;388(10057):2272-2281. doi 10.1016/S0140-6736(16)31279-X PMID 27692469",
      "url": "https://pubmed.ncbi.nlm.nih.gov/27692469/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
+    },
+    {
+     "texte": "Aust B, Leduc C, Cresswell-Smith J et al. The effects of different types of organisational workplace mental health interventions on mental health and wellbeing in healthcare workers: a systematic review. Int Arch Occup Environ Health. 2024;97(5):485-522. doi 10.1007/s00420-024-02065-z PMID 38695906",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38695906/",
+     "verifie_le": "2026-12-27"
+    },
+    {
+     "texte": "Tamminga SJ, Emal LM, Boschman JS et al. Individual-level interventions for reducing occupational stress in healthcare workers. Cochrane Database Syst Rev. 2023;5(5):CD002892. doi 10.1002/14651858.CD002892.pub6 PMID 37169364",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37169364/",
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "securite-psychologique",
     "soutien-personnel-racisme"
    ],
    "exemples": [],
-   "revisions": [],
+   "revisions": [
+    {
+     "date": "2026-12-27",
+     "note": "Ajout d'une revue de 22 études contrôlées sur les mesures d'organisation (PMID 38695906) et d'une revue Cochrane sur les mesures individuelles (PMID 37169364). Niveau inchangé."
+    }
+   ],
    "presse": [
     {
      "titre": "Quatre soignants sur dix quittent leur profession, selon une étude",
@@ -1871,7 +1929,7 @@
      "date": "2021-06-18",
      "url": "https://www.rts.ch/info/sciences-tech/12286619-quatre-soignants-sur-dix-quittent-leur-profession-selon-une-etude.html",
      "constat": "Selon l'Obsan cité par la RTS, environ 42% des infirmier·ère·s, assistant·e·s en soins et santé communautaire et sages-femmes ont cessé de travailler ou changé de métier.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "\"Je n'arrivais plus à être empathique\": à bout, des soignantes et soignants témoignent",
@@ -1879,7 +1937,7 @@
      "date": "2025-06-10",
      "url": "https://www.rts.ch/info/suisse/2025/article/epuisement-des-soignants-temoignages-sur-les-risques-et-les-demissions-28908659.html",
      "constat": "Selon Mise au point, près d'un·e soignant·e sur deux quitte la profession avant la retraite. Les personnes interrogées décrivent un travail à la chaîne et des risques pour les patient·e·s.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ]
   },
@@ -9799,41 +9857,41 @@
     "motif:ethnicity"
    ],
    "niveau": "Preuves mitigées",
-   "pourquoi": "En la rait d'ospitals publica dal Tessin creschan las aggressiuns annunziadas tranter il 2017 ed il 2024. Ils auturs èn surtut pazientas e pazients, las tgirunzas èn las pli pertutgadas e la geriatria annunzia ils pli blers incidents. Tar tgirunzas en la psichiatria en Svizra è la miseria collià cun las aggressiuns colliada cun il sfinischiment emoziunal. Ina survista Cochrane chatta che la furmaziun suletta augmenta las enconuschientschas e na reducescha probablamain betg las aggressiuns a lunga vista (ristg relativ 1,14, tschertezza bassa). Ina survista da survistas davart il post d'urgenza e la psichiatria concluda ch'ils programs cun plirs elements èn ils pli effizients. En ina emprova randomisada en 31 unitads psichiatricas reducescha il model Safewards ils conflicts per 15% e las mesiras coercivas per 23,2%. La guida NICE NG10 pretenda da betg giuditgar il ristg tenor la cultura, la religiun u l'origin.",
+   "pourquoi": "En la rait d'ospitals publica dal Tessin creschan las aggressiuns annunziadas tranter il 2017 ed il 2024. Ils auturs èn surtut pazientas e pazients, il persunal da tgira è il pli pertutgà e la geriatria annunzia ils pli blers incidents. Tar tgirunzas en la psichiatria en Svizra è la miseria collià cun las aggressiuns colliada cun il sfinischiment emoziunal. Ina survista Cochrane chatta che la furmaziun suletta pudess augmentar las enconuschientschas a curta vista e na reducescha forsa betg las aggressiuns a lunga vista (ristg relativ 1,14, tschertezza bassa). Ina survista da survistas davart il post d'urgenza e la psichiatria concluda ch'ils programs cun plirs elements èn ils pli effizients. En ina emprova randomisada en 31 unitads psichiatricas reducescha il model Safewards ils conflicts per 15% e las mesiras coercivas per 23,2%. La guida NICE NG10 pretenda da betg giuditgar il ristg tenor la cultura, la religiun u l'origin.",
    "limites": "Las emprovas èn paucas e savens cun ristg da distorsiun. In augment da las annunzias po er reflectar in meglier usit d'annunziar.",
    "references": [
     {
      "texte": "Geoffrion S, Hills DJ, Ross HM et al. Education and training for preventing and minimizing workplace aggression directed toward healthcare workers. Cochrane Database Syst Rev. 2020;9(9):CD011860. doi 10.1002/14651858.CD011860.pub2 PMID 32898304",
      "url": "https://pubmed.ncbi.nlm.nih.gov/32898304/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Kamarova S, Davidson SRE, Bogard I et al. Risk factors and interventions for patient aggression and violence towards healthcare workers: An umbrella review of emergency and psychiatric settings. Gen Hosp Psychiatry. 2026;103:155-172. doi 10.1016/j.genhosppsych.2026.09.011 PMID 42858503",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42858503/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Bowers L, James K, Quirk A et al. Reducing conflict and containment rates on acute psychiatric wards: The Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22. doi 10.1016/j.ijnurstu.2015.05.001 PMID 26166187",
      "url": "https://pubmed.ncbi.nlm.nih.gov/26166187/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Greco A. Understanding workplace violence in healthcare: insights from an 8-year case study in a Swiss hospital network. Int J Qual Health Care. 2026;38(4):mzag166. doi 10.1093/intqhc/mzag166 PMID 42876053",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42876053/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Soravia LM, Florineth GA, Latifi Wermuth B et al. Patient-related aggression distress and emotional exhaustion in Swiss psychiatric nurses: a sequential mediation model involving posttraumatic stress and depersonalization. Front Psychiatry. 2026;17:1900457. doi 10.3389/fpsyt.2026.1900457 PMID 43065656",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43065656/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "National Institute for Health and Care Excellence (NICE). Violence and aggression, short-term management in mental health, health and community settings (NG10). 2015.",
      "url": "https://www.nice.org.uk/guidance/ng10",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "soutien-personnel-racisme",
     "contention-psychiatrie",
@@ -9846,7 +9904,7 @@
     {
      "texte": "Tenor SRF furma l'Ospital universitar da Basilea ses persunal en la desescalaziun, simplifitgescha l'annunzia dals incidents ed accumpogna il program cun ina campagna per dapli respect.",
      "url": "https://www.srf.ch/news/schweiz/gewalt-gegen-spitalpersonal-neue-zahlen-gewalt-in-basler-spitaelern-steigt-markant",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "presse": [
@@ -9856,7 +9914,7 @@
      "date": "2026-11-17",
      "url": "https://www.srf.ch/news/schweiz/gewalt-gegen-spitalpersonal-neue-zahlen-gewalt-in-basler-spitaelern-steigt-markant",
      "constat": "Selon SRF, l'Hôpital universitaire de Bâle et l'hôpital pédiatrique universitaire des deux Bâle ont enregistré 1'512 incidents en 2025, une nette hausse. Les auteurs sont souvent des proches et des visiteur·euse·s.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "Besonders im Notfall: Gewalt gegen Ärztinnen und Pfleger nimmt zu",
@@ -9864,7 +9922,7 @@
      "date": "2026-03-02",
      "url": "https://www.srf.ch/news/schweiz/gewalt-gegen-spitalpersonal-besonders-im-notfall-gewalt-gegen-aerztinnen-und-pfleger-nimmt-zu",
      "constat": "Selon SRF, l'Hôpital de l'Île à Berne enregistre 90% des cas de violence contre le personnel aux urgences. Une étude bâloise en psychiatrie trouve que 73% des soignant·e·s ont subi de la violence verbale en un mois.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "etapes": [
@@ -9905,21 +9963,21 @@
      "type": "guida",
      "url": "https://www.nice.org.uk/guidance/ng10",
      "description": "Recumandaziuns davart la prevenziun, la desescalaziun, la furmaziun dal persunal ed il debriefing suenter in incident.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "nom": "Safewards",
      "type": "guida",
      "url": "https://www.safewards.net/",
      "description": "Pagina dal model Safewards cun las diesch intervenziuns, cussegls per la realisaziun e metodas d'evaluaziun.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "nom": "SECO, violenza a la plazza da lavur",
      "type": "guida",
      "url": "https://www.seco.admin.ch/fr/violence-poste-travail",
      "description": "Pagina uffiziala davart la violenza interna ed externa e l'obligaziun da protecziun da l'empluiader.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "innovations": [
@@ -9929,12 +9987,12 @@
       {
        "texte": "Bowers L, James K, Quirk A et al. Reducing conflict and containment rates on acute psychiatric wards: The Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22. doi 10.1016/j.ijnurstu.2015.05.001 PMID 26166187",
        "url": "https://pubmed.ncbi.nlm.nih.gov/26166187/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       },
       {
        "texte": "Finch K, Lawrence D, Williams MO et al. A Systematic Review of the Effectiveness of Safewards: Has Enthusiasm Exceeded Evidence?. Issues Ment Health Nurs. 2022;43(2):119-136. doi 10.1080/01612840.2021.1967533 PMID 34534037",
        "url": "https://pubmed.ncbi.nlm.nih.gov/34534037/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       }
      ]
     }
@@ -9945,7 +10003,12 @@
     "frequence": "mintga onn",
     "indicateur_carewatch": "indicateur:epuisement"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-27",
+     "note": "Résultat de la revue Cochrane reformulé selon la faible certitude des preuves. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "maltraitance-stagiaires-internes",
@@ -10133,35 +10196,35 @@
     {
      "texte": "Gillen PA, Sinclair M, Kernohan WG et al. Interventions for prevention of bullying in the workplace. Cochrane Database Syst Rev. 2017;1(1):CD009778. doi 10.1002/14651858.CD009778.pub2 PMID 28134445",
      "url": "https://pubmed.ncbi.nlm.nih.gov/28134445/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Leiter MP, Laschinger HKS, Day A et al. The impact of civility interventions on employee social behavior, distress, and attitudes. J Appl Psychol. 2011;96(6):1258-1274. doi 10.1037/a0024442 PMID 21744942",
      "url": "https://pubmed.ncbi.nlm.nih.gov/21744942/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Leiter MP, Day A, Oore DG et al. Getting better and staying better: assessing civility, incivility, distress, and job attitudes one year after a civility intervention. J Occup Health Psychol. 2012;17(4):425-434. doi 10.1037/a0029540 PMID 23066695",
      "url": "https://pubmed.ncbi.nlm.nih.gov/23066695/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Freedman B, Li WW, Liang Z et al. The prevalence of incivility in hospitals and the effects of incivility on patient safety culture and outcomes: A systematic review and meta-analysis. J Adv Nurs. 2025;81(9):5603-5622. doi 10.1111/jan.16111 PMID 38515008",
      "url": "https://pubmed.ncbi.nlm.nih.gov/38515008/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Olsen JM, Aschenbrenner A, Merkel R et al. A Mixed-Methods Systematic Review of Interventions to Address Incivility in Nursing. J Nurs Educ. 2020;59(6):319-326. doi 10.3928/01484834-20200520-04 PMID 32497233",
      "url": "https://pubmed.ncbi.nlm.nih.gov/32497233/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "texte": "Secrétariat d'État à l'économie (SECO). Mobbing. 2026.",
      "url": "https://www.seco.admin.ch/fr/mobbing-poste-de-travail",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-27",
    "mesures_liees": [
     "securite-psychologique",
     "formation-temoins",
@@ -10178,7 +10241,7 @@
      "date": "2020-05-12",
      "url": "https://www.swissinfo.ch/fre/enqu%C3%AAte_infirmi%C3%A8res-en-suisse--",
      "constat": "Selon swissinfo.ch, des infirmières en Suisse décrivent du mobbing, de la violence psychologique et une omerta à l'hôpital.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "titre": "Les hôpitaux suisses sous haute tension",
@@ -10186,7 +10249,7 @@
      "date": "2000-03-31",
      "url": "https://www.letemps.ch/carrieres-et-formation/hopitaux-suisses-haute-tension-1",
      "constat": "Selon Le Temps, le mobbing serait fréquent en milieu hospitalier, à tous les niveaux hiérarchiques.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "etapes": [
@@ -10227,14 +10290,14 @@
      "type": "guida",
      "url": "https://www.publichealth.va.gov/docs/employeehealth/55-CREW.pdf",
      "description": "Fegl dal ministeri american dals veterans che descriva il program CREW e las cundiziuns per al lantschar en ina equipa.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     },
     {
      "nom": "SECO, mobbing",
      "type": "guida",
      "url": "https://www.seco.admin.ch/fr/mobbing-poste-de-travail",
      "description": "Pagina uffiziala cun la definiziun dal mobbing, sias furmas e l'obligaziun da protecziun da l'empluiader.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-27"
     }
    ],
    "innovations": [
@@ -10244,12 +10307,12 @@
       {
        "texte": "Horsford SL, Wichrowski MM. Repeated Cognitive Rehearsal Training: Enhancing Self-Efficacy and Reducing Perceived Workplace Incivility in Novice Nurses. J Contin Educ Nurs. 2026;57(11):512-516. doi 10.3928/00220124-20260522-01 PMID 42447440",
        "url": "https://pubmed.ncbi.nlm.nih.gov/42447440/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       },
       {
        "texte": "Lama A, Nwamu H, Kim Y. Interventions to Address Clinical Incivility in Nursing: A Systematic Review. Nurs Rep. 2025;15(6):199. doi 10.3390/nursrep15060199 PMID 40559490",
        "url": "https://pubmed.ncbi.nlm.nih.gov/40559490/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-27"
       }
      ]
     }
