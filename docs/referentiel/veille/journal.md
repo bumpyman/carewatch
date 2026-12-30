@@ -2,6 +2,44 @@
 
 Une entrée par jour, la plus récente en haut. Thèmes à relire à tour de rôle: gouvernance, climat, rh, formation, autorites, patients (en plusieurs jours, 47 fiches).
 
+## 2026-12-30
+
+**Thème relu**: rh (11 fiches). Thème suivant proposé: formation. Aucune relecture les 28 et 29 décembre.
+
+**Requêtes lancées**: 64 requêtes PubMed depuis le 27 décembre 2026 (165 articles nouveaux, 0 référence introuvable). 301 références suivies sur OpenAlex (2 revues nouvelles). 18 recherches ciblées sur PubMed pour le thème rh, de 2023 à 2026. Tous les titres parcourus.
+
+**Articles examinés (résumé lu)**
+
+- Retenus: PMID 41780247, 42475974, 42290234, 42991276, 37615945, 38481071 et 42913134.
+- À reprendre: PMID 43247699 (dépistage du col chez les migrantes en Italie, autorites), 43247752 (accès des migrantes aux soins préventifs en Norvège, patients), 43247729 (soins aux réfugié·e·s et traumatismes, patients), 43251213 (participation des patient·e·s aux registres de qualité, patients), 43244346 (handicap intellectuel et autisme en psychiatrie, patients), 43247371 (diagnostic des troubles neurocognitifs, patients), 41818908 (mesures contre l'épuisement infirmier, un correctif existe et reste à lire, climat).
+- Sans changement pour une fiche: PMID 41169801, 43225633, 43168199, 43189045, 43188174, 41142877, 36795691, 40665631, 37930991, 38429767, 40108816, 37747425, 36813500, 41871130, 37081525, 43249882, 43253289, 43253278, 43246744, 43252910, 43249949, 43254042 et 43252518.
+
+**Fiches ajoutées**: aucune. Aucun article lu ne justifie une mesure nouvelle.
+
+**Compléments**
+
+- Recruter avec des entretiens structurés (Probablement efficace): PMID 41780247 (27 études).
+- Protéger les employées enceintes et les jeunes mères (Pratique recommandée sans évaluation): PMID 42475974 (14 études) et 42290234.
+- Intégrer le personnel formé à l'étranger et intérimaire (Preuves faibles): PMID 42991276 (8 études) et 37615945 (21 articles, aucun lien constant entre intérimaires et résultats).
+- Planifier des horaires équitables (Preuves mitigées): PMID 38481071 (18 études, l'autoplanification est moins équitable que des horaires fixes). Article de Keystone-ATS du 14 décembre 2026.
+- Garantir une dotation infirmière suffisante: PMID 42913134 (13 études). Article de Medinside du 15 décembre 2026.
+
+**Corrections**
+
+- Prévenir et traiter le harcèlement sexuel: les 2 essais de la revue Cochrane (PMID 42861686) comparent 2 formations entre elles. La fiche laissait croire à une comparaison avec l'absence de formation.
+- Recruter avec des entretiens structurés: la revue PMID 26695465 porte sur les mini-entretiens multiples et les tests, et non sur les « méthodes structurées » en général.
+- Intégrer le personnel formé à l'étranger: le résumé du PMID 42563475 ne limite pas les 34 études aux États-Unis.
+- Analyser l'égalité salariale: les 20% du rapport INFRAS correspondent à 9 des 46 entreprises interrogées. L'absence de sanction n'est écrite dans aucune source citée. La fiche cite maintenant la demande de sanctions rapportée par la RTS.
+
+**Liens**: aucun lien cassé sur 65. Accès refusé aux robots: doi.org/10.1287/orsc.2014.0950 et doi.org/10.1177/000312240607100404 (notices et résumés relus par Crossref), 24 heures (date de vérification inchangée). L'article du Temps est réservé aux abonné·e·s, seul le début est lisible.
+
+**Niveaux changés**: Garantir une dotation infirmière suffisante, de « Probablement efficace » à « Preuves faibles ». Source: méta-analyse PMID 42913134, 13 études d'observation, certitude jugée très basse. La règle du 11 décembre 2026 classe les études d'observation en « Preuves faibles ». Le lien avec la mortalité reste constant d'une étude à l'autre.
+
+**Cherché sans résultat**: essai sur la prévention du harcèlement sexuel qui mesure sa fréquence, évaluation des déclarations de liens de parenté en hôpital, revue sur la correction des écarts salariaux dans la santé, évaluation du Workforce Race Equality Standard sur les promotions.
+
+**Limites**: articles lus par leur résumé. Le projet de loi sur les conditions de travail dans les soins infirmiers retourne au Conseil national, état à revoir.
+
+
 ## 2026-12-27
 
 **Thème relu**: climat (11 fiches). Thème suivant proposé: rh. Aucune relecture entre le 16 et le 26 décembre.

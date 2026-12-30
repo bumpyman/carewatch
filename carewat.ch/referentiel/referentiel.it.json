@@ -1,6 +1,6 @@
 {
  "edition": 3,
- "revise_le": "2026-12-27",
+ "revise_le": "2026-12-30",
  "licence": "CC BY 4.0",
  "fiches": [
   {
@@ -2799,28 +2799,38 @@
     "motif:age"
    ],
    "niveau": "Probablement efficace",
-   "pourquoi": "Una rianalisi delle meta-analisi sulla selezione del personale colloca i colloqui strutturati al primo posto tra i metodi per prevedere la prestazione. Una revisione nella formazione medica giudica i metodi strutturati più efficaci e generalmente più equi dei colloqui classici.",
+   "pourquoi": "Una rianalisi delle meta-analisi sulla selezione del personale colloca i colloqui strutturati al primo posto tra i metodi per prevedere la prestazione. Una revisione nella formazione medica giudica i mini-colloqui multipli, i test attitudinali e i test di giudizio situazionale più efficaci e generalmente più equi dei colloqui classici. Una revisione di 27 studi sull'assunzione di docenti di cure infermieristiche negli Stati Uniti conclude che criteri in apparenza neutri contengono un pregiudizio razziale implicito.",
    "limites": "L'effetto proprio di una commissione diversificata sull'equità delle scelte non è stato dimostrato.",
    "references": [
     {
      "texte": "Sackett PR, Zhang C, Berry CM et al. Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range. J Appl Psychol. 2022;107(11):2040-2068. doi 10.1037/apl0000994 PMID 34968080",
      "url": "https://pubmed.ncbi.nlm.nih.gov/34968080/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Patterson F, Knight A, Dowell J et al. How effective are selection methods in medical education? A systematic review. Med Educ. 2016;50(1):36-60. doi 10.1111/medu.12817 PMID 26695465",
      "url": "https://pubmed.ncbi.nlm.nih.gov/26695465/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "texte": "Scaria TJ. Recruitment and hiring of racially and ethnically diverse nursing faculty in the United States: A systematic literature review. Nurs Outlook. 2026;74(2):102736. doi 10.1016/j.outlook.2026.102736 PMID 41780247",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41780247/",
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "transparence-mutations-promotions",
     "conflits-interets-parente",
     "formation-biais-implicites"
    ],
    "exemples": [],
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "note": "Ajout d'une revue de 27 études sur les comités de sélection. Méthodes de sélection citées plus exactement. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "transparence-mutations-promotions",
@@ -2848,15 +2858,15 @@
     {
      "texte": "Castilla EJ. Accounting for the Gap: A Firm Study Manipulating Organizational Accountability and Transparency in Pay Decisions. Organization Science. 2015;26(2):311-333. doi 10.1287/orsc.2014.0950 (métadonnées et résumé vérifiés via Crossref)",
      "url": "https://doi.org/10.1287/orsc.2014.0950",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Pincha Baduge MSS, Garth B, Mousa M et al. Systemic and organizational barriers and facilitators to the advancement of ethnic minority women nurses in healthcare leadership: A meta-synthesis. Int J Nurs Stud. 2025;166:105052. doi 10.1016/j.ijnurstu.2025.105052 PMID 40158499",
      "url": "https://pubmed.ncbi.nlm.nih.gov/40158499/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "recrutement-structure",
     "prevention-represailles",
@@ -2887,10 +2897,10 @@
     {
      "texte": "OCDE. Recommandation du Conseil sur les lignes directrices pour la gestion des conflits d'intérêts dans le service public. 28 mai 2003.",
      "url": "https://legalinstruments.oecd.org/public/doc/130/body-text.en.html",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "recrutement-structure",
     "transparence-mutations-promotions"
@@ -2921,25 +2931,25 @@
     {
      "texte": "Sambunjak D, Straus SE, Marusić A. Mentoring in academic medicine: a systematic review. JAMA. 2006;296(9):1103-15. doi 10.1001/jama.296.9.1103 PMID 16954490",
      "url": "https://pubmed.ncbi.nlm.nih.gov/16954490/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Beech BM, Calles-Escandon J, Hairston KG et al. Mentoring programs for underrepresented minority faculty in academic medical centers: a systematic review of the literature. Acad Med. 2013;88(4):541-9. doi 10.1097/ACM.0b013e31828589e3 PMID 23425989",
      "url": "https://pubmed.ncbi.nlm.nih.gov/23425989/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Kalev A, Dobbin F, Kelly E. Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies. American Sociological Review. 2006;71(4):589-617. doi 10.1177/000312240607100404 (métadonnées et résumé vérifiés via Crossref)",
      "url": "https://doi.org/10.1177/000312240607100404",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Morris D, Rauf S, Riach K et al. Women's leadership development programmes and gender equality: a systematic review in healthcare, academia and beyond. EClinicalMedicine. 2026;99:104185. doi 10.1016/j.eclinm.2026.104185 PMID 42733425",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42733425/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "transparence-mutations-promotions",
     "responsable-equite",
@@ -2975,15 +2985,15 @@
     {
      "texte": "Reuben P, Wang W, Maniatopoulos G. From compliance to inclusion? An interpretive policy analysis of NHS workforce race equality policymaking, 1978-2023. J Health Serv Res Policy. 2026. 13558196261504675. doi 10.1177/13558196261504675 PMID 42989992",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42989992/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Morris D, Rauf S, Riach K et al. Women's leadership development programmes and gender equality: a systematic review in healthcare, academia and beyond. EClinicalMedicine. 2026;99:104185. doi 10.1016/j.eclinm.2026.104185 PMID 42733425",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42733425/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "transparence-mutations-promotions",
     "tableau-bord-equite",
@@ -5782,21 +5792,31 @@
     "indicateur:discrimination_vecue"
    ],
    "niveau": "Pratique recommandée sans évaluation",
-   "pourquoi": "Secondo la SECO, ogni datore di lavoro deve proteggere le donne incinte e quelle che allattano dai pericoli sul lavoro. Le aziende che le assegnano a compiti pericolosi o gravosi devono far realizzare un'analisi dei rischi da uno o una specialista. Il datore di lavoro deve informarle dei pericoli in modo completo e tempestivo.",
+   "pourquoi": "Secondo la SECO, ogni datore di lavoro deve proteggere le donne incinte e quelle che allattano dai pericoli sul lavoro. Le aziende che le assegnano a compiti pericolosi o gravosi devono far realizzare un'analisi dei rischi da uno o una specialista. Il datore di lavoro deve informarle dei pericoli in modo completo e tempestivo. Una revisione di 14 studi qualitativi, con 1223 partecipanti in 17 paesi, descrive stigmatizzazione e discriminazioni verso le curanti incinte. Il sostegno di colleghe, colleghi e quadri è l'aiuto più importante per evitare i pericoli. Un'altra revisione di studi qualitativi cita tre aiuti al rientro delle infermiere dopo il congedo maternità: orari flessibili, condizioni adatte all'allattamento e quadri attenti all'ascolto.",
    "limites": "Nessuno studio ha valutato l'effetto di queste misure sul mantenimento dell'impiego delle curanti in Svizzera.",
    "references": [
     {
      "texte": "Secrétariat d'État à l'économie (SECO). Protection de la maternité, informations pour l'employeur. Page officielle.",
      "url": "https://www.seco.admin.ch/fr/protection-maternite-employeur",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Secrétariat d'État à l'économie (SECO). Protection de la maternité, informations pour les travailleuses. Page officielle.",
      "url": "https://www.seco.admin.ch/fr/maternite-travailleuses",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "texte": "Shankar R, Devi F, Kee K et al. Experiences of stigma, bias, and communication challenges among pregnant healthcare workers: A systematic review of qualitative evidence. Int J Nurs Stud. 2026;183:105629. doi 10.1016/j.ijnurstu.2026.105629 PMID 42475974",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42475974/",
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "texte": "Ma L, Gou Z, Wang Y et al. Nurses' Experiences of Returning to Work After Maternity Leave: A Qualitative Systematic Review and Meta-Synthesis. Int Nurs Rev. 2026;73(2):e70197. doi 10.1111/inr.70197 PMID 42290234",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42290234/",
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "suivi-equite-personnel",
     "prevention-represailles",
@@ -5810,7 +5830,7 @@
      "date": "2021-12-02",
      "url": "https://www.rts.ch/info/suisse/12684679-jai-ete-licenciee-apres-mon-conge-maternite.html",
      "constat": "Selon la RTS, plus d'une femme sur dix qui avait un emploi avant l'accouchement n'en a plus après le congé maternité, malgré le souhait de retravailler.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "titre": "Après l'accouchement, une jeune mère sur sept est évincée du marché du travail",
@@ -5853,14 +5873,14 @@
      "type": "guida",
      "url": "https://www.seco.admin.ch/fr/protection-maternite-employeur",
      "description": "Obblighi del datore di lavoro, analisi dei rischi e informazioni per le dipendenti.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "nom": "Ordinanza sulla protezione della maternità (OProMa)",
      "type": "griglia",
      "url": "https://www.fedlex.admin.ch/eli/cc/2001/159/fr",
      "description": "Testo di legge che elenca i lavori pericolosi o gravosi per le donne incinte.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "innovations": [],
@@ -5870,7 +5890,12 @@
     "frequence": "ogni anno",
     "indicateur_carewatch": "indicateur:represailles"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "note": "Ajout de 2 revues d'études qualitatives, sur la grossesse et sur le retour au travail. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "soins-personnes-trans",
@@ -9712,36 +9737,36 @@
     "indicateur:securite_parler"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "In Svizzera, il 44% delle donne e il 17% degli uomini dichiarano di aver subito molestie sessuali sul lavoro nel corso della vita, secondo un'indagine rappresentativa del 2024 citata dall'UFU e dalla SECO. In medicina interna in Svizzera, il 74% delle donne medico riferisce molestie verbali e il 34% molestie fisiche. Gli autori sono soprattutto medici e pazienti. La legge sulla parità dei sessi (art. 5) permette di condannare il datore di lavoro che non ha adottato le misure di prevenzione adeguate. Una revisione Cochrane del 2026 rileva che la formazione aumenta probabilmente un po' le conoscenze (2 studi clinici, 170 infermiere). Una meta-sintesi di 17 studi qualitativi raccomanda formazioni per tutto il personale, canali di segnalazione efficaci e un monitoraggio delle politiche.",
+   "pourquoi": "In Svizzera, il 44% delle donne e il 17% degli uomini dichiarano di aver subito molestie sessuali sul lavoro nel corso della vita, secondo un'indagine rappresentativa del 2024 citata dall'UFU e dalla SECO. In medicina interna in Svizzera, il 74% delle donne medico riferisce molestie verbali e il 34% molestie fisiche. Gli autori sono soprattutto medici e pazienti. La legge sulla parità dei sessi (art. 5) permette di condannare il datore di lavoro che non ha adottato le misure di prevenzione adeguate. Una revisione Cochrane del 2026 riunisce 2 studi clinici con 170 infermiere, che confrontano due formazioni tra loro. La formazione studiata aumenta probabilmente le conoscenze un po' più dell'altra. Nessuno studio clinico confronta una formazione con l'assenza di formazione. Una meta-sintesi di 17 studi qualitativi raccomanda formazioni per tutto il personale, canali di segnalazione efficaci e un monitoraggio delle politiche.",
    "limites": "Nessuno studio clinico misura l'effetto di una formazione sulla frequenza delle molestie. Gli studi svizzeri sono indagini trasversali, con tassi di risposta talvolta bassi.",
    "references": [
     {
      "texte": "Bureau fédéral de l'égalité entre femmes et hommes (BFEG) et Secrétariat d'État à l'économie (SECO). Harcèlement sexuel sur le lieu de travail. Guide pour les employeurs. 2026.",
      "url": "https://www.ebg.admin.ch/dam/fr/sd-web/brGU3L8p831e/Bro_Sexuelle_Belaestigung_Arbeitgebende_FR_Web.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Dalsbø TK, Greve RA, Jørgensen IL et al. Education and training interventions for healthcare workers to prevent sexual harassment. Cochrane Database Syst Rev. 2026;10(10):CD016096. doi 10.1002/14651858.CD016096.pub2 PMID 42861686",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42861686/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Behzadi Fard S, Soltani Goki F, Shamsi A et al. Strategies for preventing and responding to workplace sexual harassment in healthcare settings: a qualitative meta-synthesis. BMC Health Serv Res. 2026;26(1):1683. doi 10.1186/s12913-026-15437-7 PMID 43079521",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43079521/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Wassner O, Nater C, Barbier JM et al. Estimating the prevalence of sexual harassment in internal medicine in Switzerland - a secondary analysis of a cross-sectional survey. GMS J Med Educ. 2026;43(7):Doc90. doi 10.3205/zma001884 PMID 43129398",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43129398/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Bruschini MM, Nielsen MBD, Naef R et al. Sexual Harassment of Acute Care Nurses by Patients in Switzerland: A Cross-Sectional Study Examining Nurses' Problems and Needs. J Clin Nurs. 2026. doi 10.1111/jocn.70621 PMID 42968205",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42968205/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "prevention-represailles",
     "formation-temoins",
@@ -9758,7 +9783,7 @@
      "date": "2025-02-10",
      "url": "https://www.srf.ch/news/dialog/metoo-sexuelle-belaestigung-durch-kollegen-in-westschweizer-spitaelern",
      "constat": "Selon SRF, qui reprend une enquête de la RTS, des étudiantes et des médecins de Suisse romande décrivent des attouchements et du chantage sexuel par des chirurgiens. Leurs plaintes au service du personnel ont rarement eu des suites.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "titre": "#MeToo Hôpital: «Les victimes parlent de menaces de représailles, de risques d’atteintes à leur réputation»",
@@ -9766,7 +9791,7 @@
      "date": "2024-05-02",
      "url": "https://www.letemps.ch/societe/metoo-hopital-les-victimes-parlent-de-menaces-de-represailles-de-risques-d-atteintes-a-leur-reputation",
      "constat": "Selon Le Temps, une personne de confiance externe de plusieurs institutions de santé romandes décrit des victimes qui craignent des représailles et une atteinte à leur réputation.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "etapes": [
@@ -9807,14 +9832,14 @@
      "type": "griglia",
      "url": "https://www.ebg.admin.ch/dam/fr/sd-web/rQNXmeSu10Xl/Checkliste_A4_Sexuelle_Belaestigung_Arbeitgebende_FR_Web.pdf",
      "description": "Lista di controllo di 5 pagine per verificare le misure di prevenzione del datore di lavoro.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "nom": "SECO, molestie sessuali sul posto di lavoro",
      "type": "guida",
      "url": "https://www.seco.admin.ch/fr/harcelement-sexuel",
      "description": "Pagina ufficiale con la definizione, gli obblighi del datore di lavoro e le guide per datori di lavoro e dipendenti.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "innovations": [
@@ -9824,7 +9849,7 @@
       {
        "texte": "Evéquoz Y, Pichonnaz L, Dubois J. Influence of a sexism and sexual harassment prevention course on medical students' perceptions of and responses to problematic situations. BMC Med Educ. 2023;23(1):939. doi 10.1186/s12909-023-04902-0 PMID 38066505",
        "url": "https://pubmed.ncbi.nlm.nih.gov/38066505/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-30"
       }
      ]
     }
@@ -9835,7 +9860,12 @@
     "frequence": "ogni 2 anni",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "note": "Résultat de la revue Cochrane corrigé. Les 2 essais comparent 2 formations entre elles. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "violence-patients-envers-personnel",
@@ -10345,41 +10375,51 @@
     "indicateur:epuisement"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Secondo l'Obsan, la Svizzera dipende dal personale curante proveniente dall'estero. Una revisione di 20 studi individua nove approcci utili, tra cui politiche antirazziste, carriere eque, un'accoglienza adeguata e il mentoring. Non trova alcuno studio sperimentale. Una revisione di 34 studi negli Stati Uniti collega l'esperienza lavorativa di queste infermiere soprattutto al carico di lavoro, alla discriminazione, al sostegno dei quadri e all'accoglienza. Una revisione realista di 49 studi mostra che il ricorso massiccio a interinali che non conoscono l'unità minaccia la continuità, soprattutto quando la dotazione è già bassa. In un grande ospedale statunitense, gli eventi avversi aumentano quando gli interinali superano il 10% del personale.",
-   "limites": "Gli studi sono soprattutto qualitativi od osservazionali. Il legame tra interinali e sicurezza può dipendere da altri fattori, come la carenza stessa.",
+   "pourquoi": "Secondo l'Obsan, la Svizzera dipende dal personale curante proveniente dall'estero. Una revisione di 20 studi individua nove approcci utili, tra cui politiche antirazziste, carriere eque, un'accoglienza adeguata e il mentoring. Non trova alcuno studio sperimentale. Una revisione di 34 studi collega l'esperienza lavorativa di queste infermiere soprattutto al carico di lavoro, alla discriminazione, al sostegno dei quadri e all'accoglienza. Una revisione realista di 49 studi mostra che il ricorso massiccio a interinali che non conoscono l'unità minaccia la continuità, soprattutto quando la dotazione è già bassa. In un grande ospedale statunitense, gli eventi avversi aumentano quando gli interinali superano il 10% del personale. Una revisione di 21 articoli non trova un legame costante tra interinali ed esiti delle cure. Nel Regno Unito, una revisione di 8 studi descrive promozioni ritardate e uno scarso riconoscimento dell'esperienza acquisita all'estero.",
+   "limites": "Gli studi sono soprattutto qualitativi od osservazionali. Il legame tra interinali e sicurezza può dipendere da altri fattori, come la dotazione o l'ambiente di lavoro.",
    "references": [
     {
      "texte": "Connolly C, Mcdonald J, Unger L et al. Strategies to support Internationally Educated Nurses from non-English speaking backgrounds transition into the Western healthcare workforce: a systematic review. BMC Nurs. 2026;25(1):591. doi 10.1186/s12912-026-04654-4 PMID 42087137",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42087137/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Lee N, Baernholdt M, Leeman J et al. Workplace Outcomes and Experiences of Internationally Educated Nurses: A Scoping Review. Med Care Res Rev. 2026;83(5):303-328. doi 10.1177/10775587261468704 PMID 42563475",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42563475/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Wolbers I, van Oostveen C, Stalpers D et al. Nurse staffing models that rely on employment of temporary nurses: A realist review. Int J Nurs Stud Adv. 2026;10:100537. doi 10.1016/j.ijnsa.2026.100537 PMID 42088532",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42088532/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Bartock J, Green A, Nahra R et al. Association of travel nursing with quality outcomes in hospitalized patients. Am J Manag Care. 2026;32(6):e192-e197. doi 10.37765/ajmc.2026.89960 PMID 42335250",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42335250/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Organisation mondiale de la santé. WHO Global Code of Practice on the International Recruitment of Health Personnel, 2nd ed. 2026.",
      "url": "https://www.who.int/publications/i/item/B09875",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Observatoire suisse de la santé (Obsan). Personnel de soins et d'accompagnement avec un diplôme étranger. 2026.",
      "url": "https://ind.obsan.admin.ch/fr/indicator/pflemo/personnel-de-soins-et-d-accompagnement-avec-un-diplome-etranger",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "texte": "Sagoo R, Merriman C, Mukherjee T et al. Barriers and facilitators to career progression and leadership among internationally educated nurses and midwives in the UK: a mixed methods systematic review. Front Health Serv. 2026;6:1854601. doi 10.3389/frhs.2026.1854601 PMID 42991276",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42991276/",
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "texte": "Vander Weerdt C, Peck JA, Porter T. Travel nurses and patient outcomes: A systematic review. Health Care Manage Rev. 2023;48(4):352-362. doi 10.1097/HMR.0000000000000383 PMID 37615945",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37615945/",
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "soutien-personnel-racisme",
     "mentorat-personnes-racisees",
@@ -10395,7 +10435,7 @@
      "date": "2023-02-07",
      "url": "https://www.swissinfo.ch/fre/economie/la-suisse-doit-recruter-son-personnel-soignant-%C3%A0-l-%C3%A9tranger/48262482",
      "constat": "Selon swissinfo.ch, le personnel soignant étranger représente depuis des années environ 30 à 40% des effectifs en Suisse.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "titre": "Temporärjobs boomen in der Pflege",
@@ -10403,7 +10443,7 @@
      "date": "2023-07-07",
      "url": "https://www.srf.ch/news/wirtschaft/problem-im-gesundheitswesen-temporaerjobs-boomen-in-der-pflege",
      "constat": "Selon SRF, de plus en plus de soignant·e·s quittent leur poste fixe pour travailler comme intérimaires, avec moins de pression et un meilleur salaire. Les hôpitaux y voient un problème croissant.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "etapes": [
@@ -10444,7 +10484,7 @@
      "type": "guida",
      "url": "https://www.who.int/publications/i/item/B09875",
      "description": "Seconda edizione del codice, con i principi di un reclutamento etico e i diritti del personale migrante.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "innovations": [
@@ -10454,7 +10494,7 @@
       {
        "texte": "Hou J, Azurin I, Martina K et al. Internationally Educated Nurse Integration: Insights From the Supervised Practice Experience Partnership Program at the University Health Network. Nurs Leadersh (Tor Ont). 2025;38(2):24-36. doi 10.12927/cjnl.2025.27715 PMID 41261749",
        "url": "https://pubmed.ncbi.nlm.nih.gov/41261749/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-30"
       }
      ]
     }
@@ -10465,7 +10505,12 @@
     "frequence": "ogni anno",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "note": "Ajout d'une revue sur les carrières au Royaume-Uni et d'une revue de 21 articles sur les intérimaires. La revue de 34 études n'est plus limitée aux États-Unis. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "horaires-flexibles-equitables",
@@ -10487,41 +10532,46 @@
     "motif:age"
    ],
    "niveau": "Preuves mitigées",
-   "pourquoi": "Una revisione Cochrane rileva che l'autopianificazione degli orari migliora alcuni indicatori di salute, come la pressione arteriosa, la fatica e il sonno, in quattro studi controllati. Una revisione di 11 studi recenti associa la partecipazione alla pianificazione a meno assenze e a una migliore fidelizzazione. Alcuni studi mostrano un senso di ingiustizia nel modo di decidere. In Svizzera, tra 994 infermiere di psichiatria, l'intenzione di andarsene è legata al controllo sulla pianificazione, al sostegno del quadro e alle ore supplementari. Secondo l'Obsan, il 45,9% degli infermieri e delle infermiere diplomati ha lasciato la professione (media dal 2011 al 2013). Un'indagine dell'Obsan cita il bisogno di più tempo per la vita privata tra le ragioni principali per lasciare il settore sanitario.",
+   "pourquoi": "Una revisione Cochrane rileva che l'autopianificazione degli orari migliora alcuni indicatori di salute, come la pressione arteriosa, la fatica e il sonno, in quattro studi controllati. Una revisione di 11 studi recenti associa la partecipazione alla pianificazione a meno assenze e a una migliore fidelizzazione. Alcuni studi mostrano un senso di ingiustizia nel modo di decidere. Un'altra revisione, di 18 studi, associa i piani di servizio elettronici e l'autopianificazione a meno assenze e partenze. Rileva anche che l'autopianificazione è meno equa degli orari fissi e si accompagna a più ore supplementari. In Svizzera, tra 994 infermiere di psichiatria, l'intenzione di andarsene è legata al controllo sulla pianificazione, al sostegno del quadro e alle ore supplementari. Secondo l'Obsan, il 45,9% degli infermieri e delle infermiere diplomati ha lasciato la professione (media dal 2011 al 2013). Un'indagine dell'Obsan cita il bisogno di più tempo per la vita privata tra le ragioni principali per lasciare il settore sanitario.",
    "limites": "Gli studi sono soprattutto osservazionali, con un follow-up breve. L'autopianificazione può favorire le persone che si fanno sentire di più, da qui il bisogno di regole di equità scritte.",
    "references": [
     {
      "texte": "Joyce K, Pabayo R, Critchley JA et al. Flexible working conditions and their effects on employee health and wellbeing. Cochrane Database Syst Rev. 2010;2010(2):CD008009. doi 10.1002/14651858.CD008009.pub2 PMID 20166100",
      "url": "https://pubmed.ncbi.nlm.nih.gov/20166100/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Danielis M, Wynendaele H, Tasson L et al. Nursing staff involvement in scheduling decisions in healthcare: A systematic review. Int J Nurs Stud Adv. 2027;12:100764. doi 10.1016/j.ijnsa.2026.100764 PMID 43141190",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43141190/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Gehri B, Bachnick S, Schwendimann R et al. Work-schedule management in psychiatric hospitals and its associations with nurses' emotional exhaustion and intention to leave: A cross-sectional multicenter study. Int J Nurs Stud. 2023;146:104583. doi 10.1016/j.ijnurstu.2023.104583 PMID 37619391",
      "url": "https://pubmed.ncbi.nlm.nih.gov/37619391/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Tucker P, Epstein M, Dahlgren A. Promoting Sustainable Work Hours Through Participatory Scheduling: A Cross-Sectional Study Employing Objective Working Time Data. J Nurs Manag. 2026;2026(1):e4164713. doi 10.1155/jonm/4164713 PMID 42605265",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42605265/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Observatoire suisse de la santé (Obsan). Obsan Bulletin 7/2016, sorties de la profession dans le domaine de la santé. 2016.",
      "url": "https://www.obsan.admin.ch/sites/default/files/2021-08/obsan_bulletin_2016-07_f.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Observatoire suisse de la santé (Obsan). Obsan Bulletin 8/2016, étude nurses at work. 2016.",
      "url": "https://www.obsan.admin.ch/sites/default/files/2021-08/obsan_bulletin_2016-08_f.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "texte": "O'Connell M, Barry J, Hartigan I et al. The impact of electronic and self-rostering systems on healthcare organisations and healthcare workers: A mixed-method systematic review. J Clin Nurs. 2024;33(7):2374-2387. doi 10.1111/jocn.17114 PMID 38481071",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38481071/",
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "prevention-epuisement",
     "protection-grossesse-personnel",
@@ -10533,7 +10583,7 @@
     {
      "texte": "Secondo la SRF, l'ospedale di Bülach (ZH) ha costruito con il personale curante un modello di orari a quattro livelli, da « fix » a « superflex », con premi fino a 350 franchi al mese.",
      "url": "https://www.srf.ch/news/schweiz/umsetzung-pflegeinitiative-engpaesse-an-pflegenden-kennt-man-in-buelach-nicht-mehr",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "presse": [
@@ -10543,7 +10593,7 @@
      "date": "2025-05-21",
      "url": "https://www.srf.ch/news/schweiz/umsetzung-pflegeinitiative-so-will-der-bundesrat-den-pflegeberuf-weiter-staerken",
      "constat": "Selon SRF, le Conseil fédéral propose que le plan de service soit prêt quatre semaines à l'avance, avec une compensation en temps ou en argent pour les changements à court terme.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "titre": "Engpässe an Pflegenden kennt man in Bülach nicht mehr",
@@ -10551,7 +10601,15 @@
      "date": "2025-11-20",
      "url": "https://www.srf.ch/news/schweiz/umsetzung-pflegeinitiative-engpaesse-an-pflegenden-kennt-man-in-buelach-nicht-mehr",
      "constat": "Selon SRF, le responsable RH de l'hôpital de Bülach dit avoir réduit les départs, les absences et le recours coûteux aux intérimaires grâce à un nouveau modèle d'horaires.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "titre": "Infirmiers : le Conseil des États relance le passage à 45 heures",
+     "media": "La Télé, Keystone-ATS",
+     "date": "2026-12-14",
+     "url": "https://latele.ch/articles/les-etats-font-passer-les-heures-des-infirmiers-de-50-a-45-heures",
+     "constat": "Secondo Keystone-ATS, il Consiglio degli Stati vuole ridurre la durata massima del lavoro del personale infermieristico da 50 a 45 ore alla settimana. Il Consiglio nazionale aveva respinto questa riduzione in aprile e deve pronunciarsi di nuovo.",
+     "verifie_le": "2026-12-30"
     }
    ],
    "etapes": [
@@ -10592,7 +10650,7 @@
      "type": "guida",
      "url": "https://www.bag.admin.ch/fr/nouvelle-loi-federale-sur-les-conditions-de-travail-dans-le-domaine-des-soins-infirmiers",
      "description": "Pagina ufficiale del progetto di legge, che prevede regole sulla comunicazione dei piani di servizio e sulla compensazione degli impieghi a breve termine.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "innovations": [
@@ -10602,7 +10660,7 @@
       {
        "texte": "Tucker P, Epstein M, Dahlgren A. Promoting Sustainable Work Hours Through Participatory Scheduling: A Cross-Sectional Study Employing Objective Working Time Data. J Nurs Manag. 2026;2026(1):e4164713. doi 10.1155/jonm/4164713 PMID 42605265",
        "url": "https://pubmed.ncbi.nlm.nih.gov/42605265/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-30"
       }
      ]
     }
@@ -10613,7 +10671,12 @@
     "frequence": "ogni trimestre",
     "indicateur_carewatch": "indicateur:epuisement"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "note": "Ajout d'une revue de 18 études sur l'autoplanification et d'un article sur le débat au Conseil des États. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "analyse-egalite-salariale",
@@ -10633,41 +10696,41 @@
     "maturite:gouvernance"
    ],
    "niveau": "Preuves mitigées",
-   "pourquoi": "Una revisione sistematica di 46 studi mostra che le donne medico guadagnano nettamente meno degli uomini con un profilo simile, in quasi tutti gli studi e in tutti i paesi. L'OIL e l'OMS stimano la differenza a 24 punti percentuali nel settore della sanità e delle cure, tenuto conto dell'età, della formazione e del mestiere. In Danimarca, l'obbligo di pubblicare statistiche salariali per sesso ha ridotto la differenza di 2 punti percentuali. In Austria, una legge simile non ha avuto alcun effetto misurabile sui salari. In Svizzera, circa il 20% delle imprese controllate negli appalti pubblici della Confederazione ha adeguato i salari dopo il controllo.",
-   "limites": "La legge svizzera non prevede sanzioni e l'obbligo di analisi termina nel 2032. In Danimarca, la differenza è diminuita soprattutto per un aumento più lento dei salari degli uomini. Logib segnala una disparità a partire da una differenza significativa del 5%, e differenze più piccole restano possibili.",
+   "pourquoi": "Una revisione sistematica di 46 studi mostra che le donne medico guadagnano nettamente meno degli uomini con un profilo simile, in quasi tutti gli studi e in tutti i paesi. L'OIL e l'OMS stimano la differenza a 24 punti percentuali nel settore della sanità e delle cure, tenuto conto dell'età, della formazione e del mestiere. In Danimarca, l'obbligo di pubblicare statistiche salariali per sesso ha ridotto la differenza di 2 punti percentuali. In Austria, una legge simile non ha avuto alcun effetto misurabile sui salari. In Svizzera, 9 delle 46 imprese interpellate dopo un controllo negli appalti pubblici della Confederazione dichiarano di aver adeguato i salari.",
+   "limites": "In Svizzera, l'obbligo di analisi termina nel 2032. Secondo la RTS, una coalizione di organizzazioni chiede controlli e sanzioni. In Danimarca, la differenza è diminuita soprattutto per un aumento più lento dei salari degli uomini. Logib segnala una disparità a partire da una differenza significativa del 5%, e differenze più piccole restano possibili.",
    "references": [
     {
      "texte": "Hoff T, Lee DR. The gender pay gap in medicine: A systematic review. Health Care Manage Rev. 2021;46(3):E37-E49. doi 10.1097/HMR.0000000000000290 PMID 33534271",
      "url": "https://pubmed.ncbi.nlm.nih.gov/33534271/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Organisation mondiale de la santé, Organisation internationale du Travail. The gender pay gap in the health and care sector, a global analysis in the time of COVID-19. 2022.",
      "url": "https://www.who.int/publications/i/item/9789240052895",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Bennedsen M, Simintzi E, Tsoutsoura M et al. Do Firms Respond to Gender Pay Gap Transparency? J Finance. 2022;77(4):2051-2091. doi 10.1111/jofi.13136",
      "url": "https://doi.org/10.17615/540q-fd89",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Gulyas A, Seitz S, Sinha S. Does Pay Transparency Affect the Gender Wage Gap? Evidence from Austria. Am Econ J Econ Policy. 2023;15(2):236-55. doi 10.1257/pol.20210128",
      "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20210128",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "INFRAS, Bureau fédéral de l'égalité entre femmes et hommes. Effets des contrôles de l'égalité salariale par la Confédération. Rapport final. 2018.",
      "url": "https://www.ebg.admin.ch/dam/fr/sd-web/B0VvK4dFNc4P/Effets%20des%20contr%C3%B4les%20de%20l%E2%80%99%C3%A9galit%C3%A9%20salariale%20par%20la%20Conf%C3%A9d%C3%A9ration_Rapport%20final.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Office fédéral de la justice. Questions et réponses concernant la modification de la LEg de 2018. 2026.",
      "url": "https://www.bj.admin.ch/fr/questions-et-reponses-concernant-la-modification-de-la-leg-de-2018",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "suivi-equite-personnel",
     "transparence-mutations-promotions",
@@ -10679,7 +10742,7 @@
     {
      "texte": "Il Cantone di Vaud controlla ogni anno almeno 10 imprese che hanno ottenuto un appalto pubblico. In caso di disparità salariale, l'impresa ha 90 giorni per mettersi in regola.",
      "url": "https://www.vd.ch/etat-droit-finances/marches-publics/aspects-sociaux-et-environnementaux-des-marches-publics/aspects-sociaux-des-marches-publics/egalite-de-traitement-salarial-entre-femmes-et-hommes-1",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "presse": [
@@ -10689,7 +10752,7 @@
      "date": "2025-06-30",
      "url": "https://www.rts.ch/info/suisse/2025/article/inegalites-salariales-en-suisse-la-loi-sur-l-egalite-jugee-inefficace-28929317.html",
      "constat": "Selon la RTS, les salaires des hommes restent en moyenne 16% plus élevés que ceux des femmes, et 48% de l'écart reste inexpliqué. Une coalition d'organisations affirme que plus de la moitié des entreprises soumises à l'analyse ne respectent pas leurs obligations.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "titre": "Les femmes travaillant dans le secteur de la santé gagnent 24% de moins que les hommes (ONU)",
@@ -10697,7 +10760,7 @@
      "date": "2022-07-14",
      "url": "https://news.un.org/fr/story/2022/07/1123852",
      "constat": "Selon ONU Info, les femmes forment 67% du personnel de santé et de soins dans le monde. Les raisons de leur salaire plus bas restent en grande partie inexpliquées.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "etapes": [
@@ -10744,14 +10807,14 @@
      "type": "software",
      "url": "https://www.logib.admin.ch/",
      "description": "Strumento gratuito della Confederazione per analizzare la parità salariale, modulo 1 per i grandi datori di lavoro.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "nom": "UFU, domande frequenti su Logib",
      "type": "guida",
      "url": "https://www.ebg.admin.ch/en/faq-equal-pay-analysis-with-logib",
      "description": "Spiega la lettura dei risultati, il valore soglia del 5% e il valore obiettivo del 2,5%.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "innovations": [
@@ -10761,7 +10824,7 @@
       {
        "texte": "Bennedsen M, Simintzi E, Tsoutsoura M et al. Do Firms Respond to Gender Pay Gap Transparency? J Finance. 2022;77(4):2051-2091. doi 10.1111/jofi.13136",
        "url": "https://doi.org/10.17615/540q-fd89",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-30"
       }
      ]
     }
@@ -10772,7 +10835,12 @@
     "frequence": "ogni anno",
     "indicateur_carewatch": "maturite:gouvernance"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "note": "Précision sur l'enquête auprès de 46 entreprises. Phrase sur les sanctions reformulée d'après la RTS. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "dotation-soignante-suffisante",
@@ -10794,42 +10862,47 @@
     "motif:ethnicity",
     "motif:age"
    ],
-   "niveau": "Probablement efficace",
-   "pourquoi": "In 9 paesi europei, ogni paziente in più per infermiere o infermiera aumenta del 7% il rischio di decesso entro 30 giorni dopo un intervento chirurgico comune. In un ospedale universitario svizzero, le équipe con pochi infermieri e infermiere diplomati sono associate a un rischio di decesso superiore del 10%. Nel Queensland, la mortalità è diminuita nei 27 ospedali soggetti a rapporti minimi (odds ratio 0,89). Non è diminuita nei 28 ospedali di confronto. Negli Stati Uniti, ogni paziente in più per infermiere o infermiera riduce maggiormente la sopravvivenza dopo un arresto cardiaco nei pazienti neri (odds ratio 0,92) che nei pazienti bianchi (0,97).",
-   "limites": "Gli studi sono soprattutto osservazionali. Secondo l'UFSP, nessun dato affidabile permette di calcolare una dotazione ottimale, e la Confederazione ha rinunciato a fissare un rapporto minimo per timore di aggravare la carenza.",
+   "niveau": "Preuves faibles",
+   "pourquoi": "In 9 paesi europei, ogni paziente in più per infermiere o infermiera aumenta del 7% il rischio di decesso entro 30 giorni dopo un intervento chirurgico comune. In un ospedale universitario svizzero, le équipe con pochi infermieri e infermiere diplomati sono associate a un rischio di decesso superiore del 10%. Nel Queensland, la mortalità è diminuita nei 27 ospedali soggetti a rapporti minimi (odds ratio 0,89). Non è diminuita nei 28 ospedali di confronto. Negli Stati Uniti, ogni paziente in più per infermiere o infermiera riduce maggiormente la sopravvivenza dopo un arresto cardiaco nei pazienti neri (odds ratio 0,92) che nei pazienti bianchi (0,97). Una meta-analisi di 13 studi, con 3,8 milioni di pazienti, associa ogni paziente in più per infermiere o infermiera a una mortalità più alta entro 30 giorni (odds ratio 1,057).",
+   "limites": "Gli studi sono osservazionali. La meta-analisi giudica molto bassa la certezza delle prove, anche se i risultati vanno nella stessa direzione. Secondo l'UFSP, nessun dato affidabile permette di calcolare una dotazione ottimale, e la Confederazione ha rinunciato a fissare un rapporto minimo per timore di aggravare la carenza.",
    "references": [
     {
      "texte": "Aiken LH, Sloane DM, Bruyneel L et al. Nurse staffing and education and hospital mortality in nine European countries: a retrospective observational study. Lancet. 2014;383(9931):1824-30. doi 10.1016/S0140-6736(13)62631-8 PMID 24581683",
      "url": "https://pubmed.ncbi.nlm.nih.gov/24581683/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "McHugh MD, Aiken LH, Sloane DM et al. Effects of nurse-to-patient ratio legislation on nurse staffing and patient mortality, readmissions, and length of stay: a prospective study in a panel of hospitals. Lancet. 2021;397(10288):1905-1913. doi 10.1016/S0140-6736(21)00768-6 PMID 33989553",
      "url": "https://pubmed.ncbi.nlm.nih.gov/33989553/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Musy SN, Endrich O, Leichtle AB et al. The association between nurse staffing and inpatient mortality: A shift-level retrospective longitudinal study. Int J Nurs Stud. 2021;120:103950. doi 10.1016/j.ijnurstu.2021.103950 PMID 34087527",
      "url": "https://pubmed.ncbi.nlm.nih.gov/34087527/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Brooks Carthon M, Brom H, McHugh M et al. Better Nurse Staffing Is Associated With Survival for Black Patients and Diminishes Racial Disparities in Survival After In-Hospital Cardiac Arrests. Med Care. 2021;59(2):169-176. doi 10.1097/MLR.0000000000001464 PMID 33201082",
      "url": "https://pubmed.ncbi.nlm.nih.gov/33201082/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Lake ET, Iroegbu C, Smith JG et al. Poorer Nurse Staffing in Black-Serving Hospitals. Nurs Res. 2025;74(1):73-78. doi 10.1097/NNR.0000000000000787 PMID 39666469",
      "url": "https://pubmed.ncbi.nlm.nih.gov/39666469/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "texte": "Office fédéral de la santé publique. Initiative sur les soins infirmiers, mise en œuvre (art. 117b Cst.). 2025.",
      "url": "https://www.bag.admin.ch/fr/initiative-sur-les-soins-infirmiers-mise-en-uvre-art-117b-cst",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "texte": "Xie P, Luo H, He T. Nurse staffing and 30-day mortality in hospitalised adults: A systematic review and meta-analysis of per-unit associations. Int J Nurs Stud. 2027;185:105729. doi 10.1016/j.ijnurstu.2026.105729 PMID 42913134",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42913134/",
+     "verifie_le": "2026-12-30"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2026-12-30",
    "mesures_liees": [
     "prevention-epuisement",
     "horaires-flexibles-equitables",
@@ -10841,7 +10914,7 @@
     {
      "texte": "L'Obsan ha sviluppato il Monitoraggio nazionale del personale curante su mandato dell'UFSP e della CDS. Segue 33 indicatori chiave per valutare l'attuazione dell'iniziativa sulle cure infermieristiche.",
      "url": "https://www.bag.admin.ch/fr/monitoring-national-du-personnel-soignant",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "presse": [
@@ -10851,7 +10924,7 @@
      "date": "2020-05-12",
      "url": "https://www.swissinfo.ch/fre/economie/enqu%c3%aate_infirmi%c3%a8res-en-suisse-h%c3%a9ro%c3%afnes-stress%c3%a9es-et-sous-pay%c3%a9es/45736056",
      "constat": "Selon swissinfo.ch, une infirmière dit soigner six patient·e·s le jour et douze la nuit, en plus des admissions, des sorties et des formulaires. Les absences ne sont pas remplacées.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "titre": "\"Je n'arrivais plus à être empathique\": à bout, des soignantes et soignants témoignent",
@@ -10859,7 +10932,15 @@
      "date": "2025-06-10",
      "url": "https://www.rts.ch/info/suisse/2025/article/epuisement-des-soignants-temoignages-sur-les-risques-et-les-demissions-28908659.html",
      "constat": "Selon la RTS, plus de 40% du personnel soignant quitte le métier avant la retraite. Des soignant·e·s décrivent un sous-effectif chronique et des risques pour les patient·e·s.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
+    },
+    {
+     "titre": "Initiative sur les soins infirmiers: l'ASI se dit déçue",
+     "media": "Medinside",
+     "date": "2026-12-15",
+     "url": "https://www.medinside.ch/fr/initiative-sur-les-soins-infirmiers-lasi-se-dit-decue-20261215",
+     "constat": "Secondo Medinside, il Consiglio degli Stati ha scartato l'idea di un rapporto obbligatorio tra personale infermieristico e pazienti. L'Associazione svizzera infermiere e infermieri se ne rammarica.",
+     "verifie_le": "2026-12-30"
     }
    ],
    "etapes": [
@@ -10906,14 +10987,14 @@
      "type": "guida",
      "url": "https://www.nice.org.uk/guidance/sg1/chapter/1-Recommendations",
      "description": "Raccomandazioni per pianificare la dotazione, elenco dei segnali d'allarme e riferimento di 8 pazienti per infermiere o infermiera di giorno.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     },
     {
      "nom": "CII, Dotazione di personale infermieristico sicura, basata su prove",
      "type": "guida",
      "url": "https://www.icn.ch/sites/default/files/inline-files/PS_C_Evidence%20based%20safe%20nurse%20staffing_Fr_1.pdf",
      "description": "Presa di posizione del Consiglio internazionale delle infermiere sugli elementi di una dotazione sicura.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2026-12-30"
     }
    ],
    "innovations": [
@@ -10923,7 +11004,7 @@
       {
        "texte": "National Institute for Health and Care Excellence. Safe staffing for nursing in adult inpatient wards in acute hospitals (SG1). 2014.",
        "url": "https://www.nice.org.uk/guidance/sg1/chapter/1-Recommendations",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2026-12-30"
       }
      ]
     }
@@ -10934,7 +11015,12 @@
     "frequence": "ogni mese",
     "indicateur_carewatch": "indicateur:epuisement"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "note": "Niveau revu de « Probablement efficace » à « Preuves faibles ». Une méta-analyse de 13 études d'observation (PMID 42913134) confirme le lien avec la mortalité et juge la certitude des preuves très basse. Ajout d'un article sur le débat au Conseil des États."
+    }
+   ]
   },
   {
    "id": "achats-sous-traitance-equitables",
