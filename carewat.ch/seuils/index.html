@@ -867,6 +867,10 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
    politiques RLS de la migration 0001.
    ===================================================================== */
 const SEUILS_CONFIG = { supabaseUrl: "https://lujmqpizpvnlraluvkoi.supabase.co", supabaseAnonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx1am1xcGl6cHZubHJhbHV2a29pIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc3NTQ1MTQsImV4cCI6MjEwMzMzMDUxNH0.CdArheiKyeOsQkE7MoZ6-tGQkzJleRBniSwT-9il0pw", surveyWaveId: 1 };
+/* Saisie fermée en attendant l'autorisation de la commission d'éthique (CCER).
+   false : l'enquête et le dépôt de récits sont masqués et bloqués ; le retrait d'un récit reste possible.
+   Passer à true seulement après l'autorisation. */
+const COLLECTE_OUVERTE = false;
 </script>
 <script>
 (function(){
@@ -1067,6 +1071,7 @@ $('#showDemo').addEventListener('change',render);$('#qCorpus').addEventListener(
 
 /* ---------- Enquête ---------- */
 $('#bSurvey').addEventListener('click',async()=>{
+  if(!COLLECTE_OUVERTE)return;
   if(!$('#sAge').value){toast('Indiquez votre tranche d\'âge (bloc 1).');return}
   const a={age_band:$('#sAge').value,gender:$('#sGender').value||null,region:$('#sRegion').value||null,education:$('#sEdu').value||null,religiosity:radio('#sRelig'),lifetime:checks('#sLife'),last_12m:checks('#s12m'),n:+$('#sN').value||null,onset:$('#sOnset').value,control:$('#sControl').value,practice:checks('#sPractice'),valence:radio('#sValence'),impact:radio('#sImpact'),distress:radio('#sDistress'),disclosure_matrix:matrixVal('#sDisc',DISC),reactions:matrixVal('#sReact',REACT),help:$('#sHelp').checked,talk:$('#sTalk').checked};a.disclosure=disclosureLevel(a.disclosure_matrix);a.reaction=Object.entries(a.reactions).sort((x,y)=>y[1]-x[1])[0]?.[0]||null;
   const wantR=$('#sWantResults').checked,wantCopy=$('#sWantCopy').checked,wantT=$('#sWantTalk').checked,wantC=$('#sWantContact').checked,sEmail=$('#sEmail').value.trim();
@@ -1083,6 +1088,7 @@ $('#bSurvey').addEventListener('click',async()=>{
 
 /* ---------- Dépôt ---------- */
 $('#bSubmit').addEventListener('click',async()=>{
+  if(!COLLECTE_OUVERTE)return;
   const text=$('#fText').value.trim();if(text.length<40){toast('Le récit doit compter au moins 40 caractères (bloc 2).');return}
   const n={type:$('#fType').value,onset:$('#fOnset').value,control:$('#fControl').value,year:+$('#fYear').value||null,age:+$('#fAge').value||null,ctx:$('#fCtx').value,text,ver:$('#fVer').value.trim(),greyson:gScore(),items:gItems(),consent:{coded:$('#cCoded').checked,raw:$('#cRaw').checked,contact:$('#cContact').checked}};
   const email=$('#cEmail').value.trim();if(n.consent.contact&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){toast('Indiquez une adresse e-mail valide pour le recontact, ou décochez la case.');return}
@@ -1127,6 +1133,21 @@ let RES=RES_STATIC;
 function renderHelp(){const q=norm(($('#qHelp').value||'').trim());const list=RES.filter(r=>!q||norm([r.name,r.kind,r.region,r.description,r.contact].join(' ')).includes(q));
   $('#helpList').innerHTML=list.map(r=>`<div class="rec"><header><b>${r.name}</b><span class="meta">${r.kind}${r.region?' · '+r.region:''}${r.cost?' · '+r.cost:''}</span></header><p style="margin:8px 0 6px">${r.description||''}</p><div class="row" style="margin-top:6px">${r.contact?`<span class="chip">${r.contact}</span>`:''}${r.url?`<a class="btn secondary" href="${r.url}" target="_blank" rel="noopener">Site web</a>`:''}</div></div>`).join('')||'<p class="small">Élargissez la recherche pour afficher des ressources.</p>'}
 $('#qHelp').addEventListener('input',renderHelp);renderHelp();
+/* ---------- Saisie fermée ---------- */
+if(!COLLECTE_OUVERTE){
+  // 1. Le même avis s'affiche sur l'accueil, l'enquête et le dépôt de récits.
+  const avis=()=>{const d=document.createElement('div');d.className='alpha avis-ferme';d.setAttribute('role','note');
+    d.innerHTML='<div class="alpha-in"><b>Participation fermée pour le moment.</b> Le projet est en cours d’examen par la Commission cantonale d’éthique de la recherche de Genève. L’enquête et le dépôt de récits ouvriront seulement après son autorisation. La page Ressources d’accompagnement reste disponible.</div>';return d};
+  $('#p-survey h1').after(avis());$('#p-collect h1').after(avis());$('#p-home .start').before(avis());
+  // 2. Les formulaires sont masqués et leurs champs désactivés.
+  $$('#p-survey .card, #p-survey .guide, #p-survey .lede, #p-collect .card, #p-collect .guide, #p-collect .lede, #p-collect details.more').forEach(e=>{e.style.display='none'});
+  $$('#p-survey input, #p-survey select, #p-survey button, #p-collect input, #p-collect select, #p-collect textarea, #p-collect button').forEach(e=>{e.disabled=true});
+  // 3. Les invitations à participer disparaissent de l'accueil et le menu indique « fermé ».
+  $$('#p-home .cta, #p-home .start [data-go="survey"], #p-home .start [data-go="collect"], #alphaNote').forEach(e=>{e.style.display='none'});
+  $$('.nav [data-p="survey"] .n, .nav [data-p="collect"] .n').forEach(e=>{e.textContent='fermé'});
+  $('#hero h1').textContent='Combien de personnes ont vécu une expérience de mort imminente, une sortie hors du corps ou un pressentiment qui s\'est réalisé ?';
+  $('#hero .lede').textContent='Seuils est un projet de recherche porté par la HEG-Genève.';
+}
 /* ---------- Bandeau alpha ---------- */
 (function(){const n=$('#alphaNote');let off=false;try{off=localStorage.getItem('seuils.alphaHidden')==='1'}catch(e){}if(off)n.classList.add('hidden');$('#alphaClose').addEventListener('click',()=>{n.classList.add('hidden');try{localStorage.setItem('seuils.alphaHidden','1')}catch(e){}})})();
 /* ---------- Navigation ---------- */
