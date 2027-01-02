@@ -1,18 +1,20 @@
 {
- "releve_le": "2026-12-30",
- "depuis": "2026-12-27",
+ "releve_le": "2027-01-02",
+ "depuis": "2026-12-30",
  "requetes_rejouees": 64,
  "nouveaux_articles": [
   {
-   "pmid": "43243850",
-   "titre": "Effectiveness of Indoor Air Purifiers on Heart Failure Outcomes: Design and Rationale of the PURI-HF Trial.",
-   "revue": "Am Heart J",
-   "date": "2026 Dec 27",
-   "premier_auteur": "Vedanthan R",
+   "pmid": "43257976",
+   "titre": "[The future of neonatology: a critical assessment of its foundations, limitations, and emerging priorities. A narrative review].",
+   "revue": "Rev Fac Cien Med Univ Nac Cordoba",
+   "date": "2026 Dec 17",
+   "premier_auteur": "Grandi C",
    "types": [
-    "Journal Article"
+    "English Abstract",
+    "Journal Article",
+    "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43243850/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257976/",
    "maillons": [
     "Autorités"
    ],
@@ -21,15 +23,15 @@
    ]
   },
   {
-   "pmid": "43244665",
-   "titre": "Voices From Grenada: Lessons Learned from an Evaluation of a 10-Year Community-Academic Partnership.",
-   "revue": "Prog Community Health Partnersh",
-   "date": "2026",
-   "premier_auteur": "Mulkey S",
+   "pmid": "43259580",
+   "titre": "Learning From the National Expansion of the Veteran Directed Care Program: Evaluating Impact and Implementation Processes.",
+   "revue": "J Am Geriatr Soc",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Dang S",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244665/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259580/",
    "maillons": [
     "Autorités"
    ],
@@ -38,15 +40,16 @@
    ]
   },
   {
-   "pmid": "43247512",
-   "titre": "From digital skills to capability: a biopsychosocial-digital framework of digital health literacy in adults aged 45 + years.",
-   "revue": "Front Public Health",
-   "date": "2026",
-   "premier_auteur": "Sinanan R",
+   "pmid": "43259752",
+   "titre": "Quantifying fairness of polygenic risk scores: modelling and analysis for cardiovascular risk prediction.",
+   "revue": "medRxiv",
+   "date": "2026 Dec 4",
+   "premier_auteur": "Coffey C",
    "types": [
-    "Journal Article"
+    "Journal Article",
+    "Preprint"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247512/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259752/",
    "maillons": [
     "Autorités"
    ],
@@ -55,496 +58,632 @@
    ]
   },
   {
-   "pmid": "43251122",
-   "titre": "Prognostic Implications of Concomitant Mitral Regurgitation in Patients Undergoing Tricuspid TEER: Results From EuroTR.",
-   "revue": "JACC Cardiovasc Interv",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Felbel D",
-   "types": [
-    "Journal Article",
-    "Multicenter Study",
-    "Observational Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251122/",
-   "maillons": [
-    "Autorités"
-   ],
-   "requetes": [
-    "health equity impact assessment evaluation"
-   ]
-  },
-  {
-   "pmid": "43244142",
-   "titre": "Concept Analysis of Sanhujori (Postpartum Care): An Application of Rodgers' Evolutionary Method.",
-   "revue": "Birth",
-   "date": "2026 Dec 27",
-   "premier_auteur": "Gu H",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244142/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43244657",
-   "titre": "Lessons From a Community-Based Research Partnership to Improve Latine and Immigrant Maternal Health in Detroit.",
-   "revue": "Prog Community Health Partnersh",
-   "date": "2026",
-   "premier_auteur": "Bahr WV",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244657/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43244762",
-   "titre": "Antibiotic Utilization in Hospitalized Children: A Single-Center Point Prevalence Survey.",
-   "revue": "Pediatr Int",
-   "date": "2027 Jan-Dec",
-   "premier_auteur": "Peleg G",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244762/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43244890",
-   "titre": "Increasing mental health treatment but stable prevalence rates: towards a better understanding of the difference between epidemiological disorder prevalence and treatment prevalence.",
-   "revue": "Epidemiol Psychiatr Sci",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Richter D",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244890/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43245261",
-   "titre": "The ocular surface microbiome: Insights into homeostasis and therapeutic potential in eye disorders.",
-   "revue": "Indian J Ophthalmol",
-   "date": "2027 Jan 1",
-   "premier_auteur": "Chhibber-Goel J",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43245261/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43245878",
-   "titre": "Subinhibitory biocide exposure and antibiotic resistance in ESKAPE pathogens: mechanisms, wet reservoirs, and limits of clinical attribution.",
-   "revue": "Front Cell Infect Microbiol",
-   "date": "2026",
-   "premier_auteur": "Yu J",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43245878/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43246283",
-   "titre": "African return migrants in focus: a scoping review of return migration in Africa.",
-   "revue": "Front Sociol",
-   "date": "2026",
-   "premier_auteur": "Harerimana A",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43246283/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43246744",
-   "titre": "A scoping review of LGBTQIA+ research in Africa (2011-2025): mapping the evidence to improve health equity, interprofessional competencies, and affirmative practice.",
+   "pmid": "43259869",
+   "titre": "Effectiveness of post-discharge transitional care and self-management interventions in adults discharged after hospitalisation for COPD: a systematic review and meta-analysis.",
    "revue": "Front Med (Lausanne)",
    "date": "2026",
-   "premier_auteur": "Pillay SR",
+   "premier_auteur": "Chen L",
    "types": [
     "Journal Article",
     "Systematic Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43246744/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259869/",
    "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43247115",
-   "titre": "Artificial intelligence-supported oral hygiene self-management: evidence on behavior change and implications for nursing and public health practice.",
-   "revue": "Front Public Health",
-   "date": "2026",
-   "premier_auteur": "Chang W",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247115/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "feedback from incident reporting"
-   ]
-  },
-  {
-   "pmid": "43247461",
-   "titre": "Engineering choices in patient-derived tumor organoid pharmacotyping: a review of experimental comparisons and translational limits.",
-   "revue": "Front Cell Dev Biol",
-   "date": "2026",
-   "premier_auteur": "Liu Z",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247461/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43247668",
-   "titre": "Harnessing voice signal analysis for the detection of disease - an overview for clinicians.",
-   "revue": "Front Digit Health",
-   "date": "2026",
-   "premier_auteur": "Sara JDS",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247668/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43247699",
-   "titre": "Cervical screening among migrant women in Italy: epidemiological evidence, multilevel barriers, and policy recommendations.",
-   "revue": "Front Public Health",
-   "date": "2026",
-   "premier_auteur": "Alberani M",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247699/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43247752",
-   "titre": "Communication, local leadership, and access to preventive maternal and child health services for migrant women in Norway: a narrative review.",
-   "revue": "Front Public Health",
-   "date": "2026",
-   "premier_auteur": "Mahmoud EH",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247752/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43248581",
-   "titre": "Qualified Volunteer Health Coaches to Support Health and Wellbeing in General Practice: A Mixed-Methods Pilot Study in London.",
-   "revue": "Health Sci Rep",
-   "date": "2027 Jan",
-   "premier_auteur": "Jayaprakasam S",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248581/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "feedback from incident reporting"
-   ]
-  },
-  {
-   "pmid": "43248657",
-   "titre": "Pain Without Borders: Refugee Oral Health, Necropolitics, and the Right to Health.",
-   "revue": "Health Hum Rights",
-   "date": "2026 Dec",
-   "premier_auteur": "Matos BR",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248657/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43248840",
-   "titre": "A Posterior Mediastinal Bronchogenic Cyst Mimicking a Right Lower Lobe Lesion and Unmasked by an Acute Febrile Respiratory Illness: A Case Report.",
-   "revue": "Cureus",
-   "date": "2026 Nov",
-   "premier_auteur": "Saini AS",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248840/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43249882",
-   "titre": "Electronic Incident Reporting System Usability, Reporting Barriers, and Safety Culture Across Professional Groups in a Saudi Tertiary Eye Hospital: A Cross-Sectional Survey.",
-   "revue": "J Multidiscip Healthc",
-   "date": "2026",
-   "premier_auteur": "Aljallal RA",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43249882/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "feedback from incident reporting"
-   ]
-  },
-  {
-   "pmid": "43249949",
-   "titre": "Suicide risk factors and suicide intervention strategies among healthcare professionals: a 2019-2024 literature review.",
-   "revue": "Front Psychiatry",
-   "date": "2026",
-   "premier_auteur": "Xie Y",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43249949/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43250042",
-   "titre": "Artificial intelligence in antibiotic stewardship: A protocol for a systematic review and meta-analysis of clinical outcomes, algorithmic accuracy, and implementation in resource-limited settings.",
-   "revue": "PLoS One",
-   "date": "2026",
-   "premier_auteur": "Tizhe DT",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43250042/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "feedback from incident reporting",
-    "incident reporting systems feedback systematic review"
-   ]
-  },
-  {
-   "pmid": "43250086",
-   "titre": "Quality improvement interventions to improve blood culture service for sepsis management in low- and middle-income countries: A scoping review.",
-   "revue": "PLOS Glob Public Health",
-   "date": "2026",
-   "premier_auteur": "Mwaturura T",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43250086/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43251170",
-   "titre": "Primer to develop a K-card rounding process to support evidence-based practices.",
-   "revue": "BMJ Qual Saf",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Li K",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251170/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43251704",
-   "titre": "Sexuality in the Shadows: A Scoping Review Exploring Sexual Needs, Challenges and Opportunities in Adult Psychiatric Inpatients.",
-   "revue": "Acta Psychiatr Scand",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Herder T",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251704/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43251879",
-   "titre": "Improving outcomes with control of hemorrhage in liver resections (ICHOR): An Indian expert consensus.",
-   "revue": "Ann Hepatobiliary Pancreat Surg",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Karunakaran M",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251879/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "feedback from incident reporting"
-   ]
-  },
-  {
-   "pmid": "43252491",
-   "titre": "Building a Brief Assessment Measure to Support Client Transition From Early Psychosis Intervention.",
-   "revue": "Early Interv Psychiatry",
-   "date": "2027 Jan",
-   "premier_auteur": "Durbin J",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252491/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "feedback from incident reporting"
-   ]
-  },
-  {
-   "pmid": "43254042",
-   "titre": "Intercultural approaches to cancer care for Indigenous peoples: a scoping review of integration between traditional and western medicine.",
-   "revue": "Ethn Health",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Zambrano Harvey A",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254042/",
-   "maillons": [
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43243555",
-   "titre": "Transforming care for home health clients: A journey to standardize malnutrition screening.",
-   "revue": "Nutr Clin Pract",
-   "date": "2026 Dec 26",
-   "premier_auteur": "Goharian L",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43243555/",
-   "maillons": [
-    "Climat et sécurité de parole",
     "Autorités"
    ],
    "requetes": [
-    "feedback from incident reporting",
+    "public release of performance data Cochrane"
+   ]
+  },
+  {
+   "pmid": "43260887",
+   "titre": "Clinical guidelines in the age of artificial intelligence: toward human-supervised, AI-supported living evidence systems.",
+   "revue": "Front Artif Intell",
+   "date": "2026",
+   "premier_auteur": "Demir ME",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260887/",
+   "maillons": [
+    "Autorités"
+   ],
+   "requetes": [
     "health equity impact assessment evaluation"
    ]
   },
   {
-   "pmid": "43254394",
-   "titre": "Development and validation of the Community Autism Surveillance and Integration Tool (CASIT): a brief, caregiver-centred surveillance instrument for early autism concerns in resource-constrained settings.",
-   "revue": "BMJ Paediatr Open",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Meenai Z",
+   "pmid": "43262370",
+   "titre": "Trainer-Led MyChart Education for Patients and Care Partners in Outpatient Clinics: Quality Improvement Pilot Study.",
+   "revue": "JMIR Form Res",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Dixon J",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262370/",
+   "maillons": [
+    "Autorités"
+   ],
+   "requetes": [
+    "health equity impact assessment evaluation"
+   ]
+  },
+  {
+   "pmid": "43264618",
+   "titre": "Artificial intelligence for quality of care and patient safety in the WHO European Region: a scoping review.",
+   "revue": "Lancet Reg Health Eur",
+   "date": "2027 Mar",
+   "premier_auteur": "Seringa J",
    "types": [
     "Journal Article",
-    "Validation Study",
-    "Multicenter Study"
+    "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254394/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264618/",
+   "maillons": [
+    "Autorités"
+   ],
+   "requetes": [
+    "health equity impact assessment evaluation"
+   ]
+  },
+  {
+   "pmid": "43266272",
+   "titre": "Bridging Gaps in Diabetes Care: Assessing Differences in Glycemic Change by Key Social Factors Following a Community Health Worker Intervention.",
+   "revue": "Health Serv Insights",
+   "date": "2026",
+   "premier_auteur": "Andrea SB",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266272/",
+   "maillons": [
+    "Autorités"
+   ],
+   "requetes": [
+    "health equity impact assessment evaluation"
+   ]
+  },
+  {
+   "pmid": "43255319",
+   "titre": "How a Multirisk Approach Differs From Classical Risk Analysis-Insights From a Complex Forest System.",
+   "revue": "Risk Anal",
+   "date": "2027 Jan",
+   "premier_auteur": "Eckert N",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255319/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43255626",
+   "titre": "Development of a CVC quality index for evaluating process quality in central venous catheter maintenance procedures.",
+   "revue": "GMS Hyg Infect Control",
+   "date": "2026",
+   "premier_auteur": "Rusinovich O",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255626/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43255650",
+   "titre": "Birth cohort changes in the job satisfaction among Chinese medical staff from 2005 to 2021: an increasing trend and its relationship with societal changes.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Luan J",
+   "types": [
+    "Journal Article",
+    "Meta-Analysis"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255650/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43255812",
+   "titre": "Indigenous health curricula in health professions education: A scoping review.",
+   "revue": "Health Equity",
+   "date": "2026 Jan-Dec",
+   "premier_auteur": "Golden MH",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255812/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43256030",
+   "titre": "Healthcare professionals' knowledge and training on female genital mutilation/cutting in Italy: current evidence and future priorities.",
+   "revue": "Front Glob Womens Health",
+   "date": "2026",
+   "premier_auteur": "Turriziani Colonna A",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256030/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43256187",
+   "titre": "The shift in healthcare model: from physician-directed care to patient-centered needs.",
+   "revue": "Med Rev (2021)",
+   "date": "2026 Dec",
+   "premier_auteur": "Wen J",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256187/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43256320",
+   "titre": "Development of an Evaluation Indicator System for Assessing Centralized Management in Central Sterile Supply Departments: A Delphi Study.",
+   "revue": "Risk Manag Healthc Policy",
+   "date": "2026",
+   "premier_auteur": "Li YJ",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256320/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43256526",
+   "titre": "Public Awareness and Acceptance of Human Papillomavirus (HPV) Vaccination in Saudi Arabia.",
+   "revue": "Cureus",
+   "date": "2026 Nov",
+   "premier_auteur": "Aouad M",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256526/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43256842",
+   "titre": "Socio-economic determinants of childhood vaccination coverage in high-income countries - a scoping review.",
+   "revue": "Ann Agric Environ Med",
+   "date": "2026 Dec 17",
+   "premier_auteur": "Nowicka PM",
+   "types": [
+    "Scoping Review",
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256842/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43256884",
+   "titre": "Societal transition in sub-Saharan Africa and implications for mental health: a narrative review.",
+   "revue": "J Glob Health",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Rudan D",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256884/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43257102",
+   "titre": "Research on an intelligent screening model for new drug development from classical formulas based on the triple-chain and triple-integration framework.",
+   "revue": "J Tradit Chin Med",
+   "date": "2026 Dec",
+   "premier_auteur": "Wangping X",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257102/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43257476",
+   "titre": "Nurse-Led Cancer Care for Indigenous, Black, Asian, and Minority Adults in Rural and Remote Communities in Canada: Protocol for a Realist Review.",
+   "revue": "JMIR Res Protoc",
+   "date": "2026 Dec 30",
+   "premier_auteur": "D'Souza MS",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257476/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43257843",
+   "titre": "Barriers and enablers to optimal infant and young child feeding in Ethiopia: A qualitative systematic review and thematic synthesis.",
+   "revue": "PLoS One",
+   "date": "2026",
+   "premier_auteur": "Abdilahi SA",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257843/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43257905",
+   "titre": "You can't manage what you can't imagine: The Digital Health Checklist-Risk Management (DHC-RM) Tool for participant protection in digital health research.",
+   "revue": "PLOS Digit Health",
+   "date": "2026 Dec",
+   "premier_auteur": "Card AJ",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257905/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43258309",
+   "titre": "The socio-demographic and cultural factors associated with the delayed diagnosis of cervical cancer from a South Asian perspective: A narrative review.",
+   "revue": "Cancer Treat Res Commun",
+   "date": "2026 Dec 29",
+   "premier_auteur": "Fatima NNE",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258309/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43258433",
+   "titre": "Understanding perinatal maternal cognition: A scoping review of biopsychosocial factors.",
+   "revue": "Acta Psychol (Amst)",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Álvarez-Alonso MJ",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258433/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43258922",
+   "titre": "Toward multimodal non-pharmacological interventions for people with diabetic peripheral neuropathy: a scoping review.",
+   "revue": "BMJ Open Diabetes Res Care",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Hohenschurz-Schmidt D",
+   "types": [
+    "Scoping Review",
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258922/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "speaking up patient safety literature review"
+   ]
+  },
+  {
+   "pmid": "43258944",
+   "titre": "Patient-Reported Experiences of Safety in the Hospital Setting: A Cross-Sectional Study Using the Patient-Reported Incident Measures.",
+   "revue": "J Clin Nurs",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Bagnasco A",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258944/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43260458",
+   "titre": "Improving Radiation Education for Medical Students After the Fukushima Nuclear Accident: Development and Implementation of a Radiation Health Science Curriculum.",
+   "revue": "J Med Educ Curric Dev",
+   "date": "2026 Jan-Dec",
+   "premier_auteur": "Amir I",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260458/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43261204",
+   "titre": "Active surveillance of low-risk papillary thyroid cancer: acceptance and cultural differences across countries.",
+   "revue": "Front Oncol",
+   "date": "2026",
+   "premier_auteur": "Henriksen GJ",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261204/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43261653",
+   "titre": "Fueling recovery: A qualitative survey study of barriers and facilitators to nutrition-focused discharge planning for inpatients with malnutrition.",
+   "revue": "Nutr Clin Pract",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Klassen PN",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261653/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43261762",
+   "titre": "Prenatal Clinical Genetics and Genetic Counseling Services in Qatar: A Six-Year Review of Clinical Outcomes and Challenges.",
+   "revue": "Am J Med Genet A",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Ibrahim Bakhsh R",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261762/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43261773",
+   "titre": "Measuring Time, Not Distance: Rethinking Rural and Remote Healthcare Access Metrics.",
+   "revue": "Aust J Rural Health",
+   "date": "2027 Feb",
+   "premier_auteur": "Muurlink OT",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261773/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43261950",
+   "titre": "Manual Therapy for Painful Temporomandibular Disorders Within Multimodal Rehabilitation: A Narrative Review.",
+   "revue": "J Vis Exp",
+   "date": "2026 Dec 24",
+   "premier_auteur": "Deng S",
+   "types": [
+    "Journal Article",
+    "Video-Audio Media",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261950/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "speaking up patient safety literature review"
+   ]
+  },
+  {
+   "pmid": "43262534",
+   "titre": "Legislative frameworks, enforcement gaps, and institutional accountability in workplace violence against healthcare workers: A global scoping review with a case study of Bangladesh.",
+   "revue": "PLOS Glob Public Health",
+   "date": "2026",
+   "premier_auteur": "Hasan P",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262534/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43263103",
+   "titre": "When to act: Causal methods for the timing of ICU treatment decisions - A scoping review.",
+   "revue": "Artif Intell Med",
+   "date": "2026 Dec 24",
+   "premier_auteur": "Simha SN",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263103/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43263873",
+   "titre": "Practices and perceptions influencing maternal health in rural Sindh, Pakistan: A qualitative study.",
+   "revue": "J Pak Med Assoc",
+   "date": "2026 Nov",
+   "premier_auteur": "Agha N",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263873/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43264164",
+   "titre": "An integrated digital therapeutic ecosystem for continuous COPD management: protocol for a multicenter randomized controlled trial.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Wu H",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264164/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "feedback from incident reporting"
+   ]
+  },
+  {
+   "pmid": "43264625",
+   "titre": "Reducing ethnic disparities in vaccination: policy recommendations from understanding influenza and COVID-19 vaccine hesitancy.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Mohajer-Bastami A",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264625/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43265637",
+   "titre": "Advancing Equity in Oncology Nutrition: Standardized and Culturally Responsive Malnutrition Screening for Hispanic Patients in US Border Regions.",
+   "revue": "South Med J",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Oke A",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265637/",
+   "maillons": [
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43257906",
+   "titre": "Point prevalence survey on antibiotic use in selected hospitals in Busia County, Kenya.",
+   "revue": "PLoS One",
+   "date": "2026",
+   "premier_auteur": "Shiundu KA",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257906/",
    "maillons": [
     "Climat et sécurité de parole",
     "Gouvernance"
@@ -552,1110 +691,6 @@
    "requetes": [
     "just culture healthcare review",
     "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43247123",
-   "titre": "Clinical artificial intelligence research in Kazakhstan: a scoping review of applications, methods, and validation.",
-   "revue": "Front Digit Health",
-   "date": "2026",
-   "premier_auteur": "Seiduanova L",
-   "types": [
-    "Journal Article",
-    "Systematic Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247123/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "diversity training meta-analysis"
-   ]
-  },
-  {
-   "pmid": "43250461",
-   "titre": "Exercise interventions for executive function in children and adolescents with attention-deficit/hyperactivity disorder: A multivariate network meta-analysis.",
-   "revue": "Res Dev Disabil",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Li H",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43250461/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "diversity training meta-analysis"
-   ]
-  },
-  {
-   "pmid": "43252513",
-   "titre": "Prevalence and Severity of Constipation and Associated Factors in Patients Receiving Chronic Hemodialysis Treatment: An Example From Türkiye.",
-   "revue": "Gastroenterol Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Aşik Özdemir V",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252513/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252523",
-   "titre": "Co-inheritance of a novel ITGB3 variant and an HBB mutation in a Vietnamese adolescent with Glanzmann thrombasthenia and β-thalassemia.",
-   "revue": "Blood Coagul Fibrinolysis",
-   "date": "2026 Dec 30",
-   "premier_auteur": "Hai NTT",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252523/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252542",
-   "titre": "Author-generated visuals in qualitative health professions education research: Principles, practices and practical recommendations.",
-   "revue": "Med Educ",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Stephens GC",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252542/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252547",
-   "titre": "Knowledge, Attitudes, and Practices Regarding Novel Psychoactive Substances Among University Nursing Students in Hong Kong: A Cross-Sectional Study.",
-   "revue": "Int J Addctn Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Leung LY",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252547/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252573",
-   "titre": "Trauma care provision and barriers in the Eastern Mediterranean Region.",
-   "revue": "East Mediterr Health J",
-   "date": "2026 Dec 11",
-   "premier_auteur": "Hobbs L",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252573/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252582",
-   "titre": "Neurocognitive Outcomes in the Context of Reduced Radiotherapy Exposure in Children with Medulloblastoma: A Report from the Children's Oncology Group (COG).",
-   "revue": "Neuro Oncol",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Embry L",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252582/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252608",
-   "titre": "β-tACS for Lower-Limb Motor and Balance Recovery After Subacute Stroke: A Secondary Analysis of a Randomized Double-Blind Sham-Controlled Trial.",
-   "revue": "J Integr Neurosci",
-   "date": "2026 Dec 11",
-   "premier_auteur": "Xu Z",
-   "types": [
-    "Journal Article",
-    "Randomized Controlled Trial"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252608/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252715",
-   "titre": "Implementing pre-exposure prophylaxis among gay, bisexual, and other men who have sex with men in Romania: A randomized controlled trial of a live counseling and app-based adherence intervention.",
-   "revue": "J Acquir Immune Defic Syndr",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Lelutiu-Weinberger C",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252715/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252734",
-   "titre": "Evaluating SynthSR for MRI harmonization and quantitative analysis of hippocampal volume in autoimmune neurologic diseases.",
-   "revue": "Sci Rep",
-   "date": "2026",
-   "premier_auteur": "Seery N",
-   "types": [
-    "Journal Article",
-    "Multicenter Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252734/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252747",
-   "titre": "Application of Problem-Oriented Nursing in Patients Undergoing Chemotherapy for Lung Cancer and Its Impact on Their Psychological State.",
-   "revue": "Br J Hosp Med (Lond)",
-   "date": "2026 Dec 18",
-   "premier_auteur": "Liu S",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252747/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252749",
-   "titre": "Preventive Effect of Systematic Seamless Nursing on Lower Extremity Deep Vein Thrombosis in Elderly ICU Patients: A Retrospective Cohort Study.",
-   "revue": "Br J Hosp Med (Lond)",
-   "date": "2026 Dec 16",
-   "premier_auteur": "Gao L",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252749/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252767",
-   "titre": "Barriers to Timely Informed Consent for Intravenous Thrombolysis in Acute Ischemic Stroke: A Retrospective Analysis in China.",
-   "revue": "Rev Neurol",
-   "date": "2026 Dec 23",
-   "premier_auteur": "Zhu Y",
-   "types": [
-    "Journal Article",
-    "Observational Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252767/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252839",
-   "titre": "Enhancing nursing education with a remediation program: a quality improvement strategy to support student success.",
-   "revue": "Int J Nurs Educ Scholarsh",
-   "date": "2026 Jan 1",
-   "premier_auteur": "DeRanieri J",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252839/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252860",
-   "titre": "Does Cognition Change Over Time in People With Diabetes-Related Foot Ulcers? A Multicentre, Pilot Study.",
-   "revue": "J Foot Ankle Res",
-   "date": "2027 Mar",
-   "premier_auteur": "Karunathilaka N",
-   "types": [
-    "Journal Article",
-    "Multicenter Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252860/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252861",
-   "titre": "The Landscape of Health-Related Outcome Measures in deaf and Deaf Populations: A Scoping Review.",
-   "revue": "Ear Hear",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Kim HJ",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252861/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252869",
-   "titre": "Refractory Mycobacterium mageritense surgical site infection after laparoscopic total hysterectomy: The impact of multifaceted nurse practitioner interventions on treatment adherence.",
-   "revue": "J Am Assoc Nurse Pract",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Ikeda M",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252869/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252878",
-   "titre": "Implementing and evaluating a support package for parents of children with disability in paediatric practice: Evidence of positive changes for clinicians and parents.",
-   "revue": "Aust Occup Ther J",
-   "date": "2027 Feb",
-   "premier_auteur": "Bourke-Taylor H",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252878/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252910",
-   "titre": "The current state of payment methods for registered nurses and advanced practice registered nurses in primary care.",
-   "revue": "J Am Assoc Nurse Pract",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Mallow JA",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252910/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252938",
-   "titre": "Human Living Myocardial Slice Model for Load-Dependent Pharmacologic Testing in Hypertrophic Cardiomyopathy.",
-   "revue": "JACC Basic Transl Sci",
-   "date": "2026 Dec",
-   "premier_auteur": "Taichman RB",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252938/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252957",
-   "titre": "Centanafadine-A Newly Approved Triple Action Stimulant That Holds Promise for Improving Emotional Regulation and Executive Dysfunction Associated With Attention-Deficit/Hyperactivity Disorder.",
-   "revue": "J Psychosoc Nurs Ment Health Serv",
-   "date": "2027 Jan",
-   "premier_auteur": "Kverno K",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252957/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252961",
-   "titre": "Governing Artificial Intelligence in Nursing: A Policy Roadmap Toward Professional Authority.",
-   "revue": "J Psychosoc Nurs Ment Health Serv",
-   "date": "2027 Jan",
-   "premier_auteur": "Ghadirian F",
-   "types": [
-    "Editorial"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252961/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252976",
-   "titre": "Physical Activity and Exercise Are Not Associated With Reported Falls in Community-Dwelling Older Adults Using Clinically Accessible Tools: A Machine Learning Approach.",
-   "revue": "J Geriatr Phys Ther",
-   "date": "2026 Dec 29",
-   "premier_auteur": "O'Brien SR",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252976/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252982",
-   "titre": "Assessing Nursing Student Engagement in Clinical Education: A Cross-Sectional Study.",
-   "revue": "Nurs Educ Perspect",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Osborne K",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252982/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43252998",
-   "titre": "Leading Together: A Year of Accomplishments, Collective Leadership, and the Future of HIV Nursing.",
-   "revue": "J Assoc Nurses AIDS Care",
-   "date": "2027 Jan-Feb 01",
-   "premier_auteur": "Reyes DM",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252998/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253000",
-   "titre": "Validity of App-Assisted Functional Assessment Staging of Dementia by Family Caregivers.",
-   "revue": "J Gerontol Nurs",
-   "date": "2027 Jan",
-   "premier_auteur": "Arcia A",
-   "types": [
-    "Journal Article",
-    "Validation Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253000/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253003",
-   "titre": "Delirium: Why Naming It Matters.",
-   "revue": "J Gerontol Nurs",
-   "date": "2027 Jan",
-   "premier_auteur": "Hosie A",
-   "types": [
-    "Editorial"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253003/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253044",
-   "titre": "The Impact of Postdischarge Medical Aftercare on Developmental Outcomes in Preterm Infants and Parent-Child Interactions: Systematic Review.",
-   "revue": "JMIR Pediatr Parent",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Mehring C",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253044/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253109",
-   "titre": "Experiences of Orthopedic Patients and Family Caregivers Using Large Language Models During the Perioperative Period: A Qualitative Study.",
-   "revue": "J Perianesth Nurs",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Yalcinkaya T",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253109/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253110",
-   "titre": "Development, Validity, and Reliability of the Preoperative Information Needs Scale for Pati̇ents Undergoing Elective Surgery: A Methodological Study.",
-   "revue": "J Perianesth Nurs",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Sahan D",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253110/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253117",
-   "titre": "Evaluating a Statewide direct-payment preceptor incentive program: Implications for nurse practitioner workforce development.",
-   "revue": "J Am Assoc Nurse Pract",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Shackelford C",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253117/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253164",
-   "titre": "Incidence of Venous Thromboembolism After Admission to Postacute Skilled Nursing Facility.",
-   "revue": "JAMA",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Shi S",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253164/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253186",
-   "titre": "Design as Social Work Practice: Reframing Frontline Roles and Emotional Labor in Institutional Dementia Care.",
-   "revue": "J Gerontol Soc Work",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Chen YF",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253186/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253194",
-   "titre": "Development and Evaluation of an Emotional Support Platform for Older Patients With Physical and Mental Multimorbidity: Exploratory Sequential Mixed Methods Study.",
-   "revue": "J Med Internet Res",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Zhang Z",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253194/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253216",
-   "titre": "Digital Twin Technology in Postoperative Patient Monitoring, Applications, Nursing Implications, and Research Gaps: Scoping Review.",
-   "revue": "JMIR Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Mahmoud WMA",
-   "types": [
-    "Journal Article",
-    "Scoping Review",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253216/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253227",
-   "titre": "Comparison of immunogenicity and safety of PCV20 vs PCV13 in infants: A systematic review and meta-analysis.",
-   "revue": "Hum Vaccin Immunother",
-   "date": "2026 Dec",
-   "premier_auteur": "Salamah AS",
-   "types": [
-    "Journal Article",
-    "Systematic Review",
-    "Meta-Analysis",
-    "Comparative Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253227/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253252",
-   "titre": "Ultrahigh frequency Spinal Cord Stimulation for Chronic Back and Leg Pain: A First in Human Feasibility Study.",
-   "revue": "Pain Med",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Hsiung NH",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253252/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253262",
-   "titre": "Beyond One Category: Differences in Body Image, Weight Bias Internalization, and Depressive Symptoms Across Sexual Orientation Groups Among Young Women.",
-   "revue": "J Homosex",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Chou FF",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253262/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253264",
-   "titre": "Association between movement behaviors and depressive symptoms among Brazilian adolescentes.",
-   "revue": "Trends Psychiatry Psychother",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Dos Santos JPR",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253264/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253278",
-   "titre": "Shortening and Evaluating the Psychometric Properties of the Working Condition and Flexible System Scale for Hospital Nurses.",
-   "revue": "J Nurs Res",
-   "date": "2026 Dec 17",
-   "premier_auteur": "Kristamuliana K",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253278/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253289",
-   "titre": "Speaking Up Among Nurses: The Roles of Team Trust, Organizational Culture, and Clinical Tenure.",
-   "revue": "J Nurs Res",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Shim MS",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253289/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253293",
-   "titre": "Validation of the Indonesian Version of the Symptom Distress Scale in Lung Cancer: A Classical Test Theory and Item Response Theory Analysis.",
-   "revue": "J Nurs Res",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Apriadi D",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253293/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253296",
-   "titre": "Mediating Role of Organizational Climate in the Relationship Between Positive Emotions and Occupational Burnout in Nurses.",
-   "revue": "J Nurs Res",
-   "date": "2026 Dec 10",
-   "premier_auteur": "Li IT",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253296/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253306",
-   "titre": "Onset age of acute kidney injury and incident dementia: a prospective cohort study.",
-   "revue": "J Nephrol",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Wang Y",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253306/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253307",
-   "titre": "Health-system pharmacy administration and leadership residency training: Traversing the rich history, evolution, and future opportunities.",
-   "revue": "Am J Health Syst Pharm",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Bakken BK",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253307/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253320",
-   "titre": "Healthcare professionals' and health system leaders' perspectives on breast cancer care and its future direction in Jimma Zone, Oromia, Ethiopia: A qualitative case study.",
-   "revue": "PLoS One",
-   "date": "2026",
-   "premier_auteur": "Biratu Terfa Y",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253320/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253322",
-   "titre": "Mental health literacy and associated factors among nurses working at health facilities in Ras Al Khaimah, UAE: A cross-sectional study.",
-   "revue": "PLoS One",
-   "date": "2026",
-   "premier_auteur": "Alshemeili F",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253322/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253335",
-   "titre": "Accuracy and Agreement of ChatGPT-4o in Generating Nursing Care Plans Using the Omaha System.",
-   "revue": "Comput Inform Nurs",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Ardıç A",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253335/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253352",
-   "titre": "Implementation of Kenya's ban on single-stick cigarette sales: Facilitators, barriers and policy lessons.",
-   "revue": "PLOS Glob Public Health",
-   "date": "2026",
-   "premier_auteur": "Muthemba AK",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253352/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253360",
-   "titre": "Offering adult family members, the choice to be present during confirmation of death by neurological criteria (DNC) testing: A scoping review protocol.",
-   "revue": "PLoS One",
-   "date": "2026",
-   "premier_auteur": "Doran M",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253360/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253394",
-   "titre": "Autism spectrum disorder research in Nepal: A scoping review of evidence and knowledge gaps.",
-   "revue": "PLOS Ment Health",
-   "date": "2026",
-   "premier_auteur": "Luitel P",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253394/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253413",
-   "titre": "Health-related quality of life and associated factors among patients with comorbid type 2 diabetes mellitus and hypertension in Southern Ethiopia, a cross-sectional study.",
-   "revue": "PLoS One",
-   "date": "2026",
-   "premier_auteur": "Bezie HE",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253413/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253414",
-   "titre": "Electronic school immunization consent forms: A scoping review protocol.",
-   "revue": "PLoS One",
-   "date": "2026",
-   "premier_auteur": "Thompson C",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253414/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253421",
-   "titre": "Biological entropy as a candidate digital biomarker: A scoping review and Boundary-Validation-Translation framework.",
-   "revue": "PLOS Digit Health",
-   "date": "2026 Dec",
-   "premier_auteur": "Li P",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253421/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253472",
-   "titre": "Trends in Medication Use Among Nursing Home Residents at End of Life.",
-   "revue": "J Am Geriatr Soc",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Owusu Nti K",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253472/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253527",
-   "titre": "Lumbar Drain Management in Adult Neurosurgical Patients: An Integrative Review of Drainage Mode, Level, and Duration.",
-   "revue": "J Neurosci Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Passmore L",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253527/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253534",
-   "titre": "Reply to: Comment on \"Osteoporosis and Risk of Hearing Loss: Protective Effects of Zoledronic Acid and Denosumab in a Nationwide Cohort\".",
-   "revue": "J Am Geriatr Soc",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Huang CF",
-   "types": [
-    "Letter"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253534/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253541",
-   "titre": "Role ambiguity and perceived professional benefits profiles among anaesthesia nurses: a latent profile analysis.",
-   "revue": "Ann Med",
-   "date": "2027 Dec",
-   "premier_auteur": "Ma G",
-   "types": [
-    "Journal Article",
-    "Multicenter Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253541/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253544",
-   "titre": "Applications of telemedicine and its accessibility in the era of smart healthcare.",
-   "revue": "Ann Med",
-   "date": "2027 Dec",
-   "premier_auteur": "Mu C",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253544/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253564",
-   "titre": "Characteristics of Patients With External Ventricular Drains Mobilized in the Neurological Intensive Care Unit.",
-   "revue": "J Neurosci Nurs",
-   "date": "2027 Jan-Feb 01",
-   "premier_auteur": "Moyer MT",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253564/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253565",
-   "titre": "Asundexian in Stroke: Nursing Pharmacology Update.",
-   "revue": "J Neurosci Nurs",
-   "date": "2027 Jan-Feb 01",
-   "premier_auteur": "",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253565/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253578",
-   "titre": "From Knowledge to Perceptions: A Mixed Methods Examination of Ischemic Heart Disease Risk Among Indian Migrants in Australia Through the Capability, Opportunity, Motivation-Behavior Lens.",
-   "revue": "J Cardiovasc Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Kaur K",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253578/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253587",
-   "titre": "Exploring Frailty in Cancer Care Contexts in Korean Online Community Posts Retrieved Using Older Adulthood- and Cancer-Related Keywords: Social Network Analysis Study.",
-   "revue": "J Med Internet Res",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Hong S",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253587/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
    ]
   },
   {
@@ -1673,55 +708,73 @@
     "Formation"
    ],
    "requetes": [
-    "diversity training meta-analysis",
-    "bystander training medical or nursing"
+    "diversity training meta-analysis"
    ]
   },
   {
-   "pmid": "43253627",
-   "titre": "Changes in attitudes toward gender equality following a coeducational physical education intervention in primary school children: A quasi-experimental study with implications for pediatric nursing practice.",
-   "revue": "J Pediatr Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Castillo-Viera E",
+   "pmid": "43259837",
+   "titre": "Vascular risk, small vessel disease and cognition: ethnoracial profiles in 14 cohorts.",
+   "revue": "medRxiv",
+   "date": "2026 Dec 13",
+   "premier_auteur": "Husein NK",
    "types": [
-    "Journal Article"
+    "Journal Article",
+    "Preprint"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253627/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259837/",
    "maillons": [
     "Formation"
    ],
    "requetes": [
-    "bystander training medical or nursing"
+    "diversity training meta-analysis"
    ]
   },
   {
-   "pmid": "43253628",
-   "titre": "Lived experiences of nurses caring for children with palliative care needs: A qualitative systematic review.",
-   "revue": "J Pediatr Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Thepsaw J",
+   "pmid": "43262527",
+   "titre": "Effects of exercise interventions on anxiety symptoms in adults: A bayesian three-level meta-analysis.",
+   "revue": "PLoS One",
+   "date": "2026",
+   "premier_auteur": "Li C",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262527/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "diversity training meta-analysis"
+   ]
+  },
+  {
+   "pmid": "43263771",
+   "titre": "Epistemic Justice in Brain-Health Nursing: Credibility, Interpretability and Clinical Action for Minority Older Adults.",
+   "revue": "J Adv Nurs",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Dabour Z",
    "types": [
     "Journal Article",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253628/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263771/",
    "maillons": [
     "Formation"
    ],
    "requetes": [
+    "anti-racism intervention health care review",
     "bystander training medical or nursing"
    ]
   },
   {
-   "pmid": "43253629",
-   "titre": "Knowledge, attitudes, and practices of caregivers of hospitalized children regarding vitamin A and vitamin D supplementation: a cross-sectional study.",
-   "revue": "J Pediatr Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Gao B",
+   "pmid": "43263772",
+   "titre": "Compassionate Leadership and Its Relationship to Healthcare Professionals' Psychosocial Well-Being at Work: A Cross-Sectional Study.",
+   "revue": "J Adv Nurs",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Östergård K",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253629/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263772/",
    "maillons": [
     "Formation"
    ],
@@ -1730,15 +783,15 @@
    ]
   },
   {
-   "pmid": "43253671",
-   "titre": "Urban exposome and maternal mental health during pregnancy: An outcome-wide association study.",
-   "revue": "Environ Int",
-   "date": "2026 Dec 26",
-   "premier_auteur": "Vieira Ruas M",
+   "pmid": "43263773",
+   "titre": "Psychological Contract Non-Fulfilment and Emotional Labour Among Nurses: Dimension-Specific and Non-Linear Associations.",
+   "revue": "J Adv Nurs",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Wang Y",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253671/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263773/",
    "maillons": [
     "Formation"
    ],
@@ -1747,15 +800,15 @@
    ]
   },
   {
-   "pmid": "43253706",
-   "titre": "Evaluating the readability, quality, and reliability of responses generated by ChatGPT, Gemini, and Perplexity on the most commonly asked questions about colostomy care.",
-   "revue": "Am J Surg",
-   "date": "2026 Dec 23",
-   "premier_auteur": "Dolanbay T",
+   "pmid": "43263799",
+   "titre": "Combustible and non-combustible tobacco and nicotine product use among older adults in the European Union.",
+   "revue": "Eur J Public Health",
+   "date": "2027 Jan 1",
+   "premier_auteur": "Yang JJ",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253706/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263799/",
    "maillons": [
     "Formation"
    ],
@@ -1764,15 +817,15 @@
    ]
   },
   {
-   "pmid": "43253744",
-   "titre": "Effects of digital health education interventions on self-care ability and quality of life in patients with an intestinal ostomy: A systematic review and meta-analysis.",
-   "revue": "J Tissue Viability",
-   "date": "2026 Dec 10",
-   "premier_auteur": "Liu K",
+   "pmid": "43263824",
+   "titre": "Determining nurses' perceptions of nursing diagnoses: A cross-sectional study.",
+   "revue": "J Pak Med Assoc",
+   "date": "2026 Dec",
+   "premier_auteur": "Vicdan AK",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253744/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263824/",
    "maillons": [
     "Formation"
    ],
@@ -1781,15 +834,15 @@
    ]
   },
   {
-   "pmid": "43253764",
-   "titre": "Impact of a multi-site interprofessional simulated ward on undergraduate nursing and allied health student role understanding and collaboration.",
-   "revue": "Nurse Educ Today",
-   "date": "2026 Dec 23",
-   "premier_auteur": "Flynn N",
+   "pmid": "43263938",
+   "titre": "Tracheostomy Care in School Settings: Practical Guidance for School Nurses.",
+   "revue": "NASN Sch Nurse",
+   "date": "2027 Jan",
+   "premier_auteur": "Brenner EN",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253764/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263938/",
    "maillons": [
     "Formation"
    ],
@@ -1798,15 +851,15 @@
    ]
   },
   {
-   "pmid": "43253826",
-   "titre": "Nurses' experiences of implementing a weighted blanket sleep intervention for people with dementia.",
-   "revue": "Geriatr Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Dawson S",
+   "pmid": "43263975",
+   "titre": "Association between local inflammatory and angiogenic mediators in synovial tissue and hand grip strength in patients with carpal tunnel syndrome: a preliminary study.",
+   "revue": "Front Immunol",
+   "date": "2026",
+   "premier_auteur": "Walaszek I",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253826/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263975/",
    "maillons": [
     "Formation"
    ],
@@ -1815,16 +868,16 @@
    ]
   },
   {
-   "pmid": "43253875",
-   "titre": "Psychological, behavioral, and mind-body interventions and the gut microbiome: A systematic review.",
-   "revue": "Psychoneuroendocrinology",
-   "date": "2026 Dec 25",
-   "premier_auteur": "Moore TA",
+   "pmid": "43263986",
+   "titre": "Automated versus manual cleaning of laparoscopic surgical instruments: impact of washing rack inclination on cleaning efficacy and operational efficiency.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Chen Y",
    "types": [
     "Journal Article",
-    "Review"
+    "Comparative Study"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253875/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263986/",
    "maillons": [
     "Formation"
    ],
@@ -1833,15 +886,15 @@
    ]
   },
   {
-   "pmid": "43253897",
-   "titre": "Micro food robots for gastric microenvironment regulation and enhanced curcumin oral delivery.",
-   "revue": "Colloids Surf B Biointerfaces",
-   "date": "2026 Dec 23",
-   "premier_auteur": "Yu C",
+   "pmid": "43263998",
+   "titre": "Trajectories and bidirectional associations between fatigue and breastfeeding self-efficacy in puerperal women: a longitudinal cross-lagged study.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Li B",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253897/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263998/",
    "maillons": [
     "Formation"
    ],
@@ -1850,102 +903,17 @@
    ]
   },
   {
-   "pmid": "43253907",
-   "titre": "Impact of SARS-CoV-2 variants and maternal vaccination on pregnancy and infant outcomes.",
-   "revue": "Vaccine",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Cahen-Peretz A",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253907/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253925",
-   "titre": "Depressive symptoms, rumination, and stigma in chronic schizophrenia: A symptom network analysis.",
-   "revue": "Schizophr Res",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Kong L",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253925/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43253938",
-   "titre": "Suicide risk and non-suicidal self-injury among transmasculine people in India: Results of a community-based cross-sectional survey.",
-   "revue": "Soc Sci Med",
-   "date": "2026 Dec 24",
-   "premier_auteur": "Scheim AI",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253938/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43254004",
-   "titre": "Pediatric diphyllobothriosis caused by Dibothriocephalus nihonkaiensis in Taiwan: a case report.",
-   "revue": "J Infect Public Health",
-   "date": "2026 Dec 17",
-   "premier_auteur": "Tseng YC",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254004/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43254014",
-   "titre": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
-   "revue": "Int J Sports Physiol Perform",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Haugen T",
-   "types": [
-    "Consensus Statement",
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254014/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43254038",
-   "titre": "A systematic review of pain screening instruments for survivors with aphasia after stroke.",
-   "revue": "Disabil Rehabil",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Leung KY",
+   "pmid": "43264009",
+   "titre": "Prevalence and associated factors of neurogenic bowel dysfunction in patients with spinal cord injury: a meta-analysis.",
+   "revue": "Front Neurol",
+   "date": "2026",
+   "premier_auteur": "Dong Y",
    "types": [
     "Journal Article",
-    "Review"
+    "Meta-Analysis",
+    "Systematic Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254038/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264009/",
    "maillons": [
     "Formation"
    ],
@@ -1954,15 +922,15 @@
    ]
   },
   {
-   "pmid": "43254046",
-   "titre": "Effect of Vitamin D Injection at Birth on the Incidence of Retinopathy of Prematurity: A Double-Blind Clinical Trial.",
-   "revue": "Curr Eye Res",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Boskabadi H",
+   "pmid": "43264032",
+   "titre": "The six-month burden of workplace violence and its graded associations with compassion fatigue and turnover intention among emergency nurses: a cross-sectional secondary analysis.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Liu N",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254046/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264032/",
    "maillons": [
     "Formation"
    ],
@@ -1971,15 +939,69 @@
    ]
   },
   {
-   "pmid": "43254076",
-   "titre": "Chemogenetic manipulation of medial preoptic GABAergic neurons reveals temporally stable, component-specific regulation of maternal behavior across lactation in mice.",
-   "revue": "Behav Brain Res",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Chen X",
+   "pmid": "43264039",
+   "titre": "Evaluating China's long-term care disability assessment standard for dementia: a comparative study of disability level and care time.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Liu C",
+   "types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264039/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264093",
+   "titre": "Effects of a nursing-led University Social Responsibility community intervention on rabies prevention knowledge in peri-urban Peru: an exploratory three-arm cluster-randomized study.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Cuya-Zevallos C",
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264093/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264103",
+   "titre": "Commentary: Hypothermia and recovery outcomes before and after implementation of a multimodal perioperative temperature-management bundle in minimally invasive radical rectal cancer surgery.",
+   "revue": "Front Oncol",
+   "date": "2026",
+   "premier_auteur": "Ralph N",
+   "types": [
+    "Journal Article",
+    "Comment"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264103/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264130",
+   "titre": "The policy blind spot: a qualitative study of fall prevention policy implementation in private nursing homes in Northeastern Thailand.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Pimparua K",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254076/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264130/",
    "maillons": [
     "Formation"
    ],
@@ -1988,15 +1010,156 @@
    ]
   },
   {
-   "pmid": "43254078",
-   "titre": "Anti-type 2 biologics and cardiovascular risk in eosinophilic COPD: Promise, missing evidence, and the road to certainty.",
-   "revue": "Int J Cardiol",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Kitano T",
+   "pmid": "43264172",
+   "titre": "Nursing care of an elderly patient with right femoral artery pseudoaneurysm following repeated endovascular treatment for intracranial aneurysm: a case report.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Duan X",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264172/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264205",
+   "titre": "The Arabic version of the insomnia severity index can be used to measure insomnia quickly and reliably among patients with heart failure.",
+   "revue": "Front Cardiovasc Med",
+   "date": "2026",
+   "premier_auteur": "Eid AbuRuz M",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264205/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264284",
+   "titre": "Evaluation of a digital health programme to improve health literacy and secondary prevention outcomes in patients with stroke using the intervention mapping model.",
+   "revue": "Front Digit Health",
+   "date": "2026",
+   "premier_auteur": "Suñer-Soler R",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264284/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264288",
+   "titre": "Beyond fixed nurse-to-patient ratios: policy priorities for safe intensive care nurse staffing in Somalia and comparable fragile African health systems.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Ibrahim KH",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264288/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264290",
+   "titre": "Diagnosis-consistent sign reporting for multi-task assessment of fetal neural tube defects in ultrasound.",
+   "revue": "Front Artif Intell",
+   "date": "2026",
+   "premier_auteur": "Liang B",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264290/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264302",
+   "titre": "Breathlessness catastrophizing in chronic obstructive pulmonary disease: a scoping review.",
+   "revue": "Front Psychol",
+   "date": "2026",
+   "premier_auteur": "Shi Y",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264302/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264306",
+   "titre": "Use of social media to promote public health among minorities: a scoping review.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Delgado RI",
+   "types": [
+    "Journal Article",
+    "Scoping Review",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264306/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264311",
+   "titre": "Effects of technology-supported interventions on university students' self-efficacy: a systematic review and meta-analysis.",
+   "revue": "Front Psychol",
+   "date": "2026",
+   "premier_auteur": "Sun R",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264311/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "diversity training meta-analysis"
+   ]
+  },
+  {
+   "pmid": "43264314",
+   "titre": "Editorial: Enhancing amateur athlete health through physiotherapy-diagnosis, treatment, and injury prevention.",
+   "revue": "Front Sports Act Living",
+   "date": "2026",
+   "premier_auteur": "Ceballos-Laita L",
    "types": [
     "Editorial"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254078/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264314/",
    "maillons": [
     "Formation"
    ],
@@ -2005,16 +1168,101 @@
    ]
   },
   {
-   "pmid": "43254236",
-   "titre": "Targeting Ferroptosis in Hypertrophic Scars and Keloids: From Molecular Mechanisms Toward Precision Therapy.",
-   "revue": "Ageing Res Rev",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Gong S",
+   "pmid": "43264315",
+   "titre": "Pain severity, sleep quality, and fatigue among adults with chronic pain in Saudi Arabia: a cross-sectional study.",
+   "revue": "Front Pain Res (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Alselami S",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264315/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264349",
+   "titre": "Cognition and demand for digital self-management tools in patients with coronary heart disease during cardiac rehabilitation: a qualitative study.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Zhang D",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264349/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264358",
+   "titre": "Informed or unaware? Exploring women's knowledge and perceptions of birth options after cesarean in Nairobi, Kenya.",
+   "revue": "Front Glob Womens Health",
+   "date": "2026",
+   "premier_auteur": "Wagathu R",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264358/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264377",
+   "titre": "A pathway toward language equity: reimagining the science of early language promotion through community and cultural engagement.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Payne T",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264377/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264385",
+   "titre": "Posttraumatic growth-related experiences among women who have experienced mid-to-late pregnancy loss in China: a longitudinal multiple-case study.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Zhang G",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264385/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264407",
+   "titre": "Mapping Qatar's contribution to AI in healthcare: A bibliometric analysis.",
+   "revue": "Qatar Med J",
+   "date": "2026",
+   "premier_auteur": "Singh K",
    "types": [
     "Journal Article",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254236/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264407/",
    "maillons": [
     "Formation"
    ],
@@ -2023,15 +1271,15 @@
    ]
   },
   {
-   "pmid": "43254284",
-   "titre": "Critical Appraisal Tool for Individual Participant Data Meta-analysis (CAT-IPDMA) showed variable domain-level agreement and favourable perceived usability: A developmental evaluation.",
-   "revue": "J Clin Epidemiol",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Otalike EG",
+   "pmid": "43264411",
+   "titre": "Validation of the Dutch Multidimensional Psychological Flexibility Inventory (MPFI-60 and MPFI-24) and Its Predictive Value for Mental Health.",
+   "revue": "Psychol Belg",
+   "date": "2026",
+   "premier_auteur": "Bodok-Mulderij I",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254284/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264411/",
    "maillons": [
     "Formation"
    ],
@@ -2040,16 +1288,16 @@
    ]
   },
   {
-   "pmid": "43254321",
-   "titre": "Optimizing smoking cessation in adults with pulmonary tuberculosis: a systematic review and Bayesian network meta-analysis within directly observed treatment, short-course.",
-   "revue": "Prev Med",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Niu Y",
+   "pmid": "43264444",
+   "titre": "Mangrove-associated fungal communities: assessing evidence across habitat compartments.",
+   "revue": "Front Microbiol",
+   "date": "2026",
+   "premier_auteur": "Shah SAA",
    "types": [
     "Journal Article",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254321/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264444/",
    "maillons": [
     "Formation"
    ],
@@ -2058,15 +1306,15 @@
    ]
   },
   {
-   "pmid": "43254350",
-   "titre": "Comparative Analysis of Plasma and Peritoneal Protein Biomarkers for Endometriosis in Adolescents and Young Women.",
-   "revue": "Am J Obstet Gynecol",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Young AN",
+   "pmid": "43264467",
+   "titre": "Short-term changes in health-related quality of life and associated factors among children with Crohn's disease: a retrospective longitudinal study.",
+   "revue": "Transl Pediatr",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Lu B",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254350/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264467/",
    "maillons": [
     "Formation"
    ],
@@ -2075,15 +1323,15 @@
    ]
   },
   {
-   "pmid": "43254387",
-   "titre": "Comparison of the Effects of Vibration Therapy and Instrument-Assisted Soft Tissue Mobilization on Pain, Restless Legs Syndrome Severity, and Sleep Quality in Hemodialysis Patients: A Randomized Controlled Trial.",
-   "revue": "Hemodial Int",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Turgay G",
+   "pmid": "43264479",
+   "titre": "Experiences of post-traumatic growth among adolescents with acute leukemia during hospitalization: a descriptive phenomenological study.",
+   "revue": "Transl Pediatr",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Wang R",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254387/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264479/",
    "maillons": [
     "Formation"
    ],
@@ -2092,33 +1340,15 @@
    ]
   },
   {
-   "pmid": "43254436",
-   "titre": "An Augmented Critical Care Transport Program: Early Experiences and Implementation.",
-   "revue": "Air Med J",
-   "date": "2027 Jan-Feb",
-   "premier_auteur": "King CS",
-   "types": [
-    "Journal Article",
-    "Observational Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254436/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43254532",
-   "titre": "Protocol for a systematic review and meta-analysis on the prevalence of depression among secondary school-level students in Sub-Saharan Africa.",
-   "revue": "BMJ Open",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Andinda M",
+   "pmid": "43264481",
+   "titre": "A Prospective, Real-World Observational Study to Assess the Effectiveness and Tolerability of Thrombophob Gel in Indian Patients With Superficial Hematoma.",
+   "revue": "Cureus",
+   "date": "2026 Nov",
+   "premier_auteur": "Goswami P",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254532/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264481/",
    "maillons": [
     "Formation"
    ],
@@ -2127,15 +1357,15 @@
    ]
   },
   {
-   "pmid": "43254534",
-   "titre": "Healthcare transition for adolescents and young adults with sickle cell disease (SCD) in low-resource settings: a scoping review protocol.",
-   "revue": "BMJ Open",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Chiundira F",
+   "pmid": "43264484",
+   "titre": "Clinical outcomes following caudal analgesia in infants undergoing Kasai portoenterostomy: a retrospective cohort study.",
+   "revue": "Transl Pediatr",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Litu D",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254534/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264484/",
    "maillons": [
     "Formation"
    ],
@@ -2144,16 +1374,16 @@
    ]
   },
   {
-   "pmid": "43254540",
-   "titre": "Role of e-health in addressing sarcopenic obesity: a scoping review.",
-   "revue": "BMJ Open",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Karagianni V",
+   "pmid": "43264593",
+   "titre": "Biliary hamartoma mimicking chronic liver disease: Case report and literature review.",
+   "revue": "Radiol Case Rep",
+   "date": "2027 Mar",
+   "premier_auteur": "Gharib DT",
    "types": [
-    "Journal Article",
-    "Scoping Review"
+    "Case Reports",
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254540/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264593/",
    "maillons": [
     "Formation"
    ],
@@ -2162,32 +1392,15 @@
    ]
   },
   {
-   "pmid": "43254562",
-   "titre": "Healthcare is overlooking a critical science: why nursing evidence must move to the centre of care.",
-   "revue": "Evid Based Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "de Vos AJ",
-   "types": [
-    "Editorial"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254562/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43254578",
-   "titre": "New chain of survival for cardiac arrest in pregnancy.",
-   "revue": "Emerg Med J",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Leech C",
+   "pmid": "43264620",
+   "titre": "School-based basic life support education in collaboration with healthcare students: a mixed-methods evaluation within the Kids Save Lives Japan programme.",
+   "revue": "Resusc Plus",
+   "date": "2027 Jan",
+   "premier_auteur": "Iwase S",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254578/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264620/",
    "maillons": [
     "Formation"
    ],
@@ -2196,49 +1409,15 @@
    ]
   },
   {
-   "pmid": "43254598",
-   "titre": "Juul's 'switching' marketing to American Indian and Alaska Native communities and institutions: an industry documents case study.",
-   "revue": "Tob Control",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Wakefield TD",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254598/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43254633",
-   "titre": "Before you submit: What editors expect from your manuscript.",
-   "revue": "Appl Nurs Res",
-   "date": "2026 Dec 20",
-   "premier_auteur": "Chen LA",
-   "types": [
-    "Editorial"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254633/",
-   "maillons": [
-    "Formation"
-   ],
-   "requetes": [
-    "bystander training medical or nursing"
-   ]
-  },
-  {
-   "pmid": "43254672",
-   "titre": "Corrigendum to \"Developing entrustable professional activities for clinical preceptors of Master of Nursing Specialist: A Delphi study\" [Nurse Educ. Today, 168 (2027), 107399].",
-   "revue": "Nurse Educ Today",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Tao H",
+   "pmid": "43264688",
+   "titre": "Correction: Clinical positioning and translational readiness of gel-based dressings for diabetic foot ulcers: a phenotype-oriented narrative review.",
+   "revue": "Front Endocrinol (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Du J",
    "types": [
     "Published Erratum"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254672/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264688/",
    "maillons": [
     "Formation"
    ],
@@ -2247,147 +1426,1482 @@
    ]
   },
   {
-   "pmid": "43252518",
-   "titre": "Healthcare Professionals' Perspective of Barriers and Facilitators to Physical Activity Support During Pregnancy: A Systematic Review.",
-   "revue": "J Pregnancy",
+   "pmid": "43264701",
+   "titre": "Evaluating large language models for clinical decision support in identifying multidimensional management needs in older adults after ischemic stroke: an expert-rated case-vignette study.",
+   "revue": "Front Med (Lausanne)",
    "date": "2026",
-   "premier_auteur": "Abonie US",
-   "types": [
-    "Journal Article",
-    "Systematic Review",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252518/",
-   "maillons": [
-    "Formation",
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "bystander training medical or nursing",
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43252911",
-   "titre": "Influencing Factors of Sexuality in Colorectal Cancer Patients With Ostomy and Partners: A Scoping Review.",
-   "revue": "J Clin Nurs",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Li M",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252911/",
-   "maillons": [
-    "Formation",
-    "Climat et sécurité de parole"
-   ],
-   "requetes": [
-    "bystander training medical or nursing",
-    "just culture healthcare review"
-   ]
-  },
-  {
-   "pmid": "43253948",
-   "titre": "Developing a multidimensional scale to measure stress in nursing clinical teachers during pandemics.",
-   "revue": "Acta Psychol (Amst)",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Pan CH",
+   "premier_auteur": "Liu H",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253948/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264701/",
    "maillons": [
-    "Formation",
-    "Climat et sécurité de parole"
+    "Formation"
    ],
    "requetes": [
-    "bystander training medical or nursing",
-    "just culture healthcare review"
+    "bystander training medical or nursing"
    ]
   },
   {
-   "pmid": "43254536",
-   "titre": "Nordic digital health education as an implementation tool for hospital-at-home: protocol for a multi-centre randomised controlled trial.",
-   "revue": "BMJ Open",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Svane JK",
+   "pmid": "43264724",
+   "titre": "Bias-based bullying and social disconnection in immigrant and refugee adolescents: clinical risks, coping pathways, and intervention targets-a critical narrative review.",
+   "revue": "Front Child Adolesc Psychiatry",
+   "date": "2026",
+   "premier_auteur": "Theodoratou ME",
    "types": [
     "Journal Article",
-    "Clinical Trial Protocol"
+    "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254536/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264724/",
    "maillons": [
-    "Formation",
-    "Gouvernance"
+    "Formation"
    ],
    "requetes": [
-    "bystander training medical or nursing",
-    "hospital governance quality of care"
+    "bystander training medical or nursing"
    ]
   },
   {
-   "pmid": "43243616",
-   "titre": "Post-Discharge Sodium-Glucose Cotransporter-2 Inhibitor Exposure and Clinical Outcomes After Hospitalization for Genitourinary Infection.",
-   "revue": "Pharmacotherapy",
+   "pmid": "43264747",
+   "titre": "A qualitative study to inform the refinement of a cardiovascular health intervention for black women with cardiovascular-kidney-metabolic syndrome: Inspire HER.",
+   "revue": "Am J Prev Cardiol",
+   "date": "2027 Feb",
+   "premier_auteur": "Nolan TS",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264747/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264861",
+   "titre": "Micro- and nanoplastics across the cardiovascular-kidney-metabolic continuum: interpreting human signals and cross-organ evidence.",
+   "revue": "Front Endocrinol (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Liu Y",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264861/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264862",
+   "titre": "Understanding digital health services use among health and social welfare students: A technology acceptance model perspective.",
+   "revue": "Internet Interv",
+   "date": "2027 Mar",
+   "premier_auteur": "Birati Y",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264862/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264872",
+   "titre": "Neuroinflammation and glymphatic dysfunction after traumatic brain injury: from mechanisms to monitoring and nursing-sensitive bedside care.",
+   "revue": "Front Neurol",
+   "date": "2026",
+   "premier_auteur": "Wang H",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264872/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264903",
+   "titre": "Migration patterns and push-pull factors among Caribbean neurosurgical residents: A cross-sectional survey.",
+   "revue": "Brain Spine",
+   "date": "2027",
+   "premier_auteur": "Roberts MC",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264903/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264924",
+   "titre": "An Injectable Microgel Composite Electronic Skin for Proactive Management of Early-Stage Pressure Ulcers: Combining Antibacterial and Anti-Inflammatory Functions with Real-Time Sensing.",
+   "revue": "ACS Omega",
+   "date": "2026 Dec 29",
+   "premier_auteur": "Chang S",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264924/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264926",
+   "titre": "Breastfeeding readiness in mothers of preterm infants: A scale development and validation study.",
+   "revue": "Int J Nurs Stud Adv",
+   "date": "2027 Jun",
+   "premier_auteur": "Xiong ML",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264926/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264989",
+   "titre": "Prioritizing grip strength assessment for probable sarcopenia with prediction models validated across three aging cohorts.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Chen J",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264989/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265027",
+   "titre": "Pathways linking a peer-led asthma self-management intervention to asthma control and quality of life in adolescents.",
+   "revue": "J Allergy Clin Immunol Glob",
+   "date": "2027 Mar",
+   "premier_auteur": "Rhee H",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265027/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265029",
+   "titre": "Client speech trajectories during motivational interviewing-based online smoking cessation support in Japan: A longitudinal qualitative multiple-case study.",
+   "revue": "Tob Prev Cessat",
+   "date": "2026",
+   "premier_auteur": "Ohno Y",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265029/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265050",
+   "titre": "A hypothesis on the gut microbiome as a putative mediator of atypical antipsychotic-induced female reproductive dysfunction: A mechanistic framework.",
+   "revue": "Compr Psychoneuroendocrinol",
+   "date": "2027 Mar",
+   "premier_auteur": "Kasaeian G",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265050/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265082",
+   "titre": "Designing a web-based firearm safety curriculum for clinicians: Insights from a diverse focus group.",
+   "revue": "Prev Med Rep",
    "date": "2027 Jan",
-   "premier_auteur": "Imai S",
+   "premier_auteur": "Houshmand N",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43243616/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265082/",
    "maillons": [
-    "Gouvernance"
+    "Formation"
    ],
    "requetes": [
-    "hospital governance quality of care"
+    "bystander training medical or nursing"
    ]
   },
   {
-   "pmid": "43244346",
-   "titre": "Clinician perspectives on mental healthcare for individuals with intellectual disability and autistic individuals: qualitative study.",
-   "revue": "BJPsych Open",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Franklin C",
+   "pmid": "43265113",
+   "titre": "Advanced nano-micro therapeutic systems for immune homeostasis regulation of systemic lupus erythematosus.",
+   "revue": "Mater Today Bio",
+   "date": "2027 Feb",
+   "premier_auteur": "He S",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265113/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265149",
+   "titre": "Childhood Trauma and Pregnancy Psychosocial Experiences of Women in the Democratic Republic of the Congo.",
+   "revue": "J Aggress Maltreat Trauma",
+   "date": "2026",
+   "premier_auteur": "Fanfan D",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244346/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265149/",
    "maillons": [
-    "Gouvernance"
+    "Formation"
    ],
    "requetes": [
-    "hospital governance quality of care"
+    "bystander training medical or nursing"
    ]
   },
   {
-   "pmid": "43245047",
-   "titre": "A scoping review of antiseizure medication clinical guidelines for high- and upper-middle-income countries.",
-   "revue": "Epilepsia",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Foster E",
+   "pmid": "43265165",
+   "titre": "Trends and Disparities in Population-Level Mortality in Individuals With Co-Occurring Osteoporosis and Stroke (1999-2019).",
+   "revue": "J Osteoporos",
+   "date": "2026",
+   "premier_auteur": "Wasti SA",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43245047/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265165/",
    "maillons": [
-    "Gouvernance"
+    "Formation"
    ],
    "requetes": [
-    "hospital governance quality of care"
+    "bystander training medical or nursing"
    ]
   },
   {
-   "pmid": "43245701",
-   "titre": "Ocular Melioidosis as a Sign of Disseminated Infection: A Systematic Review of Clinical Features, Management, and Visual Outcomes.",
+   "pmid": "43265173",
+   "titre": "An electrochemical platform for determination of epinine based on a glassy carbon electrode modified with hematoxylin and MoS(2) nanosheets.",
+   "revue": "ADMET DMPK",
+   "date": "2026",
+   "premier_auteur": "Abdulmutalib R",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265173/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265263",
+   "titre": "Tenecteplase Versus Alteplase for Treatment Workflow in Acute Ischemic Stroke: A Systematic Review and Network Meta-Analysis.",
+   "revue": "Cureus",
+   "date": "2026 Nov",
+   "premier_auteur": "Soliman U",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265263/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265274",
+   "titre": "Ensuring Equitable LVAD Access by Enhancing Psychosocial Risk Assessment.",
+   "revue": "J Card Fail Intersect",
+   "date": "2026 Nov",
+   "premier_auteur": "Latimer A",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265274/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265430",
+   "titre": "From self-diagnosis to clinical reflexivity: interpreting self, psychopathology, and professional identity among female Saudi mental health trainees.",
+   "revue": "Int J Qual Stud Health Well-being",
+   "date": "2027 Dec 31",
+   "premier_auteur": "Alfayez H",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265430/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265458",
+   "titre": "Heterotypic osteoclast-tumor syncytia contribute to bone metastasis via RANKL-JAK/STAT signaling.",
+   "revue": "Sci Adv",
+   "date": "2027 Jan",
+   "premier_auteur": "Chou CW",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265458/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265560",
+   "titre": "Automated temporalis muscle volume and 3-month functional outcome after reperfusion therapy for acute ischemic stroke.",
+   "revue": "Eur J Radiol",
+   "date": "2026 Dec 27",
+   "premier_auteur": "Yang YC",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265560/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265636",
+   "titre": "An Interprofessional Approach to Perinatal Mental Health: Patient and Provider Experiences in a Regional Teaching Clinic.",
+   "revue": "South Med J",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Naher S",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265636/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265652",
+   "titre": "Before the next heatwave: what cardiovascular nurses and allied professionals can do.",
+   "revue": "Eur J Cardiovasc Nurs",
+   "date": "2027 Jan 2",
+   "premier_auteur": "Moons P",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265652/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265653",
+   "titre": "Characterizing stigma and stigma-related experiences in congenital heart disease: a scoping review.",
+   "revue": "Eur J Cardiovasc Nurs",
+   "date": "2027 Jan 2",
+   "premier_auteur": "Killackey T",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265653/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265732",
+   "titre": "Common practices in cascade testing for familial hypercholesterolemia: A systematic review.",
+   "revue": "Atherosclerosis",
+   "date": "2027 Jan 1",
+   "premier_auteur": "Giouvri E",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265732/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265867",
+   "titre": "Discriminative performance of prediction models for progression from mild cognitive impairment to Alzheimer's disease: a systematic review and meta-analysis.",
+   "revue": "Front Psychiatry",
+   "date": "2026",
+   "premier_auteur": "Zhang H",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265867/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265897",
+   "titre": "Deployment of medical nursing assistants and implementation of unaccompanied care services in pilot hospitals in Guangdong Province: a cross-sectional survey with a retrospective pre-post component.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Chen Y",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265897/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265923",
+   "titre": "Prenatal SARS-CoV-2 exposure and neurodevelopmental outcomes at 2 years of age: a systematic review.",
+   "revue": "Front Neurol",
+   "date": "2026",
+   "premier_auteur": "Lanquaye E",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265923/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265931",
+   "titre": "Assessing educational needs for interprofessional suicide prevention training: a preliminary mixed-methods study for occupational therapy and nursing education.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Ferrer C",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265931/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265939",
+   "titre": "Narrative-based interventions for depression: a bibliometric analysis of five research traditions, 1991-2026.",
+   "revue": "Front Psychiatry",
+   "date": "2026",
+   "premier_auteur": "Shi C",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265939/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265971",
+   "titre": "Foot care knowledge, attitudes, and practices among patients with high-risk diabetic foot: a latent profile analysis.",
+   "revue": "Front Endocrinol (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Gu YJ",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265971/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43265975",
+   "titre": "Body weight in relation to screening-defined osteoporosis, low bone mass, and bone-status severity: an exploratory cross-sectional study.",
+   "revue": "Front Physiol",
+   "date": "2026",
+   "premier_auteur": "Jin J",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265975/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266012",
+   "titre": "Comparative effects of wound care products on macroscopic and histopathological healing of full-thickness wounds in mice.",
+   "revue": "Front Vet Sci",
+   "date": "2026",
+   "premier_auteur": "Erkın A",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266012/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266059",
+   "titre": "Long-term care needs priorities among hospitalized older adults with different levels of disability in China: an explanatory sequential mixed methods study.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Wang G",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266059/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266085",
+   "titre": "Artificial intelligence literacy among Chinese junior college nursing students: a self-determination theory-guided structural equation modeling study.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Wang Y",
+   "types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266085/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266099",
+   "titre": "Knowledge, attitudes, and self-reported practices regarding breast cancer nursing-sensitive indicators among oncology nurses in Inner Mongolia: a cross-sectional study.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Li P",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266099/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266123",
+   "titre": "Housing as a structural determinant of breastfeeding experiences among migrant mothers: a qualitative study from Canada.",
+   "revue": "Front Glob Womens Health",
+   "date": "2026",
+   "premier_auteur": "Hirani SAA",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266123/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266126",
+   "titre": "Muscle-nutrition index and mild cognitive impairment in community-dwelling older adults: a cross-sectional study of association and incremental discriminative value.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Gao Y",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266126/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266175",
+   "titre": "Insulin initiation, early bicarbonate response, and time to recorded resolution in pediatric diabetic ketoacidosis: a Bayesian interval-censored cohort study.",
+   "revue": "Front Pediatr",
+   "date": "2026",
+   "premier_auteur": "AlHaidar A",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266175/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266184",
+   "titre": "Immune health screening in older adults: a pilot study to compare a rapid immune response test versus immunoglobulin G subclass analyses.",
+   "revue": "Front Immunol",
+   "date": "2026",
+   "premier_auteur": "Ambrosius H",
+   "types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266184/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266187",
+   "titre": "The mediating role of clinical belongingness between perceived stress and positive coping styles among nursing interns: a cross-sectional study.",
+   "revue": "Front Psychol",
+   "date": "2026",
+   "premier_auteur": "Zhang Y",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266187/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266206",
+   "titre": "Associations Between Self-Care Capacity, Stroke Impact, Global Recovery, and Disability in Older Stroke Survivors: A Cross-Sectional Study.",
+   "revue": "Sage Open Aging",
+   "date": "2026 Jan-Dec",
+   "premier_auteur": "Mohammad Talebi H",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266206/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266208",
+   "titre": "Moving beyond theoretical microsimulation: Strengthening policy translation for reducing socioeconomic inequalities in multimorbidity.",
+   "revue": "J Multimorb Comorb",
+   "date": "2026 Jan-Dec",
+   "premier_auteur": "Agussalim A",
+   "types": [
+    "Letter"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266208/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266226",
+   "titre": "User-centered development and mixed-methods usability evaluation of a goal-setting mobile health app for physical activity among adults in their 30s.",
+   "revue": "Digit Health",
+   "date": "2026 Jan-Dec",
+   "premier_auteur": "Kim JS",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266226/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266246",
+   "titre": "Obstructive Sleep Apnea and Long-term Cardiometabolic Risk in Polycystic Ovary Syndrome: A Large-Scale Retrospective Cohort Study.",
+   "revue": "Int J Med Sci",
+   "date": "2027",
+   "premier_auteur": "Tsai SW",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266246/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266258",
+   "titre": "Exploring the dynamics of patients' privacy concerns: A cross-sectional survey.",
+   "revue": "Digit Health",
+   "date": "2026 Jan-Dec",
+   "premier_auteur": "Kyytsönen M",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266258/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266273",
+   "titre": "Colchicine Initiation and Cardiorenal Outcomes After Acute Myocardial Infarction in Patients with Chronic Kidney Disease.",
+   "revue": "Int J Med Sci",
+   "date": "2027",
+   "premier_auteur": "Hsu J",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266273/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266293",
+   "titre": "Progress on the application of exercise snacks in cancer survivors.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Hu S",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266293/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266315",
+   "titre": "Summary of the best evidence for the assessment and selection of venous access devices in neonatal intensive care units.",
+   "revue": "Front Pediatr",
+   "date": "2026",
+   "premier_auteur": "Tong Y",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266315/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266357",
+   "titre": "Bradycardia: A Hidden Sign of High-Risk Pulmonary Embolism.",
+   "revue": "Tanaffos",
+   "date": "2026",
+   "premier_auteur": "Barkas GI",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266357/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266366",
+   "titre": "Development of a COVID-19 Prevention Questionnaire (CPQ) for Bank Employees.",
+   "revue": "Tanaffos",
+   "date": "2026",
+   "premier_auteur": "Sadeghi R",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266366/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266406",
+   "titre": "Fecal impaction: pathophysiology, diagnostic evaluation, risk-stratified treatment, and long-term management-a narrative review.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Hu JS",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266406/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266409",
+   "titre": "Minimally Invasive Surgery for Deep Endometriosis: A Narrative Review of Surgical Approaches and Bowel Techniques.",
+   "revue": "Cureus",
+   "date": "2027 Jan",
+   "premier_auteur": "Bomfim VVBDS",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266409/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266425",
+   "titre": "Latent profile analysis and associated factors of social capital among older adults in nursing homes in Shanghai, China: a cross-sectional study.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Wei L",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266425/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266498",
+   "titre": "Serum Chloride Dynamics and Diuretic Response in Acute Decompensated Heart Failure: A Systematic Review and Meta-Analysis of Admission Hypochloremia and In-Hospital Mortality.",
    "revue": "Cureus",
    "date": "2026 Dec",
-   "premier_auteur": "Haria A",
+   "premier_auteur": "Al Mustafa M",
    "types": [
     "Journal Article",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43245701/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266498/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43266504",
+   "titre": "Cytokine-mimetic antibodies: receptor activation mechanisms, engineering principles, and therapeutic potential.",
+   "revue": "Front Immunol",
+   "date": "2026",
+   "premier_auteur": "Li S",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266504/",
+   "maillons": [
+    "Formation"
+   ],
+   "requetes": [
+    "bystander training medical or nursing"
+   ]
+  },
+  {
+   "pmid": "43264630",
+   "titre": "Cultural Mediation in Healthcare: A Scoping Review.",
+   "revue": "Nurs Res Pract",
+   "date": "2026",
+   "premier_auteur": "Utrillas-Ibarzo MP",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264630/",
+   "maillons": [
+    "Formation",
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "bystander training medical or nursing",
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43266270",
+   "titre": "Mental Health Literacy and Positive Mental Health in Adults: A Scoping Review of Psychometric Instruments.",
+   "revue": "SAGE Open Nurs",
+   "date": "2026 Jan-Dec",
+   "premier_auteur": "Lourenço T",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266270/",
+   "maillons": [
+    "Formation",
+    "Climat et sécurité de parole"
+   ],
+   "requetes": [
+    "bystander training medical or nursing",
+    "just culture healthcare review"
+   ]
+  },
+  {
+   "pmid": "43265362",
+   "titre": "From Awareness to Empowerment. Uptake and Use of a Brain Health Awareness and Cognitive Self-Monitoring App: A TDF and COM-B Model-Informed Qualitative Analysis.",
+   "revue": "Health Expect",
+   "date": "2027 Feb",
+   "premier_auteur": "Watkins V",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265362/",
+   "maillons": [
+    "Formation",
+    "Gouvernance"
+   ],
+   "requetes": [
+    "bystander training medical or nursing",
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43265580",
+   "titre": "Long-term social value of presymptomatic treatment for Alzheimer's disease.",
+   "revue": "J Prev Alzheimers Dis",
+   "date": "2027 Jan 1",
+   "premier_auteur": "Chapel JM",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265580/",
+   "maillons": [
+    "Formation",
+    "Gouvernance"
+   ],
+   "requetes": [
+    "bystander training medical or nursing",
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43254762",
+   "titre": "Exploring Factors Influencing Patient Experiences in Tertiary Hospitals in Eastern China Using the Shadowing Method: A Qualitative Study.",
+   "revue": "J Clin Nurs",
+   "date": "2026 Dec 29",
+   "premier_auteur": "Wang Y",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254762/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43254887",
+   "titre": "What Drives Care-Setting Selection among Patients with Advanced Cancer in a Low-Resource Setting? Patient-Reported Determinants from Government and Private Centers.",
+   "revue": "Asian Pac J Cancer Prev",
+   "date": "2026 Dec 1",
+   "premier_auteur": "Ahmed FF",
+   "types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254887/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43254900",
+   "titre": "Healthcare Network Organization and Time to Treatment Initiation for Ovarian Cancer in Bahia, Brazil: A Population-Based Study.",
+   "revue": "Asian Pac J Cancer Prev",
+   "date": "2026 Dec 1",
+   "premier_auteur": "Teixeira VP",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254900/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43255552",
+   "titre": "Efficacy, safety, and immunogenicity of semaglutide tablets in Indian adults with type 2 diabetes mellitus: a randomized, double-blind, active-controlled, phase 3 non-inferiority study.",
+   "revue": "Front Endocrinol (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Unnikrishnan AG",
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Clinical Trial, Phase III",
+    "Equivalence Trial",
+    "Clinical Trial"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255552/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43255613",
+   "titre": "Regulation of the quality infrastructure of in vitro diagnostics and pathology in Germany.",
+   "revue": "Ger Med Sci",
+   "date": "2026",
+   "premier_auteur": "Vogeser M",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255613/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43256638",
+   "titre": "Nurses' Experiences in, Perceptions of, and Challenges in Nurse-Led Clinics: A Systematic Review of Qualitative Studies.",
+   "revue": "West J Nurs Res",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Lyu FF",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256638/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43257873",
+   "titre": "Clinical profile and outcomes of obstetric intensive care admissions in Ghana: A retrospective cohort study.",
+   "revue": "PLoS One",
+   "date": "2026",
+   "premier_auteur": "Djokoto RMK",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257873/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43258041",
+   "titre": "Patient Engagement, Self-Management and Symptom Burden in Carpal Tunnel Syndrome: A Cross-Sectional Indirect Association Analysis.",
+   "revue": "Nurs Open",
+   "date": "2027 Jan",
+   "premier_auteur": "Yaseen MM",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258041/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43258936",
+   "titre": "Parenting practices, academic characteristics and self-reported psychological symptoms among Grade 5 schoolchildren in Sri Lanka: a cross-sectional study.",
+   "revue": "BMJ Paediatr Open",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Dalpatadu S",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258936/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43259519",
+   "titre": "Quality Indicators for Evaluating Care for Older People Across Different Settings in Australia: The ACAC-QMET Delphi Study.",
+   "revue": "Med J Aust",
+   "date": "2027 Jan",
+   "premier_auteur": "Bailey DX",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259519/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43259544",
+   "titre": "Behavioral Personas of Generative Artificial Intelligence Use Among Clinical Nurses: A Qualitative Study.",
+   "revue": "J Nurs Manag",
+   "date": "2026",
+   "premier_auteur": "Li W",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259544/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43259549",
+   "titre": "Empirical Analysis of Influencing Factors and Countermeasures for Collaborative Education of Master of Nursing Specialist Education Based on PLS-SEM Model.",
+   "revue": "Nurs Open",
+   "date": "2027 Jan",
+   "premier_auteur": "Xiuzhen G",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259549/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43259937",
+   "titre": "Real-world pharmacovigilance of alemtuzumab in multiple sclerosis: a disproportionality analysis of the FDA adverse event reporting system.",
+   "revue": "Front Immunol",
+   "date": "2026",
+   "premier_auteur": "Wang J",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259937/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43260292",
+   "titre": "Standards-based gap assessment of hospital preparedness for internal hazardous chemical releases: a retrospective review of exercises and facility audit.",
+   "revue": "Front Public Health",
+   "date": "2026",
+   "premier_auteur": "Xing Z",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260292/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43261409",
+   "titre": "Nurses' experiences of shared governance roles in hospital-wide nurse engagement: A qualitative study.",
+   "revue": "Int J Nurs Stud Adv",
+   "date": "2027 Jun",
+   "premier_auteur": "Olvers MAJ",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261409/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43261649",
+   "titre": "Service Disruptions and Stockouts: Impacts of U.S. Funding Freezes on HIV Care Across Clinics in 38 Low- and Middle-Income Countries in Late 2025.",
+   "revue": "J Int AIDS Soc",
+   "date": "2027 Jan",
+   "premier_auteur": "Brazier E",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261649/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43261692",
+   "titre": "Technical Efficiency of Public Hospitals in Southern Brazil: A Directional Distance Function Application Within the Unified Health System, 2018-2024.",
+   "revue": "Int J Health Plann Manage",
+   "date": "2027 Jan",
+   "premier_auteur": "Marques L",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261692/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43262100",
+   "titre": "Knowledge gains following a blended neonatal medicine curriculum in a Special Care Baby Unit in Sierra Leone: a pre-post evaluation.",
+   "revue": "Paediatr Int Child Health",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Mvula M",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262100/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43262445",
+   "titre": "Assessment of perioperative biomedical equipment availability, functionality, and management practices in five level 2 hospitals in Rwanda: A cross-sectional observational study.",
+   "revue": "PLOS Glob Public Health",
+   "date": "2026",
+   "premier_auteur": "Fofanah T",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262445/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43263542",
+   "titre": "Establishing an Asian Pediatric Cancer Data Center Network: protocol for an explanatory sequential mixed-methods study of data management capacity and infrastructure across Asia by the Asian Pediatric Hematology and Oncology Group (APHOG).",
+   "revue": "BMJ Open",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Kato M",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263542/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43263928",
+   "titre": "Blood Flow Restriction Therapy Does Not Improve Quadriceps Strength After Anterior Cruciate Ligament Reconstruction With a Quadriceps Tendon Autograft: A Randomized Controlled Trial.",
+   "revue": "Am J Sports Med",
+   "date": "2027 Jan",
+   "premier_auteur": "Cognetti DJ",
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263928/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43264331",
+   "titre": "The implementation of a general annotation model for patient-centric healthcare processes.",
+   "revue": "Front Digit Health",
+   "date": "2026",
+   "premier_auteur": "Michel N",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264331/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43264396",
+   "titre": "Effect of Pharmacist-Led Antimicrobial Stewardship on Antibiotic Prescribing in Primary Care and Outpatient Settings: A Systematic Review of Randomized and Quasi-Experimental Studies.",
+   "revue": "Cureus",
+   "date": "2026 Dec",
+   "premier_auteur": "Hindi MM",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264396/",
    "maillons": [
     "Gouvernance"
    ],
@@ -2396,67 +2910,15 @@
    ]
   },
   {
-   "pmid": "43246129",
-   "titre": "Surgical Centers of Excellence: A Scoping Review and Recommendations for Sustainable Development in Low- and Middle-income Countries.",
-   "revue": "Plast Reconstr Surg Glob Open",
-   "date": "2026 Dec",
-   "premier_auteur": "Najafali D",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43246129/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43247266",
-   "titre": "Green Choosing Wisely Italy: clinical appropriateness and environmental sustainability.",
-   "revue": "Front Public Health",
-   "date": "2026",
-   "premier_auteur": "Bonaldi A",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247266/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43248335",
-   "titre": "Integrated Perioperative Recovery in High-Risk Surgical Patients: A Systematic Review of Multimodal Analgesia, Anesthetic Optimization, and Enhanced Recovery Strategies.",
-   "revue": "Cureus",
-   "date": "2026 Nov",
-   "premier_auteur": "Patil K",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248335/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43248341",
-   "titre": "A functional taxonomy of generative artificial intelligence use in academic writing: implications for implementation science.",
+   "pmid": "43264757",
+   "titre": "Exploring barriers and facilitators for value-based healthcare implementation: a qualitative study within the OECD breast cancer PROMs working group.",
    "revue": "Front Health Serv",
    "date": "2026",
-   "premier_auteur": "Nilsen P",
+   "premier_auteur": "Gorostiza A",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248341/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264757/",
    "maillons": [
     "Gouvernance"
    ],
@@ -2465,121 +2927,15 @@
    ]
   },
   {
-   "pmid": "43248678",
-   "titre": "Patient-Reported Functional Outcomes and Quality of Life Following Free Fibula Flap Reconstruction After Mandibular Resection for Oral Cancer: A Cross-Sectional Study.",
-   "revue": "Cureus",
-   "date": "2026 Nov",
-   "premier_auteur": "Sharma K",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248678/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43248813",
-   "titre": "Governance, liability, and community oversight for health AI in the Americas.",
-   "revue": "Lancet Reg Health Am",
-   "date": "2026 Dec",
-   "premier_auteur": "Patel MS",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248813/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital board oversight quality patient safety",
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43249021",
-   "titre": "From Hospital Administration to Healthcare System Administration: A Conceptual Narrative Review of an Evolving Discipline.",
-   "revue": "Cureus",
-   "date": "2026 Nov",
-   "premier_auteur": "Mondal R",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43249021/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43250710",
-   "titre": "Metabolic Dysfunction-Associated Steatotic Liver Disease: A Public Health Problem.",
-   "revue": "Semin Liver Dis",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Zelber-Sagi S",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43250710/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43251213",
-   "titre": "Patient participation within clinical quality registries: a scoping review.",
-   "revue": "BMJ Open Qual",
-   "date": "2026 Dec 28",
-   "premier_auteur": "van de Sanden L",
-   "types": [
-    "Journal Article",
-    "Scoping Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251213/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43251324",
-   "titre": "Implementation, Governance, and Value Beyond Efficacy and Safety: A Companion Review to the SEPC Clinical Practice Guideline on Transcranial Magnetic Stimulation and Transcranial Direct Current Stimulation in Psychiatry.",
-   "revue": "Psychiatry Clin Neurosci",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Molina JD",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251324/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43252141",
-   "titre": "Exploratory Resting-State Functional and Chemical Exchange Saturation Transfer MRI in a Rat Model of Sepsis.",
-   "revue": "J Inflamm Res",
+   "pmid": "43264925",
+   "titre": "Adapting and applying the integrated quality of hospital care assessment and improvement tool for maternal and neonatal health in a low-resource setting: implementation and policy lessons from Madagascar.",
+   "revue": "BMJ Public Health",
    "date": "2026",
-   "premier_auteur": "Su X",
+   "premier_auteur": "Habonimana D",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252141/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264925/",
    "maillons": [
     "Gouvernance"
    ],
@@ -2588,163 +2944,59 @@
    ]
   },
   {
-   "pmid": "43252336",
-   "titre": "Multimodal Wearable Physiologic Signals for Identification of Hypoglycemia and Hyperglycemia in Adults With Type 1 Diabetes: A Prospective Multicenter Study.",
-   "revue": "J Diabetes",
-   "date": "2027 Jan",
-   "premier_auteur": "Hu X",
-   "types": [
-    "Journal Article",
-    "Multicenter Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252336/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43252855",
-   "titre": "Prediction of Epilepsy After Cerebral Venous Thrombosis-Validation of DIAS3.",
-   "revue": "Eur J Neurol",
-   "date": "2027 Jan",
-   "premier_auteur": "Lindgren E",
-   "types": [
-    "Journal Article",
-    "Validation Study",
-    "Observational Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252855/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43253562",
-   "titre": "Improving a Brief Electronic Health Record Epilepsy Template: Human-Centered Design.",
-   "revue": "JMIR Form Res",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Barrett B",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253562/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43254410",
-   "titre": "International Criteria (IC25) for ECG interpretation in athletes.",
-   "revue": "Br J Sports Med",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Drezner JA",
-   "types": [
-    "Journal Article",
-    "Consensus Statement"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254410/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43254595",
-   "titre": "Early symptom changes after aripiprazole, risperidone, and memantine augmentation for treatment-resistant obsessive-compulsive disorder.",
-   "revue": "East Asian Arch Psychiatry",
-   "date": "2026 Dec",
-   "premier_auteur": "Raj R",
-   "types": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254595/",
-   "maillons": [
-    "Gouvernance"
-   ],
-   "requetes": [
-    "hospital governance quality of care"
-   ]
-  },
-  {
-   "pmid": "43245679",
-   "titre": "Circumferential Trabeculotomy vs Partial Trabeculotomy: A Systematic Review and Meta-analysis.",
-   "revue": "J Curr Glaucoma Pract",
-   "date": "2026 Jul-Sep",
-   "premier_auteur": "Brazuna R",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43245679/",
-   "maillons": [
-    "Ressources humaines"
-   ],
-   "requetes": [
-    "selection methods medical education systematic review"
-   ]
-  },
-  {
-   "pmid": "43245971",
-   "titre": "Artificial Intelligence-Enhanced Quantitative Coronary Angiography for Real-Time Percutaneous Coronary Intervention Guidance: A Systematic Review.",
-   "revue": "J Soc Cardiovasc Angiogr Interv",
-   "date": "2026 Dec",
-   "premier_auteur": "Aggarwal RV",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43245971/",
-   "maillons": [
-    "Ressources humaines"
-   ],
-   "requetes": [
-    "selection methods medical education systematic review"
-   ]
-  },
-  {
-   "pmid": "43249148",
-   "titre": "GLP-1 receptor agonists and GLP-1-based dual incretin agonists: Effects on tumor growth and progression. A systematic review of human and in vivo animal evidence.",
-   "revue": "Obes Pillars",
+   "pmid": "43265205",
+   "titre": "Navigating healthcare access: pluralistic care-seeking and structural barriers among tribal women in rural Meghalaya, India.",
+   "revue": "Dialogues Health",
    "date": "2027 Mar",
-   "premier_auteur": "Ahmed F",
+   "premier_auteur": "Mal P",
    "types": [
-    "Journal Article",
-    "Review"
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43249148/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265205/",
    "maillons": [
-    "Ressources humaines"
+    "Gouvernance"
    ],
    "requetes": [
-    "selection methods medical education systematic review"
+    "hospital governance quality of care"
    ]
   },
   {
-   "pmid": "43249383",
-   "titre": "Health-promoting lifestyle behaviors among healthcare workers and health-science students in Middle Eastern countries: A systematic review.",
-   "revue": "Int J Nurs Stud Adv",
-   "date": "2027 Jun",
-   "premier_auteur": "Ait Hssain A",
+   "pmid": "43265342",
+   "titre": "Hybrid Versus Trigger-Based Pediatric Early Warning Scores Using Vital Signs and Bedside Observations to Predict ICU Admission in the Emergency Department.",
+   "revue": "Crit Care Explor",
+   "date": "2027 Jan 1",
+   "premier_auteur": "Nanthakumaran L",
    "types": [
     "Journal Article",
+    "Observational Study",
+    "Comparative Study"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265342/",
+   "maillons": [
+    "Gouvernance"
+   ],
+   "requetes": [
+    "hospital governance quality of care"
+   ]
+  },
+  {
+   "pmid": "43262516",
+   "titre": "The Multidimensional Demands of Nursing Practice in Armed Conflict Settings: A Systematic Review.",
+   "revue": "Int Nurs Rev",
+   "date": "2027 Mar",
+   "premier_auteur": "Orovou E",
+   "types": [
+    "Journal Article",
+    "Systematic Review",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43249383/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262516/",
    "maillons": [
+    "Gouvernance",
     "Ressources humaines"
    ],
    "requetes": [
+    "sustainability healthcare programs systematic review",
     "selection methods medical education systematic review"
    ]
   },
@@ -2766,35 +3018,105 @@
    ]
   },
   {
-   "pmid": "43246026",
-   "titre": "Physical Recovery and Health-Related Quality of Life Outcomes Following Cardiac Surgery: A Systematic Review.",
-   "revue": "CJC Open",
+   "pmid": "43259963",
+   "titre": "Forensic medicine education in the digital age: a bibliometric analysis of two decades of research (2007-2026) and a systematic review of digital teaching technologies.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Du Y",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259963/",
+   "maillons": [
+    "Ressources humaines"
+   ],
+   "requetes": [
+    "selection methods medical education systematic review"
+   ]
+  },
+  {
+   "pmid": "43264497",
+   "titre": "Conservative management of thoracolumbar and lumbar spine fractures-a systematic review.",
+   "revue": "J Spine Surg",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Redl M",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264497/",
+   "maillons": [
+    "Ressources humaines"
+   ],
+   "requetes": [
+    "selection methods medical education systematic review"
+   ]
+  },
+  {
+   "pmid": "43265962",
+   "titre": "Large language models in adult critical care education and evidence-based question answering: a systematic review based on an evaluation framework.",
+   "revue": "Front Med (Lausanne)",
+   "date": "2026",
+   "premier_auteur": "Ye J",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265962/",
+   "maillons": [
+    "Ressources humaines"
+   ],
+   "requetes": [
+    "selection methods medical education systematic review"
+   ]
+  },
+  {
+   "pmid": "43254752",
+   "titre": "Prioritising Cultural Safety and Addressing Social Determinants of Health in Nursing Practice: Implications for Pacific Island Communities.",
+   "revue": "Int Nurs Rev",
+   "date": "2027 Mar",
+   "premier_auteur": "Singh KN",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254752/",
+   "maillons": [
+    "Soins aux patient·e·s"
+   ],
+   "requetes": [
+    "cultural safety rather than cultural competency"
+   ]
+  },
+  {
+   "pmid": "43256178",
+   "titre": "Clinician-Patient Communication in Esketamine and Psychedelic-Assisted Treatments: A Scoping Review.",
+   "revue": "Alpha Psychiatry",
    "date": "2026 Dec",
-   "premier_auteur": "LeBlanc JM",
+   "premier_auteur": "Raffone F",
    "types": [
     "Journal Article",
-    "Review"
+    "Systematic Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43246026/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256178/",
    "maillons": [
     "Soins aux patient·e·s"
    ],
    "requetes": [
-    "patient engagement quality of care systematic review"
+    "patient experience clinical safety effectiveness systematic review"
    ]
   },
   {
-   "pmid": "43248394",
-   "titre": "Risk Prediction Models for Incident Chronic Obstructive Pulmonary Disease: An Updated Systematic Review and Critical Appraisal.",
-   "revue": "Int J Chron Obstruct Pulmon Dis",
-   "date": "2026",
-   "premier_auteur": "Qiao L",
+   "pmid": "43256873",
+   "titre": "Low-value care in breast cancer: a scoping review of the literature.",
+   "revue": "J Glob Health",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Zhang K",
    "types": [
     "Journal Article",
-    "Systematic Review",
-    "Review"
+    "Scoping Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248394/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256873/",
    "maillons": [
     "Soins aux patient·e·s"
    ],
@@ -2803,16 +3125,52 @@
    ]
   },
   {
-   "pmid": "43249718",
-   "titre": "Evidence boundaries for digital health and artificial intelligence in longitudinal dry eye care: a focused narrative review.",
-   "revue": "Front Med (Lausanne)",
-   "date": "2026",
-   "premier_auteur": "Mao Y",
+   "pmid": "43260507",
+   "titre": "Defining success in endourological stone surgery: a narrative review of outcomes, quality metrics, and clinical value.",
+   "revue": "Transl Androl Urol",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Fuligni D",
    "types": [
     "Journal Article",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43249718/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260507/",
+   "maillons": [
+    "Soins aux patient·e·s"
+   ],
+   "requetes": [
+    "patient experience clinical safety effectiveness systematic review"
+   ]
+  },
+  {
+   "pmid": "43260533",
+   "titre": "Shared Decision Making in the Management of Gastrointestinal Cancer: A Systematic Review.",
+   "revue": "MDM Policy Pract",
+   "date": "2026 Jul-Dec",
+   "premier_auteur": "Nair N",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260533/",
+   "maillons": [
+    "Soins aux patient·e·s"
+   ],
+   "requetes": [
+    "low health literacy interventions systematic review"
+   ]
+  },
+  {
+   "pmid": "43261894",
+   "titre": "Access to psychological therapy among nursing home residents and associated barriers and enablers: a mixed methods systematic review.",
+   "revue": "Aging Ment Health",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Holt JN",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261894/",
    "maillons": [
     "Soins aux patient·e·s"
    ],
@@ -2821,77 +3179,130 @@
    ]
   },
   {
-   "pmid": "43251152",
-   "titre": "Planet RecMap: protocol for a living evidence map of planetary health recommendations in health guidelines.",
+   "pmid": "43262178",
+   "titre": "Shared Decision-Making in Hand and Upper Extremity Surgery: Readability and Accessibility of Decision Aids.",
+   "revue": "J Hand Surg Am",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Kaur H",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262178/",
+   "maillons": [
+    "Soins aux patient·e·s"
+   ],
+   "requetes": [
+    "decision aids Cochrane"
+   ]
+  },
+  {
+   "pmid": "43263216",
+   "titre": "Beyond One Lens: Centering Cultural Strength and Wisdom in Early Relational Health.",
+   "revue": "Pediatrics",
+   "date": "2027 Jan 1",
+   "premier_auteur": "Charlot-Swilley D",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263216/",
+   "maillons": [
+    "Soins aux patient·e·s"
+   ],
+   "requetes": [
+    "cultural safety rather than cultural competency"
+   ]
+  },
+  {
+   "pmid": "43263520",
+   "titre": "Social determinants and equity in care-seeking behaviour and healthcare experiences among persons with disabilities: protocol for a global overarching qualitative evidence synthesis.",
    "revue": "BMJ Open",
-   "date": "2026 Dec 28",
-   "premier_auteur": "Saadat P",
+   "date": "2026 Dec 31",
+   "premier_auteur": "Auroprem SP",
    "types": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251152/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263520/",
    "maillons": [
     "Soins aux patient·e·s"
    ],
    "requetes": [
-    "decision aids Cochrane"
+    "disability accessibility health care barriers systematic review"
    ]
   },
   {
-   "pmid": "43253017",
-   "titre": "Does Navigation Always Improve Accuracy in Subaxial Cervical Pedicle Screw Placement? A Systematic Review and Meta-Analysis.",
-   "revue": "Oper Neurosurg",
-   "date": "2026 Dec 29",
-   "premier_auteur": "Bae Y",
+   "pmid": "43263915",
+   "titre": "Development and Internal Validation of the BRACE (Bankart Risk Assessment & Clinical Estimator) Score: An International Multicenter Study.",
+   "revue": "Am J Sports Med",
+   "date": "2027 Jan",
+   "premier_auteur": "Hurley ET",
    "types": [
-    "Journal Article"
+    "Journal Article",
+    "Multicenter Study",
+    "Validation Study"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253017/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263915/",
    "maillons": [
     "Soins aux patient·e·s"
    ],
    "requetes": [
-    "patient navigation meta-analysis"
+    "patient engagement quality of care systematic review"
    ]
   },
   {
-   "pmid": "43247729",
-   "titre": "Re-traumatisation as structural violence: trauma-informed care and social justice in refugee healthcare.",
-   "revue": "Front Med (Lausanne)",
+   "pmid": "43264046",
+   "titre": "The Nova Scotia transcultural mental health program: a descriptive implementation case study of community-embedded psychiatric care.",
+   "revue": "Front Public Health",
    "date": "2026",
-   "premier_auteur": "Nashawi MY",
+   "premier_auteur": "Agyapong B",
+   "types": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264046/",
+   "maillons": [
+    "Soins aux patient·e·s"
+   ],
+   "requetes": [
+    "cultural safety rather than cultural competency"
+   ]
+  },
+  {
+   "pmid": "43261439",
+   "titre": "Patient and nurse perspectives on pressure injury prevention: A mixed methods systematic review of clinical effectiveness and care experiences.",
+   "revue": "Int J Nurs Stud Adv",
+   "date": "2027 Jun",
+   "premier_auteur": "Trozic I",
    "types": [
     "Journal Article",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247729/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261439/",
    "maillons": [
     "Soins aux patient·e·s",
     "Climat et sécurité de parole"
    ],
    "requetes": [
-    "cultural safety rather than cultural competency",
+    "patient engagement quality of care systematic review",
+    "patient experience clinical safety effectiveness systematic review",
     "just culture healthcare review"
    ]
   },
   {
-   "pmid": "43247371",
-   "titre": "Barriers associated with the detection and diagnosis of neurocognitive disorders among people from vulnerable communities: a systematic review.",
-   "revue": "Front Med (Lausanne)",
-   "date": "2026",
-   "premier_auteur": "Collado-Blanco AP",
+   "pmid": "43256810",
+   "titre": "Embedding Artificial Intelligence Capabilities Into Hospital-Wide Process-Oriented Care Delivery for Enhancing Organizational and Operational Performance.",
+   "revue": "Qual Manag Health Care",
+   "date": "2026 Dec 30",
+   "premier_auteur": "Ilesanmi D",
    "types": [
-    "Journal Article",
-    "Review"
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247371/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256810/",
    "maillons": [
     "Soins aux patient·e·s",
-    "Ressources humaines"
+    "Gouvernance"
    ],
    "requetes": [
-    "low health literacy interventions systematic review",
-    "selection methods medical education systematic review"
+    "patient engagement quality of care systematic review",
+    "hospital governance quality of care"
    ]
   }
  ],

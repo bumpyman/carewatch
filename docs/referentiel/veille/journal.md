@@ -2,6 +2,44 @@
 
 Une entrée par jour, la plus récente en haut. Thèmes à relire à tour de rôle: gouvernance, climat, rh, formation, autorites, patients (en plusieurs jours, 47 fiches).
 
+## 2027-01-02
+
+**Thème relu**: formation (9 fiches). Thème suivant proposé: autorites. Aucune relecture le 31 décembre ni le 1er janvier.
+
+**Requêtes lancées**: 64 requêtes PubMed depuis le 30 décembre 2026 (188 articles nouveaux, 0 référence introuvable). 308 références suivies sur OpenAlex (7 revues nouvelles). 15 recherches ciblées sur PubMed pour le thème formation, de 2023 à 2027, avec lecture des 14 titres les plus récents de chaque recherche. Tous les titres nouveaux parcourus.
+
+**Articles examinés (résumé lu)**
+
+- Retenus: PMID 38191406, 42092988, 42894178, 41789869, 43240537, 42627865, 43046045 et 42046328.
+- À reprendre: PMID 43187950 (couleurs de peau dans les supports d'enseignement, 21 études, à ajouter à « Enseigner l'équité en santé dès la formation initiale »), 43211416 (étudiant·e·s neurodivergent·e·s, 16 études, formation), 42875180 (sécurité psychologique des médecins en formation, 13 études, climat), 43264630 (médiation culturelle, 27 publications, patients), 43256030 (formation sur les mutilations génitales féminines en Italie, patients), 43264618 (IA et qualité des soins en Europe, 229 études, gouvernance), 43262534 (lois contre la violence envers le personnel, climat), doi 10.12688/f1000research.194451.1 (stratégies contre l'épuisement infirmier, 13 études, climat), doi 10.1136/bmjopen-2026-124414 (santé mentale dans les services pour les jeunes, 20 études, patients).
+- Sans changement pour une fiche: PMID 38418232, 42895766, 41191420, 40618027, 43255812, 43258944, 43263771, 43261894, 43254762, 43261409, 43256187, 43264306, 43254752, 43264032, 43266272, doi 10.1038/s41746-026-03263-4, 10.3389/fpubh.2026.2021269, 10.59940/jismar.2064253 et 10.1542/peds.2026-077540d, et une revue narrative indonésienne sans doi sur le suivi de l'accouchement.
+
+**Fiches ajoutées**: aucune. Aucun article lu ne justifie une mesure nouvelle.
+
+**Compléments**
+
+- Former à l'antiracisme dans un plan d'ensemble (Preuves mitigées): PMID 38191406 (essai randomisé, 58 soignant·e·s, intervalles de confiance très larges) et 42092988 (20 études). Le PMID 37793931, déjà cité, est maintenant décrit dans le texte.
+- Former les témoins à intervenir (Preuves faibles): PMID 42894178 (17 revues, peu d'effet sur les comportements).
+- Entraîner les équipes par simulation (Probablement efficace): PMID 41789869 (30 études, dont 14 essais randomisés), 43240537 (9 études) et 42627865 (18 études contrôlées, certitude basse).
+- Rendre les soins sûrs pour les personnes lesbiennes, gays, bisexuelles et intersexes (Preuves faibles): PMID 43046045 (37 études).
+- Lutter contre l'âgisme dans les soins (Preuves faibles): PMID 42046328 (11 études).
+
+**Corrections**
+
+- Enseigner l'équité en santé dès la formation initiale, et Rendre les soins sûrs pour les personnes lesbiennes, gays, bisexuelles et intersexes: la revue PMID 28782330 compte 15 études et non 23.
+- Former aux biais implicites: le PMID 27454041 réunit 2 études et 9 interventions, dont 1 factice. Le PMID 31097028 n'évalue pas les changements structurels, il maintient leur intérêt. La limite sur les étudiant·e·s n'est écrite dans aucun résumé cité, elle est remplacée par la limite donnée par le PMID 31192631.
+- Réduire la stigmatisation des troubles psychiques: la méta-analyse du PMID 41007584 repose sur 3 des 25 études. Dans le PMID 42587128, l'effet sur l'intention d'agir ne se maintient pas.
+- Protéger stagiaires, étudiant·e·s et médecins assistant·e·s: le PMID 39078141 compte 1 étude qui mesure la fréquence des violences et trouve une baisse. La fiche ne le disait pas. Participation à l'enquête de l'ISFM: 71,9% en 2026.
+
+**Liens**: aucun lien cassé sur 56. Accès refusé aux robots: communiqué de la CFR sur admin.ch et article de 24 heures (date de vérification inchangée), doi.org/10.1177/000312240607100404 et doi.org/10.1097/ACM.0000000000006130 (notices et résumés relus par Crossref). L'article du Temps sur l'âgisme est réservé aux abonné·e·s, seul le début est lisible.
+
+**Niveaux changés**: aucun. Pour la simulation, la revue de 18 études en soins aigus trouve des effets variables sur les patient·e·s. Elle porte sur un seul domaine et ne remplace pas la méta-analyse de 609 études.
+
+**Cherché sans résultat**: essai récent d'une formation aux biais implicites avec un effet mesuré sur les patient·e·s, évaluation d'une formation de témoins en milieu de soins avec groupe de comparaison, étude de l'effet d'une formation contre l'âgisme sur les soins reçus.
+
+**Limites**: articles lus par leur résumé. Un correctif du PMID 42527835 a paru le 17 août 2026 (PMID 42608522), son contenu n'est pas dans PubMed et reste à lire.
+
+
 ## 2026-12-30
 
 **Thème relu**: rh (11 fiches). Thème suivant proposé: formation. Aucune relecture les 28 et 29 décembre.

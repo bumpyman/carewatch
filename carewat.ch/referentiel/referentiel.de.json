@@ -1,6 +1,6 @@
 {
  "edition": 3,
- "revise_le": "2026-12-30",
+ "revise_le": "2027-01-02",
  "licence": "CC BY 4.0",
  "fiches": [
   {
@@ -751,28 +751,28 @@
     "motif:age"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Eine Studie mit 9 Interventionen bei 6321 Teilnehmenden zeigt eine sofortige Abnahme der impliziten Vorurteile, die nach einigen Stunden bis einigen Tagen verschwindet. Eine Metaanalyse findet schwache Wirkungen auf implizite Messungen und vernachlässigbare Verhaltensänderungen. Ein systematischer Review mahnt zur Vorsicht und unterstützt eher strukturelle Veränderungen. Ein Review von 77 Studien von 2024 findet Schulungen, die oft an einem einzigen Tag stattfinden, durchschnittlich etwa 343 Minuten, ohne nachgewiesene Validität.",
-   "limites": "Diese Studien betreffen vor allem Studierende und Laboraufgaben.",
+   "pourquoi": "Zwei Studien testen 9 Interventionen, darunter 1 Scheinintervention, bei 6321 Teilnehmenden. Die impliziten Vorurteile nehmen sofort ab, danach verschwindet die Wirkung nach einigen Stunden bis einigen Tagen. Eine Metaanalyse findet schwache Wirkungen auf implizite Messungen und vernachlässigbare Verhaltensänderungen. Ein systematischer Review von 30 Artikeln mahnt bei diesen Programmen zur Vorsicht. Er hält am Nutzen struktureller Veränderungen fest. Ein Review von 77 Studien von 2024 findet Schulungen, die oft an einem einzigen Tag stattfinden, durchschnittlich etwa 343 Minuten, ohne nachgewiesene Validität.",
+   "limites": "Die meisten Studien der Metaanalyse testen kurze Übungen in einer einzigen Sitzung, mit kurzfristig gemessenen Wirkungen.",
    "references": [
     {
      "texte": "Lai CK, Skinner AL, Cooley E et al. Reducing implicit racial preferences: II. Intervention effectiveness across time. J Exp Psychol Gen. 2016;145(8):1001-16. doi 10.1037/xge0000179 PMID 27454041",
      "url": "https://pubmed.ncbi.nlm.nih.gov/27454041/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Forscher PS, Lai CK, Axt JR et al. A meta-analysis of procedures to change implicit measures. J Pers Soc Psychol. 2019;117(3):522-559. doi 10.1037/pspa0000160 PMID 31192631",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31192631/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "FitzGerald C, Martin A, Berner D et al. Interventions designed to reduce implicit prejudices and implicit stereotypes in real world contexts: a systematic review. BMC Psychol. 2019;7(1):29. doi 10.1186/s40359-019-0299-7 PMID 31097028",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31097028/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Hagiwara N, Duffy C, Cyrus J et al. The nature and validity of implicit bias training for health care providers and trainees: A systematic review. Sci Adv. 2024;10(33):eado5957. doi 10.1126/sciadv.ado5957 PMID 39141723",
      "url": "https://pubmed.ncbi.nlm.nih.gov/39141723/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Commission fédérale contre le racisme (CFR). Racisme et santé : héritage historique et réalités contemporaines. Communiqué sur la revue TANGRAM n° 50, 6 novembre 2026.",
@@ -780,7 +780,7 @@
      "verifie_le": "2026-12-11"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "triage-douleur-equitable",
     "recrutement-structure",
@@ -791,6 +791,10 @@
     {
      "date": "2026-12-11",
      "note": "Troisième passage. Ajout des étapes, des outils, des innovations, de l'indicateur de suivi et de la presse, avec des sources lues le 11 décembre 2026. Niveau inchangé. Ajout d'une revue systématique de 2024 et du communiqué de la CFR."
+    },
+    {
+     "date": "2027-01-02",
+     "note": "Résultats de 2 études et limites cités plus exactement. Niveau inchangé."
     }
    ],
    "etapes": [
@@ -831,7 +835,7 @@
      "type": "Online-Test",
      "url": "https://implicit.harvard.edu/implicit/",
      "description": "Kostenlose implizite Assoziationstests, angeboten von einem Forschungsprojekt in Verbindung mit der Harvard University. Nützlich, um die Diskussion zu eröffnen. Nicht zur Beurteilung einer Person verwenden.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "Zeitschrift TANGRAM Nr. 50, Rassismus und Gesundheit",
@@ -848,7 +852,7 @@
       {
        "texte": "Felder L, Cao CD, Konys C et al. Enhanced Recovery after Surgery Protocol to Improve Racial and Ethnic Disparities in Postcesarean Pain Management. Am J Perinatol. 2022;39(13):1375-1382. doi 10.1055/a-1799-5582 PMID 35292948",
        "url": "https://pubmed.ncbi.nlm.nih.gov/35292948/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     },
@@ -858,7 +862,7 @@
       {
        "texte": "swissinfo.ch. Une université suisse s'attaque aux préjugés sexistes dans les facultés de médecine. 20 octobre 2021.",
        "url": "https://swissinfo.ch/fre/une-universit%C3%A9-suisse-s-attaque-aux-pr%C3%A9jug%C3%A9s-sexistes-dans-les-facult%C3%A9s-de-m%C3%A9decine/47042672",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     }
@@ -876,7 +880,7 @@
      "date": "2024-04-24",
      "url": "https://theconversation.com/do-implicit-bias-trainings-on-race-improve-health-care-not-yet-but-incorporating-the-latest-science-can-help-hospitals-treat-all-patients-equitably-226289",
      "constat": "Selon les responsables de la revue de 77 études, la plupart des formations tiennent en une session d'environ 5,5 heures. Elles demandent de les juger sur les résultats des patient·e·s.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "titre": "Une université suisse s'attaque aux préjugés sexistes dans les facultés de médecine",
@@ -884,7 +888,7 @@
      "date": "2021-10-20",
      "url": "https://swissinfo.ch/fre/une-universit%C3%A9-suisse-s-attaque-aux-pr%C3%A9jug%C3%A9s-sexistes-dans-les-facult%C3%A9s-de-m%C3%A9decine/47042672",
      "constat": "Selon l'article, une étude pilote lausannoise de 2017 montre que des étudiant·e·s attribuent plus souvent les symptômes des patientes à des causes psychologiques.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "titre": "A Lausanne, réflexion sur le racisme dans le domaine de la santé",
@@ -892,7 +896,7 @@
      "date": "2024-03-19",
      "url": "https://www.swissinfo.ch/fre/a-lausanne,-r%C3%A9flexion-sur-le-racisme-dans-le-domaine-de-la-sant%C3%A9/73790815",
      "constat": "La Ville de Lausanne consacre sa semaine contre le racisme à la santé. Le délégué à l'intégration décrit un racisme souvent indirect ou inconscient dans les soins.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ]
   },
@@ -915,33 +919,48 @@
     "indicateur:leadership"
    ],
    "niveau": "Preuves mitigées",
-   "pourquoi": "Eine Metaanalyse über 40 Jahre Diversity-Schulungen findet eine mässige Gesamtwirkung (g 0,38), stärker beim Wissen, die bei den Einstellungen nachlässt. Die Wirkungen sind grösser, wenn die Schulung in andere Initiativen eingebettet ist und andauert. Eine Studie mit 708 Unternehmen zeigt, dass Schulung allein die Diversität im Kader kaum voranbringt.",
-   "limites": "Wenige Studien messen Wirkungen auf Patientinnen und Patienten oder auf die Meldungen.",
+   "pourquoi": "Eine Metaanalyse über 40 Jahre Diversity-Schulungen findet eine mässige Gesamtwirkung (g 0,38), stärker beim Wissen, die bei den Einstellungen nachlässt. Die Wirkungen sind grösser, wenn die Schulung in andere Initiativen eingebettet ist und andauert. Eine Studie mit 708 Unternehmen zeigt, dass Schulung allein die Diversität im Kader kaum voranbringt. Eine randomisierte Studie von 2024 in Toronto umfasst 58 Gesundheitsfachpersonen. Nach einer langen oder kurzen Schulung zur kulturellen Sicherheit berichten indigene standardisierte Patientinnen und Patienten von einer besseren Versorgungserfahrung. Ein Review von 13 Studien zu dieser Art von Schulung findet vor allem Fortschritte nach eigenen Angaben der Teilnehmenden. Ein Review von 2026 zur Erfahrung indigener Patientinnen und Patienten umfasst 20 Studien, davon 4 zur Schulung des Personals.",
+   "limites": "Wenige Studien messen Wirkungen auf Patientinnen und Patienten oder auf die Meldungen. Die Studie aus Toronto ist klein, und ihre Schätzungen sind unpräzis.",
    "references": [
     {
      "texte": "Bezrukova K, Spell CS, Perry JL et al. A meta-analytical integration of over 40 years of research on diversity training evaluation. Psychol Bull. 2016;142(11):1227-1274. doi 10.1037/bul0000067 PMID 27618543",
      "url": "https://pubmed.ncbi.nlm.nih.gov/27618543/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Kalev A, Dobbin F, Kelly E. Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies. American Sociological Review. 2006;71(4):589-617. doi 10.1177/000312240607100404 (métadonnées et résumé vérifiés via Crossref)",
      "url": "https://doi.org/10.1177/000312240607100404",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Hardy BJ, Filipenko S, Smylie D et al. Systematic review of Indigenous cultural safety training interventions for healthcare professionals in Australia, Canada, New Zealand and the United States. BMJ Open. 2023;13(10):e073320. doi 10.1136/bmjopen-2023-073320 PMID 37793931",
      "url": "https://pubmed.ncbi.nlm.nih.gov/37793931/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "Smylie J, Rotondi MA, Filipenko S et al. Randomized controlled trial demonstrates novel tools to assess patient outcomes of Indigenous cultural safety training. BMC Med. 2024;22(1):3. doi 10.1186/s12916-023-03193-y PMID 38191406",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38191406/",
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "van der Breggen A, Leske S, Dean JA et al. Interventions to improve Cultural Safety in healthcare in CANZUS countries: a systematic mixed studies review of First Nations Peoples' experiences. Int J Qual Health Care. 2026;38(3). doi 10.1093/intqhc/mzag057 PMID 42092988",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42092988/",
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "formation-temoins",
     "responsable-equite",
     "soins-culturellement-surs"
    ],
    "exemples": [],
-   "revisions": [],
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "note": "Ajout d'un essai randomisé de 2024 et d'une revue de 20 études sur l'expérience des patient·e·s. Niveau inchangé."
+    }
+   ],
    "presse": [
     {
      "titre": "En Suisse, le racisme gangrène la santé",
@@ -957,7 +976,7 @@
      "date": "2021-11-15",
      "url": "https://www.leighday.co.uk/news/news/2021-news/solicitor-for-the-family-of-evan-nathan-smith-hopes-sickle-cell-report-will-improve-patient-care",
      "constat": "Selon ce communiqué, l'enquête parlementaire trouve de graves défauts de soins et des attitudes nourries par le racisme envers les personnes vivant avec une drépanocytose.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ]
   },
@@ -979,26 +998,31 @@
     "motif:religion"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Eine Metaanalyse von 15 Studien (6104 Teilnehmende) zeigt günstige Wirkungen von Bystander-Programmen auf die Absicht und das Handeln, einzugreifen, bei der Prävention sexueller Übergriffe an Hochschulen. Eine qualitative Studie bei Ärztinnen und Ärzten beschreibt das Unbehagen von Anwesenden angesichts voreingenommener Äusserungen von Patientinnen und Patienten und einen Schulungsbedarf.",
-   "limites": "Die Evidenz stammt vor allem aus einem anderen Kontext, und Schulungen im Versorgungsumfeld sind wenig evaluiert.",
+   "pourquoi": "Eine Metaanalyse von 15 Studien (6104 Teilnehmende) zeigt günstige Wirkungen von Bystander-Programmen auf die Absicht und das Handeln, einzugreifen, bei der Prävention sexueller Übergriffe an Hochschulen. Eine qualitative Studie bei Ärztinnen und Ärzten beschreibt das Unbehagen von Anwesenden angesichts voreingenommener Äusserungen von Patientinnen und Patienten und einen Schulungsbedarf. Eine 2026 veröffentlichte Synthese von 17 Reviews betrifft die Gewaltprävention an Hochschulen. Bystander-Programme verbessern darin das Wissen, die Einstellungen und das Vertrauen in die eigene Handlungsfähigkeit, mit geringer Wirkung auf das Verhalten.",
+   "limites": "Die Evidenz stammt vor allem aus einem anderen Kontext, und Schulungen im Versorgungsumfeld sind wenig evaluiert. Die 17 Reviews der Synthese von 2026 werden als qualitativ sehr schwach beurteilt.",
    "references": [
     {
      "texte": "Kettrey HH, Marx RA. The Effects of Bystander Programs on the Prevention of Sexual Assault across the College Years: A Systematic Review and Meta-analysis. J Youth Adolesc. 2019;48(2):212-227. doi 10.1007/s10964-018-0927-1 PMID 30264210",
      "url": "https://pubmed.ncbi.nlm.nih.gov/30264210/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Wheeler M, de Bourmont S, Paul-Emile K et al. Physician and Trainee Experiences With Patient Bias. JAMA Intern Med. 2019;179(12):1678-1685. doi 10.1001/jamainternmed.2019.4122 PMID 31657839",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31657839/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Polick C, Harding C, Lee E et al. Interdisciplinary Upstander Intervention Training to Address Bias in Clinical Encounters. Acad Med. 2025;100(12):1562. doi 10.1097/ACM.0000000000006130 (métadonnées vérifiées via Crossref)",
      "url": "https://doi.org/10.1097/ACM.0000000000006130",
-     "verifie_le": "2026-12-27"
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "Dal Maso F, Donisi V, Anegg L et al. Interventions to prevent sexual harassment in universities: an umbrella review of systematic reviews. BMC Public Health. 2026;26(1). doi 10.1186/s12889-026-28435-5 PMID 42894178",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42894178/",
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "soutien-personnel-racisme",
     "formation-antiracisme",
@@ -1009,6 +1033,10 @@
     {
      "date": "2026-12-27",
      "note": "Lien d'une référence remplacé, la notice PubMed n'existe plus. Niveau inchangé."
+    },
+    {
+     "date": "2027-01-02",
+     "note": "Ajout d'une synthèse de 17 revues, avec peu d'effet sur les comportements. Niveau inchangé."
     }
    ]
   },
@@ -1030,23 +1058,43 @@
     "motif:literacy"
    ],
    "niveau": "Probablement efficace",
-   "pourquoi": "Eine Metaanalyse zur Simulation in der Ausbildung von Gesundheitsfachpersonen findet grosse Wirkungen auf Wissen und Kompetenzen und mässige Wirkungen auf die Ergebnisse für Patientinnen und Patienten (0,50) im Vergleich zu keiner Schulung.",
-   "limites": "Diese Ergebnisse betreffen vor allem technische Kompetenzen, und wenige Studien zielen auf eine gerechte Kommunikation.",
+   "pourquoi": "Eine Metaanalyse zur Simulation in der Ausbildung von Gesundheitsfachpersonen findet grosse Wirkungen auf Wissen und Kompetenzen und mässige Wirkungen auf die Ergebnisse für Patientinnen und Patienten (0,50) im Vergleich zu keiner Schulung. Ein Review von 30 Studien von 2026 betrifft die Simulation mit mehreren Berufsgruppen. Die meisten Studien finden günstige Wirkungen auf die Teamarbeit, und der Review schliesst auf Fortschritte bei der Kommunikation und der psychologischen Sicherheit. Ein Review von 9 Studien findet bei Studierenden Fortschritte in der interkulturellen Kompetenz.",
+   "limites": "Die Ergebnisse der Metaanalyse betreffen vor allem technische Kompetenzen, und wenige Studien zielen auf eine gerechte Kommunikation. In der Akutversorgung findet ein Review von 18 kontrollierten Studien uneinheitliche Wirkungen des Teamtrainings auf die Praxis und auf die Patientinnen und Patienten, mit geringer Vertrauenswürdigkeit.",
    "references": [
     {
      "texte": "Cook DA, Hatala R, Brydges R et al. Technology-enhanced simulation for health professions education: a systematic review and meta-analysis. JAMA. 2011;306(9):978-88. doi 10.1001/jama.2011.1234 PMID 21900138",
      "url": "https://pubmed.ncbi.nlm.nih.gov/21900138/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "Sarıköse S, Sengul T, Lopez V et al. Fostering Healthy Work Environments Through Interprofessional Simulation: Teamwork, Communication, Psychological Safety-Systematic Review of Randomised Controlled and Quasi-Experimental Studies. J Adv Nurs. 2026. doi 10.1111/jan.70564 PMID 41789869",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41789869/",
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "Bouzadi I, Fernane FE, Chergaoui S et al. Simulation for the development of intercultural competence in healthcare education: A systematic review. Nurse Educ Pract. 2026;98:105051. doi 10.1016/j.nepr.2026.105051 PMID 43240537",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240537/",
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "Schram A, Lauridsen KG, Krogh K et al. Simulation-based Team Training Effects on Clinical Performance and Patient Outcomes: Systematic Review of Controlled Studies. Simul Healthc. 2026. doi 10.1097/SIH.0000000000000965 PMID 42627865",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42627865/",
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "formation-temoins",
     "teach-back",
     "programme-speak-up"
    ],
    "exemples": [],
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "note": "Ajout de 3 revues de 2026 sur le travail d'équipe, la compétence interculturelle et les soins aigus. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "securite-psychologique",
@@ -5355,36 +5403,36 @@
     "motif:socioeconomic"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Ein Scoping Review zum Unterricht über soziale Determinanten in der Medizin findet wenige beschriebene Programme und wenige Evaluationsinstrumente. Ein Review zur strukturellen Kompetenz beschreibt Methoden wie die Erkundung von Quartieren oder Praktika bei Organisationen. Ein Review von 23 Studien findet kurzfristige Fortschritte bei Wissen und Einstellungen nach einer Schulung zur Gesundheit von LGBT-Personen. In der Schweiz hat PROFILES 2 Diversität, Chancengerechtigkeit und Inklusion in die Ziele des Medizinstudiums aufgenommen.",
+   "pourquoi": "Ein Scoping Review zum Unterricht über soziale Determinanten in der Medizin findet wenige beschriebene Programme und wenige Evaluationsinstrumente. Ein Review zur strukturellen Kompetenz beschreibt Methoden wie die Erkundung von Quartieren oder Praktika bei Organisationen. Ein Review von 15 Studien findet kurzfristige Fortschritte bei Wissen, Einstellungen und Praxis nach einer Schulung zur Gesundheit von LGBT-Personen. In der Schweiz hat PROFILES 2 Diversität, Chancengerechtigkeit und Inklusion in die Ziele des Medizinstudiums aufgenommen.",
    "limites": "Die Studien messen vor allem kurzfristige Wirkungen auf das Wissen. Die Wirkung auf die Versorgung, welche die Patientinnen und Patienten erhalten, ist nicht nachgewiesen.",
    "references": [
     {
      "texte": "Doobay-Persaud A, Adler MD, Bartell TR et al. Teaching the Social Determinants of Health in Undergraduate Medical Education: a Scoping Review. J Gen Intern Med. 2019;34(5):720-730. doi 10.1007/s11606-019-04876-0 PMID 30993619",
      "url": "https://pubmed.ncbi.nlm.nih.gov/30993619/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Gholar VM, Palokas M, Tacy J. Structural competency curriculum in health sciences education: a scoping review. JBI Evid Synth. 2023;21(7):1408-1452. doi 10.11124/JBIES-22-00101 PMID 37278654",
      "url": "https://pubmed.ncbi.nlm.nih.gov/37278654/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Sekoni AO, Gale NK, Manga-Atangana B et al. The effects of educational curricula and training on LGBT-specific health issues for healthcare students and professionals: a mixed-method systematic review. J Int AIDS Soc. 2017;20(1):21624. doi 10.7448/IAS.20.1.21624 PMID 28782330",
      "url": "https://pubmed.ncbi.nlm.nih.gov/28782330/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "McCann E, Brown M. The inclusion of LGBT+ health issues within undergraduate healthcare education and professional training programmes: A systematic review. Nurse Educ Today. 2018;64:204-214. doi 10.1016/j.nedt.2018.02.028 PMID 29510349",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29510349/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Swiss Medical Weekly. Revision of a nationwide competency framework for undergraduate medical education in Switzerland, PROFILES 2.",
      "url": "https://www.smw.ch/index.php/smw/article/view/4389",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "formation-antiracisme",
     "formation-biais-implicites",
@@ -5395,7 +5443,7 @@
     {
      "texte": "PROFILES 2, der nationale Rahmen für das Medizinstudium in der Schweiz, nimmt Diversität, Chancengerechtigkeit und Inklusion unter seine neuen Bereiche auf.",
      "url": "https://www.smw.ch/index.php/smw/article/view/4389",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "presse": [
@@ -5405,7 +5453,7 @@
      "date": "2022-10-04",
      "url": "https://www.letemps.ch/societe/transidentite-manque-connaissances-aboutir-erreurs-medicales",
      "constat": "Selon Le Temps, une association et une médecin genevoises décrivent un manque de connaissances des soignant·e·s sur la santé des personnes trans, avec un risque d'erreurs médicales.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "etapes": [
@@ -5440,14 +5488,14 @@
      "type": "Raster",
      "url": "https://www.smw.ch/index.php/smw/article/view/4389",
      "description": "Schweizer Rahmen der Lernziele in der Medizin, mit einem Bereich Diversität, Chancengerechtigkeit und Inklusion.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "National LGBTQIA+ Health Education Center",
      "type": "Weiterbildung",
      "url": "https://www.lgbtqiahealtheducation.org/",
      "description": "Kostenlose Online-Schulungen und praktische Leitfäden des Fenway Institute.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "innovations": [
@@ -5457,7 +5505,7 @@
       {
        "texte": "Goodrich J, Ridge D, Cartwright T. A qualitative study exploring patient shadowing as a method to improve patient-centred care: 10 principles for a new gold standard. Int J Qual Health Care. 2022;34(2):mzac018. doi 10.1093/intqhc/mzac018 PMID 35311958",
        "url": "https://pubmed.ncbi.nlm.nih.gov/35311958/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     }
@@ -5467,7 +5515,12 @@
     "source": "examens et enquête",
     "frequence": "jedes Jahr"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "note": "Nombre d'études d'une revue corrigé, 15 au lieu de 23. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "stigmatisation-poids",
@@ -6049,31 +6102,36 @@
     "indicateur:renoncement"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Ein systematischer Review findet, dass die Angst vor einer schlechten Reaktion die Offenlegung der sexuellen Orientierung bremst und dass die meisten dieser Hemmnisse veränderbar sind. Ein Review von 23 Studien findet kurzfristige Fortschritte bei Wissen, Einstellungen und Praxis nach einer Schulung. Laut BAG berichtet ein Teil der LGBT-Personen von Diskriminierungen in der Versorgung und davon, aus Furcht und mangelndem Vertrauen auf Leistungen verzichtet zu haben.",
-   "limites": "Die evaluierten Schulungen sind kurz und werden nur kurze Zeit nachverfolgt. Kein Schulungsmodell setzt sich durch.",
+   "pourquoi": "Ein systematischer Review findet, dass die Angst vor einer schlechten Reaktion die Offenlegung der sexuellen Orientierung bremst und dass die meisten dieser Hemmnisse veränderbar sind. Ein Review von 15 Studien findet kurzfristige Fortschritte bei Wissen, Einstellungen und Praxis nach einer Schulung. Eine Metaanalyse von 2026 findet bei Personen in Gesundheitsausbildungen Fortschritte bei Wissen und Kompetenzen, ohne nachgewiesene Wirkung auf die Einstellungen. Laut BAG berichtet ein Teil der LGBT-Personen von Diskriminierungen in der Versorgung und davon, aus Furcht und mangelndem Vertrauen auf Leistungen verzichtet zu haben.",
+   "limites": "Die evaluierten Schulungen sind kurz und werden nur kurze Zeit nachverfolgt. Kein Schulungsmodell setzt sich durch. Von den 37 Studien des Reviews von 2026 haben 36 keine Vergleichsgruppe.",
    "references": [
     {
      "texte": "Brooks H, Llewellyn CD, Nadarzynski T et al. Sexual orientation disclosure in health care: a systematic review. Br J Gen Pract. 2018;68(668):e187-e196. doi 10.3399/bjgp18X694841 PMID 29378698",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29378698/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Sekoni AO, Gale NK, Manga-Atangana B et al. The effects of educational curricula and training on LGBT-specific health issues for healthcare students and professionals: a mixed-method systematic review. J Int AIDS Soc. 2017;20(1):21624. doi 10.7448/IAS.20.1.21624 PMID 28782330",
      "url": "https://pubmed.ncbi.nlm.nih.gov/28782330/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "McCann E, Brown M. The inclusion of LGBT+ health issues within undergraduate healthcare education and professional training programmes: A systematic review. Nurse Educ Today. 2018;64:204-214. doi 10.1016/j.nedt.2018.02.028 PMID 29510349",
      "url": "https://pubmed.ncbi.nlm.nih.gov/29510349/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Office fédéral de la santé publique (OFSP). La santé des personnes LGBT. Page officielle.",
      "url": "https://www.bag.admin.ch/fr/la-sante-des-personnes-lgbt",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "Lambor PD, Reshmi B, Devi ES et al. Effectiveness of cultural humility and cultural competence training interventions for healthcare students to improve care for gender and sexual minority groups: a systematic review and meta-analysis. BMC Med Educ. 2026;26(1). doi 10.1186/s12909-026-10176-z PMID 43046045",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43046045/",
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "soins-personnes-trans",
     "collecte-donnees-equite",
@@ -6113,21 +6171,21 @@
      "type": "Weiterbildung",
      "url": "https://www.lgbtqiahealtheducation.org/",
      "description": "Kostenlose Online-Schulungen und praktische Leitfäden des Fenway Institute.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "Do Ask, Do Tell",
      "type": "Leitfaden",
      "url": "https://www.lgbtqiahealtheducation.org/publication/do-ask-do-tell-talking-to-your-provider-about-being-lgbt/",
      "description": "Leitfaden des Fenway Institute, um in der Konsultation über sexuelle Orientierung und Geschlechtsidentität zu sprechen.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "Sexuelle Gesundheit Schweiz",
      "type": "Leitfaden",
      "url": "https://www.sante-sexuelle.ch/",
      "description": "Schweizerische Stiftung für sexuelle Gesundheit, mit Ressourcen für Fachpersonen.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "innovations": [
@@ -6137,7 +6195,7 @@
       {
        "texte": "Goodrich J, Ridge D, Cartwright T. A qualitative study exploring patient shadowing as a method to improve patient-centred care: 10 principles for a new gold standard. Int J Qual Health Care. 2022;34(2):mzac018. doi 10.1093/intqhc/mzac018 PMID 35311958",
        "url": "https://pubmed.ncbi.nlm.nih.gov/35311958/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     }
@@ -6148,7 +6206,12 @@
     "frequence": "jedes Jahr",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "note": "Ajout d'une méta-analyse de 2026. Nombre d'études d'une autre revue corrigé, 15 au lieu de 23. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "sante-physique-troubles-psychiques",
@@ -6275,26 +6338,26 @@
     "indicateur:discrimination_vecue"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Eine Metaanalyse in der Grundversorgung findet eine Abnahme der Stigmatisierung, stärker und dauerhafter bei kontaktbasierten oder mehrteiligen Interventionen. Ein Review randomisierter Studien von 2026 findet bei Pflegenden eine kurzfristige Abnahme negativer Einstellungen und eine bessere Handlungsabsicht, mit sehr geringer bis mittlerer Vertrauenswürdigkeit.",
+   "pourquoi": "Ein Review von 25 Studien in der Grundversorgung findet eine Abnahme der Stigmatisierung, stärker und dauerhafter bei kontaktbasierten oder mehrteiligen Interventionen. Nur 3 Studien fliessen in seine Metaanalyse ein. Ein Review randomisierter Studien von 2026 findet eine kurzfristige Abnahme negativer Einstellungen. Die Handlungsabsicht verbessert sich bei den Gesundheitsfachpersonen, hält aber nicht an. Die Vertrauenswürdigkeit reicht von sehr gering bis mittel.",
    "limites": "Die Nachbeobachtung ist kurz, und die Messungen beruhen auf Angaben der Teilnehmenden. Die Wirkung auf die erhaltene Versorgung wird nicht gemessen.",
    "references": [
     {
      "texte": "Zhamaliyeva L, Ablakimova N, Batyrova A et al. Interventions to Reduce Mental Health Stigma Among Health Care Professionals in Primary Health Care: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health. 2025;22(9):1441. doi 10.3390/ijerph22091441 PMID 41007584",
      "url": "https://pubmed.ncbi.nlm.nih.gov/41007584/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Shan Y, Zhao M, Zhou X et al. Educational interventions to reduce mental health stigma toward patients among healthcare professionals and trainees: a systematic review of randomised controlled trials. Soc Psychiatry Psychiatr Epidemiol. 2026;61(11):2293-2312. doi 10.1007/s00127-026-03197-y PMID 42587128",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42587128/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Molloy R, Brand G, Munro I et al. Seeing the complete picture: A systematic review of mental health consumer and health professional experiences of diagnostic overshadowing. J Clin Nurs. 2023;32(9-10):1662-1673. doi 10.1111/jocn.16151 PMID 34873769",
      "url": "https://pubmed.ncbi.nlm.nih.gov/34873769/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "sante-physique-troubles-psychiques",
     "pairs-aidants-sante-mentale",
@@ -6308,7 +6371,7 @@
      "date": "2014-11-03",
      "url": "https://swissinfo.ch/fre/societe/discrimination_encore-trop-de-pr%C3%A9jug%C3%A9s-%C3%A0-l-encontre-des-maladies-mentales/41086818",
      "constat": "Selon une enquête citée par swissinfo, 38% de la population accepterait d'employer une personne avec un trouble psychique.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "etapes": [
@@ -6343,31 +6406,31 @@
      "type": "validierter Fragebogen",
      "url": "https://pubmed.ncbi.nlm.nih.gov/24758158/",
      "description": "Skala mit 15 Items, welche die Stigmatisierung psychischer Erkrankungen bei Pflegenden misst. Validierte deutsche Fassung (PMID 34016166).",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "WHO QualityRights, Schulungs- und Orientierungsinstrumente",
      "type": "Weiterbildung",
      "url": "https://www.who.int/publications/i/item/who-qualityrights-guidance-and-training-tools",
      "description": "Module der WHO zu Rechten und Recovery in der psychischen Gesundheit.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "Zertifikat für Peers in der psychischen Gesundheit",
      "type": "Weiterbildung",
      "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
      "description": "Ausbildung für Peers in der Romandie.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "innovations": [
     {
-     "texte": "Auf dem Kontakt mit betroffenen Personen beruhende Schulung, mit stärkerer und dauerhafterer Wirkung gemäss einer Metaanalyse in der Grundversorgung.",
+     "texte": "Auf dem Kontakt mit betroffenen Personen beruhende Schulung, mit stärkerer und dauerhafterer Wirkung gemäss einem Review von 25 Studien in der Grundversorgung.",
      "references": [
       {
        "texte": "Zhamaliyeva L, Ablakimova N, Batyrova A et al. Interventions to Reduce Mental Health Stigma Among Health Care Professionals in Primary Health Care: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health. 2025;22(9):1441. doi 10.3390/ijerph22091441 PMID 41007584",
        "url": "https://pubmed.ncbi.nlm.nih.gov/41007584/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     }
@@ -6382,6 +6445,10 @@
     {
      "date": "2026-12-11",
      "note": "Niveau revu selon une règle inspirée de GRADE : Les revues citées mesurent les attitudes et les intentions des soignant·e·s, sans résultat pour les patient·e·s. La règle classe ces preuves en « Preuves faibles », comme les fiches sur le poids et l'âgisme, qui reposent sur des preuves du même type."
+    },
+    {
+     "date": "2027-01-02",
+     "note": "Résultats des 2 revues cités plus exactement, avec la durée des effets. Niveau inchangé."
     }
    ]
   },
@@ -6390,7 +6457,7 @@
    "titre": "Altersdiskriminierung in der Versorgung bekämpfen",
    "theme": "formation",
    "probleme": "Ältere Menschen erhalten wegen ihres Alters ohne medizinischen Grund weniger Behandlungen oder werden weniger angehört.",
-   "en_pratique": "Die Teams zu den Realitäten des Alterns schulen, mit Begegnungen zwischen den Generationen. Überprüfen, dass das Alter allein nie als Kriterium für den Zugang zu einer Behandlung dient. Die angebotenen Eingriffe und die Beschwerden nach Altersgruppen verfolgen. Ältere Menschen in die Projekte der Einrichtung einbeziehen.",
+   "en_pratique": "Die Teams zu den Realitäten des Alterns und zur Altersdiskriminierung schulen, mit Begegnungen zwischen den Generationen. Überprüfen, dass das Alter allein nie als Kriterium für den Zugang zu einer Behandlung dient. Die angebotenen Eingriffe und die Beschwerden nach Altersgruppen verfolgen. Ältere Menschen in die Projekte der Einrichtung einbeziehen.",
    "pour_qui": [
     "equipe",
     "direction",
@@ -6402,36 +6469,41 @@
     "indicateur:discrimination_vecue"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Eine Metaanalyse von 63 Studien findet, dass Interventionen gegen Altersdiskriminierung Einstellungen und Wissen verbessern, vor allem wenn sie Unterricht und Kontakt zwischen den Generationen kombinieren. Laut WHO hat jede zweite Person altersdiskriminierende Einstellungen, und in 85% von 149 Studien entschied das Alter über den Zugang zu bestimmten Behandlungen. Ein systematischer Review beschreibt altersbedingte Diskriminierungen beim Zugang zur Versorgung.",
-   "limites": "Die gemessenen Wirkungen betreffen die Einstellungen. Keine Studie hat eine Wirkung auf die erhaltene Versorgung gezeigt.",
+   "pourquoi": "Eine Metaanalyse von 63 Studien findet, dass Interventionen gegen Altersdiskriminierung Einstellungen und Wissen verbessern, vor allem wenn sie Unterricht und Kontakt zwischen den Generationen kombinieren. Laut WHO hat jede zweite Person altersdiskriminierende Einstellungen, und in 85% von 149 Studien entschied das Alter über den Zugang zu bestimmten Behandlungen. Ein systematischer Review beschreibt altersbedingte Diskriminierungen beim Zugang zur Versorgung. Ein Review von 11 Studien von 2026 im Gesundheitswesen beurteilt gerontologische Schulungen als vielversprechend, vor allem wenn sie die Altersdiskriminierung ausdrücklich ansprechen. Empathieübungen genügen nicht, um altersdiskriminierende Einstellungen zu verringern.",
+   "limites": "Die gemessenen Wirkungen betreffen die Einstellungen. Kein zitierter Review zeigt eine Wirkung auf die erhaltene Versorgung. Im Review von 2026 betrifft nur 1 randomisierte Studie berufstätige Gesundheitsfachpersonen.",
    "references": [
     {
      "texte": "Burnes D, Sheppard C, Henderson CR et al. Interventions to Reduce Ageism Against Older Adults: A Systematic Review and Meta-Analysis. Am J Public Health. 2019;109(8):e1-e9. doi 10.2105/AJPH.2019.305123 PMID 31219720",
      "url": "https://pubmed.ncbi.nlm.nih.gov/31219720/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Organisation mondiale de la santé. Global report on ageism. 2021.",
      "url": "https://www.who.int/publications/i/item/9789240016866",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Organisation mondiale de la santé. Ageism is a global challenge, UN. Communiqué du 18 mars 2021.",
      "url": "https://www.who.int/news/item/18-03-2021-ageism-is-a-global-challenge-un",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Saif-Ur-Rahman KM, Mamun R, Eriksson E et al. Discrimination against the elderly in health-care services: a systematic review. Psychogeriatrics. 2021;21(3):418-429. doi 10.1111/psyg.12670 PMID 33634922",
      "url": "https://pubmed.ncbi.nlm.nih.gov/33634922/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Fernández-Puerta L, Caballero-Bonafé A, de-Moya-Romero JR et al. Ageism and Associated Factors in Healthcare Workers: A Systematic Review. Nurs Rep. 2024;14(4):4039-4059. doi 10.3390/nursrep14040295 PMID 39728656",
      "url": "https://pubmed.ncbi.nlm.nih.gov/39728656/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
+    },
+    {
+     "texte": "Caballero-Bonafé A, Valera-Lloris R, Fernández-Puerta L et al. Reducing ageism in healthcare: A systematic review of educational interventions and methodological insights. Adv Clin Exp Med. 2026;35(11):2049-2060. doi 10.17219/acem/220419 PMID 42046328",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42046328/",
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "formation-initiale-equite",
     "accessibilite-numerique",
@@ -6445,7 +6517,7 @@
      "date": "2023-01-10",
      "url": "https://www.letemps.ch/suisse/y-une-forme-dagisme-debut-pandemie",
      "constat": "Selon Le Temps, un médecin-chef signataire d'un rapport sur la pandémie en EMS parle d'âgisme et de problèmes structurels.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "titre": "Studie: Altersdiskriminierung häufiger als Sexismus und Rassismus",
@@ -6453,7 +6525,7 @@
      "date": "2018-12-28",
      "url": "https://www.swissinfo.ch/ger/studie-altersdiskriminierung-haeufiger-als-sexismus-und-rassismus/44646874",
      "constat": "Selon une étude européenne citée par swissinfo, 28% des personnes interrogées ont vécu une discrimination liée à l'âge l'année précédente, contre 22% pour le sexisme et 12% pour le racisme.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "etapes": [
@@ -6488,7 +6560,7 @@
      "type": "Leitfaden",
      "url": "https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/combatting-ageism",
      "description": "Seite der WHO mit dem Weltbericht und den Strategien gegen Altersdiskriminierung.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "innovations": [
@@ -6498,7 +6570,7 @@
       {
        "texte": "Burnes D, Sheppard C, Henderson CR et al. Interventions to Reduce Ageism Against Older Adults: A Systematic Review and Meta-Analysis. Am J Public Health. 2019;109(8):e1-e9. doi 10.2105/AJPH.2019.305123 PMID 31219720",
        "url": "https://pubmed.ncbi.nlm.nih.gov/31219720/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     },
@@ -6508,7 +6580,7 @@
       {
        "texte": "Callard L, Williams A. The 15 steps challenge: a toolkit for good care. Nurs Manag (Harrow). 2012;19(8):14-8. doi 10.7748/nm2012.12.19.8.14.c9444 PMID 23285787",
        "url": "https://pubmed.ncbi.nlm.nih.gov/23285787/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     }
@@ -6519,7 +6591,12 @@
     "frequence": "jedes Jahr",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "note": "Ajout d'une revue de 11 études de 2026 sur la formation dans les soins. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "handicap-intellectuel-autisme",
@@ -10062,41 +10139,41 @@
     "motif:age"
    ],
    "niveau": "Preuves faibles",
-   "pourquoi": "Eine Metaanalyse von 51 Studien findet, dass 59,4% der Personen in medizinischer Ausbildung mindestens eine Form von Belästigung oder Diskriminierung erlebt haben. Kaderärztinnen und Kaderärzte sind die am häufigsten genannte Quelle (34,4%), vor Patientinnen und Patienten und Angehörigen (21,9%). In der Schweiz geben 56% der in Bern befragten Medizinstudentinnen an, verbale sexuelle Belästigung erlebt zu haben. Eine Übersichtsarbeit über 71 Studien in den Vereinigten Staaten findet vor allem Schulungen mit einer einzigen Sitzung, die direkt danach von den Teilnehmenden beurteilt werden. Sie empfiehlt, an der Quelle vorzubeugen, mit Schulungen für die Urheber und einer transparenten Messung. Eine Übersichtsarbeit über 13 Studien zu Pflegestudierenden im Praktikum beurteilt die Wirkung der Schulung allein als unsicher.",
-   "limites": "Keine solide Studie zeigt einen Rückgang der Schikanen nach einer Intervention. Die meisten Interventionen werden in den Vereinigten Staaten evaluiert.",
+   "pourquoi": "Eine Metaanalyse von 51 Studien findet, dass 59,4% der Personen in medizinischer Ausbildung mindestens eine Form von Belästigung oder Diskriminierung erlebt haben. Kaderärztinnen und Kaderärzte sind die am häufigsten genannte Quelle (34,4%), vor Patientinnen und Patienten und Angehörigen (21,9%). In der Schweiz geben 56% der in Bern befragten Medizinstudentinnen an, verbale sexuelle Belästigung erlebt zu haben. Eine Übersichtsarbeit über 71 Studien in den Vereinigten Staaten findet vor allem Schulungen mit einer einzigen Sitzung, die direkt danach von den Teilnehmenden beurteilt werden. Sie empfiehlt, an der Quelle vorzubeugen, mit Schulungen für die Urheber und einer transparenten Messung. Eine Übersichtsarbeit über 13 Studien zu Pflegestudierenden im Praktikum beurteilt die Wirkung der Interventionen, vor allem Schulungen, als unsicher. Nur 1 dieser Studien misst die Häufigkeit der Gewalt. Sie findet einen Rückgang nach einer Intervention beim Personal und bei den Studierenden.",
+   "limites": "Sehr wenige Studien messen die Häufigkeit von Schikanen vor und nach einer Intervention. Die meisten Interventionen werden in den Vereinigten Staaten evaluiert.",
    "references": [
     {
      "texte": "Fnais N, Soobiah C, Chen MH et al. Harassment and discrimination in medical training: a systematic review and meta-analysis. Acad Med. 2014;89(5):817-27. doi 10.1097/ACM.0000000000000200 PMID 24667512",
      "url": "https://pubmed.ncbi.nlm.nih.gov/24667512/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Gonzalez CM, Alcegueire K, Mayer G et al. Structures and Interventions to Address Trainee Mistreatment in Graduate Medical Education: A Scoping Review. J Gen Intern Med. 2026. doi 10.1007/s11606-026-10632-y PMID 42527835",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42527835/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Wassner O, Nater C, Barbier JM et al. Estimating the prevalence of sexual harassment in internal medicine in Switzerland - a secondary analysis of a cross-sectional survey. GMS J Med Educ. 2026;43(7):Doc90. doi 10.3205/zma001884 PMID 43129398",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43129398/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Dafny HA, Waheed N, Cabilan CJ et al. Effectiveness of interventions for the prevention or management of workplace violence in student nurses during clinical placement: A systematic review. J Adv Nurs. 2025;81(3):1142-1171. doi 10.1111/jan.16357 PMID 39078141",
      "url": "https://pubmed.ncbi.nlm.nih.gov/39078141/",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
-     "texte": "Institut suisse pour la formation médicale postgraduée et continue (ISFM). Enquête auprès des médecins-assistants. 2025.",
+     "texte": "Institut suisse pour la formation médicale postgraduée et continue (ISFM). Enquête auprès des médecins-assistants. 2026.",
      "url": "https://www.siwf.ch/fr/etablissements/enquete-medecins-assistants.cfm",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "texte": "Association suisse des médecins-assistant(e)s et chef(fe)s de clinique (ASMAC). Discrimination en milieu hospitalier, ouvrir l'œil et agir. 2022.",
      "url": "https://vsao.ch/wp-content/uploads/2022/07/AU_Diskriminierung_FR_Web.pdf",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
-   "revise_le": "2026-12-11",
+   "revise_le": "2027-01-02",
    "mesures_liees": [
     "harcelement-sexuel-travail",
     "incivilites-harcelement-moral",
@@ -10113,7 +10190,7 @@
      "date": "2023-04-16",
      "url": "https://www.swissinfo.ch/fre/societe/la-dure-r%c3%a9alit%c3%a9-du-harc%c3%a8lement-sexuel-dans-les-h%c3%b4pitaux/48428260",
      "constat": "Selon swissinfo.ch, une enquête de 2018 du collectif étudiant CLASH à Lausanne trouve que plus de 50% des étudiant·e·s ont subi des comportements sexistes en stage. Les auteurs sont surtout des hommes à des postes hiérarchiques élevés.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "etapes": [
@@ -10153,22 +10230,22 @@
      "nom": "SIWF, Umfrage bei den Assistenzärztinnen und Assistenzärzten",
      "type": "validierter Fragebogen",
      "url": "https://www.siwf.ch/fr/etablissements/enquete-medecins-assistants.cfm",
-     "description": "Jährliche nationale Umfrage zur Weiterbildung, 2025 von 72,9% der Ärztinnen und Ärzte in Weiterbildung ausgefüllt, mit Resultaten pro Weiterbildungsstätte.",
-     "verifie_le": "2026-12-11"
+     "description": "Jährliche nationale Umfrage zur Weiterbildung, 2026 von 71,9% der Ärztinnen und Ärzte in Weiterbildung ausgefüllt, mit Resultaten pro Weiterbildungsstätte.",
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "SIWF, Teach the teachers",
      "type": "Schulung",
      "url": "https://www.siwf.ch/fr/projets/cbme/teach-the-teachers.cfm",
      "description": "Workshops für ausbildende Ärztinnen und Ärzte zur kompetenzbasierten Weiterbildung.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     },
     {
      "nom": "VSAO, Diskriminierung im Spital",
      "type": "Leitfaden",
      "url": "https://vsao.ch/wp-content/uploads/2022/07/AU_Diskriminierung_FR_Web.pdf",
      "description": "Broschüre von 12 Seiten zu den Formen von Diskriminierung, zu sexueller Belästigung und zu Handlungsmöglichkeiten.",
-     "verifie_le": "2026-12-11"
+     "verifie_le": "2027-01-02"
     }
    ],
    "innovations": [
@@ -10178,7 +10255,7 @@
       {
        "texte": "Botros-Brey S, Dyurich A, Pfeiffer A et al. Addressing Peer-to-Peer Resident Mistreatment Through the Use of Forum Theatre: A Pilot Intervention. Acad Med. 2022;97(12):1780-1785. doi 10.1097/ACM.0000000000004759 PMID 36449918",
        "url": "https://pubmed.ncbi.nlm.nih.gov/36449918/",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     },
@@ -10188,7 +10265,7 @@
       {
        "texte": "swissinfo.ch. La dure réalité du harcèlement sexuel dans les hôpitaux. 2023.",
        "url": "https://www.swissinfo.ch/fre/societe/la-dure-r%c3%a9alit%c3%a9-du-harc%c3%a8lement-sexuel-dans-les-h%c3%b4pitaux/48428260",
-       "verifie_le": "2026-12-11"
+       "verifie_le": "2027-01-02"
       }
      ]
     }
@@ -10199,7 +10276,12 @@
     "frequence": "jährlich",
     "indicateur_carewatch": "indicateur:discrimination_vecue"
    },
-   "revisions": []
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "note": "Résultat d'une revue de 13 études précisé. Participation à l'enquête de l'ISFM mise à jour pour 2026. Niveau inchangé."
+    }
+   ]
   },
   {
    "id": "incivilites-harcelement-moral",
