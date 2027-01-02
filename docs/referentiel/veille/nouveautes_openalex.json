@@ -1,34 +1,104 @@
 {
- "releve_le": "2026-12-30",
- "depuis": "2026-12-27",
- "references_suivies": 301,
+ "releve_le": "2027-01-02",
+ "depuis": "2026-12-30",
+ "references_suivies": 308,
  "nouveautes": [
   {
-   "titre": "Evaluation of Mobile Health (mHealth) Innovations for Improving Maternal and Child Health Outcomes in Developing Countries: A Systematic Review",
-   "date": "2026-12-27",
+   "titre": "The role of digital twin technology in transforming medical education: a scoping review",
+   "date": "2026-12-30",
    "type": "review",
-   "revue": "Zenodo (CERN European Organization for Nuclear Research)",
-   "doi": "https://doi.org/10.5281/zenodo.25677650",
-   "openalex": "https://openalex.org/W7254851000",
+   "revue": "npj Digital Medicine",
+   "doi": "https://doi.org/10.1038/s41746-026-03263-4",
+   "openalex": "https://openalex.org/W7214673585",
    "motifs": [
     "cite une référence du référentiel"
    ],
    "fiches": [
-    "teleconsultation-equitable"
+    "simulation-communication"
    ]
   },
   {
-   "titre": "Psychological and Behavioral Impact of Anastomotic Leak on Colorectal Surgeons: A Systematic Review",
-   "date": "2026-12-28",
+   "titre": "What are the effects of coping strategies on burnout and compassion fatigue among nurses? A systematic review with meta-analysis and GRADE",
+   "date": "2026-12-30",
    "type": "review",
-   "revue": "World Journal of Surgery",
-   "doi": "https://doi.org/10.1002/wjs.70737",
-   "openalex": "https://openalex.org/W7254906645",
+   "revue": "F1000Research",
+   "doi": "https://doi.org/10.12688/f1000research.194451.1",
+   "openalex": "https://openalex.org/W7255226697",
    "motifs": [
     "cite une référence du référentiel"
    ],
    "fiches": [
-    "securite-psychologique"
+    "prevention-epuisement"
+   ]
+  },
+  {
+   "titre": "Implementation of the WHO Labour Care Guide in Childbirth Care: A Narrative Review for Indonesia",
+   "date": "2026-12-30",
+   "type": "review",
+   "revue": "Jurnal Kesehatan Siliwangi",
+   "doi": null,
+   "openalex": "https://openalex.org/W7255342651",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "soutien-continu-accouchement"
+   ]
+  },
+  {
+   "titre": "Diagnosis is an act, not a metric: a systematic review of how prospective clinical studies of diagnostic artificial intelligence report the signer, the operating point and the fallback",
+   "date": "2026-12-31",
+   "type": "review",
+   "revue": "Frontiers in Public Health",
+   "doi": "https://doi.org/10.3389/fpubh.2026.2021269",
+   "openalex": "https://openalex.org/W7255370056",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "algorithmes-ia-equitables"
+   ]
+  },
+  {
+   "titre": "Reliability of Rule-Based, Predictive, Generative and Hybrid Clinical Decision Support: A Narrative Review and an Eight-Domain Framework",
+   "date": "2026-12-31",
+   "type": "review",
+   "revue": "Journal of Information Systems and Management Research",
+   "doi": "https://doi.org/10.59940/jismar.2064253",
+   "openalex": "https://openalex.org/W7255395104",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "algorithmes-ia-equitables"
+   ]
+  },
+  {
+   "titre": "The effects of mental health interventions given at youth-friendly health services and integrated youth services: a systematic review",
+   "date": "2026-12-31",
+   "type": "review",
+   "revue": "BMJ Open",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-124414",
+   "openalex": "https://openalex.org/W7255383809",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "adolescents-soins-confidentiels"
+   ]
+  },
+  {
+   "titre": "A National Research Agenda on Early Relational Health and Clinical Practice Transformation",
+   "date": "2027-01-01",
+   "type": "review",
+   "revue": "PEDIATRICS",
+   "doi": "https://doi.org/10.1542/peds.2026-077540d",
+   "openalex": "https://openalex.org/W7255427805",
+   "motifs": [
+    "cite une référence du référentiel"
+   ],
+   "fiches": [
+    "prems-stratifies"
    ]
   }
  ]
